@@ -15,12 +15,13 @@ from pathlib import Path
 
 from . import translate
 
-ZH_VERSION = 4          # 2: glossary; 3: segment retry; 4: CSMS terms + codes protected
+ZH_VERSION = 5          # 2: glossary; 3: segment retry; 4: CSMS terms + codes; 5: numeric placeholders, CSMS title rules
 
 FAILURES: list[dict] = []   # why texts were kept in English during this run (printed in the run log)
 
 _GLOSSARY = Path(__file__).resolve().parents[2] / "config" / "glossary_zh.json"
 _PH = [f"XQZ{chr(65 + i)}" for i in range(26)]          # placeholders the MT model copies through unchanged
+_PH_NUM = [str(n) for n in range(46901, 46927)]          # second style: MT models copy numbers very reliably
 _CODE = re.compile(r"\b(?:[A-Z]{2,}[\- ]?\d+[A-Z\d\-]*|\d+[A-Z]+\d*)\b")   # INT-057, CBP-290, VEH22, Form 7501 kept as-is
 
 
@@ -38,13 +39,14 @@ def _term_regex():
         for en, zh_ in g[section].items():
             table.setdefault(en.lower(), zh_)
     keys = sorted(table, key=len, reverse=True)
-    rx = re.compile(r"(?<![A-Za-z])(" + "|".join(re.escape(k) for k in keys) + r")(?![A-Za-z])", re.I)
+    rx = re.compile(r"(?<![A-Za-z])(" + "|".join(re.escape(k) for k in keys) + r")(?:s|es)?(?![A-Za-z])", re.I)   # plurals too
     return rx, table
 
 
-def protect(text: str) -> tuple[str, dict[str, str]]:
-    """Replace glossary terms by placeholders; returns (text, {placeholder: chinese})."""
+def protect(text: str, style: str = "alpha") -> tuple[str, dict[str, str]]:
+    """Replace glossary terms and codes by placeholders; returns (text, {placeholder: replacement})."""
     rx, table = _term_regex()
+    pool = [p for p in (_PH_NUM if style == "num" else _PH) if p not in text]
     mapping: dict[str, str] = {}
     by_zh: dict[str, str] = {}
 
@@ -52,32 +54,33 @@ def protect(text: str) -> tuple[str, dict[str, str]]:
         zh_ = table[m.group(1).lower()]
         if zh_ in by_zh:
             return by_zh[zh_]
-        if len(mapping) >= len(_PH):
+        if len(mapping) >= len(pool):
             return m.group(0)
-        ph = _PH[len(mapping)]
+        ph = pool[len(mapping)]
         mapping[ph], by_zh[zh_] = zh_, ph
         return ph
     out = rx.sub(sub, text)
     for code in dict.fromkeys(_CODE.findall(out)):       # codes go through untouched
-        if code.startswith("XQZ") or len(mapping) >= len(_PH):
+        if code in mapping or code.startswith("XQZ") or len(mapping) >= len(pool):
             continue
-        ph = _PH[len(mapping)]
+        ph = pool[len(mapping)]
         mapping[ph] = code
         out = re.sub(r"(?<![A-Za-z0-9])" + re.escape(code) + r"(?![A-Za-z0-9])", ph, out)
-    out = re.sub(r"(XQZ[A-Z])\s*\(\1\)", r"\1", out)     # "oil country tubular goods (OCTG)" -> one term
+    out = re.sub(r"(XQZ[A-Z]|469\d\d)\s*\(\1\)", r"\1", out)   # "oil country tubular goods (OCTG)" -> one term
     return out, mapping
 
 
 def restore(text: str, mapping: dict[str, str]) -> str | None:
-    """Put the Chinese terms back; None if the model dropped or mangled any placeholder."""
+    """Put the terms back; None if the model dropped or mangled any placeholder."""
     for ph, zh_ in mapping.items():
-        rx = re.compile(r"\s*".join(ph), re.I)
+        rx = re.compile(r"[\s,]*".join(ph), re.I)
         if not rx.search(text):
             return None
-        text = rx.sub(zh_, text)
+        text = rx.sub(lambda _m: zh_, text)
     if re.search(r"XQZ", text, re.I):
         return None
-    return text
+    # no stray spaces between Chinese characters around restored terms
+    return re.sub(r"(?<=[\u4e00-\u9fff）])\s+(?=[\u4e00-\u9fff（])", "", text)
 
 
 def _split_countries(part: str) -> list[str] | None:
@@ -149,7 +152,11 @@ def court_title_zh(title: str) -> str | None:
     m = re.match(r"CIT Slip Op\.\s*([\d\-]+):\s*(.+)$", title or "")
     if not m:
         return None
-    return f"国际贸易法院判决 Slip Op. {m.group(1)}：{caption_zh(m.group(2))}"
+    caption, note = m.group(2), ""
+    conf = re.search(r"\s*This opinion is confidential\..*$", caption, re.I)
+    if conf:                                          # the court's placeholder text, not part of the caption
+        caption, note = caption[:conf.start()], "（判决书暂为保密版本，公开版本待发布）"
+    return f"国际贸易法院判决 Slip Op. {m.group(1)}：{caption_zh(caption)}{note}"
 
 
 def csms_abstract_source(body: str, title: str, limit: int = 420) -> str:
@@ -169,22 +176,31 @@ def csms_abstract_source(body: str, title: str, limit: int = 420) -> str:
     return out[:limit + 200]
 
 
-def _mt_once(text: str) -> tuple[str | None, str]:
-    src, mapping = protect(_soften_caps(text))
-    if mapping and not re.sub(r"XQZ[A-Z]|[\s:;,.()\-–]", "", src):     # nothing left for the model
+def _mt_once(text: str, style: str = "alpha") -> tuple[str | None, str]:
+    src, mapping = protect(_soften_caps(text), style)
+    phs = "|".join(map(re.escape, mapping)) or "(?!)"
+    if mapping and not re.sub(rf"{phs}|[\s:;,.()\-–]", "", src):     # nothing left for the model
         joined = re.sub(r"\s+", "", src)
         for ph, zh_ in mapping.items():
             joined = joined.replace(ph, zh_)
         return joined, ""
     out = translate.translate(src)
     if out is None:
-        return None, "number_lost_or_empty"
+        return None, f"{style}:number_lost_or_empty"
     restored = restore(out, mapping)
     if restored is None:
-        return None, "glossary_term_dropped"
+        return None, f"{style}:glossary_term_dropped"
     if not translate.numbers_kept(text, restored):
-        return None, "number_changed"
+        return None, f"{style}:number_changed"
     return restored, ""
+
+
+def _mt_any(text: str) -> tuple[str | None, str]:
+    out, why = _mt_once(text, "alpha")
+    if out is None:
+        out, why2 = _mt_once(text, "num")
+        why = f"{why}, {why2}"
+    return out, why
 
 
 def _segments(text: str) -> list[str]:
@@ -194,26 +210,47 @@ def _segments(text: str) -> list[str]:
 
 
 def _mt(text: str | None, ref: str = "") -> str | None:
-    """Glossary-protected MT. If the whole text fails a check, each segment (title parts or sentences)
-    is translated on its own; any segment still failing keeps the whole text in English."""
+    """Glossary-protected MT (two placeholder styles). If the whole text fails a check, each segment
+    (title parts or sentences) is translated on its own; any segment still failing keeps it in English."""
     if not text:
         return None
-    out, why = _mt_once(text)
+    out, why = _mt_any(text)
     if out is not None:
         return out
     segs = _segments(text)
     if len(segs) > 1:
         parts = []
         for seg in segs:
-            o, why_seg = _mt_once(seg)
+            o, why_seg = _mt_any(seg)
             if o is None:
-                why = f"{why}; segment: {why_seg}"
+                why = f"{why}; segment '{seg[:40]}': {why_seg}"
                 break
             parts.append(o)
         else:
             sep = "" if len(text) > 160 else "："
             return sep.join(parts)
     FAILURES.append({"ref": ref, "text": text[:160], "reason": why})
+    return None
+
+
+_CSMS_PREFIX = {"updated guidance": "更新指引", "guidance": "指引", "reminder": "提醒", "update": "更新",
+                "correction": "更正", "notice": "通知", "important": "重要", "new": "新增"}
+
+
+def csms_title_rule(subject: str, ref: str = "") -> str | None:
+    """Fixed patterns seen in CSMS titles, so common messages do not depend on the model."""
+    s = subject.strip()
+    m = re.match(r"(?i)^Harmonized System Update \(HSU\)\s*(\d+)$", s)
+    if m:
+        return f"协调制度更新（HSU）{m.group(1)}"
+    m = re.match(r"(?i)^(updated guidance|guidance|reminder|update|correction|notice|important)\s*:\s*(.+)$", s)
+    if m:
+        rest = csms_title_rule(m.group(2), ref) or _mt(m.group(2), ref)
+        return f"{_CSMS_PREFIX[m.group(1).lower()]}：{rest}" if rest else None
+    m = re.match(r"(?i)^Section (232|301) Duties on (?:Imports of )?(.+)$", s)
+    if m:
+        what = _mt(m.group(2), ref)
+        return f"{what}的 {m.group(1)} 条款关税" if what else None
     return None
 
 
@@ -229,7 +266,7 @@ def for_item(row: dict) -> dict | None:
     if kind == "csms":
         m = re.match(r"\s*CSMS\s*#\s*(\d+)\s*-\s*(.+)$", title)
         number, subject = (m.group(1), m.group(2)) if m else (None, title)
-        t = _mt(subject, row["item_id"])
+        t = csms_title_rule(subject, row["item_id"]) or _mt(subject, row["item_id"])
         t = (f"CSMS #{number}：{t}" if number else t) if t else None
         src = csms_abstract_source(row.get("summary") or "", title)
         a = _mt(src, row["item_id"] + ":abstract") if src else None
