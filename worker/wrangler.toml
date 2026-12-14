@@ -11,7 +11,7 @@ run_worker_first = true          # every request passes the login gate first
 [[d1_databases]]
 binding = "DB"
 database_name = "tradesignal"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"   # filled in at M0 deployment
+database_id = "0045db88-5900-4d6c-9220-ef04fd976931"
 migrations_dir = "../schema"
 
 [triggers]

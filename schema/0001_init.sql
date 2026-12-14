@@ -3,7 +3,7 @@
 -- Rule: raw facts (sources/items/item_entities/fr_documents) are written only by collectors;
 -- the editorial layer writes only to annotations / event_items suggestions.
 
-PRAGMA foreign_keys = ON;
+-- D1 enforces foreign keys by default; no PRAGMA needed in migrations.
 
 -- 1. Source registry -------------------------------------------------------
 CREATE TABLE IF NOT EXISTS sources (
