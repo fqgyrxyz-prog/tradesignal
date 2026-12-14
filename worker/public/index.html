@@ -134,7 +134,7 @@ const T = {
       notice:"中文与越南语内容为非官方导读，法律效力和适用范围以英文原文为准。",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"美国贸易政策与新闻",lead:"美国官方来源 · 联邦公报预公开 · 海关执行通知 · 国际贸易法院 · 海关裁定",
       statusFmt:(ok,f,n)=>`自动检查 · FR 预公开每 5–30 分钟 · 其他来源每 30 分钟 · 上次成功 ${ok} · ${n} 个来源${f?`，<span class="bad">${f} 个异常</span>`:"运行正常"}`,
-      latest:"最新动态",allItems:"全部",orig:"原文",origTitle:"原标题",abstract:"摘要",mtNote:"机器翻译，仅供参考，以原文为准",zhPending:"中文标题生成中",facts:"要素",openOrig:"阅读原文",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"美国贸易政策监测地图",
+      latest:"最新动态",allItems:"全部",orig:"原文",origTitle:"原标题",abstract:"摘要",mtNote:"机器翻译，仅供参考，以原文为准",zhPending:"中文标题生成中",zhFailed:"机译未通过核对，显示原文",facts:"要素",openOrig:"阅读原文",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"美国贸易政策监测地图",
       mapLead:"近 30 天官方信息涉及的国家与地区",mapChip:"美国 → 相关国家与地区",markets:"涉及国家与地区",
       foot1:"私有访问 · 密码登录",foot2:"FR 与官方来源 · 定时更新",foot3:"零新增费用运行",
       seen:"首次发现",date:"日期",showLow:"显示例行/低相关",count:"条",none:"暂无记录",
@@ -147,7 +147,7 @@ const T = {
       notice:"Chinese and Vietnamese text is an unofficial guide; the English original governs legal effect and scope.",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"US Trade Policy & News",lead:"US official sources · Federal Register public inspection · CBP CSMS · Court of International Trade · CBP rulings",
       statusFmt:(ok,f,n)=>`Automatic checks · FR public inspection every 5–30 min · other sources every 30 min · last success ${ok} · ${n} sources${f?`, <span class="bad">${f} failing</span>`:" healthy"}`,
-      latest:"Latest updates",allItems:"All",orig:"Source",origTitle:"Original title",abstract:"Summary",mtNote:"",zhPending:"",facts:"Key facts",openOrig:"Read the original",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"US trade policy monitoring map",
+      latest:"Latest updates",allItems:"All",orig:"Source",origTitle:"Original title",abstract:"Summary",mtNote:"",zhPending:"",zhFailed:"",facts:"Key facts",openOrig:"Read the original",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"US trade policy monitoring map",
       mapLead:"Countries and regions named in official items, last 30 days",mapChip:"US → related markets",markets:"Markets mentioned",
       foot1:"Private access · password",foot2:"FR & official sources · scheduled",foot3:"Runs at zero added cost",
       seen:"First seen",date:"Date",showLow:"Show routine / low relevance",count:"items",none:"No records yet",
@@ -160,7 +160,7 @@ const T = {
       notice:"Nội dung tiếng Trung và tiếng Việt chỉ mang tính hướng dẫn không chính thức; bản gốc tiếng Anh có giá trị pháp lý.",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"Chính sách & tin tức thương mại Hoa Kỳ",lead:"Nguồn chính thức Hoa Kỳ · Công báo Liên bang · CSMS của CBP · Tòa Thương mại Quốc tế · Quyết định CBP",
       statusFmt:(ok,f,n)=>`Kiểm tra tự động · FR mỗi 5–30 phút · nguồn khác mỗi 30 phút · thành công gần nhất ${ok} · ${n} nguồn${f?`, <span class="bad">${f} lỗi</span>`:" ổn định"}`,
-      latest:"Cập nhật mới nhất",allItems:"Tất cả",orig:"Bản gốc",origTitle:"Tiêu đề gốc",abstract:"Tóm tắt",mtNote:"",zhPending:"",facts:"Thông tin chính",openOrig:"Đọc bản gốc",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"Bản đồ giám sát chính sách thương mại Hoa Kỳ",
+      latest:"Cập nhật mới nhất",allItems:"Tất cả",orig:"Bản gốc",origTitle:"Tiêu đề gốc",abstract:"Tóm tắt",mtNote:"",zhPending:"",zhFailed:"",facts:"Thông tin chính",openOrig:"Đọc bản gốc",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"Bản đồ giám sát chính sách thương mại Hoa Kỳ",
       mapLead:"Quốc gia và khu vực được nhắc đến, 30 ngày qua",mapChip:"Hoa Kỳ → thị trường liên quan",markets:"Thị trường được nhắc đến",
       foot1:"Truy cập riêng · mật khẩu",foot2:"FR & nguồn chính thức · định kỳ",foot3:"Không phát sinh chi phí",
       seen:"Phát hiện",date:"Ngày",showLow:"Hiện mục thường lệ",count:"mục",none:"Chưa có dữ liệu",
@@ -213,9 +213,9 @@ async function get(path){ const r = await fetch(path,{credentials:"same-origin"}
 // one row model for FR documents and other items.
 // Chinese view: Chinese title (rule-built or machine-translated) when available, English original kept
 // in the detail panel; English/Vietnamese views show the original title.
-function pickTitle(orig, zh){
-  if (lang !== "zh") return { title: orig, origTitle: null, pending: false };
-  return zh ? { title: zh, origTitle: orig, pending: false } : { title: orig, origTitle: null, pending: true };
+function pickTitle(orig, zh, method){
+  if (lang !== "zh") return { title: orig, origTitle: null, pending: null };
+  return zh ? { title: zh, origTitle: orig, pending: null } : { title: orig, origTitle: null, pending: method==="failed" ? "zhFailed" : "zhPending" };
 }
 function pickAbstract(en, zh, method){
   if (lang === "zh") return zh ? { text: zh, mt: /^mt:/.test(method||"") } : null;
@@ -225,14 +225,14 @@ function frRow(r){
   const ag = pj(r.agencies, []);
   const orig = r.subject || r.title;
   return { kind:"fr", tag: AGENCY_TAG[ag[0]] || "FR", cred: r.status==="published"?"A1":"A2", low: r.relevance==="low",
-    when: r.pi_first_seen_at, ...pickTitle(orig, r.title_zh), mtTitle: /^mt:/.test(r.zh_method||""),
+    when: r.pi_first_seen_at, ...pickTitle(orig, r.title_zh, r.zh_method), mtTitle: /^mt:/.test(r.zh_method||""),
     sub: stageText(r.stage_detail || r.stage), abstract: pickAbstract(r.abstract_en, r.abstract_zh, r.zh_method),
     summary: r["summary_"+lang] || "", url: safeUrl(r.published_url) || safeUrl(r.pi_pdf_url), status: r.status,
     meta: [`FR ${r.document_number}`, ...pj(r.case_numbers,[])] };
 }
 function itemRow(r){
   return { kind: r.doc_kind || "news", tag: KIND_TAG[r.doc_kind] || "—", cred: r.credibility, low: r.relevance < 0.5,
-    when: r.published_at || r.first_seen_at, ...pickTitle(r.title, r.title_zh), mtTitle: /^mt:/.test(r.zh_method||""),
+    when: r.published_at || r.first_seen_at, ...pickTitle(r.title, r.title_zh, r.zh_method), mtTitle: /^mt:/.test(r.zh_method||""),
     sub: "", abstract: pickAbstract(r.body_excerpt ? r.body_excerpt.slice(0, 420) + (r.body_excerpt.length > 420 ? "…" : "") : null, r.abstract_zh, r.zh_method),
     summary: r["summary_"+lang] || "", url: safeUrl(r.canonical_url), status: null, meta: pj(r.tags, []).slice(0,4) };
 }
@@ -241,7 +241,7 @@ function rowHtml(x){
   return `<div class="row ${x.low?"low":""}" data-open="1">
     <span class="d">${esc(day(x.when))}</span>
     <span class="tagc"><span class="tag k-${esc(x.kind)}">${esc(x.tag)}</span></span>
-    <span class="tt"><span class="chev">›</span>${esc(x.title)}${x.pending&&t("zhPending")?`<em class="pend">${t("zhPending")}</em>`:""}${x.sub?`<small>${esc(x.sub)}</small>`:""}</span>
+    <span class="tt"><span class="chev">›</span>${esc(x.title)}${x.pending&&t(x.pending)?`<em class="pend">${t(x.pending)}</em>`:""}${x.sub?`<small>${esc(x.sub)}</small>`:""}</span>
     <span class="src">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${t("orig")} ↗</a>`:""}</span>
     <div class="detail">
       <div><span class="badge k-${esc(x.kind)}" style="color:var(--kc)">${esc(t(x.kind))}</span><span class="badge c${esc(x.cred)}">${esc(t(x.cred))}</span>${

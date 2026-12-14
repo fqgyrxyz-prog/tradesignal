@@ -15,12 +15,13 @@ from pathlib import Path
 
 from . import translate
 
-ZH_VERSION = 3          # 2: glossary protection + rule titles; 3: segment-by-segment retry when a whole text fails
+ZH_VERSION = 4          # 2: glossary; 3: segment retry; 4: CSMS terms + codes protected
 
 FAILURES: list[dict] = []   # why texts were kept in English during this run (printed in the run log)
 
 _GLOSSARY = Path(__file__).resolve().parents[2] / "config" / "glossary_zh.json"
 _PH = [f"XQZ{chr(65 + i)}" for i in range(26)]          # placeholders the MT model copies through unchanged
+_CODE = re.compile(r"\b(?:[A-Z]{2,}[\- ]?\d+[A-Z\d\-]*|\d+[A-Z]+\d*)\b")   # INT-057, CBP-290, VEH22, Form 7501 kept as-is
 
 
 @lru_cache(maxsize=1)
@@ -57,6 +58,12 @@ def protect(text: str) -> tuple[str, dict[str, str]]:
         mapping[ph], by_zh[zh_] = zh_, ph
         return ph
     out = rx.sub(sub, text)
+    for code in dict.fromkeys(_CODE.findall(out)):       # codes go through untouched
+        if code.startswith("XQZ") or len(mapping) >= len(_PH):
+            continue
+        ph = _PH[len(mapping)]
+        mapping[ph] = code
+        out = re.sub(r"(?<![A-Za-z0-9])" + re.escape(code) + r"(?![A-Za-z0-9])", ph, out)
     out = re.sub(r"(XQZ[A-Z])\s*\(\1\)", r"\1", out)     # "oil country tubular goods (OCTG)" -> one term
     return out, mapping
 
@@ -98,18 +105,18 @@ def split_subject(subject: str) -> tuple[str, list[str]] | None:
 
 def fr_title_partial(subject: str) -> str | None:
     """Product not in the glossary: countries in Chinese, product machine-translated with the English kept
-    beside it ('墨西哥塑料球阀（Plastic Ball Valves）'), because product names define the legal scope."""
+    beside it ('来自墨西哥的塑料球阀（Plastic Ball Valves）'), because product names define the legal scope."""
     parts = split_subject(subject)
     if not parts:
         return None
     product_en, countries = parts
     product_zh = _mt(product_en, "fr-product")
     head = "、".join(countries)
-    return f"{head}{product_zh}（{product_en}）" if product_zh else f"{head}：{product_en}"
+    return f"来自{head}的{product_zh}（{product_en}）" if product_zh else f"来自{head}的 {product_en}"
 
 
 def fr_title_rule(subject: str) -> str | None:
-    """'Certain Oil Country Tubular Goods From Mexico' -> '墨西哥石油专用管材（OCTG）'.
+    """'Certain Oil Country Tubular Goods From Mexico' -> '来自墨西哥的石油专用管材（OCTG）'.
     Only when both the product and every country are in the glossary; otherwise None (MT is tried)."""
     m = re.match(r"^\s*(?:Certain\s+)?(.+?)\s+[Ff]rom\s+(.+?)\s*$", subject or "")
     if not m:
@@ -119,7 +126,7 @@ def fr_title_rule(subject: str) -> str | None:
     countries = _split_countries(m.group(2))
     if not product or not countries:
         return None
-    return "、".join(countries) + product
+    return f"来自{'、'.join(countries)}的{product}"      # house style: 来自墨西哥的碳钢及某些合金钢盘条
 
 _KEEP_UPPER = {"CATAIR", "HTSUS", "IEEPA", "USMCA", "UFLPA", "CBP", "ACE"}
 _BOILER = re.compile(r"(?i)subscri|govdelivery|having trouble|view (it|this) (as|in)|this (e-?mail|message) was sent|"
@@ -164,6 +171,11 @@ def csms_abstract_source(body: str, title: str, limit: int = 420) -> str:
 
 def _mt_once(text: str) -> tuple[str | None, str]:
     src, mapping = protect(_soften_caps(text))
+    if mapping and not re.sub(r"XQZ[A-Z]|[\s:;,.()\-–]", "", src):     # nothing left for the model
+        joined = re.sub(r"\s+", "", src)
+        for ph, zh_ in mapping.items():
+            joined = joined.replace(ph, zh_)
+        return joined, ""
     out = translate.translate(src)
     if out is None:
         return None, "number_lost_or_empty"

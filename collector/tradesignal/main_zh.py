@@ -11,7 +11,7 @@ import time
 from . import translate, zh
 from .main_fr import _request
 
-BATCH, TIME_BUDGET_S = 60, 420
+BATCH, TIME_BUDGET_S = 200, 900     # about 1.6 s per record: a full re-translation fits one run
 
 
 def run(api_base: str, token: str, *, api_get=None, post=None) -> dict:

@@ -50,8 +50,8 @@ def test_mt_unavailable_keeps_english(monkeypatch):
 
 
 def test_fr_title_rule():
-    assert zh.fr_title_rule("Certain Oil Country Tubular Goods From Mexico") == "墨西哥石油专用管材（OCTG）"
-    assert zh.fr_title_rule("Forged Steel Fittings From India and the Republic of Korea") == "印度、韩国锻钢制管件"
+    assert zh.fr_title_rule("Certain Oil Country Tubular Goods From Mexico") == "来自墨西哥的石油专用管材（OCTG）"
+    assert zh.fr_title_rule("Forged Steel Fittings From India and the Republic of Korea") == "来自印度、韩国的锻钢制管件"
     assert zh.fr_title_rule("Unknown Widgets From Mexico") is None
     assert zh.fr_title_rule("Forged Steel Fittings From Atlantis") is None
 
@@ -73,7 +73,7 @@ def test_fr_with_mt_mocked(monkeypatch):
     monkeypatch.setattr(translate, "translate", lambda t: "【译】" + t)   # identity-like fake model
     u = zh.for_fr({"document_number": "2026-25373", "subject": "Certain Oil Country Tubular Goods From Mexico",
                    "abstract_en": "The period of review is November 1, 2023, through October 31, 2024."})
-    assert u["title_zh"] == "墨西哥石油专用管材（OCTG）"
+    assert u["title_zh"] == "来自墨西哥的石油专用管材（OCTG）"
     assert "复审期" in u["abstract_zh"] and u["zh_method"].startswith("mt:") and u["zh_version"] == zh.ZH_VERSION
 
 
@@ -81,8 +81,8 @@ def test_fr_title_partial_keeps_english_product(monkeypatch):
     from tradesignal import translate
     monkeypatch.setattr(translate, "available", lambda: True)
     monkeypatch.setattr(translate, "translate", lambda t: "塑料球阀")
-    assert zh.fr_title_partial("Certain Plastic Ball Valves From Mexico") == "墨西哥塑料球阀（Plastic Ball Valves）"
-    assert zh.fr_title_rule("Forged Steel Fittings from India and South Korea") == "印度、韩国锻钢制管件"
+    assert zh.fr_title_partial("Certain Plastic Ball Valves From Mexico") == "来自墨西哥的塑料球阀（Plastic Ball Valves）"
+    assert zh.fr_title_rule("Forged Steel Fittings from India and South Korea") == "来自印度、韩国的锻钢制管件"
 
 
 def test_segment_retry_and_failure_log(monkeypatch):
@@ -90,8 +90,20 @@ def test_segment_retry_and_failure_log(monkeypatch):
     monkeypatch.setattr(translate, "available", lambda: True)
     # fake model: fails on the whole title, succeeds on each part
     monkeypatch.setattr(translate, "translate", lambda t: None if ":" in t else "【译】" + t)
-    assert zh._mt("Updated Guidance: New Reporting Requirement") == "【译】Updated Guidance：【译】New Reporting Requirement"
+    assert zh._mt("Status Call: Next Steps Planned") == "【译】Status Call：【译】Next Steps Planned"
     zh.FAILURES.clear()
     monkeypatch.setattr(translate, "translate", lambda t: None)
     assert zh._mt("Guidance: X", "item-1") is None
     assert zh.FAILURES[0]["ref"] == "item-1" and "number_lost_or_empty" in zh.FAILURES[0]["reason"]
+
+
+def test_all_glossary_text_skips_model(monkeypatch):
+    from tradesignal import translate
+    monkeypatch.setattr(translate, "available", lambda: True)
+    monkeypatch.setattr(translate, "translate", lambda t: "garbage")
+    assert zh._mt("Softwood Lumber Assessment Rate") == "软木木材评估费率"
+
+
+def test_codes_protected():
+    src, m = zh.protect("Mail Processing (INT-057) and Test (CBP-290)")
+    assert "INT-057" in m.values() and "CBP-290" in m.values() and "057" not in src
