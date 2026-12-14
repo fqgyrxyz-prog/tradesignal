@@ -15,7 +15,7 @@ from pathlib import Path
 
 from . import translate
 
-ZH_VERSION = 5          # 2: glossary; 3: segment retry; 4: CSMS terms + codes; 5: numeric placeholders, CSMS title rules
+ZH_VERSION = 6          # 2: glossary; 3: segment retry; 4: CSMS terms + codes; 5: numeric placeholders, CSMS title rules; 6: dates/times rendered by rule, aliases dropped
 
 FAILURES: list[dict] = []   # why texts were kept in English during this run (printed in the run log)
 
@@ -43,6 +43,25 @@ def _term_regex():
     return rx, table
 
 
+_MONTHS = {m: i + 1 for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
+                                              "september", "october", "november", "december"])}
+_WEEKDAY = {"monday": "星期一", "tuesday": "星期二", "wednesday": "星期三", "thursday": "星期四", "friday": "星期五",
+            "saturday": "星期六", "sunday": "星期日"}
+_DATE = re.compile(r"(?i)\b(?:(monday|tuesday|wednesday|thursday|friday|saturday|sunday),?\s+)?"
+                   r"(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2}),\s*(\d{4})")
+_TIME = re.compile(r"(?i)\b(\d{1,2}):(\d{2})\s*([ap])\.?\s?m\.?(?:\s+(ET|EST|EDT)\b)?")
+
+
+def _date_zh(m) -> str:
+    wd = f"（{_WEEKDAY[m.group(1).lower()]}）" if m.group(1) else ""
+    return f"{m.group(4)}年{_MONTHS[m.group(2).lower()]}月{int(m.group(3))}日{wd}"
+
+
+def _time_zh(m) -> str:
+    tz = "（美国东部时间）" if m.group(4) else ""
+    return f"{'上午' if m.group(3).lower() == 'a' else '下午'}{int(m.group(1))}:{m.group(2)}{tz}"
+
+
 def protect(text: str, style: str = "alpha") -> tuple[str, dict[str, str]]:
     """Replace glossary terms and codes by placeholders; returns (text, {placeholder: replacement})."""
     rx, table = _term_regex()
@@ -59,6 +78,16 @@ def protect(text: str, style: str = "alpha") -> tuple[str, dict[str, str]]:
         ph = pool[len(mapping)]
         mapping[ph], by_zh[zh_] = zh_, ph
         return ph
+    # dates and times are rendered by rule (the model rewrites them and then fails the number check)
+    for rxd, fn in ((_DATE, _date_zh), (_TIME, _time_zh)):
+        def dsub(m, fn=fn):
+            if len(mapping) >= len(pool):
+                return m.group(0)
+            ph = pool[len(mapping)]
+            mapping[ph] = fn(m)
+            return ph
+        text = rxd.sub(dsub, text)
+    text = re.sub(r"(\d)\s+ET\b", r"\1", text)
     out = rx.sub(sub, text)
     for code in dict.fromkeys(_CODE.findall(out)):       # codes go through untouched
         if code in mapping or code.startswith("XQZ") or len(mapping) >= len(pool):
@@ -67,6 +96,8 @@ def protect(text: str, style: str = "alpha") -> tuple[str, dict[str, str]]:
         mapping[ph] = code
         out = re.sub(r"(?<![A-Za-z0-9])" + re.escape(code) + r"(?![A-Za-z0-9])", ph, out)
     out = re.sub(r"(XQZ[A-Z]|469\d\d)\s*\(\1\)", r"\1", out)   # "oil country tubular goods (OCTG)" -> one term
+    # "Department of Commerce (Commerce)", "(ITC)", "(the Board)": the alias after a fixed term adds nothing in Chinese
+    out = re.sub(r"(XQZ[A-Z]|469\d\d)\s*\((?:the\s+)?[A-Za-z][\w.&-]*(?:\s+[A-Za-z][\w.&-]*){0,2}\)", r"\1", out)
     return out, mapping
 
 
@@ -166,6 +197,7 @@ def csms_abstract_source(body: str, title: str, limit: int = 420) -> str:
     if clean_title:
         text = text.replace(clean_title, " ")
     text = re.sub(r"CSMS\s*#\s*\d+\s*-?", " ", text)
+    text = re.sub(r"^\s*Cargo Systems Messaging Service\s*", "", text)     # e-mail header line
     out = ""
     for s in translate.split_sentences(re.sub(r"\s+", " ", text)):
         if len(s) < 25 or _BOILER.search(s):

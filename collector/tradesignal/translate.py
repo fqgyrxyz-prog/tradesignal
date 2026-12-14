@@ -53,7 +53,7 @@ def numbers_kept(src: str, out: str) -> bool:
     """Every number in the source must survive verbatim (thousand separators may be dropped)."""
     out_norm = out.replace(",", "").replace("，", "")
     for n in _NUMBER.findall(src):
-        if n not in out and n.replace(",", "") not in out_norm:
+        if n not in out and n.replace(",", "") not in out_norm and n.lstrip("0") not in out_norm:   # "09" -> "9" is fine
             return False
     return True
 
