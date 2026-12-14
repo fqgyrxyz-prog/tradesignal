@@ -8,11 +8,116 @@ The English original is never overwritten; the page always links to it.
 """
 from __future__ import annotations
 
+import json
 import re
+from functools import lru_cache
+from pathlib import Path
 
 from . import translate
 
-ZH_VERSION = 1
+ZH_VERSION = 2          # 2: glossary protection + rule titles for AD/CVD products (OCTG mistranslated by plain MT)
+
+_GLOSSARY = Path(__file__).resolve().parents[2] / "config" / "glossary_zh.json"
+_PH = [f"XQZ{chr(65 + i)}" for i in range(26)]          # placeholders the MT model copies through unchanged
+
+
+@lru_cache(maxsize=1)
+def glossary() -> dict:
+    g = json.loads(_GLOSSARY.read_text(encoding="utf-8"))
+    return {k: v for k, v in g.items() if not k.startswith("_")}
+
+
+@lru_cache(maxsize=1)
+def _term_regex():
+    g = glossary()
+    table = {}
+    for section in ("countries", "products", "terms"):
+        for en, zh_ in g[section].items():
+            table.setdefault(en.lower(), zh_)
+    keys = sorted(table, key=len, reverse=True)
+    rx = re.compile(r"(?<![A-Za-z])(" + "|".join(re.escape(k) for k in keys) + r")(?![A-Za-z])", re.I)
+    return rx, table
+
+
+def protect(text: str) -> tuple[str, dict[str, str]]:
+    """Replace glossary terms by placeholders; returns (text, {placeholder: chinese})."""
+    rx, table = _term_regex()
+    mapping: dict[str, str] = {}
+    by_zh: dict[str, str] = {}
+
+    def sub(m):
+        zh_ = table[m.group(1).lower()]
+        if zh_ in by_zh:
+            return by_zh[zh_]
+        if len(mapping) >= len(_PH):
+            return m.group(0)
+        ph = _PH[len(mapping)]
+        mapping[ph], by_zh[zh_] = zh_, ph
+        return ph
+    out = rx.sub(sub, text)
+    out = re.sub(r"(XQZ[A-Z])\s*\(\1\)", r"\1", out)     # "oil country tubular goods (OCTG)" -> one term
+    return out, mapping
+
+
+def restore(text: str, mapping: dict[str, str]) -> str | None:
+    """Put the Chinese terms back; None if the model dropped or mangled any placeholder."""
+    for ph, zh_ in mapping.items():
+        rx = re.compile(r"\s*".join(ph), re.I)
+        if not rx.search(text):
+            return None
+        text = rx.sub(zh_, text)
+    if re.search(r"XQZ", text, re.I):
+        return None
+    return text
+
+
+def _split_countries(part: str) -> list[str] | None:
+    names = [n.strip() for n in re.split(r",\s*(?:and\s+)?|\s+and\s+", part.strip().rstrip(".")) if n.strip()]
+    countries = glossary()["countries"]
+    low = {k.lower(): v for k, v in countries.items()}
+    out = []
+    for n in names:
+        zh_ = low.get(n.lower())
+        if not zh_:
+            return None
+        if zh_ not in out:
+            out.append(zh_)
+    return out or None
+
+
+def split_subject(subject: str) -> tuple[str, list[str]] | None:
+    """'Certain X From A and B' -> ('X', ['A_zh', 'B_zh']) when every country is known."""
+    m = re.match(r"^\s*(?:Certain\s+)?(.+?)\s+[Ff]rom\s+(.+?)\s*$", subject or "")
+    if not m:
+        return None
+    countries = _split_countries(m.group(2))
+    return (m.group(1), countries) if countries else None
+
+
+def fr_title_partial(subject: str) -> str | None:
+    """Product not in the glossary: countries in Chinese, product machine-translated with the English kept
+    beside it ('墨西哥塑料球阀（Plastic Ball Valves）'), because product names define the legal scope."""
+    parts = split_subject(subject)
+    if not parts:
+        return None
+    product_en, countries = parts
+    product_zh = _mt(product_en)
+    head = "、".join(countries)
+    return f"{head}{product_zh}（{product_en}）" if product_zh else f"{head}：{product_en}"
+
+
+def fr_title_rule(subject: str) -> str | None:
+    """'Certain Oil Country Tubular Goods From Mexico' -> '墨西哥石油专用管材（OCTG）'.
+    Only when both the product and every country are in the glossary; otherwise None (MT is tried)."""
+    m = re.match(r"^\s*(?:Certain\s+)?(.+?)\s+[Ff]rom\s+(.+?)\s*$", subject or "")
+    if not m:
+        return None
+    product = glossary()["products"].get(m.group(1).lower()) or \
+        {k.lower(): v for k, v in glossary()["products"].items()}.get(m.group(1).lower())
+    countries = _split_countries(m.group(2))
+    if not product or not countries:
+        return None
+    return "、".join(countries) + product
 
 _KEEP_UPPER = {"CATAIR", "HTSUS", "IEEPA", "USMCA", "UFLPA", "CBP", "ACE"}
 _BOILER = re.compile(r"(?i)subscri|govdelivery|having trouble|view (it|this) (as|in)|this (e-?mail|message) was sent|"
@@ -56,7 +161,17 @@ def csms_abstract_source(body: str, title: str, limit: int = 420) -> str:
 
 
 def _mt(text: str | None) -> str | None:
-    return translate.translate(_soften_caps(text)) if text else None
+    """Glossary-protected MT: fixed terms go through as placeholders and come back in fixed Chinese."""
+    if not text:
+        return None
+    src, mapping = protect(_soften_caps(text))
+    out = translate.translate(src)
+    if out is None:
+        return None
+    out = restore(out, mapping)
+    if out is None or not translate.numbers_kept(text, out):
+        return None
+    return out
 
 
 def for_item(row: dict) -> dict | None:
@@ -83,9 +198,15 @@ def for_item(row: dict) -> dict | None:
 
 def for_fr(doc: dict) -> dict | None:
     """doc: document_number, subject, title, abstract_en."""
+    subject = doc.get("subject") or doc.get("title")
+    rule = fr_title_rule(subject)
     if not translate.available():
+        if rule and not doc.get("abstract_en"):
+            return {"document_number": doc["document_number"], "title_zh": rule, "abstract_zh": None,
+                    "zh_method": "rule", "zh_version": ZH_VERSION}
         return None
-    t = _mt(doc.get("subject") or doc.get("title"))
+    t = rule or fr_title_partial(subject) or _mt(subject)
     a = _mt(doc.get("abstract_en")) if doc.get("abstract_en") else None
+    method = translate.METHOD if (a or (t and not rule)) else ("rule" if rule else "failed")
     return {"document_number": doc["document_number"], "title_zh": t, "abstract_zh": a,
-            "zh_method": translate.METHOD if t else "failed", "zh_version": ZH_VERSION}
+            "zh_method": method, "zh_version": ZH_VERSION}

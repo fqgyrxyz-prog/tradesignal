@@ -47,3 +47,39 @@ def test_mt_unavailable_keeps_english(monkeypatch):
     monkeypatch.setattr(translate, "available", lambda: False)
     assert zh.for_item({"item_id": "y", "doc_kind": "csms", "title": "CSMS #1 - X", "summary": ""}) is None
     assert zh.for_fr({"document_number": "2026-1", "subject": "X"}) is None
+
+
+def test_fr_title_rule():
+    assert zh.fr_title_rule("Certain Oil Country Tubular Goods From Mexico") == "墨西哥石油专用管材（OCTG）"
+    assert zh.fr_title_rule("Forged Steel Fittings From India and the Republic of Korea") == "印度、韩国锻钢制管件"
+    assert zh.fr_title_rule("Unknown Widgets From Mexico") is None
+    assert zh.fr_title_rule("Forged Steel Fittings From Atlantis") is None
+
+
+def test_protect_restore_roundtrip():
+    src, m = zh.protect("Commerce amends the final results of the administrative review of the antidumping duty order "
+                        "on certain oil country tubular goods (OCTG) from Mexico to correct ministerial errors.")
+    assert "OCTG" not in src and src.count("XQZ") == len(m)
+    fake_mt = src.replace("XQZA", "XQZ A")              # models sometimes insert a space
+    out = zh.restore(fake_mt, m)
+    assert "石油专用管材（OCTG）" in out and "行政复审" in out and "XQZ" not in out
+    assert out.count("石油专用管材") == 1
+    assert zh.restore(src.replace("XQZB", ""), m) is None   # dropped placeholder -> rejected
+
+
+def test_fr_with_mt_mocked(monkeypatch):
+    from tradesignal import translate
+    monkeypatch.setattr(translate, "available", lambda: True)
+    monkeypatch.setattr(translate, "translate", lambda t: "【译】" + t)   # identity-like fake model
+    u = zh.for_fr({"document_number": "2026-25373", "subject": "Certain Oil Country Tubular Goods From Mexico",
+                   "abstract_en": "The period of review is November 1, 2023, through October 31, 2024."})
+    assert u["title_zh"] == "墨西哥石油专用管材（OCTG）"
+    assert "复审期" in u["abstract_zh"] and u["zh_method"].startswith("mt:") and u["zh_version"] == zh.ZH_VERSION
+
+
+def test_fr_title_partial_keeps_english_product(monkeypatch):
+    from tradesignal import translate
+    monkeypatch.setattr(translate, "available", lambda: True)
+    monkeypatch.setattr(translate, "translate", lambda t: "塑料球阀")
+    assert zh.fr_title_partial("Certain Plastic Ball Valves From Mexico") == "墨西哥塑料球阀（Plastic Ball Valves）"
+    assert zh.fr_title_rule("Forged Steel Fittings from India and South Korea") == "印度、韩国锻钢制管件"
