@@ -38,4 +38,5 @@ def run(api_base: str, token: str, *, api_get=None, post=None) -> dict:
             "done_fr": len(fr_out), "done_items": len(item_out),
             "failed": sum(1 for u in fr_out + item_out if u["zh_method"] == "failed"),
             "mt_available": translate.available(), "mt_error": translate.load_error(),
-            "seconds": round(time.monotonic() - started, 1)}
+            "seconds": round(time.monotonic() - started, 1),
+            "kept_english": zh.FAILURES[:25]}

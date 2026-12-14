@@ -15,7 +15,9 @@ from pathlib import Path
 
 from . import translate
 
-ZH_VERSION = 2          # 2: glossary protection + rule titles for AD/CVD products (OCTG mistranslated by plain MT)
+ZH_VERSION = 3          # 2: glossary protection + rule titles; 3: segment-by-segment retry when a whole text fails
+
+FAILURES: list[dict] = []   # why texts were kept in English during this run (printed in the run log)
 
 _GLOSSARY = Path(__file__).resolve().parents[2] / "config" / "glossary_zh.json"
 _PH = [f"XQZ{chr(65 + i)}" for i in range(26)]          # placeholders the MT model copies through unchanged
@@ -101,7 +103,7 @@ def fr_title_partial(subject: str) -> str | None:
     if not parts:
         return None
     product_en, countries = parts
-    product_zh = _mt(product_en)
+    product_zh = _mt(product_en, "fr-product")
     head = "、".join(countries)
     return f"{head}{product_zh}（{product_en}）" if product_zh else f"{head}：{product_en}"
 
@@ -160,18 +162,47 @@ def csms_abstract_source(body: str, title: str, limit: int = 420) -> str:
     return out[:limit + 200]
 
 
-def _mt(text: str | None) -> str | None:
-    """Glossary-protected MT: fixed terms go through as placeholders and come back in fixed Chinese."""
-    if not text:
-        return None
+def _mt_once(text: str) -> tuple[str | None, str]:
     src, mapping = protect(_soften_caps(text))
     out = translate.translate(src)
     if out is None:
+        return None, "number_lost_or_empty"
+    restored = restore(out, mapping)
+    if restored is None:
+        return None, "glossary_term_dropped"
+    if not translate.numbers_kept(text, restored):
+        return None, "number_changed"
+    return restored, ""
+
+
+def _segments(text: str) -> list[str]:
+    if len(text) > 160:
+        return translate.split_sentences(text)
+    return [p for p in re.split(r"\s*(?::|\s-\s|;)\s+", text) if p]
+
+
+def _mt(text: str | None, ref: str = "") -> str | None:
+    """Glossary-protected MT. If the whole text fails a check, each segment (title parts or sentences)
+    is translated on its own; any segment still failing keeps the whole text in English."""
+    if not text:
         return None
-    out = restore(out, mapping)
-    if out is None or not translate.numbers_kept(text, out):
-        return None
-    return out
+    out, why = _mt_once(text)
+    if out is not None:
+        return out
+    segs = _segments(text)
+    if len(segs) > 1:
+        parts = []
+        for seg in segs:
+            o, why_seg = _mt_once(seg)
+            if o is None:
+                why = f"{why}; segment: {why_seg}"
+                break
+            parts.append(o)
+        else:
+            sep = "" if len(text) > 160 else "："
+            return sep.join(parts)
+    FAILURES.append({"ref": ref, "text": text[:160], "reason": why})
+    return None
 
 
 def for_item(row: dict) -> dict | None:
@@ -186,12 +217,12 @@ def for_item(row: dict) -> dict | None:
     if kind == "csms":
         m = re.match(r"\s*CSMS\s*#\s*(\d+)\s*-\s*(.+)$", title)
         number, subject = (m.group(1), m.group(2)) if m else (None, title)
-        t = _mt(subject)
+        t = _mt(subject, row["item_id"])
         t = (f"CSMS #{number}：{t}" if number else t) if t else None
         src = csms_abstract_source(row.get("summary") or "", title)
-        a = _mt(src) if src else None
+        a = _mt(src, row["item_id"] + ":abstract") if src else None
     else:
-        t, a = _mt(title), None
+        t, a = _mt(title, row["item_id"]), None
     return {"item_id": row["item_id"], "title_zh": t, "abstract_zh": a,
             "zh_method": translate.METHOD if t else "failed", "zh_version": ZH_VERSION}
 
@@ -205,8 +236,8 @@ def for_fr(doc: dict) -> dict | None:
             return {"document_number": doc["document_number"], "title_zh": rule, "abstract_zh": None,
                     "zh_method": "rule", "zh_version": ZH_VERSION}
         return None
-    t = rule or fr_title_partial(subject) or _mt(subject)
-    a = _mt(doc.get("abstract_en")) if doc.get("abstract_en") else None
+    t = rule or fr_title_partial(subject) or _mt(subject, doc["document_number"])
+    a = _mt(doc.get("abstract_en"), doc["document_number"] + ":abstract") if doc.get("abstract_en") else None
     method = translate.METHOD if (a or (t and not rule)) else ("rule" if rule else "failed")
     return {"document_number": doc["document_number"], "title_zh": t, "abstract_zh": a,
             "zh_method": method, "zh_version": ZH_VERSION}

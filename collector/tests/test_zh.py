@@ -83,3 +83,15 @@ def test_fr_title_partial_keeps_english_product(monkeypatch):
     monkeypatch.setattr(translate, "translate", lambda t: "塑料球阀")
     assert zh.fr_title_partial("Certain Plastic Ball Valves From Mexico") == "墨西哥塑料球阀（Plastic Ball Valves）"
     assert zh.fr_title_rule("Forged Steel Fittings from India and South Korea") == "印度、韩国锻钢制管件"
+
+
+def test_segment_retry_and_failure_log(monkeypatch):
+    from tradesignal import translate
+    monkeypatch.setattr(translate, "available", lambda: True)
+    # fake model: fails on the whole title, succeeds on each part
+    monkeypatch.setattr(translate, "translate", lambda t: None if ":" in t else "【译】" + t)
+    assert zh._mt("Updated Guidance: New Reporting Requirement") == "【译】Updated Guidance：【译】New Reporting Requirement"
+    zh.FAILURES.clear()
+    monkeypatch.setattr(translate, "translate", lambda t: None)
+    assert zh._mt("Guidance: X", "item-1") is None
+    assert zh.FAILURES[0]["ref"] == "item-1" and "number_lost_or_empty" in zh.FAILURES[0]["reason"]
