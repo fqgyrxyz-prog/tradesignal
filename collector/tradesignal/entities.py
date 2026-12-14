@@ -46,8 +46,17 @@ def _dictionary_hits(text: str, table: dict, etype: str) -> list[Entity]:
     return list(found.values())
 
 
+_DASHES = str.maketrans({"\u2010": "-", "\u2011": "-", "\u2012": "-", "\u2013": "-", "\u2014": "-", "\u2212": "-"})
+
+
+def normalize_dashes(text: str) -> str:
+    """The Federal Register prints case numbers with en dashes ("A\u2013201\u2013830")."""
+    return text.translate(_DASHES)
+
+
 def extract_entities(text: str, rules: Rules | None = None) -> list[Entity]:
     rules = rules or load_rules()
+    text = normalize_dashes(text)
     out: set[Entity] = set()
     for etype, pat in rules.entity.items():
         for m in pat.finditer(text):

@@ -13,16 +13,17 @@
 | `config/rules.json` | 快轨和主轨共用的规则：贸易机构、标题关键词、程序与阶段、实体正则、国家与产品词典（中英越） |
 | `schema/` | D1 数据库迁移：`0001_init.sql` 表结构，`0002_seed_sources.sql` 首批来源 |
 | `worker/` | Cloudflare Worker：快轨（FR 预公开轮询）、读取 API、采集与编辑层写入接口、登录、网站页面 |
-| `collector/` | Python 主轨：规则、实体抽取、去重、FR 预公开解析与去向判定 |
-| `.github/workflows/` | `ci.yml` 测试；`deploy.yml` 在 CI 通过后部署（未配置 Cloudflare 密钥时自动跳过） |
+| `collector/` | Python 主轨：规则、实体抽取、去重、FR 预公开解析、PDF 文头读取（`fr_pdf.py`）、主轨入口（`main_fr.py`） |
+| `.github/workflows/` | `ci.yml` 测试；`deploy.yml` CI 通过后部署；`collect.yml` 每 30 分钟运行主轨（未配置 `INGEST_TOKEN` 时什么都不做） |
 
 ## 当前进度
 
 - [x] M0 代码骨架：数据库结构、Worker、登录、页面、CI
 - [x] M1 FR 预公开逻辑：贸易相关性过滤、程序/阶段识别、实体抽取、新增/修订/离开预公开的版本跟踪；失败不推进成功时间
-- [ ] M0 部署：需要 Cloudflare 账户（见下）
-- [ ] M1 上线核对：首次真实运行后核对 FR 接口字段名（`document_number`、`title`、`type`、`filing_type`、`filed_at`、`publication_date`、`pdf_url`、`agencies`），走通一条真实的「预公开 → 正式发布」
-- [ ] M1 主轨补完：已离开预公开的文件查询 FR 正式文件接口，判定为已发布或已撤回（`collector/tradesignal/fr_pi.py::resolve_missing` 已写好判定规则）
+- [x] M0 部署（2026-12-14）：tradesignal.fqgyrxyz.workers.dev，密码登录
+- [x] M1 快轨上线（2026-12-14）：首次真实采集读取 128 份、判定 20 份贸易相关；FR 分类标题规则按真实数据修正（迁移 0003）
+- [x] M1 主轨代码：`collector/tradesignal/main_fr.py` 读取 PDF 文头（案号、程序与阶段、适用日期），核对离开预公开的文件是否已刊登或撤回（迁移 0004，工作流 `collect.yml`）
+- [ ] M1 验收：走通一条真实的「预公开 → 正式刊登」，核对 PDF 解析结果
 
 ## 本地测试
 

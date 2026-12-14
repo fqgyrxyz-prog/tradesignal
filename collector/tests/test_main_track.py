@@ -1,0 +1,163 @@
+"""Main track: PDF header parsing and published/withdrawn resolution.
+
+The notice texts below are SYNTHETIC, written in the Federal Register's standard header layout
+(including its en-dash case numbers). They are not copies of real notices.
+"""
+import json
+
+import pymupdf
+import pytest
+
+from tradesignal import main_fr
+from tradesignal.fr_pdf import parse_effective, parse_notice_text, pdf_to_text
+
+ITA_FINAL = """This document is scheduled to be published in the Federal Register on 12/15/2026
+DEPARTMENT OF COMMERCE
+International Trade Administration
+[A–201–830]
+Carbon and Certain Alloy Steel Wire Rod From Mexico: Final Results of Antidumping Duty
+Administrative Review; 2024–2025
+AGENCY: Enforcement and Compliance, International Trade Administration, Department of Commerce.
+SUMMARY: On June 3, 2026, Commerce published the preliminary results of this review and an
+invitation to comment on a circumvention inquiry concerning another product.
+DATES: Applicable December 15, 2026.
+"""
+
+ITA_INIT = """DEPARTMENT OF COMMERCE
+International Trade Administration
+Initiation of Antidumping and Countervailing Duty Administrative Reviews
+AGENCY: Enforcement and Compliance, International Trade Administration, Commerce.
+SUMMARY: The Department of Commerce has received requests to conduct administrative reviews.
+DATES: Applicable December 15, 2026.
+"""
+
+ITC_SUNSET = """INTERNATIONAL TRADE COMMISSION
+[Investigation Nos. 701–TA–563 and 731–TA–1329 (Review)]
+Forged Steel Fittings From India and Korea; Institution of Five-Year Reviews
+AGENCY: United States International Trade Commission.
+SUMMARY: The Commission hereby gives notice that it has instituted reviews.
+DATES: Effective December 1, 2026.
+"""
+
+BIS_232 = """DEPARTMENT OF COMMERCE
+Bureau of Industry and Security
+Section 232 National Security Investigation of Imports of Batteries and their Derivatives
+AGENCY: Bureau of Industry and Security, Commerce.
+SUMMARY: The Secretary of Commerce initiated an investigation.
+"""
+
+
+def test_ita_final_results_from_header_only():
+    f = parse_notice_text(ITA_FINAL)
+    assert (f.proceeding, f.phase) == ("admin_review", "final")      # "preliminary" in SUMMARY is ignored
+    assert f.case_numbers == ["A-201-830"]                            # en dashes normalised
+    assert f.countries == ["MX"] and "steel" in f.products
+    assert f.effective_on == "2026-12-15"
+    assert f.stage_detail == "admin_review:final"
+
+
+def test_ita_initiation_and_itc_sunset():
+    assert parse_notice_text(ITA_INIT).stage_detail == "admin_review:initiation"
+    itc = parse_notice_text(ITC_SUNSET)
+    assert itc.stage_detail == "sunset:initiation"
+    assert itc.case_numbers == ["701-TA-563", "731-TA-1329"]
+    assert itc.countries == ["IN", "KR"]
+    assert itc.effective_on == "2026-12-01"
+
+
+def test_section_232_has_no_false_phase():
+    f = parse_notice_text(BIS_232)
+    assert f.proceeding == "section_232" and f.phase is None and f.case_numbers == []
+
+
+def test_parse_effective_variants():
+    assert parse_effective("DATES: Effective on January 5, 2027.") == "2027-01-05"
+    assert parse_effective("DATES: Applicable: March 31, 2027") == "2027-03-31"
+    assert parse_effective("DATES: Comments due by May 1, 2027") is None
+    assert parse_effective("DATES: Applicable February 30, 2027.") is None
+
+
+def make_pdf(text: str) -> bytes:
+    doc = pymupdf.open()
+    page = doc.new_page()
+    y = 50
+    for line in text.splitlines():
+        page.insert_text((40, y), line.replace("–", "-"), fontsize=8)  # base-14 font has no en dash glyph
+        y += 11
+    return doc.tobytes()
+
+
+def test_pdf_roundtrip():
+    f = parse_notice_text(pdf_to_text(make_pdf(ITA_FINAL)))
+    assert f.stage_detail == "admin_review:final" and f.case_numbers == ["A-201-830"]
+
+
+# --- process_document / run with fake HTTP ---------------------------------------------------
+
+def fake_get(routes: dict):
+    def get(url: str) -> bytes:
+        for prefix, val in routes.items():
+            if url.startswith(prefix):
+                if isinstance(val, Exception):
+                    raise val
+                return val
+        raise main_fr.NotFound(url)
+    return get
+
+
+def test_pdf_read_for_new_pi_document():
+    get = fake_get({"https://public-inspection.federalregister.gov/2026-25274.pdf": make_pdf(ITA_FINAL)})
+    u = main_fr.process_document({"document_number": "2026-25274", "status": "pi_regular"}, get, "2026-12-14")
+    assert u["stage_detail"] == "admin_review:final" and u["case_numbers"] == ["A-201-830"]
+    assert u["pdf_checked_at"] and "status" not in u and "pdf_error" not in u
+
+
+def test_missing_document_published_uses_fr_api_and_fallback_pdf():
+    fr = {"publication_date": "2026-12-15", "html_url": "https://www.federalregister.gov/d/2026-25398",
+          "title": "Forged Steel Fittings From India and Korea; Institution of Five-Year Reviews",
+          "pdf_url": "https://www.govinfo.gov/x/2026-25398.pdf"}
+    get = fake_get({"https://www.federalregister.gov/api/v1/documents/2026-25398.json": json.dumps(fr).encode(),
+                    "https://www.govinfo.gov/x/2026-25398.pdf": make_pdf(ITC_SUNSET)})
+    doc = {"document_number": "2026-25398", "status": "missing_check", "scheduled_pub_date": "2026-12-15"}
+    u = main_fr.process_document(doc, get, "2026-12-15")
+    assert u["status"] == "published" and u["published_at"] == "2026-12-15"
+    assert u["stage_detail"] == "sunset:initiation"           # PI PDF gone (404) -> published PDF used
+    assert u["resolve_checked_at"]
+
+
+def test_missing_document_withdrawn_after_grace():
+    doc = {"document_number": "2026-99999", "status": "missing_check", "scheduled_pub_date": "2026-12-15",
+           "pdf_checked_at": "2026-12-14T04:00:00Z"}
+    u = main_fr.process_document(doc, fake_get({}), "2026-12-19")
+    assert u["status"] == "withdrawn"
+    u2 = main_fr.process_document(doc, fake_get({}), "2026-12-17")
+    assert "status" not in u2                                 # still inside the 3-day grace period
+
+
+def test_transient_error_leaves_pdf_unchecked():
+    get = fake_get({"https://public-inspection.federalregister.gov/": RuntimeError("timeout")})
+    u = main_fr.process_document({"document_number": "2026-25275", "status": "pi_regular"}, get, "2026-12-14")
+    assert "pdf_checked_at" not in u and u["pdf_error"].startswith("RuntimeError")
+
+
+def test_run_posts_updates_and_run_record():
+    work = {"results": [{"document_number": "2026-25274", "status": "pi_regular"}]}
+    posted = []
+    summary = main_fr.run(
+        "https://api.test", "tok", pause=0,
+        api_get=lambda path: json.dumps(work).encode(),
+        get=fake_get({"https://public-inspection.federalregister.gov/2026-25274.pdf": make_pdf(ITA_FINAL)}),
+        post=lambda path, body: posted.append((path, body)) or b"{}",
+    )
+    assert summary == {"work": 1, "updated": 1, "errors": 0}
+    path, body = posted[0]
+    assert path == "/api/collector/fr-update"
+    assert body["updates"][0]["stage_detail"] == "admin_review:final"
+    assert body["runs"][0]["source_id"] == "US-FR-DOCS" and body["runs"][0]["error_type"] is None
+
+
+def test_run_with_no_work_still_reports_health():
+    posted = []
+    main_fr.run("https://api.test", "tok", pause=0, api_get=lambda p: b'{"results": []}',
+                get=fake_get({}), post=lambda p, b: posted.append(b) or b"{}")
+    assert posted and posted[0]["updates"] == [] and posted[0]["runs"][0]["read_count"] == 0

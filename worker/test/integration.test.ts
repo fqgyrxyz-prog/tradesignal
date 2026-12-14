@@ -2,13 +2,13 @@
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { describe, expect, it } from "vitest";
-import { pollPublicInspection, type Env } from "../src/index";
+import worker, { pollPublicInspection, type Env } from "../src/index";
 
 const { DatabaseSync } = createRequire(import.meta.url)("node:sqlite");
 
 function fakeD1() {
   const db = new DatabaseSync(":memory:");
-  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
+  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql", "0004_main_track.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
   const prep = (sql: string, args: unknown[] = []) => ({
     bind: (...a: unknown[]) => prep(sql, a),
     all: async () => ({ results: db.prepare(sql).all(...(args as any[])) }),
@@ -69,5 +69,47 @@ describe("fast track end-to-end", () => {
     expect(src.last_success_at).toBe(before);
     expect((db.prepare("SELECT COUNT(*) n FROM fr_documents").get() as any).n).toBe(5);
     expect((db.prepare("SELECT COUNT(*) n FROM runs WHERE error_type IS NOT NULL").get() as any).n).toBe(1);
+  });
+});
+
+describe("main-track endpoints", () => {
+  const call = (env: Env, path: string, init: RequestInit = {}, token = "tok") =>
+    worker.fetch(new Request(`https://x.test${path}`, { ...init, headers: { authorization: `Bearer ${token}`, "content-type": "application/json" } }), env);
+
+  it("rejects a wrong token", async () => {
+    const { d1 } = fakeD1();
+    const env = { DB: d1, INGEST_TOKEN: "tok" } as unknown as Env;
+    expect((await call(env, "/api/collector/fr-work", {}, "nope")).status).toBe(401);
+  });
+
+  it("lists work, applies updates, records the status change once", async () => {
+    const { db, d1 } = fakeD1();
+    const env = { DB: d1, INGEST_TOKEN: "tok" } as unknown as Env;
+    await pollPublicInspection(env, okFetch);
+    const work = (await (await call(env, "/api/collector/fr-work")).json()) as any;
+    expect(work.results.length).toBe(5);                     // all trade-relevant rows still need their PDF read
+
+    const res = await call(env, "/api/collector/fr-update", { method: "POST", body: JSON.stringify({
+      updates: [{ document_number: "2099-90001", stage_detail: "admin_review:preliminary", case_numbers: ["A-552-818"],
+                  effective_on: "2099-01-06", pdf_checked_at: "2099-01-05T14:00:00Z" },
+                { document_number: "2099-90002", status: "published", published_at: "2099-01-07",
+                  published_url: "https://www.federalregister.gov/d/2099-90002", note: "FR documents API" }],
+      runs: [{ run_id: "main-1", track: "main", source_id: "US-FR-DOCS", started_at: "2099-01-05T14:00:00Z" }] }) });
+    expect(res.status).toBe(200);
+    const r1 = db.prepare("SELECT stage, stage_detail, case_numbers FROM fr_documents WHERE document_number='2099-90001'").get() as any;
+    expect(r1).toEqual({ stage: "admin_review:preliminary", stage_detail: "admin_review:preliminary", case_numbers: '["A-552-818"]' });
+    const r2 = db.prepare("SELECT status, published_at FROM fr_documents WHERE document_number='2099-90002'").get() as any;
+    expect(r2).toEqual({ status: "published", published_at: "2099-01-07" });
+    expect((db.prepare("SELECT COUNT(*) n FROM fr_document_versions WHERE document_number='2099-90002' AND status='published'").get() as any).n).toBe(1);
+
+    // the fast track must not erase PDF-derived detail when it revises the short title
+    const changed = { ...fixture, results: fixture.results.map((d: any) => d.document_number === "2099-90001" ? { ...d, title: d.title + " (corrected)" } : d) };
+    await pollPublicInspection(env, (async () => new Response(JSON.stringify(changed))) as any);
+    const r3 = db.prepare("SELECT stage_detail, case_numbers FROM fr_documents WHERE document_number='2099-90001'").get() as any;
+    expect(r3.stage_detail).toBe("admin_review:preliminary");
+    expect(r3.case_numbers).toBe('["A-552-818"]');
+
+    const work2 = (await (await call(env, "/api/collector/fr-work")).json()) as any;
+    expect(work2.results.map((r: any) => r.document_number)).not.toContain("2099-90001");
   });
 });

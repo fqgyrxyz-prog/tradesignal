@@ -34,15 +34,15 @@ const T = {
   zh:{overview:"今日概览",pi:"FR 预公开",news:"全球贸易快讯",health:"来源健康",
       special:"特别预公开",regular:"预公开",published:"已正式发布",missing_check:"待核实去向",withdrawn:"已撤回",revised:"已修订",
       seen:"首次发现",sched:"计划刊登",pdf:"预公开 PDF",none:"暂无记录",soon:"建设中（M2 上线）",
-      lastOk:"上次成功",lastCheck:"上次检查",fails:"连续失败",piCount:"近 30 天贸易相关预公开文件",showLow:"显示例行公告"},
+      lastOk:"上次成功",lastCheck:"上次检查",fails:"连续失败",piCount:"近 30 天贸易相关预公开文件",showLow:"显示例行公告",cases:"案号",effective:"适用日期",pubd:"正式刊登"},
   en:{overview:"Overview",pi:"FR Public Inspection",news:"Global Trade News",health:"Source Health",
       special:"Special filing",regular:"Public inspection",published:"Published",missing_check:"Left PI – checking",withdrawn:"Withdrawn",revised:"Revised",
       seen:"First seen",sched:"Scheduled",pdf:"PI PDF",none:"No records yet",soon:"Coming in M2",
-      lastOk:"Last success",lastCheck:"Last check",fails:"Consecutive failures",piCount:"Trade-related PI documents, last 30 days",showLow:"Show routine notices"},
+      lastOk:"Last success",lastCheck:"Last check",fails:"Consecutive failures",piCount:"Trade-related PI documents, last 30 days",showLow:"Show routine notices",cases:"Case",effective:"Applicable",pubd:"Published"},
   vi:{overview:"Tổng quan",pi:"FR công bố trước",news:"Tin thương mại toàn cầu",health:"Tình trạng nguồn",
       special:"Nộp đặc biệt",regular:"Công bố trước",published:"Đã đăng chính thức",missing_check:"Đang kiểm tra",withdrawn:"Đã rút",revised:"Đã sửa đổi",
       seen:"Phát hiện lần đầu",sched:"Dự kiến đăng",pdf:"PDF công bố trước",none:"Chưa có dữ liệu",soon:"Sẽ có ở M2",
-      lastOk:"Thành công gần nhất",lastCheck:"Kiểm tra gần nhất",fails:"Lỗi liên tiếp",piCount:"Văn bản thương mại công bố trước, 30 ngày",showLow:"Hiện thông báo thường lệ"}
+      lastOk:"Thành công gần nhất",lastCheck:"Kiểm tra gần nhất",fails:"Lỗi liên tiếp",piCount:"Văn bản thương mại công bố trước, 30 ngày",showLow:"Hiện thông báo thường lệ",cases:"Số vụ việc",effective:"Áp dụng",pubd:"Đã đăng"}
 };
 const STAGE = {
   zh:{adcvd:"双反程序（阶段见 PDF）",investigation:"双反调查",admin_review:"行政复审",sunset:"日落复审",circumvention:"反规避",scope:"范围裁定",
@@ -80,7 +80,10 @@ async function render(){
       <div class="card" style="${r.relevance==="low"?"opacity:.6":""}"><h3><span class="tag ${tagClass(r.status)}">${esc(tagText(r.status))}</span>${esc(r.subject||r.title)}</h3>
       ${r.heading?`<div class="meta" style="margin-bottom:4px">${esc(r.heading)}</div>`:""}
       <div class="meta"><span>${esc(JSON.parse(r.agencies||"[]").join(" · "))}</span><span>FR ${esc(r.document_number)}</span>
-      ${r.stage?`<span>${esc(stageText(r.stage))}</span>`:""}<span>${t("seen")}: ${bj(r.pi_first_seen_at)}</span>
+      ${(r.stage_detail||r.stage)?`<span>${esc(stageText(r.stage_detail||r.stage))}</span>`:""}
+      ${r.case_numbers?`<span>${t("cases")}: ${esc(JSON.parse(r.case_numbers).join(", "))}</span>`:""}
+      ${r.effective_on?`<span>${t("effective")}: ${esc(r.effective_on)}</span>`:""}
+      ${r.published_at?`<span>${t("pubd")}: ${esc(r.published_at)}</span>`:""}<span>${t("seen")}: ${bj(r.pi_first_seen_at)}</span>
       <span>${t("sched")}: ${esc(r.scheduled_pub_date||"—")}</span>
       ${/^https:\/\//.test(r.pi_pdf_url||"")?`<a href="${esc(r.pi_pdf_url)}" target="_blank" rel="noopener noreferrer">${t("pdf")}</a>`:""}</div></div>`).join("")
       : `<div class="empty">${t("none")}</div>`);

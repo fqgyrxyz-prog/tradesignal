@@ -56,6 +56,7 @@ async function apiPI(url: URL, env: Env): Promise<Response> {
   const includeLow = url.searchParams.get("all") === "1";   // routine notices are hidden unless asked for
   const { results } = await env.DB.prepare(
     `SELECT document_number, title, heading, subject, relevance, doc_type, agencies, filing_type, status, stage,
+            stage_detail, case_numbers, effective_on, published_title,
             pi_first_seen_at, pi_filed_at, scheduled_pub_date, published_at, pi_pdf_url, published_url
        FROM fr_documents
       WHERE (trade_relevant = 1 OR ?) AND pi_first_seen_at >= ?
@@ -113,6 +114,66 @@ async function apiAnnotations(req: Request, env: Env): Promise<Response> {
          a.summary_zh ?? null, a.importance ?? null, a.importance_reason ?? null, a.merge_suggestion ?? null, nowIso()));
   if (stmts.length) await env.DB.batch(stmts);
   return json({ ok: true, annotations: rows.length });
+}
+
+// ---------------------------------------------------------------- main-track endpoints (INGEST_TOKEN)
+const FR_STATUSES = new Set(["pi_regular", "pi_special", "published", "revised", "withdrawn", "missing_check"]);
+
+/** Work list for the main track: documents whose PDF has not been read, and documents that left PI. */
+async function apiCollectorWork(req: Request, url: URL, env: Env): Promise<Response> {
+  if (!env.INGEST_TOKEN || !safeEqual(bearer(req), env.INGEST_TOKEN)) return json({ error: "unauthorized" }, 401);
+  const limit = Math.min(Math.max(Number(url.searchParams.get("limit") || 40), 1), 100);
+  const recheckBefore = new Date(Date.now() - 2 * 3600e3).toISOString().replace(/\.\d{3}Z$/, "Z");
+  const { results } = await env.DB.prepare(
+    `SELECT document_number, title, status, stage, stage_detail, pi_pdf_url, scheduled_pub_date,
+            pdf_checked_at, resolve_checked_at
+       FROM fr_documents
+      WHERE (status = 'missing_check' AND (resolve_checked_at IS NULL OR resolve_checked_at < ?))
+         OR (trade_relevant = 1 AND pdf_checked_at IS NULL AND status <> 'withdrawn')
+      ORDER BY pi_first_seen_at DESC LIMIT ?`,
+  ).bind(recheckBefore, limit).all();
+  return json({ generated_at: nowIso(), results });
+}
+
+/** Write main-track findings. A null field keeps the stored value. */
+async function apiCollectorUpdate(req: Request, env: Env): Promise<Response> {
+  if (!env.INGEST_TOKEN || !safeEqual(bearer(req), env.INGEST_TOKEN)) return json({ error: "unauthorized" }, 401);
+  const body = (await req.json()) as { updates?: any[]; runs?: any[] };
+  const ts = nowIso();
+  const stmts: D1PreparedStatement[] = [];
+  const ups = (body.updates || []).slice(0, 100);
+  for (const u of ups) {
+    if (!u?.document_number) continue;
+    const status = u.status && FR_STATUSES.has(u.status) ? u.status : null;
+    const arr = (v: unknown) => (Array.isArray(v) ? JSON.stringify(v) : null);
+    if (status) {
+      stmts.push(env.DB.prepare(
+        `INSERT OR IGNORE INTO fr_document_versions (document_number, observed_at, status, title, pdf_url, note)
+         SELECT document_number, ?, ?, COALESCE(?, title), NULL, ? FROM fr_documents
+          WHERE document_number = ? AND status <> ?`,
+      ).bind(new Date().toISOString(), status, u.published_title ?? null, String(u.note ?? "main track").slice(0, 300), u.document_number, status));
+    }
+    stmts.push(env.DB.prepare(
+      `UPDATE fr_documents SET
+          status = COALESCE(?, status), published_at = COALESCE(?, published_at), published_url = COALESCE(?, published_url),
+          published_title = COALESCE(?, published_title), stage_detail = COALESCE(?, stage_detail),
+          case_numbers = COALESCE(?, case_numbers), countries = COALESCE(?, countries), products = COALESCE(?, products),
+          effective_on = COALESCE(?, effective_on), pdf_checked_at = COALESCE(?, pdf_checked_at),
+          pdf_error = COALESCE(?, pdf_error), resolve_checked_at = COALESCE(?, resolve_checked_at), updated_at = ?
+        WHERE document_number = ?`,
+    ).bind(status, u.published_at ?? null, u.published_url ?? null, u.published_title ?? null, u.stage_detail ?? null,
+           arr(u.case_numbers), arr(u.countries), arr(u.products), u.effective_on ?? null, u.pdf_checked_at ?? null,
+           u.pdf_error ?? null, u.resolve_checked_at ?? null, ts, u.document_number));
+  }
+  for (const r of body.runs || []) stmts.push(runStmt(env, r));
+  for (const r of body.runs || []) {
+    if (!r?.source_id) continue;
+    stmts.push(r.error_type
+      ? env.DB.prepare(`UPDATE sources SET last_checked_at=?, consecutive_failures=consecutive_failures+1 WHERE source_id=?`).bind(ts, r.source_id)
+      : env.DB.prepare(`UPDATE sources SET last_checked_at=?, last_success_at=?, consecutive_failures=0 WHERE source_id=?`).bind(ts, ts, r.source_id));
+  }
+  if (stmts.length) await env.DB.batch(stmts);
+  return json({ ok: true, updates: ups.length });
 }
 
 function runStmt(env: Env, r: any): D1PreparedStatement {
@@ -199,6 +260,8 @@ export default {
     if (url.pathname === "/login") return handleLogin(req, env);
     if (req.method === "POST" && url.pathname === "/api/ingest") return apiIngest(req, env);
     if (req.method === "POST" && url.pathname === "/api/annotations") return apiAnnotations(req, env);
+    if (req.method === "GET" && url.pathname === "/api/collector/fr-work") return apiCollectorWork(req, url, env);
+    if (req.method === "POST" && url.pathname === "/api/collector/fr-update") return apiCollectorUpdate(req, env);
 
     if (!(await isHuman(req, env))) {
       if (url.pathname.startsWith("/api/")) return json({ error: "login required" }, 401);
