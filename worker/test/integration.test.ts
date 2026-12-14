@@ -205,3 +205,28 @@ describe("chinese layer", () => {
     expect(work.fr.length).toBe(1);
   });
 });
+
+
+describe("editorial layer", () => {
+  const call = (env: Env, path: string, tok: string, init: RequestInit = {}) =>
+    worker.fetch(new Request(`https://x.test${path}`, { ...init, headers: { authorization: `Bearer ${tok}`, "content-type": "application/json" } }), env);
+  it("serves the queue to the editor token only and protects Claude-written rows from the MT pass", async () => {
+    const { db, d1 } = fakeD1();
+    const env = { DB: d1, INGEST_TOKEN: "tok", EDITOR_TOKEN: "ed" } as unknown as Env;
+    await call(env, "/api/ingest", "tok", { method: "POST", body: JSON.stringify({ items: [{ item_id: "m1", source_id: "US-CBP-CSMS",
+      canonical_url: "https://x/m1", title: "CSMS #1 - Guidance", first_seen_at: new Date().toISOString(),
+      credibility: "A2", relevance: 1, doc_kind: "csms", summary: "Body text." }] }) });
+    expect((await call(env, "/api/editor/work", "tok")).status).toBe(401);
+    const work = (await (await call(env, "/api/editor/work", "ed")).json()) as any;
+    expect(work.items.map((i: any) => [i.item_id, i.body])).toEqual([["m1", "Body text."]]);
+    const r = (await (await call(env, "/api/editor/update", "ed", { method: "POST", body: JSON.stringify({
+      items: [{ item_id: "m1", title_zh: "CSMS #1：指引", abstract_zh: "中文摘要。" }, { item_id: "m2" }] }) })).json()) as any;
+    expect(r).toEqual({ ok: true, written: 1, skipped: 1 });
+    expect(db.prepare("SELECT title_zh, zh_method, zh_version FROM items WHERE item_id='m1'").get())
+      .toEqual({ title_zh: "CSMS #1：指引", zh_method: "claude", zh_version: 1000 });
+    const mt = (await (await call(env, "/api/collector/zh-work?version=8", "tok")).json()) as any;
+    expect(mt.items.length).toBe(0);
+    const again = (await (await call(env, "/api/editor/work", "ed")).json()) as any;
+    expect(again.items.length).toBe(0);
+  });
+});

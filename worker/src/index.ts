@@ -241,6 +241,59 @@ async function apiZhUpdate(req: Request, env: Env): Promise<Response> {
   return json({ ok: true, fr: (body.fr || []).length, items: (body.items || []).length });
 }
 
+// ---------------------------------------------------------------- editorial layer (Claude-written Chinese)
+// EDITOR_TOKEN may only read the editing queue and write Chinese titles/abstracts; it cannot ingest or delete.
+// Rows written here get zh_version 1000, so the machine-translation pass never overwrites them.
+const EDITOR_VERSION = 1000;
+
+async function apiEditorWork(req: Request, url: URL, env: Env): Promise<Response> {
+  if (!env.EDITOR_TOKEN || !safeEqual(bearer(req), env.EDITOR_TOKEN)) return json({ error: "unauthorized" }, 401);
+  const limit = Math.min(Math.max(Number(url.searchParams.get("limit") || 30), 1), 100);
+  const days = Math.min(Math.max(Number(url.searchParams.get("days") || 45), 1), 400);
+  const since = new Date(Date.now() - days * 86400_000).toISOString();
+  const fr = await env.DB.prepare(
+    `SELECT document_number, title, subject, agencies, stage_detail, case_numbers, countries, abstract_en,
+            title_zh, abstract_zh, zh_method, COALESCE(published_url, pi_pdf_url) AS url, pi_first_seen_at AS seen
+       FROM fr_documents
+      WHERE trade_relevant = 1 AND status <> 'withdrawn' AND pdf_checked_at IS NOT NULL
+        AND (zh_version IS NULL OR zh_version < ?1) AND pi_first_seen_at >= ?2
+      ORDER BY pi_first_seen_at DESC LIMIT ?3`,
+  ).bind(EDITOR_VERSION, since, limit).all();
+  const items = await env.DB.prepare(
+    `SELECT item_id, doc_kind, source_id, title, substr(summary, 1, 2500) AS body, canonical_url AS url,
+            COALESCE(published_at, first_seen_at) AS seen, title_zh, abstract_zh, zh_method
+       FROM items
+      WHERE status = 'active' AND relevance >= 0.5 AND (zh_version IS NULL OR zh_version < ?1)
+        AND COALESCE(published_at, first_seen_at) >= ?2
+      ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT ?3`,
+  ).bind(EDITOR_VERSION, since, limit).all();
+  return json({ generated_at: nowIso(), fr: fr.results, items: items.results });
+}
+
+async function apiEditorUpdate(req: Request, env: Env): Promise<Response> {
+  if (!env.EDITOR_TOKEN || !safeEqual(bearer(req), env.EDITOR_TOKEN)) return json({ error: "unauthorized" }, 401);
+  const body = (await req.json()) as { fr?: any[]; items?: any[] };
+  const str = (v: unknown, n: number) => (typeof v === "string" && v.trim() ? v.trim().slice(0, n) : null);
+  const stmts: D1PreparedStatement[] = [];
+  let skipped = 0;
+  for (const u of (body.fr || []).slice(0, 100)) {
+    const t = str(u?.title_zh, 200), a = str(u?.abstract_zh, 1500);
+    if (!u?.document_number || !t) { skipped++; continue; }
+    stmts.push(env.DB.prepare(
+      `UPDATE fr_documents SET title_zh = ?, abstract_zh = COALESCE(?, abstract_zh), zh_method = 'claude', zh_version = ? WHERE document_number = ?`,
+    ).bind(t, a, EDITOR_VERSION, u.document_number));
+  }
+  for (const u of (body.items || []).slice(0, 100)) {
+    const t = str(u?.title_zh, 200), a = str(u?.abstract_zh, 1500);
+    if (!u?.item_id || !t) { skipped++; continue; }
+    stmts.push(env.DB.prepare(
+      `UPDATE items SET title_zh = ?, abstract_zh = COALESCE(?, abstract_zh), zh_method = 'claude', zh_version = ? WHERE item_id = ?`,
+    ).bind(t, a, EDITOR_VERSION, u.item_id));
+  }
+  if (stmts.length) await env.DB.batch(stmts);
+  return json({ ok: true, written: stmts.length, skipped });
+}
+
 /** Which of these item ids are already stored? Lets collectors skip unchanged items (saves D1 writes). */
 async function apiCollectorKnown(req: Request, env: Env): Promise<Response> {
   if (!env.INGEST_TOKEN || !safeEqual(bearer(req), env.INGEST_TOKEN)) return json({ error: "unauthorized" }, 401);
@@ -386,6 +439,8 @@ export default {
     if (req.method === "POST" && url.pathname === "/api/collector/fr-update") return apiCollectorUpdate(req, env);
     if (req.method === "POST" && url.pathname === "/api/collector/known") return apiCollectorKnown(req, env);
     if (req.method === "GET" && url.pathname === "/api/collector/zh-work") return apiZhWork(req, url, env);
+    if (req.method === "GET" && url.pathname === "/api/editor/work") return apiEditorWork(req, url, env);
+    if (req.method === "POST" && url.pathname === "/api/editor/update") return apiEditorUpdate(req, env);
     if (req.method === "POST" && url.pathname === "/api/collector/zh-update") return apiZhUpdate(req, env);
 
     if (!(await isHuman(req, env))) {
