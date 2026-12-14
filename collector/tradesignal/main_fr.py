@@ -21,8 +21,9 @@ from datetime import datetime, timezone
 from typing import Callable
 
 from .entities import detect_stage
-from .fr_pdf import MAX_PDF_BYTES, parse_notice_text, pdf_to_text
+from .fr_pdf import MAX_PDF_BYTES, ON_PUBLICATION, parse_notice_text, pdf_to_text
 from .fr_pi import FR_DOCUMENT_URL, resolve_missing
+from .rules import load_rules
 
 USER_AGENT = "TradeSignal/0.1 (private research monitor)"
 PI_PDF_FALLBACK = "https://public-inspection.federalregister.gov/{number}.pdf"
@@ -67,6 +68,10 @@ def now_iso() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def parser_version_now() -> int:
+    return int(load_rules().raw.get("pdf_parser_version", 1))
+
+
 def process_document(doc: dict, get: Callable[[str], bytes], today: str) -> dict:
     """Return one update dict for the Worker. Never raises for a single bad document."""
     number = doc["document_number"]
@@ -91,9 +96,12 @@ def process_document(doc: dict, get: Callable[[str], bytes], today: str) -> dict
             upd["published_at"] = published.get("publication_date")
             upd["published_url"] = published.get("html_url")
             upd["published_title"] = published.get("title")
+            if doc.get("effective_on") == ON_PUBLICATION and published.get("publication_date"):
+                upd["effective_on"] = published["publication_date"]
 
-    # B. Read the PDF header once.
-    if not doc.get("pdf_checked_at"):
+    # B. Read the PDF header (again, whenever the parser version has moved on).
+    parser_version = parser_version_now()
+    if not doc.get("pdf_checked_at") or (doc.get("pdf_parser_version") or 0) < parser_version:
         urls = [doc.get("pi_pdf_url") or PI_PDF_FALLBACK.format(number=number)]
         if published and published.get("pdf_url"):
             urls.append(published["pdf_url"])
@@ -106,12 +114,17 @@ def process_document(doc: dict, get: Callable[[str], bytes], today: str) -> dict
             except Exception as e:
                 upd["pdf_error"] = f"{type(e).__name__}: {e}"[:300]
                 break  # transient or parse problem: leave pdf_checked_at empty, retry next run
+            effective = facts.effective_on
+            if effective == ON_PUBLICATION and upd.get("published_at"):
+                effective = upd["published_at"]
             upd.update({
+                "pdf_parsed": True,                 # tells the Worker to overwrite PDF-derived fields
+                "pdf_parser_version": parser_version,
                 "stage_detail": facts.stage_detail,
                 "case_numbers": facts.case_numbers or None,
                 "countries": facts.countries or None,
                 "products": facts.products or None,
-                "effective_on": facts.effective_on,
+                "effective_on": effective,
                 "pdf_checked_at": now_iso(),
             })
             upd.pop("pdf_error", None)
@@ -134,7 +147,7 @@ def run(api_base: str, token: str, *, dry_run: bool = False, get: Callable[[str]
     post = post or (lambda path, body: _request(api_base + path, token=token, body=body))
     started = now_iso()
     today = started[:10]
-    work = json.loads(api_get("/api/collector/fr-work?limit=40"))["results"]
+    work = json.loads(api_get(f"/api/collector/fr-work?limit=40&parser={parser_version_now()}"))["results"]
     updates, errors = [], 0
     for doc in work:
         upd = process_document(doc, get, today)

@@ -29,6 +29,8 @@ MAX_PDF_BYTES = 15 * 1024 * 1024
 MONTHS = {m: i for i, m in enumerate(
     ["january", "february", "march", "april", "may", "june", "july", "august",
      "september", "october", "november", "december"], start=1)}
+_ON_PUBLICATION = re.compile(r"DATES?:\s*(?:Applicable|Effective)\b[^.\n]{0,40}\[\s*INSERT\s+DATE\s+OF\s+PUBLICATION", re.I)
+ON_PUBLICATION = "on_publication"   # PI version: date is filled in when the FR prints the document
 _DATES = re.compile(
     r"DATES?:\s*(?:This\s+\w+\s+is\s+)?(Applicable|Effective)\s*(?:on\s+)?:?\s*([A-Z][a-z]+)\s+(\d{1,2}),\s*(\d{4})")
 
@@ -62,11 +64,16 @@ def header_block(text: str, limit: int = 3000) -> str:
     t = normalize_dashes(text)
     cut = t.find("SUMMARY:")
     head = t[: cut if 0 < cut < limit else limit]
+    head = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1-\2", head)   # re-join words split by a line-break hyphen
     return re.sub(r"\s+", " ", head).strip()
 
 
 def parse_effective(text: str) -> str | None:
-    m = _DATES.search(re.sub(r"\s+", " ", text))
+    """'YYYY-MM-DD', 'on_publication' (PI placeholder) or None."""
+    flat = re.sub(r"\s+", " ", text)
+    if _ON_PUBLICATION.search(flat):
+        return ON_PUBLICATION
+    m = _DATES.search(flat)
     if not m or m.group(2).lower() not in MONTHS:
         return None
     try:

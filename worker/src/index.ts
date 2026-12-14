@@ -123,15 +123,17 @@ const FR_STATUSES = new Set(["pi_regular", "pi_special", "published", "revised",
 async function apiCollectorWork(req: Request, url: URL, env: Env): Promise<Response> {
   if (!env.INGEST_TOKEN || !safeEqual(bearer(req), env.INGEST_TOKEN)) return json({ error: "unauthorized" }, 401);
   const limit = Math.min(Math.max(Number(url.searchParams.get("limit") || 40), 1), 100);
+  const parser = Math.max(Number(url.searchParams.get("parser") || 1), 1);   // current PDF parser version
   const recheckBefore = new Date(Date.now() - 2 * 3600e3).toISOString().replace(/\.\d{3}Z$/, "Z");
   const { results } = await env.DB.prepare(
     `SELECT document_number, title, status, stage, stage_detail, pi_pdf_url, scheduled_pub_date,
-            pdf_checked_at, resolve_checked_at
+            effective_on, pdf_checked_at, pdf_parser_version, resolve_checked_at
        FROM fr_documents
       WHERE (status = 'missing_check' AND (resolve_checked_at IS NULL OR resolve_checked_at < ?))
-         OR (trade_relevant = 1 AND pdf_checked_at IS NULL AND status <> 'withdrawn')
+         OR (trade_relevant = 1 AND status <> 'withdrawn'
+             AND (pdf_checked_at IS NULL OR pdf_parser_version < ?))
       ORDER BY pi_first_seen_at DESC LIMIT ?`,
-  ).bind(recheckBefore, limit).all();
+  ).bind(recheckBefore, parser, limit).all();
   return json({ generated_at: nowIso(), results });
 }
 
@@ -153,16 +155,25 @@ async function apiCollectorUpdate(req: Request, env: Env): Promise<Response> {
           WHERE document_number = ? AND status <> ?`,
       ).bind(new Date().toISOString(), status, u.published_title ?? null, String(u.note ?? "main track").slice(0, 300), u.document_number, status));
     }
+    // pdf_parsed = 1: a fresh PDF read replaces every PDF-derived field, including with "unknown" (NULL).
+    const p = u.pdf_parsed ? 1 : 0;
     stmts.push(env.DB.prepare(
       `UPDATE fr_documents SET
-          status = COALESCE(?, status), published_at = COALESCE(?, published_at), published_url = COALESCE(?, published_url),
-          published_title = COALESCE(?, published_title), stage_detail = COALESCE(?, stage_detail),
-          case_numbers = COALESCE(?, case_numbers), countries = COALESCE(?, countries), products = COALESCE(?, products),
-          effective_on = COALESCE(?, effective_on), pdf_checked_at = COALESCE(?, pdf_checked_at),
-          pdf_error = COALESCE(?, pdf_error), resolve_checked_at = COALESCE(?, resolve_checked_at), updated_at = ?
-        WHERE document_number = ?`,
-    ).bind(status, u.published_at ?? null, u.published_url ?? null, u.published_title ?? null, u.stage_detail ?? null,
-           arr(u.case_numbers), arr(u.countries), arr(u.products), u.effective_on ?? null, u.pdf_checked_at ?? null,
+          status = COALESCE(?1, status), published_at = COALESCE(?2, published_at), published_url = COALESCE(?3, published_url),
+          published_title = COALESCE(?4, published_title),
+          stage_detail = CASE WHEN ?5 = 1 THEN ?6 ELSE COALESCE(?6, stage_detail) END,
+          case_numbers = CASE WHEN ?5 = 1 THEN ?7 ELSE COALESCE(?7, case_numbers) END,
+          countries    = CASE WHEN ?5 = 1 THEN ?8 ELSE COALESCE(?8, countries) END,
+          products     = CASE WHEN ?5 = 1 THEN ?9 ELSE COALESCE(?9, products) END,
+          effective_on = CASE WHEN ?5 = 1 THEN ?10 ELSE COALESCE(?10, effective_on) END,
+          pdf_checked_at = COALESCE(?11, pdf_checked_at),
+          pdf_parser_version = COALESCE(?12, pdf_parser_version),
+          pdf_error = CASE WHEN ?5 = 1 THEN NULL ELSE COALESCE(?13, pdf_error) END,
+          resolve_checked_at = COALESCE(?14, resolve_checked_at), updated_at = ?15
+        WHERE document_number = ?16`,
+    ).bind(status, u.published_at ?? null, u.published_url ?? null, u.published_title ?? null, p,
+           u.stage_detail ?? null, arr(u.case_numbers), arr(u.countries), arr(u.products), u.effective_on ?? null,
+           u.pdf_checked_at ?? null, Number.isInteger(u.pdf_parser_version) ? u.pdf_parser_version : null,
            u.pdf_error ?? null, u.resolve_checked_at ?? null, ts, u.document_number));
   }
   for (const r of body.runs || []) stmts.push(runStmt(env, r));

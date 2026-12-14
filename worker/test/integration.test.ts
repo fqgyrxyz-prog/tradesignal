@@ -8,7 +8,7 @@ const { DatabaseSync } = createRequire(import.meta.url)("node:sqlite");
 
 function fakeD1() {
   const db = new DatabaseSync(":memory:");
-  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql", "0004_main_track.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
+  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql", "0004_main_track.sql", "0005_parser_version.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
   const prep = (sql: string, args: unknown[] = []) => ({
     bind: (...a: unknown[]) => prep(sql, a),
     all: async () => ({ results: db.prepare(sql).all(...(args as any[])) }),
@@ -111,5 +111,16 @@ describe("main-track endpoints", () => {
 
     const work2 = (await (await call(env, "/api/collector/fr-work")).json()) as any;
     expect(work2.results.map((r: any) => r.document_number)).not.toContain("2099-90001");
+
+    // a newer parser version brings the document back, and a fresh read overwrites with NULL too
+    const work3 = (await (await call(env, "/api/collector/fr-work?parser=2")).json()) as any;
+    expect(work3.results.map((r: any) => r.document_number)).toContain("2099-90001");
+    await call(env, "/api/collector/fr-update", { method: "POST", body: JSON.stringify({ updates: [
+      { document_number: "2099-90001", pdf_parsed: true, pdf_parser_version: 2, stage_detail: "admin_review:final",
+        case_numbers: null, pdf_checked_at: "2099-01-06T00:00:00Z" }] }) });
+    const r4 = db.prepare("SELECT stage_detail, case_numbers, pdf_parser_version FROM fr_documents WHERE document_number='2099-90001'").get() as any;
+    expect(r4).toEqual({ stage_detail: "admin_review:final", case_numbers: null, pdf_parser_version: 2 });
+    const work4 = (await (await call(env, "/api/collector/fr-work?parser=2")).json()) as any;
+    expect(work4.results.map((r: any) => r.document_number)).not.toContain("2099-90001");
   });
 });

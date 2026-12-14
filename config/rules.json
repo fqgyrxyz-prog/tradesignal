@@ -64,53 +64,57 @@
     ],
     [
       "scope",
-      "scope (ruling|inquiry|determination)"
+      "scope\\s+(ruling|inquiry|determination)"
     ],
     [
       "changed_circumstances",
-      "changed circumstances"
+      "changed[-\\s]+circumstances"
     ],
     [
       "new_shipper",
-      "new shipper"
+      "new[-\\s]+shipper"
     ],
     [
       "sunset",
-      "sunset review|five-year review|expedited sunset"
+      "sunset\\s+reviews?|five[-\\s]+year\\s+reviews?|expedited\\s+sunset"
     ],
     [
       "admin_review",
-      "administrative review"
+      "administrative\\s+reviews?"
     ],
     [
       "investigation",
-      "less[- ]than[- ]fair[- ]value investigation|(antidumping|countervailing) duty investigations?"
+      "less[-\\s]+than[-\\s]+fair[-\\s]+value\\s+investigations?|(antidumping|countervailing)\\s+duty\\s+investigations?"
     ]
   ],
   "phase_patterns": [
     [
       "opportunity",
-      "opportunity to request administrative review"
+      "opportunity\\s+to\\s+request\\s+administrative\\s+review"
     ],
     [
       "initiation",
-      "initiation of|institution of"
+      "initiation\\s+of|institution\\s+of"
+    ],
+    [
+      "scheduling",
+      "scheduling\\s+of"
     ],
     [
       "preliminary",
-      "preliminary (affirmative |negative )?(determination|results)"
+      "preliminary\\s+(affirmative\\s+|negative\\s+)?(determinations?|results)"
+    ],
+    [
+      "amended",
+      "amended\\s+(final|preliminary)"
     ],
     [
       "final",
-      "final (affirmative |negative )?(determination|results)"
-    ],
-    [
-      "order",
-      "(antidumping|countervailing) duty orders?\\b(?! .*results)"
+      "final\\s+(affirmative\\s+|negative\\s+)?(determinations?|results)"
     ],
     [
       "rescission",
-      "rescission|partial rescission"
+      "rescission|partial\\s+rescission"
     ],
     [
       "revocation",
@@ -121,8 +125,12 @@
       "correction"
     ],
     [
-      "amended",
-      "amended (final|preliminary)"
+      "continuation",
+      "continuation\\s+of"
+    ],
+    [
+      "order",
+      "(antidumping|countervailing)\\s+duty\\s+orders?\\b(?!.*results)"
     ]
   ],
   "entity_patterns": {
@@ -548,5 +556,7 @@
       "noise"
     ]
   ],
-  "_headings_note": "FR titles often start with a fixed category heading followed by ': '. Stage detection runs on the part after the heading only. Headings marked 'noise' are stored with relevance 'low' and hidden by default."
+  "_headings_note": "FR titles often start with a fixed category heading followed by ': '. Stage detection runs on the part after the heading only. Headings marked 'noise' are stored with relevance 'low' and hidden by default.",
+  "_phase_note": "Order matters: the first matching phase wins. 'order' is last because review notices often mention existing orders.",
+  "pdf_parser_version": 2
 }

@@ -161,3 +161,68 @@ def test_run_with_no_work_still_reports_health():
     main_fr.run("https://api.test", "tok", pause=0, api_get=lambda p: b'{"results": []}',
                 get=fake_get({}), post=lambda p, b: posted.append(b) or b"{}")
     assert posted and posted[0]["updates"] == [] and posted[0]["runs"][0]["read_count"] == 0
+
+
+# --- parser v2: fixes found on the first live PDFs (2026-12-14) ------------------------------
+
+LTFV_SPLIT = """DEPARTMENT OF COMMERCE
+International Trade Administration
+[A–570–999]
+Certain Widgets From the People's Republic of China: Initiation of Less-Than-Fair-
+Value Investigation
+AGENCY: Enforcement and Compliance, International Trade Administration, Commerce.
+SUMMARY: ...
+DATES: Applicable December 8, 2026.
+"""
+
+ITC_SCHEDULING = """INTERNATIONAL TRADE COMMISSION
+[Investigation Nos. 701–TA–999 and 731–TA–9998–9999 (Second Review)]
+Certain Fittings From India and Korea; Scheduling of Full Five-Year Reviews
+AGENCY: United States International Trade Commission.
+ACTION: Notice. The reviews concern the countervailing duty order and antidumping duty orders.
+SUMMARY: ...
+"""
+
+PI_PLACEHOLDER = """DEPARTMENT OF COMMERCE
+International Trade Administration
+[A–201–999]
+Certain Pipe From Mexico: Final Results of Antidumping Duty Administrative Review
+AGENCY: Enforcement and Compliance, International Trade Administration, Commerce.
+SUMMARY: ...
+DATES: Applicable [INSERT DATE OF PUBLICATION IN THE FEDERAL REGISTER].
+"""
+
+
+def test_line_break_hyphen_rejoined():
+    f = parse_notice_text(LTFV_SPLIT)
+    assert f.stage_detail == "investigation:initiation" and f.effective_on == "2026-12-08"
+
+
+def test_itc_scheduling_beats_order_mention():
+    f = parse_notice_text(ITC_SCHEDULING)
+    assert f.stage_detail == "sunset:scheduling"
+    assert f.case_numbers == ["701-TA-999", "731-TA-9998-9999"]
+
+
+def test_pi_placeholder_date():
+    assert parse_notice_text(PI_PLACEHOLDER).effective_on == "on_publication"
+
+
+def test_reparse_when_parser_version_is_newer():
+    get = fake_get({"https://public-inspection.federalregister.gov/2026-25277.pdf": make_pdf(LTFV_SPLIT)})
+    old = {"document_number": "2026-25277", "status": "pi_regular", "pdf_checked_at": "2026-12-14T04:00:00Z",
+           "pdf_parser_version": 1}
+    u = main_fr.process_document(old, get, "2026-12-14")
+    assert u["pdf_parsed"] is True and u["pdf_parser_version"] == main_fr.parser_version_now() >= 2
+    assert u["stage_detail"] == "investigation:initiation"
+    current = dict(old, pdf_parser_version=main_fr.parser_version_now())
+    assert "stage_detail" not in main_fr.process_document(current, get, "2026-12-14")
+
+
+def test_publication_fills_placeholder_date():
+    fr = {"publication_date": "2026-12-15", "html_url": "https://www.federalregister.gov/d/2026-25373", "title": "x"}
+    get = fake_get({"https://www.federalregister.gov/api/v1/documents/2026-25373.json": json.dumps(fr).encode()})
+    doc = {"document_number": "2026-25373", "status": "missing_check", "scheduled_pub_date": "2026-12-15",
+           "effective_on": "on_publication", "pdf_checked_at": "x", "pdf_parser_version": main_fr.parser_version_now()}
+    u = main_fr.process_document(doc, get, "2026-12-15")
+    assert u["status"] == "published" and u["effective_on"] == "2026-12-15"
