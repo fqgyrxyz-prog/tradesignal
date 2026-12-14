@@ -15,7 +15,7 @@ from pathlib import Path
 
 from . import translate
 
-ZH_VERSION = 6          # 2: glossary; 3: segment retry; 4: CSMS terms + codes; 5: numeric placeholders, CSMS title rules; 6: dates/times rendered by rule, aliases dropped
+ZH_VERSION = 7          # 2: glossary; 3: segment retry; 4: CSMS terms + codes; 5: numeric placeholders, CSMS title rules; 6: dates/times by rule; 7: placeholder-tolerant check, quota/maintenance rules
 
 FAILURES: list[dict] = []   # why texts were kept in English during this run (printed in the run log)
 
@@ -104,7 +104,7 @@ def protect(text: str, style: str = "alpha") -> tuple[str, dict[str, str]]:
 def restore(text: str, mapping: dict[str, str]) -> str | None:
     """Put the terms back; None if the model dropped or mangled any placeholder."""
     for ph, zh_ in mapping.items():
-        rx = re.compile(r"[\s,]*".join(ph), re.I)
+        rx = re.compile(r"[\s,.，．]*".join(ph), re.I)
         if not rx.search(text):
             return None
         text = rx.sub(lambda _m: zh_, text)
@@ -216,14 +216,15 @@ def _mt_once(text: str, style: str = "alpha") -> tuple[str | None, str]:
         for ph, zh_ in mapping.items():
             joined = joined.replace(ph, zh_)
         return joined, ""
-    out = translate.translate(src)
-    if out is None:
-        return None, f"{style}:number_lost_or_empty"
+    out = translate.translate(src, check_numbers=False)
+    raw = " | ".join(translate.LAST_RAW)[:140]
+    if not out:
+        return None, f"{style}:empty"
     restored = restore(out, mapping)
     if restored is None:
-        return None, f"{style}:glossary_term_dropped"
+        return None, f"{style}:placeholder_lost [src: {src[:90]}] [mt: {raw}]"
     if not translate.numbers_kept(text, restored):
-        return None, f"{style}:number_changed"
+        return None, f"{style}:number_changed [mt: {raw}]"
     return restored, ""
 
 
@@ -269,9 +270,67 @@ _CSMS_PREFIX = {"updated guidance": "更新指引", "guidance": "指引", "remin
                 "correction": "更正", "notice": "通知", "important": "重要", "new": "新增"}
 
 
+def _when_zh(tail: str) -> str:
+    """'on Saturday, December 12, 2026, from 10:00 p.m. ET to Sunday, ... at 4:00 a.m. ET' -> Chinese by rule."""
+    t = _DATE.sub(_date_zh, tail)
+    t = _TIME.sub(_time_zh, t)
+    t = re.sub(r"\b(?:ET|EST|EDT)\b", "", t)
+    t = re.sub(r"(?i)\b(on|from|at)\b", " ", t)
+    t = re.sub(r"(?i)\bto\b", " 至 ", t)
+    t = re.sub(r"[,\s]+", " ", t).strip()
+    return t
+
+
+_MAINT = re.compile(r"(?i)^ACE\s+(Production|Certification)\s*(Standard|Extended|out of cycle)?\s*Invasive Maintenance(?:\s+Window)?\s+(.+)$")
+
+
+def maintenance_title(subject: str) -> str | None:
+    m = _MAINT.match(subject.strip())
+    if not m:
+        return None
+    env = "生产环境" if m.group(1).lower() == "production" else "认证（测试）环境"
+    kind = {"standard": "例行", "extended": "延长", "out of cycle": "非例行"}.get((m.group(2) or "").lower(), "")
+    when = _when_zh(m.group(3))
+    if re.search(r"[A-Za-z]{3,}", when):          # something not understood: leave it to the model
+        return None
+    return f"ACE {env}{kind}停机维护：{when}"
+
+
+_QUOTA = re.compile(r"(?i)^(?:Quota Bulletin|QB)\s+(\d{2}-\d{3})\s+(\d{4})\s+(.+?)\s+has been published on our webpage")
+
+
+def _lookup(term: str) -> str | None:
+    g = glossary()
+    for section in ("products", "terms"):
+        hit = {k.lower(): v for k, v in g[section].items()}.get(term.lower().strip())
+        if hit:
+            return hit
+    return None
+
+
+def quota_abstract(text: str) -> str | None:
+    m = _QUOTA.match(text.strip())
+    if not m:
+        return None
+    what = m.group(3)
+    prod = _lookup(what)
+    label = f"{prod}（{what}）" if prod else what
+    return f"CBP 已在其网站发布配额公告 {m.group(1)}：{m.group(2)} 年度 {label}。具体配额数量和适用条件见原文。"
+
+
 def csms_title_rule(subject: str, ref: str = "") -> str | None:
     """Fixed patterns seen in CSMS titles, so common messages do not depend on the model."""
     s = subject.strip()
+    mt = maintenance_title(s)
+    if mt:
+        return mt
+    m = re.match(r"(?i)^Quota Bulletin\s+(\d{2}-\d{3})\s+(.+)$", s)
+    if m:
+        y = re.match(r"(\d{4})\s+(.+)$", m.group(2))
+        year, what = (y.group(1), y.group(2)) if y else ("", m.group(2))
+        prod = _lookup(what)
+        label = f"{prod}（{what}）" if prod else what
+        return f"配额公告 {m.group(1)}：{year + ' 年度 ' if year else ''}{label}"
     m = re.match(r"(?i)^Harmonized System Update \(HSU\)\s*(\d+)$", s)
     if m:
         return f"协调制度更新（HSU）{m.group(1)}"
@@ -301,7 +360,11 @@ def for_item(row: dict) -> dict | None:
         t = csms_title_rule(subject, row["item_id"]) or _mt(subject, row["item_id"])
         t = (f"CSMS #{number}：{t}" if number else t) if t else None
         src = csms_abstract_source(row.get("summary") or "", title)
-        a = _mt(src, row["item_id"] + ":abstract") if src else None
+        if maintenance_title(subject or ""):
+            a = None                                   # the title already says everything the message says
+        else:
+            a = quota_abstract(src) if src else None
+            a = a or (_mt(src, row["item_id"] + ":abstract") if src else None)
     else:
         t, a = _mt(title, row["item_id"]), None
     return {"item_id": row["item_id"], "title_zh": t, "abstract_zh": a,

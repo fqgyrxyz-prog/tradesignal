@@ -77,14 +77,20 @@ def _raw(texts: list[str]) -> list[str]:
     return [o.strip() for o in out]
 
 
-def translate(text: str) -> str | None:
-    """Translate one title or paragraph; None if MT is unavailable or a number did not survive."""
+LAST_RAW: list[str] = []      # raw model output of the last call, for the failure log
+
+
+def translate(text: str, check_numbers: bool = True) -> str | None:
+    """Translate one title or paragraph; None if MT is unavailable or (when asked) a number did not survive.
+    zh.py passes check_numbers=False and checks the final text against the original itself."""
     text = (text or "").strip()
+    LAST_RAW.clear()
     if not text or not available():
         return None
     sentences = split_sentences(text) if len(text) > 300 else [text]
     pieces = _raw(sentences)
+    LAST_RAW.extend(pieces)
     for s, p in zip(sentences, pieces):
-        if not p or not numbers_kept(s, p):
+        if not p or (check_numbers and not numbers_kept(s, p)):
             return None
     return "".join(pieces)

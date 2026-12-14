@@ -70,7 +70,7 @@ def test_protect_restore_roundtrip():
 def test_fr_with_mt_mocked(monkeypatch):
     from tradesignal import translate
     monkeypatch.setattr(translate, "available", lambda: True)
-    monkeypatch.setattr(translate, "translate", lambda t: "【译】" + t)   # identity-like fake model
+    monkeypatch.setattr(translate, "translate", lambda t, **k: "【译】" + t)   # identity-like fake model
     u = zh.for_fr({"document_number": "2026-25373", "subject": "Certain Oil Country Tubular Goods From Mexico",
                    "abstract_en": "The period of review is November 1, 2023, through October 31, 2024."})
     assert u["title_zh"] == "来自墨西哥的石油专用管材（OCTG）"
@@ -80,7 +80,7 @@ def test_fr_with_mt_mocked(monkeypatch):
 def test_fr_title_partial_keeps_english_product(monkeypatch):
     from tradesignal import translate
     monkeypatch.setattr(translate, "available", lambda: True)
-    monkeypatch.setattr(translate, "translate", lambda t: "塑料球阀")
+    monkeypatch.setattr(translate, "translate", lambda t, **k: "塑料球阀")
     assert zh.fr_title_partial("Certain Plastic Ball Valves From Mexico") == "来自墨西哥的塑料球阀（Plastic Ball Valves）"
     assert zh.fr_title_rule("Forged Steel Fittings from India and South Korea") == "来自印度、韩国的锻钢制管件"
 
@@ -89,21 +89,31 @@ def test_segment_retry_and_failure_log(monkeypatch):
     from tradesignal import translate
     monkeypatch.setattr(translate, "available", lambda: True)
     # fake model: fails on the whole title, succeeds on each part
-    monkeypatch.setattr(translate, "translate", lambda t: None if ":" in t else "【译】" + t)
+    monkeypatch.setattr(translate, "translate", lambda t, **k: None if ":" in t else "【译】" + t)
     assert zh._mt("Status Call: Next Steps Planned") == "【译】Status Call：【译】Next Steps Planned"
     zh.FAILURES.clear()
-    monkeypatch.setattr(translate, "translate", lambda t: None)
+    monkeypatch.setattr(translate, "translate", lambda t, **k: None)
     assert zh._mt("Guidance: X", "item-1") is None
-    assert zh.FAILURES[0]["ref"] == "item-1" and "number_lost_or_empty" in zh.FAILURES[0]["reason"]
+    assert zh.FAILURES[0]["ref"] == "item-1" and "empty" in zh.FAILURES[0]["reason"]
 
 
 def test_all_glossary_text_skips_model(monkeypatch):
     from tradesignal import translate
     monkeypatch.setattr(translate, "available", lambda: True)
-    monkeypatch.setattr(translate, "translate", lambda t: "garbage")
+    monkeypatch.setattr(translate, "translate", lambda t, **k: "garbage")
     assert zh._mt("Softwood Lumber Assessment Rate") == "软木木材评估费率"
 
 
 def test_codes_protected():
     src, m = zh.protect("Mail Processing (INT-057) and Test (CBP-290)")
     assert "INT-057" in m.values() and "CBP-290" in m.values() and "057" not in src
+
+
+def test_csms_rules():
+    assert zh.maintenance_title("ACE Production out of cycle Invasive Maintenance on Wednesday, December 09, 2026, "
+                                "from 3:00 a.m. to 5:00 a.m. ET") == \
+        "ACE 生产环境非例行停机维护：2026年12月9日（星期三） 上午3:00 至 上午5:00（美国东部时间）"
+    assert zh.csms_title_rule("Quota Bulletin 27-216 2027 Chocolate") == "配额公告 27-216：2027 年度 巧克力（Chocolate）"
+    assert zh.quota_abstract("Quota Bulletin 27-501 2027 Animal Feed has been published on our webpage at the following link.") \
+        .startswith("CBP 已在其网站发布配额公告 27-501：2027 年度 动物饲料（Animal Feed）")
+    assert zh.csms_title_rule("Harmonized System Update (HSU) 2629") == "协调制度更新（HSU）2629"
