@@ -6,7 +6,7 @@ on:
     - cron: "7,37 * * * *"
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write          # only to push the editing queue to the separate `editorial` branch
 concurrency:
   group: collect
   cancel-in-progress: false
@@ -37,3 +37,29 @@ jobs:
           path: ~/.cache/huggingface
           key: hf-opus-mt-en-zh-v1
       - run: python -m tradesignal.main
+      # Editorial exchange with the scheduled Claude editor through the `editorial` branch.
+      # Skipped until the repository secret EDITOR_TOKEN exists.
+      - name: Editorial exchange
+        env:
+          EDITOR_TOKEN: ${{ secrets.EDITOR_TOKEN }}
+          ED: ${{ runner.temp }}/editorial
+        run: |
+          if [ -z "$EDITOR_TOKEN" ]; then echo "EDITOR_TOKEN not set - skipped"; exit 0; fi
+          git config --global user.name "tradesignal-bot"
+          git config --global user.email "tradesignal-bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin editorial > /dev/null; then
+            git fetch origin editorial
+            git worktree add -B editorial "$ED" FETCH_HEAD
+          else
+            git worktree add --orphan -b editorial "$ED"
+          fi
+          python -m tradesignal.editorial "$ED"
+          cd "$ED"
+          git add -A
+          if git diff --cached --quiet; then echo "no editorial changes"; exit 0; fi
+          git commit -q -m "editorial: refresh queue, apply outbox"
+          for i in 1 2 3; do
+            git push origin editorial && exit 0
+            git pull --rebase -q origin editorial || true
+          done
+          exit 1
