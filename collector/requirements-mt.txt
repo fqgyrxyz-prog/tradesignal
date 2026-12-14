@@ -1,7 +1,7 @@
 # Optional: local English -> Chinese machine translation for the Chinese display layer (translate.py).
 # CPU-only PyTorch from the official PyTorch index keeps the install small (no CUDA packages).
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.5.1+cpu
+torch==2.6.0+cpu        # >= 2.6: transformers refuses torch.load on older versions (CVE-2025-32434)
 transformers>=4.44,<5
 sentencepiece>=0.2
 sacremoses>=0.1
