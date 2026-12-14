@@ -60,10 +60,20 @@ def pdf_to_text(data: bytes, max_pages: int = 3) -> str:
         return "\n".join(doc[i].get_text() for i in range(min(max_pages, doc.page_count)))
 
 
-def header_block(text: str, limit: int = 3000) -> str:
+DEFAULT_END_MARKERS = ("SUMMARY:", "AGENCY:", "ACTION:", "BACKGROUND", "On the basis of the record")
+
+
+def header_block(text: str, limit: int = 1500, markers: tuple[str, ...] | None = None) -> str:
+    """Agency line, case-number bracket and title: everything before the first body marker.
+
+    USITC determinations have no SUMMARY section (first live check, 2026-25398), so several
+    markers are tried and the earliest wins; their BACKGROUND paragraph would otherwise leak
+    words like "instituted" or "scheduling" into the stage detection."""
     t = normalize_dashes(text)
-    cut = t.find("SUMMARY:")
-    head = t[: cut if 0 < cut < limit else limit]
+    markers = markers or tuple(load_rules().raw.get("pdf_header_end_markers") or DEFAULT_END_MARKERS)
+    cuts = [i for i in (t.find(m) for m in markers) if i > 0]
+    end = min(cuts + [limit])
+    head = t[:end]
     head = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1-\2", head)   # re-join words split by a line-break hyphen
     return re.sub(r"\s+", " ", head).strip()
 
@@ -86,6 +96,8 @@ def parse_notice_text(text: str, rules: Rules | None = None) -> NoticeFacts:
     rules = rules or load_rules()
     head = header_block(text)
     stage = detect_stage(head, rules)
+    if stage["phase"] == "order" and stage["proceeding"] is None:
+        stage["proceeding"] = "investigation"   # an AD/CVD order concludes the original investigation
     ents = extract_entities(head, rules)
     return NoticeFacts(
         header=head[:600],

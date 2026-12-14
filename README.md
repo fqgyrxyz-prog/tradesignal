@@ -13,7 +13,7 @@
 | `config/rules.json` | 快轨和主轨共用的规则：贸易机构、标题关键词、程序与阶段、实体正则、国家与产品词典（中英越） |
 | `schema/` | D1 数据库迁移：`0001_init.sql` 表结构，`0002_seed_sources.sql` 首批来源 |
 | `worker/` | Cloudflare Worker：快轨（FR 预公开轮询）、读取 API、采集与编辑层写入接口、登录、网站页面 |
-| `collector/` | Python 主轨：规则、实体抽取、去重、FR 预公开解析、PDF 文头读取（`fr_pdf.py`）、主轨入口（`main_fr.py`） |
+| `collector/` | Python 主轨：规则、实体抽取、去重、FR 预公开与 PDF 文头（`fr_pi.py`、`fr_pdf.py`、`main_fr.py`）、其他来源适配器（`sources/`）、三语模板摘要（`summaries.py`）、总入口 `main.py` |
 | `.github/workflows/` | `ci.yml` 测试；`deploy.yml` CI 通过后部署；`collect.yml` 每 30 分钟运行主轨（未配置 `INGEST_TOKEN` 时什么都不做） |
 
 ## 当前进度
@@ -23,7 +23,8 @@
 - [x] M0 部署（2026-12-14）：tradesignal.fqgyrxyz.workers.dev，密码登录
 - [x] M1 快轨上线（2026-12-14）：首次真实采集读取 128 份、判定 20 份贸易相关；FR 分类标题规则按真实数据修正（迁移 0003）
 - [x] M1 主轨代码：`collector/tradesignal/main_fr.py` 读取 PDF 文头（案号、程序与阶段、适用日期），核对离开预公开的文件是否已刊登或撤回（迁移 0004，工作流 `collect.yml`）
-- [ ] M1 验收：走通一条真实的「预公开 → 正式刊登」，核对 PDF 解析结果
+- [ ] M1 验收：走通一条真实的「预公开 → 正式刊登」，核对 PDF 解析结果（解析版本 v4，人工核对见 `docs/verification_log.md`）
+- [x] M2a 代码：CBP CSMS（GovDelivery RSS）、CIT 判决表、CBP CROSS 原产地/标记裁定（实验性，首跑核对接口），三语模板摘要，按内容类型区分的新版网页（迁移 0006）
 
 ## 本地测试
 

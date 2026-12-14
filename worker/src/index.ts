@@ -56,7 +56,7 @@ async function apiPI(url: URL, env: Env): Promise<Response> {
   const includeLow = url.searchParams.get("all") === "1";   // routine notices are hidden unless asked for
   const { results } = await env.DB.prepare(
     `SELECT document_number, title, heading, subject, relevance, doc_type, agencies, filing_type, status, stage,
-            stage_detail, case_numbers, effective_on, published_title,
+            stage_detail, case_numbers, countries, products, effective_on, published_title, summary_zh, summary_en, summary_vi,
             pi_first_seen_at, pi_filed_at, scheduled_pub_date, published_at, pi_pdf_url, published_url
        FROM fr_documents
       WHERE (trade_relevant = 1 OR ?) AND pi_first_seen_at >= ?
@@ -83,21 +83,25 @@ async function apiIngest(req: Request, env: Env): Promise<Response> {
   for (const it of items) {
     stmts.push(env.DB.prepare(
       `INSERT INTO items (item_id, source_id, canonical_url, title, lang, published_at, published_tz, first_seen_at,
-                          content_hash, title_simhash, summary, credibility, relevance, relevance_hits, status, is_statement)
-       VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+                          content_hash, title_simhash, summary, credibility, relevance, relevance_hits, status, is_statement,
+                          tags, extra, doc_kind, summary_zh, summary_en, summary_vi)
+       VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
        ON CONFLICT(item_id) DO UPDATE SET title=excluded.title, summary=excluded.summary,
-            published_at=COALESCE(excluded.published_at, items.published_at), content_hash=excluded.content_hash`,
+            published_at=COALESCE(excluded.published_at, items.published_at), content_hash=excluded.content_hash,
+            relevance=excluded.relevance, relevance_hits=excluded.relevance_hits, tags=excluded.tags, extra=excluded.extra,
+            summary_zh=excluded.summary_zh, summary_en=excluded.summary_en, summary_vi=excluded.summary_vi`,
     ).bind(it.item_id, it.source_id, it.canonical_url, it.title, it.lang ?? null, it.published_at ?? null,
            it.published_tz ?? null, it.first_seen_at, it.content_hash ?? null, it.title_simhash ?? null,
            it.summary ?? null, it.credibility, it.relevance ?? 0, JSON.stringify(it.relevance_hits ?? []),
-           it.status ?? "active", it.is_statement ? 1 : 0));
+           it.status ?? "active", it.is_statement ? 1 : 0, JSON.stringify(it.tags ?? []), JSON.stringify(it.extra ?? {}),
+           it.doc_kind ?? null, it.summary_zh ?? null, it.summary_en ?? null, it.summary_vi ?? null));
   }
   for (const e of entities) {
     stmts.push(env.DB.prepare(
       `INSERT OR IGNORE INTO item_entities (item_id, type, value, snippet) VALUES (?,?,?,?)`,
     ).bind(e.item_id, e.type, e.value, e.snippet ?? null));
   }
-  for (const r of body.runs || []) stmts.push(runStmt(env, r));
+  for (const r of body.runs || []) stmts.push(runStmt(env, r), ...sourceHealthStmts(env, r));
   if (stmts.length) await env.DB.batch(stmts);
   return json({ ok: true, items: items.length, entities: entities.length });
 }
@@ -126,8 +130,8 @@ async function apiCollectorWork(req: Request, url: URL, env: Env): Promise<Respo
   const parser = Math.max(Number(url.searchParams.get("parser") || 1), 1);   // current PDF parser version
   const recheckBefore = new Date(Date.now() - 2 * 3600e3).toISOString().replace(/\.\d{3}Z$/, "Z");
   const { results } = await env.DB.prepare(
-    `SELECT document_number, title, status, stage, stage_detail, pi_pdf_url, scheduled_pub_date,
-            effective_on, pdf_checked_at, pdf_parser_version, resolve_checked_at
+    `SELECT document_number, title, subject, agencies, status, stage, stage_detail, case_numbers, countries, products,
+            pi_pdf_url, scheduled_pub_date, published_at, effective_on, pdf_checked_at, pdf_parser_version, resolve_checked_at
        FROM fr_documents
       WHERE (status = 'missing_check' AND (resolve_checked_at IS NULL OR resolve_checked_at < ?))
          OR (trade_relevant = 1 AND status <> 'withdrawn'
@@ -169,22 +173,81 @@ async function apiCollectorUpdate(req: Request, env: Env): Promise<Response> {
           pdf_checked_at = COALESCE(?11, pdf_checked_at),
           pdf_parser_version = COALESCE(?12, pdf_parser_version),
           pdf_error = CASE WHEN ?5 = 1 THEN NULL ELSE COALESCE(?13, pdf_error) END,
-          resolve_checked_at = COALESCE(?14, resolve_checked_at), updated_at = ?15
+          resolve_checked_at = COALESCE(?14, resolve_checked_at), updated_at = ?15,
+          summary_zh = COALESCE(?17, summary_zh), summary_en = COALESCE(?18, summary_en), summary_vi = COALESCE(?19, summary_vi)
         WHERE document_number = ?16`,
     ).bind(status, u.published_at ?? null, u.published_url ?? null, u.published_title ?? null, p,
            u.stage_detail ?? null, arr(u.case_numbers), arr(u.countries), arr(u.products), u.effective_on ?? null,
            u.pdf_checked_at ?? null, Number.isInteger(u.pdf_parser_version) ? u.pdf_parser_version : null,
-           u.pdf_error ?? null, u.resolve_checked_at ?? null, ts, u.document_number));
+           u.pdf_error ?? null, u.resolve_checked_at ?? null, ts, u.document_number,
+           u.summary_zh ?? null, u.summary_en ?? null, u.summary_vi ?? null));
   }
-  for (const r of body.runs || []) stmts.push(runStmt(env, r));
-  for (const r of body.runs || []) {
-    if (!r?.source_id) continue;
-    stmts.push(r.error_type
-      ? env.DB.prepare(`UPDATE sources SET last_checked_at=?, consecutive_failures=consecutive_failures+1 WHERE source_id=?`).bind(ts, r.source_id)
-      : env.DB.prepare(`UPDATE sources SET last_checked_at=?, last_success_at=?, consecutive_failures=0 WHERE source_id=?`).bind(ts, ts, r.source_id));
-  }
+  for (const r of body.runs || []) stmts.push(runStmt(env, r), ...sourceHealthStmts(env, r));
   if (stmts.length) await env.DB.batch(stmts);
   return json({ ok: true, updates: ups.length });
+}
+
+function sourceHealthStmts(env: Env, r: any): D1PreparedStatement[] {
+  if (!r?.source_id) return [];
+  const ts = nowIso();
+  return [r.error_type
+    ? env.DB.prepare(`UPDATE sources SET last_checked_at=?, consecutive_failures=consecutive_failures+1 WHERE source_id=?`).bind(ts, r.source_id)
+    : env.DB.prepare(`UPDATE sources SET last_checked_at=?, last_success_at=?, consecutive_failures=0 WHERE source_id=?`).bind(ts, ts, r.source_id)];
+}
+
+/** Which of these item ids are already stored? Lets collectors skip unchanged items (saves D1 writes). */
+async function apiCollectorKnown(req: Request, env: Env): Promise<Response> {
+  if (!env.INGEST_TOKEN || !safeEqual(bearer(req), env.INGEST_TOKEN)) return json({ error: "unauthorized" }, 401);
+  const ids = ((await req.json()) as { item_ids?: string[] }).item_ids?.filter((x) => typeof x === "string").slice(0, 900) ?? [];
+  const known: string[] = [];
+  for (let i = 0; i < ids.length; i += 90) {           // D1 allows at most 100 bound parameters per query
+    const chunk = ids.slice(i, i + 90);
+    const { results } = await env.DB.prepare(
+      `SELECT item_id FROM items WHERE item_id IN (${chunk.map(() => "?").join(",")})`,
+    ).bind(...chunk).all<{ item_id: string }>();
+    known.push(...(results || []).map((r) => r.item_id));
+  }
+  return json({ known });
+}
+
+/** Items from non-FR sources for the website. */
+async function apiItems(url: URL, env: Env): Promise<Response> {
+  const days = Math.min(Math.max(Number(url.searchParams.get("days") || 30), 1), 365);
+  const since = new Date(Date.now() - days * 864e5).toISOString();
+  const kind = url.searchParams.get("kind") || "";
+  const includeLow = url.searchParams.get("all") === "1";
+  const { results } = await env.DB.prepare(
+    `SELECT item_id, source_id, doc_kind, canonical_url, title, published_at, first_seen_at, credibility, relevance,
+            tags, extra, summary_zh, summary_en, summary_vi
+       FROM items
+      WHERE first_seen_at >= ? AND status = 'active' AND (? = '' OR doc_kind = ?) AND (relevance >= 0.5 OR ?)
+      ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT 300`,
+  ).bind(since, kind, kind, includeLow ? 1 : 0).all();
+  return json({ days, kind, include_low: includeLow, results });
+}
+
+/** Counts for the home page: tiles per content type and countries mentioned (FR + other sources). */
+async function apiStats(url: URL, env: Env): Promise<Response> {
+  const days = Math.min(Math.max(Number(url.searchParams.get("days") || 30), 1), 365);
+  const since = new Date(Date.now() - days * 864e5).toISOString();
+  const [fr, kinds, frCountries, itemCountries, health] = await env.DB.batch([
+    env.DB.prepare(`SELECT COUNT(*) AS n FROM fr_documents WHERE trade_relevant = 1 AND pi_first_seen_at >= ?`).bind(since),
+    env.DB.prepare(`SELECT doc_kind AS kind, COUNT(*) AS n FROM items WHERE first_seen_at >= ? AND relevance >= 0.5
+                    AND status = 'active' GROUP BY doc_kind`).bind(since),
+    env.DB.prepare(`SELECT j.value AS country, COUNT(*) AS n FROM fr_documents f, json_each(f.countries) j
+                    WHERE f.trade_relevant = 1 AND f.pi_first_seen_at >= ? AND f.countries IS NOT NULL GROUP BY j.value`).bind(since),
+    env.DB.prepare(`SELECT e.value AS country, COUNT(DISTINCT e.item_id) AS n FROM item_entities e JOIN items i ON i.item_id = e.item_id
+                    WHERE e.type = 'country' AND i.first_seen_at >= ? AND i.relevance >= 0.5 GROUP BY e.value`).bind(since),
+    env.DB.prepare(`SELECT MAX(last_success_at) AS last_success, SUM(CASE WHEN consecutive_failures > 0 THEN 1 ELSE 0 END) AS failing,
+                    COUNT(*) AS sources FROM sources WHERE enabled = 1`),
+  ]);
+  const countries: Record<string, number> = {};
+  for (const r of [...(frCountries.results as any[]), ...(itemCountries.results as any[])]) {
+    countries[r.country] = (countries[r.country] || 0) + Number(r.n);
+  }
+  const tiles: Record<string, number> = { fr: Number((fr.results as any[])[0]?.n || 0) };
+  for (const r of kinds.results as any[]) tiles[r.kind || "other"] = Number(r.n);
+  return json({ days, tiles, countries, health: (health.results as any[])[0] || {} });
 }
 
 function runStmt(env: Env, r: any): D1PreparedStatement {
@@ -273,6 +336,7 @@ export default {
     if (req.method === "POST" && url.pathname === "/api/annotations") return apiAnnotations(req, env);
     if (req.method === "GET" && url.pathname === "/api/collector/fr-work") return apiCollectorWork(req, url, env);
     if (req.method === "POST" && url.pathname === "/api/collector/fr-update") return apiCollectorUpdate(req, env);
+    if (req.method === "POST" && url.pathname === "/api/collector/known") return apiCollectorKnown(req, env);
 
     if (!(await isHuman(req, env))) {
       if (url.pathname.startsWith("/api/")) return json({ error: "login required" }, 401);
@@ -281,6 +345,8 @@ export default {
     }
     if (url.pathname === "/api/pi") return apiPI(url, env);
     if (url.pathname === "/api/health") return apiHealth(env);
+    if (url.pathname === "/api/items") return apiItems(url, env);
+    if (url.pathname === "/api/stats") return apiStats(url, env);
     if (url.pathname.startsWith("/api/")) return json({ error: "not found" }, 404);
     return env.ASSETS.fetch(req);
   },

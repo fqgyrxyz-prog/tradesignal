@@ -226,3 +226,47 @@ def test_publication_fills_placeholder_date():
            "effective_on": "on_publication", "pdf_checked_at": "x", "pdf_parser_version": main_fr.parser_version_now()}
     u = main_fr.process_document(doc, get, "2026-12-15")
     assert u["status"] == "published" and u["effective_on"] == "2026-12-15"
+
+
+# --- parser v3: USITC determinations (first live check of 2026-25398) -------------------------
+# Header lines as printed on the public-inspection PDF of FR Doc. 2026-25398 (U.S. government work).
+
+ITC_DETERMINATION_25398 = """This document is scheduled to be published in the
+Federal Register on 2026-12-14 and available online at
+https://www.federalregister.gov/d/2026-25398, and on https://govinfo.gov
+7020-02
+INTERNATIONAL TRADE COMMISSION
+[Investigation Nos. 701-TA-631 and 731-TA-1463-1464 (Review)]
+Forged Steel Fittings from India and South Korea; Determinations
+On the basis of the record developed in the subject five-year reviews, the United
+States International Trade Commission ("Commission") determines ... that revocation of the
+countervailing duty order ... would be likely to lead to continuation or recurrence of material injury.
+BACKGROUND
+The Commission instituted these reviews on November 3, 2025 ... Notice of the scheduling of the
+Commission's reviews and of a public hearing ...
+"""
+
+
+def test_itc_sunset_determination_live_25398():
+    f = parse_notice_text(ITC_DETERMINATION_25398)
+    assert f.stage_detail == "sunset:determination"      # not "order" (v1) nor "scheduling" (v2)
+    assert f.case_numbers == ["701-TA-631", "731-TA-1463-1464"]
+    assert f.countries == ["IN", "KR"]
+
+
+def test_itc_investigation_final_and_preliminary_brackets():
+    fin = parse_notice_text("INTERNATIONAL TRADE COMMISSION\n[Investigation Nos. 701-TA-700 and 731-TA-1600 (Final)]\n"
+                            "Certain Widgets from Vietnam; Determinations\nOn the basis of the record ...")
+    assert fin.stage_detail == "investigation:final"
+    pre = parse_notice_text("INTERNATIONAL TRADE COMMISSION\n[Investigation Nos. 701-TA-701 and 731-TA-1601 (Preliminary)]\n"
+                            "Certain Gadgets from China; Determinations\nOn the basis of the record ...")
+    assert pre.stage_detail == "investigation:preliminary"
+
+
+def test_amended_final_and_order_proceeding():
+    f = parse_notice_text("DEPARTMENT OF COMMERCE\n[A-201-856]\nCertain Oil Country Tubular Goods From Mexico: "
+                          "Amended Final Results of Antidumping Duty Administrative Review\nAGENCY: ...")
+    assert f.stage_detail == "admin_review:amended_final"
+    o = parse_notice_text("DEPARTMENT OF COMMERCE\n[C-570-224]\nTruck Bed Covers From the People's Republic of China: "
+                          "Countervailing Duty Order\nAGENCY: ...")
+    assert o.stage_detail == "investigation:order"

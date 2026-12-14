@@ -24,6 +24,7 @@ from .entities import detect_stage
 from .fr_pdf import MAX_PDF_BYTES, ON_PUBLICATION, parse_notice_text, pdf_to_text
 from .fr_pi import FR_DOCUMENT_URL, resolve_missing
 from .rules import load_rules
+from .summaries import fr_summary
 
 USER_AGENT = "TradeSignal/0.1 (private research monitor)"
 PI_PDF_FALLBACK = "https://public-inspection.federalregister.gov/{number}.pdf"
@@ -136,7 +137,29 @@ def process_document(doc: dict, get: Callable[[str], bytes], today: str) -> dict
         joined = ":".join(x for x in (st["proceeding"], st["phase"]) if x)
         if joined:
             upd["stage_detail"] = joined
+
+    # D. Three-language template summary from the merged facts.
+    if len(upd) > 1:
+        merged = {**{k: _json_list(doc.get(k)) for k in ("agencies", "case_numbers", "countries", "products")},
+                  "subject": doc.get("subject") or doc.get("title"), "stage": doc.get("stage"),
+                  "stage_detail": doc.get("stage_detail"), "effective_on": doc.get("effective_on"),
+                  "published_at": doc.get("published_at")}
+        for k, v in upd.items():
+            if k in merged and v is not None:
+                merged[k] = v
+        upd.update(fr_summary(merged))
     return upd
+
+
+def _json_list(v) -> list:
+    if isinstance(v, list):
+        return v
+    if isinstance(v, str) and v.startswith("["):
+        try:
+            return json.loads(v)
+        except ValueError:
+            return []
+    return []
 
 
 def run(api_base: str, token: str, *, dry_run: bool = False, get: Callable[[str], bytes] | None = None,

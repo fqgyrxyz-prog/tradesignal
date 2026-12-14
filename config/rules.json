@@ -76,7 +76,7 @@
     ],
     [
       "sunset",
-      "sunset\\s+reviews?|five[-\\s]+year\\s+reviews?|expedited\\s+sunset"
+      "sunset\\s+reviews?|five[-\\s]+year\\s+reviews?|expedited\\s+sunset|\\((?:first|second|third|fourth|fifth)?\\s*review\\)"
     ],
     [
       "admin_review",
@@ -84,7 +84,7 @@
     ],
     [
       "investigation",
-      "less[-\\s]+than[-\\s]+fair[-\\s]+value\\s+investigations?|(antidumping|countervailing)\\s+duty\\s+investigations?"
+      "less[-\\s]+than[-\\s]+fair[-\\s]+value\\s+investigations?|(antidumping|countervailing)\\s+duty\\s+investigations?|(?:701|731)-TA-[\\d-]+(?:\\s+and\\s+(?:701|731)-TA-[\\d-]+)*\\s*\\((?:preliminary|final)\\)"
     ]
   ],
   "phase_patterns": [
@@ -101,16 +101,20 @@
       "scheduling\\s+of"
     ],
     [
-      "preliminary",
-      "preliminary\\s+(affirmative\\s+|negative\\s+)?(determinations?|results)"
+      "amended_preliminary",
+      "amended\\s+preliminary"
     ],
     [
-      "amended",
-      "amended\\s+(final|preliminary)"
+      "amended_final",
+      "amended\\s+final"
+    ],
+    [
+      "preliminary",
+      "preliminary\\s+(affirmative\\s+|negative\\s+)?(determinations?|results)|\\(preliminary\\)"
     ],
     [
       "final",
-      "final\\s+(affirmative\\s+|negative\\s+)?(determinations?|results)"
+      "final\\s+(affirmative\\s+|negative\\s+)?(determinations?|results)|\\(final\\)\\]?\\s*[^;]*;\\s*determinations?"
     ],
     [
       "rescission",
@@ -127,6 +131,10 @@
     [
       "continuation",
       "continuation\\s+of"
+    ],
+    [
+      "determination",
+      "(;|:)\\s*determinations?\\b"
     ],
     [
       "order",
@@ -558,5 +566,141 @@
   ],
   "_headings_note": "FR titles often start with a fixed category heading followed by ': '. Stage detection runs on the part after the heading only. Headings marked 'noise' are stored with relevance 'low' and hidden by default.",
   "_phase_note": "Order matters: the first matching phase wins. 'order' is last because review notices often mention existing orders.",
-  "pdf_parser_version": 2
+  "pdf_parser_version": 4,
+  "pdf_header_end_markers": [
+    "SUMMARY:",
+    "AGENCY:",
+    "ACTION:",
+    "BACKGROUND",
+    "On the basis of the record",
+    "SUPPLEMENTARY INFORMATION"
+  ],
+  "csms": {
+    "_note": "CSMS relevance: 'high' keywords make an item important; 'low' patterns mark routine system notices (kept, hidden by default).",
+    "high_keywords": [
+      "section 232",
+      "section 301",
+      "section 201",
+      "section 122",
+      "ieepa",
+      "reciprocal",
+      "tariff",
+      "duty",
+      "duties",
+      "antidumping",
+      "countervailing",
+      "ad/cvd",
+      "adcvd",
+      "9903",
+      "chapter 99",
+      "htsus",
+      "hts",
+      "country of origin",
+      "origin",
+      "transshipment",
+      "uflpa",
+      "forced labor",
+      "withhold release",
+      "de minimis",
+      "exclusion",
+      "usmca",
+      "quota",
+      "importer of record",
+      "drawback",
+      "liquidation",
+      "suspension",
+      "eapa",
+      "evasion",
+      "entry type",
+      "reconciliation",
+      "refund"
+    ],
+    "low_patterns": [
+      "maintenance window",
+      "invasive maintenance",
+      "resolved:",
+      "\\*\\*resolved\\*\\*",
+      "delays? in",
+      "degradation",
+      "outage",
+      "webinar",
+      "survey",
+      "broker license exam",
+      "training",
+      "catair",
+      "error dictionar",
+      "test environment",
+      "cert environment",
+      "quota bulletin"
+    ]
+  },
+  "cross": {
+    "_note": "Experimental. Endpoint and field names are confirmed on the first GitHub run (see run log).",
+    "search_url": "https://rulings.cbp.gov/api/search?term={term}&collection=ALL&commodityGrouping=ALL&sortBy=DATE_DESC&pageSize=30&page=1",
+    "ruling_url": "https://rulings.cbp.gov/ruling/{number}",
+    "queries": [
+      "country of origin",
+      "substantial transformation",
+      "marking",
+      "Vietnam"
+    ],
+    "max_age_days": 60,
+    "origin_categories": [
+      "origin",
+      "marking"
+    ],
+    "origin_keywords": [
+      "country of origin",
+      "substantial transformation",
+      "marking",
+      "origin"
+    ]
+  },
+  "agency_names": {
+    "International Trade Administration": {
+      "zh": "商务部国际贸易管理局（ITA）",
+      "en": "Commerce – International Trade Administration",
+      "vi": "Cục Quản lý Thương mại Quốc tế (ITA), Bộ Thương mại Hoa Kỳ"
+    },
+    "International Trade Commission": {
+      "zh": "美国国际贸易委员会（USITC）",
+      "en": "U.S. International Trade Commission",
+      "vi": "Ủy ban Thương mại Quốc tế Hoa Kỳ (USITC)"
+    },
+    "U.S. Customs and Border Protection": {
+      "zh": "美国海关与边境保护局（CBP）",
+      "en": "U.S. Customs and Border Protection",
+      "vi": "Cơ quan Hải quan và Bảo vệ Biên giới Hoa Kỳ (CBP)"
+    },
+    "Trade Representative, Office of United States": {
+      "zh": "美国贸易代表办公室（USTR）",
+      "en": "Office of the U.S. Trade Representative",
+      "vi": "Văn phòng Đại diện Thương mại Hoa Kỳ (USTR)"
+    },
+    "Industry and Security Bureau": {
+      "zh": "商务部工业与安全局（BIS）",
+      "en": "Commerce – Bureau of Industry and Security",
+      "vi": "Cục Công nghiệp và An ninh (BIS)"
+    },
+    "Foreign Assets Control Office": {
+      "zh": "财政部海外资产控制办公室（OFAC）",
+      "en": "Treasury – Office of Foreign Assets Control",
+      "vi": "Văn phòng Kiểm soát Tài sản Nước ngoài (OFAC)"
+    },
+    "Committee for the Implementation of Textile Agreements": {
+      "zh": "纺织品协定执行委员会（CITA）",
+      "en": "Committee for the Implementation of Textile Agreements",
+      "vi": "Ủy ban Thực thi các Hiệp định Dệt may (CITA)"
+    },
+    "Executive Office of the President": {
+      "zh": "总统行政办公室",
+      "en": "Executive Office of the President",
+      "vi": "Văn phòng Điều hành của Tổng thống"
+    },
+    "Food and Drug Administration": {
+      "zh": "美国食品药品监督管理局（FDA）",
+      "en": "Food and Drug Administration",
+      "vi": "Cục Quản lý Thực phẩm và Dược phẩm (FDA)"
+    }
+  }
 }

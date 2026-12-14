@@ -8,7 +8,7 @@ const { DatabaseSync } = createRequire(import.meta.url)("node:sqlite");
 
 function fakeD1() {
   const db = new DatabaseSync(":memory:");
-  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql", "0004_main_track.sql", "0005_parser_version.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
+  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql", "0004_main_track.sql", "0005_parser_version.sql", "0006_items_sources.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
   const prep = (sql: string, args: unknown[] = []) => ({
     bind: (...a: unknown[]) => prep(sql, a),
     all: async () => ({ results: db.prepare(sql).all(...(args as any[])) }),
@@ -21,9 +21,15 @@ function fakeD1() {
       prepare: (sql: string) => prep(sql),
       batch: async (stmts: any[]) => {
         db.exec("BEGIN");
-        try { for (const s of stmts) db.prepare(s._sql).run(...s._args); db.exec("COMMIT"); }
-        catch (e) { db.exec("ROLLBACK"); throw e; }
-        return [];
+        const out: any[] = [];
+        try {
+          for (const s of stmts) {
+            const st = db.prepare(s._sql);
+            out.push(/^\s*select/i.test(s._sql) ? { results: st.all(...s._args) } : (st.run(...s._args), { results: [] }));
+          }
+          db.exec("COMMIT");
+        } catch (e) { db.exec("ROLLBACK"); throw e; }
+        return out;
       },
     },
   };
@@ -122,5 +128,45 @@ describe("main-track endpoints", () => {
     expect(r4).toEqual({ stage_detail: "admin_review:final", case_numbers: null, pdf_parser_version: 2 });
     const work4 = (await (await call(env, "/api/collector/fr-work?parser=2")).json()) as any;
     expect(work4.results.map((r: any) => r.document_number)).not.toContain("2099-90001");
+  });
+});
+
+const statsFor = (env: Env) => {
+  const e = { ...env, AUTH_MODE: "password", SESSION_SECRET: "s" } as Env;
+  return import("../src/auth").then(async ({ makeSessionCookie }) => {
+    const cookie = (await makeSessionCookie("s")).split(";")[0];
+    return worker.fetch(new Request("https://x.test/api/stats?days=30", { headers: { cookie } }), e);
+  });
+};
+
+describe("generic items", () => {
+  const call = (env: Env, path: string, init: RequestInit = {}) =>
+    worker.fetch(new Request(`https://x.test${path}`, { ...init, headers: { authorization: "Bearer tok", "content-type": "application/json" } }), env);
+  it("ingests items with tags and summaries, reports known ids, updates source health", async () => {
+    const { db, d1 } = fakeD1();
+    const env = { DB: d1, INGEST_TOKEN: "tok" } as unknown as Env;
+    const item = { item_id: "abc", source_id: "US-CBP-CSMS", canonical_url: "https://x/1", title: "CSMS # 1 - Section 232",
+      first_seen_at: "2026-12-14T05:00:00Z", published_at: "2026-12-11T19:54:24Z", credibility: "A2", relevance: 1,
+      tags: ["section_232"], extra: { csms: "1" }, doc_kind: "csms", summary_zh: "中", summary_en: "en", summary_vi: "vi" };
+    const r = await call(env, "/api/ingest", { method: "POST", body: JSON.stringify({ items: [item],
+      entities: [{ item_id: "abc", type: "legal_basis", value: "Section 232" }],
+      runs: [{ run_id: "m1", track: "main", source_id: "US-CBP-CSMS", started_at: "2026-12-14T05:00:00Z" }] }) });
+    expect(r.status).toBe(200);
+    const row = db.prepare("SELECT doc_kind, tags, summary_vi FROM items WHERE item_id='abc'").get() as any;
+    expect(row).toEqual({ doc_kind: "csms", tags: '["section_232"]', summary_vi: "vi" });
+    const known = (await (await call(env, "/api/collector/known", { method: "POST", body: JSON.stringify({ item_ids: ["abc", "zzz"] }) })).json()) as any;
+    expect(known.known).toEqual(["abc"]);
+    const src = db.prepare("SELECT last_success_at FROM sources WHERE source_id='US-CBP-CSMS'").get() as any;
+    expect(src.last_success_at).toBeTruthy();
+
+    // stats: FR countries + item countries are merged; humans need a session, so call the handler directly
+    await pollPublicInspection(env, okFetch);
+    db.prepare("UPDATE fr_documents SET countries='[\"VN\",\"CN\"]' WHERE document_number='2099-90002'").run();
+    db.prepare("UPDATE items SET first_seen_at=? WHERE item_id='abc'").run(new Date().toISOString());
+    db.prepare("INSERT INTO item_entities (item_id, type, value) VALUES ('abc','country','VN')").run();
+    const stats = (await (await statsFor(env)).json()) as any;
+    expect(stats.tiles.fr).toBe(5);
+    expect(stats.tiles.csms).toBe(1);
+    expect(stats.countries).toEqual({ VN: 2, CN: 1 });
   });
 });

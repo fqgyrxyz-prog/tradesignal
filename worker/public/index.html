@@ -4,102 +4,330 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>贸观 TradeSignal</title>
+<title>贸观 · 美国贸易政策与新闻</title>
 <style>
-  :root{--bg:#0f172a;--panel:#111c33;--line:#24324d;--ink:#e2e8f0;--quiet:#94a3b8;--accent:#3b82f6;--orange:#f59e0b;--red:#ef4444;--green:#22c55e}
-  *{box-sizing:border-box} body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
-  header{display:flex;align-items:center;gap:16px;padding:12px 20px;border-bottom:1px solid var(--line)}
-  header b{font-size:16px} nav{display:flex;gap:4px;flex-wrap:wrap} nav button,select{background:none;border:1px solid var(--line);color:var(--ink);padding:6px 12px;border-radius:8px;cursor:pointer;font:inherit}
-  nav button.on{background:var(--accent);border-color:var(--accent)} .sp{flex:1}
-  main{max-width:1100px;margin:0 auto;padding:20px}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
-  .card h3{margin:0 0 6px;font-size:14px;font-weight:600} .meta{color:var(--quiet);font-size:12px;display:flex;gap:12px;flex-wrap:wrap}
-  .tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin-right:6px}
-  .t-special{color:var(--red)} .t-regular{color:var(--orange)} .t-published{color:var(--green)} .t-other{color:var(--quiet)}
-  a{color:#93c5fd} .empty{color:var(--quiet);padding:40px;text-align:center}
+  :root{
+    --bg:#08121b;--bg2:#0b1822;--side:#0a1720;--panel:#0d1c27;--panel2:#10222f;--line:#1b3140;--line2:#23404f;
+    --ink:#e6eef3;--ink2:#b8c7d1;--quiet:#7f97a6;--teal:#2dd4bf;--teal2:#14b8a6;--tealbg:rgba(45,212,191,.10);
+    --amber:#f5b041;--amberbg:rgba(245,176,65,.08);--red:#f87171;
+    --k-fr:#a78bfa;--k-csms:#38bdf8;--k-court:#f472b6;--k-ruling:#34d399;--k-news:#fbbf24;
+  }
+  *{box-sizing:border-box} html,body{margin:0;height:100%}
+  body{font:14px/1.6 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+  a{color:var(--teal)} button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  .app{display:grid;grid-template-columns:200px 1fr;min-height:100vh;background:linear-gradient(90deg,var(--side) 200px,var(--bg) 200px)}
+  /* sidebar */
+  aside{background:var(--side);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:26px 12px 18px;position:sticky;top:0;height:100vh}
+  .brand{display:flex;align-items:center;gap:10px;padding:0 8px}
+  .brand .logo{width:22px;height:22px;border:2px solid var(--teal);transform:rotate(45deg);display:grid;place-items:center}
+  .brand .logo i{width:8px;height:8px;background:var(--teal)}
+  .brand b{font-size:26px;letter-spacing:2px}
+  .brand-sub{font-size:10px;letter-spacing:3px;color:var(--quiet);padding:6px 8px 0;line-height:1.5}
+  .side-label{font-size:11px;letter-spacing:2px;color:var(--quiet);margin:34px 8px 10px}
+  .menu{display:flex;flex-direction:column;gap:2px}
+  .menu button{display:flex;align-items:center;gap:12px;padding:9px 10px;border-radius:8px;color:var(--ink2);text-align:left}
+  .menu button .ic{width:16px;text-align:center;color:var(--quiet);font-size:12px}
+  .menu button:hover{background:var(--panel)}
+  .menu button.on{background:var(--tealbg);color:var(--ink);box-shadow:inset 2px 0 0 var(--teal)}
+  .menu button.on .ic{color:var(--teal)}
+  .menu button.soon{opacity:.45;cursor:default}
+  .side-foot{margin-top:auto;border-top:1px solid var(--line);padding:14px 8px 0;font-size:11px;color:var(--quiet);line-height:1.7}
+  .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-right:6px}
+  /* main */
+  main{padding:22px 40px 60px;max-width:1500px;width:100%}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .crumb{color:var(--quiet);font-size:13px} .crumb span{margin:0 8px;opacity:.6}
+  .langs{display:flex;border:1px solid var(--line2);border-radius:10px;padding:3px;background:var(--bg2)}
+  .langs button{padding:6px 14px;border-radius:7px;font-weight:600;color:var(--ink2)}
+  .langs button.on{background:var(--teal2);color:#04221e}
+  hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
+  .notice{border:1px solid rgba(45,212,191,.35);background:var(--tealbg);color:#bff3ea;border-radius:8px;padding:9px 14px;font-size:13px}
+  .eyebrow{color:var(--teal);font-size:12px;letter-spacing:3px;font-weight:700;margin:26px 0 6px}
+  h1{font-size:32px;margin:0;letter-spacing:1px}
+  .lead{color:var(--quiet);margin:6px 0 18px;font-size:13px}
+  .status{border:1px solid rgba(245,176,65,.35);border-left:3px solid var(--amber);background:var(--amberbg);color:#f3d9a6;border-radius:8px;padding:9px 14px;font-size:13px}
+  .status .bad{color:var(--red)}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-top:22px}
+  .panel-h{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+  .panel-h h2{margin:0;font-size:19px;display:flex;align-items:center;gap:10px}
+  .panel-h h2::before{content:"";width:3px;height:18px;background:var(--teal);border-radius:2px}
+  .pill{border:1px solid var(--line2);border-radius:8px;padding:6px 12px;font-size:12px;color:var(--ink2);background:var(--bg2)}
+  .rows{display:flex;flex-direction:column}
+  .row{display:grid;grid-template-columns:110px 92px 1fr auto;gap:16px;align-items:center;padding:12px 20px;border-bottom:1px solid var(--line);cursor:pointer}
+  .row:last-child{border-bottom:0} .row:hover{background:var(--panel2)}
+  .row.low{opacity:.5}
+  .row .d{color:var(--quiet);font-size:13px;font-variant-numeric:tabular-nums}
+  .tag{display:inline-block;text-align:center;border:1px solid var(--kc,var(--line2));color:var(--kc,var(--ink2));background:rgba(255,255,255,.02);
+       border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600;min-width:58px}
+  .k-fr{--kc:var(--k-fr)} .k-csms{--kc:var(--k-csms)} .k-court_opinion{--kc:var(--k-court)} .k-customs_ruling{--kc:var(--k-ruling)} .k-news{--kc:var(--k-news)}
+  .row .tt{font-size:15px;color:var(--ink)} .row .tt small{color:var(--quiet);font-size:12px;margin-left:8px}
+  .row .src{font-size:13px;white-space:nowrap}
+  .detail{grid-column:3 / 5;color:var(--ink2);font-size:13px;display:none;padding-top:6px}
+  .row.open .detail{display:block}
+  .detail .m{color:var(--quiet);font-size:12px;margin-top:4px;display:flex;gap:14px;flex-wrap:wrap}
+  .badge{display:inline-block;font-size:11px;padding:0 7px;border-radius:999px;border:1px solid currentColor;margin-right:6px}
+  .cA1{color:#22c55e}.cA2{color:#84cc16}.cB1,.cB2{color:#f59e0b}.cC{color:#a78bfa}.cD{color:#ef4444}
+  .st-pi_special{color:#f87171}.st-pi_regular{color:#f5b041}.st-published{color:#22c55e}.st-other{color:var(--quiet)}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:22px}
+  .tile{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line2);border-radius:12px;padding:20px;display:flex;justify-content:space-between;align-items:center;text-align:left}
+  .tile:hover{border-color:var(--teal2)} .tile span{font-size:16px} .tile b{font-size:28px;color:var(--teal);font-weight:500;font-family:Georgia,serif}
+  .tile b.na{font-size:13px;color:var(--quiet);font-family:inherit}
+  .mapwrap{display:grid;grid-template-columns:1fr 260px;border-top:1px solid var(--line)}
+  .map{padding:16px 20px;border-right:1px solid var(--line);position:relative}
+  .map .chip{position:absolute;left:24px;bottom:18px;font-size:12px;color:#bff3ea;border:1px solid rgba(45,212,191,.4);background:var(--tealbg);border-radius:999px;padding:3px 12px}
+  .markets{padding:20px}
+  .markets .eyebrow{margin:0 0 4px;font-size:11px}
+  .markets h3{margin:0 0 14px;font-size:16px}
+  .mk{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px}
+  .mk b{color:var(--teal);font-weight:600}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 20px;border-bottom:1px solid var(--line);color:var(--quiet);font-size:12px}
+  .chipb{border:1px solid var(--line2);border-radius:999px;padding:3px 12px;font-size:12px;color:var(--ink2)}
+  .chipb.on{background:var(--teal2);border-color:var(--teal2);color:#04221e}
+  .empty{color:var(--quiet);padding:36px;text-align:center}
+  .health .row{grid-template-columns:1.6fr 1fr 1fr .6fr;cursor:default}
+  @media (max-width:900px){ .app{grid-template-columns:1fr} aside{position:static;height:auto} main{padding:16px}
+    .row{grid-template-columns:86px 1fr;gap:8px} .row .tagc,.row .src{display:none} .detail{grid-column:1/3} .mapwrap{grid-template-columns:1fr} }
 </style>
 </head>
 <body>
-<header>
-  <b>贸观 TradeSignal</b>
-  <nav id="nav"></nav>
-  <span class="sp"></span>
-  <select id="lang" aria-label="language">
-    <option value="zh">简体中文</option><option value="en">English</option><option value="vi">Tiếng Việt</option>
-  </select>
-</header>
-<main id="main"></main>
+<div class="app">
+  <aside>
+    <div class="brand"><span class="logo"><i></i></span><b>贸观</b></div>
+    <div class="brand-sub">TRADE SIGNAL /<br>INTELLIGENCE</div>
+    <div class="side-label" id="sideLabel"></div>
+    <nav class="menu" id="menu"></nav>
+    <div class="side-foot" id="sideFoot"></div>
+  </aside>
+  <main>
+    <div class="top">
+      <div class="crumb" id="crumb"></div>
+      <div class="langs" id="langs">
+        <button data-l="zh">简体中文</button><button data-l="en">English</button><button data-l="vi">Tiếng Việt</button>
+      </div>
+    </div>
+    <hr class="sep">
+    <div class="notice" id="notice"></div>
+    <div id="view"></div>
+  </main>
+</div>
 <script>
+// ---------------------------------------------------------------- text
 const T = {
-  zh:{overview:"今日概览",pi:"FR 预公开",news:"全球贸易快讯",health:"来源健康",
-      special:"特别预公开",regular:"预公开",published:"已正式发布",missing_check:"待核实去向",withdrawn:"已撤回",revised:"已修订",
-      seen:"首次发现",sched:"计划刊登",pdf:"预公开 PDF",none:"暂无记录",soon:"建设中（M2 上线）",
-      lastOk:"上次成功",lastCheck:"上次检查",fails:"连续失败",piCount:"近 30 天贸易相关预公开文件",showLow:"显示例行公告",cases:"案号",effective:"适用日期",pubd:"正式刊登",onPub:"刊登当日"},
-  en:{overview:"Overview",pi:"FR Public Inspection",news:"Global Trade News",health:"Source Health",
-      special:"Special filing",regular:"Public inspection",published:"Published",missing_check:"Left PI – checking",withdrawn:"Withdrawn",revised:"Revised",
-      seen:"First seen",sched:"Scheduled",pdf:"PI PDF",none:"No records yet",soon:"Coming in M2",
-      lastOk:"Last success",lastCheck:"Last check",fails:"Consecutive failures",piCount:"Trade-related PI documents, last 30 days",showLow:"Show routine notices",cases:"Case",effective:"Applicable",pubd:"Published",onPub:"On publication"},
-  vi:{overview:"Tổng quan",pi:"FR công bố trước",news:"Tin thương mại toàn cầu",health:"Tình trạng nguồn",
-      special:"Nộp đặc biệt",regular:"Công bố trước",published:"Đã đăng chính thức",missing_check:"Đang kiểm tra",withdrawn:"Đã rút",revised:"Đã sửa đổi",
-      seen:"Phát hiện lần đầu",sched:"Dự kiến đăng",pdf:"PDF công bố trước",none:"Chưa có dữ liệu",soon:"Sẽ có ở M2",
-      lastOk:"Thành công gần nhất",lastCheck:"Kiểm tra gần nhất",fails:"Lỗi liên tiếp",piCount:"Văn bản thương mại công bố trước, 30 ngày",showLow:"Hiện thông báo thường lệ",cases:"Số vụ việc",effective:"Áp dụng",pubd:"Đã đăng",onPub:"Ngày đăng"}
+  zh:{ws:"私有工作空间",crumbRoot:"美国监测",home:"监测首页",news:"全球贸易快讯",pi:"FR 预公开",official:"官方动态",
+      csms:"CBP 执行通知",court_opinion:"法院判决",customs_ruling:"海关裁定",health:"数据与核验",dates:"关键日期",watch:"我的关注",work:"分析工作区",
+      fr:"FR 预公开",all:"全部",soon:"建设中",
+      notice:"中文与越南语内容为非官方导读，法律效力和适用范围以英文原文为准。",
+      eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"美国贸易政策与新闻",lead:"美国官方来源 · 联邦公报预公开 · 海关执行通知 · 国际贸易法院 · 海关裁定",
+      statusFmt:(ok,f,n)=>`自动检查 · FR 预公开每 5–30 分钟 · 其他来源每 30 分钟 · 上次成功 ${ok} · ${n} 个来源${f?`，<span class="bad">${f} 个异常</span>`:"运行正常"}`,
+      latest:"最新动态",allItems:"全部",orig:"原文",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"美国贸易政策监测地图",
+      mapLead:"近 30 天官方信息涉及的国家与地区",mapChip:"美国 → 相关国家与地区",markets:"涉及国家与地区",
+      foot1:"私有访问 · 密码登录",foot2:"FR 与官方来源 · 定时更新",foot3:"零新增费用运行",
+      seen:"首次发现",date:"日期",showLow:"显示例行/低相关",count:"条",none:"暂无记录",
+      A1:"正式文件",A2:"官方消息",B1:"多源印证",B2:"媒体报道",C:"专业解读",D:"待核实",
+      pi_special:"特别预公开",pi_regular:"预公开",published:"已正式刊登",missing_check:"待核实去向",withdrawn:"已撤回",revised:"已修订",
+      src:"来源",lastCheck:"上次检查",lastOk:"上次成功",fails:"连续失败",soonText:"该栏目将在后续阶段上线。",days30:"近 30 天"},
+  en:{ws:"Private workspace",crumbRoot:"US monitor",home:"Home",news:"Global Trade News",pi:"FR Public Inspection",official:"Official updates",
+      csms:"CBP CSMS",court_opinion:"Court opinions",customs_ruling:"Customs rulings",health:"Data & checks",dates:"Key dates",watch:"My watchlist",work:"Analysis workspace",
+      fr:"FR public inspection",all:"All",soon:"Coming",
+      notice:"Chinese and Vietnamese text is an unofficial guide; the English original governs legal effect and scope.",
+      eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"US Trade Policy & News",lead:"US official sources · Federal Register public inspection · CBP CSMS · Court of International Trade · CBP rulings",
+      statusFmt:(ok,f,n)=>`Automatic checks · FR public inspection every 5–30 min · other sources every 30 min · last success ${ok} · ${n} sources${f?`, <span class="bad">${f} failing</span>`:" healthy"}`,
+      latest:"Latest updates",allItems:"All",orig:"Source",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"US trade policy monitoring map",
+      mapLead:"Countries and regions named in official items, last 30 days",mapChip:"US → related markets",markets:"Markets mentioned",
+      foot1:"Private access · password",foot2:"FR & official sources · scheduled",foot3:"Runs at zero added cost",
+      seen:"First seen",date:"Date",showLow:"Show routine / low relevance",count:"items",none:"No records yet",
+      A1:"Official document",A2:"Official notice",B1:"Corroborated",B2:"Media report",C:"Expert view",D:"Unverified",
+      pi_special:"Special filing",pi_regular:"Public inspection",published:"Published",missing_check:"Left PI – checking",withdrawn:"Withdrawn",revised:"Revised",
+      src:"Source",lastCheck:"Last check",lastOk:"Last success",fails:"Failures",soonText:"This section arrives in a later phase.",days30:"Last 30 days"},
+  vi:{ws:"Không gian riêng",crumbRoot:"Giám sát Hoa Kỳ",home:"Trang chủ",news:"Tin thương mại toàn cầu",pi:"FR công bố trước",official:"Cập nhật chính thức",
+      csms:"Thông báo CSMS",court_opinion:"Phán quyết tòa án",customs_ruling:"Quyết định hải quan",health:"Dữ liệu & kiểm tra",dates:"Ngày quan trọng",watch:"Theo dõi",work:"Phân tích",
+      fr:"FR công bố trước",all:"Tất cả",soon:"Sắp có",
+      notice:"Nội dung tiếng Trung và tiếng Việt chỉ mang tính hướng dẫn không chính thức; bản gốc tiếng Anh có giá trị pháp lý.",
+      eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"Chính sách & tin tức thương mại Hoa Kỳ",lead:"Nguồn chính thức Hoa Kỳ · Công báo Liên bang · CSMS của CBP · Tòa Thương mại Quốc tế · Quyết định CBP",
+      statusFmt:(ok,f,n)=>`Kiểm tra tự động · FR mỗi 5–30 phút · nguồn khác mỗi 30 phút · thành công gần nhất ${ok} · ${n} nguồn${f?`, <span class="bad">${f} lỗi</span>`:" ổn định"}`,
+      latest:"Cập nhật mới nhất",allItems:"Tất cả",orig:"Bản gốc",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"Bản đồ giám sát chính sách thương mại Hoa Kỳ",
+      mapLead:"Quốc gia và khu vực được nhắc đến, 30 ngày qua",mapChip:"Hoa Kỳ → thị trường liên quan",markets:"Thị trường được nhắc đến",
+      foot1:"Truy cập riêng · mật khẩu",foot2:"FR & nguồn chính thức · định kỳ",foot3:"Không phát sinh chi phí",
+      seen:"Phát hiện",date:"Ngày",showLow:"Hiện mục thường lệ",count:"mục",none:"Chưa có dữ liệu",
+      A1:"Văn bản chính thức",A2:"Thông báo chính thức",B1:"Nhiều nguồn",B2:"Báo chí",C:"Chuyên gia",D:"Chưa xác minh",
+      pi_special:"Nộp đặc biệt",pi_regular:"Công bố trước",published:"Đã đăng",missing_check:"Đang kiểm tra",withdrawn:"Đã rút",revised:"Đã sửa đổi",
+      src:"Nguồn",lastCheck:"Kiểm tra",lastOk:"Thành công",fails:"Lỗi",soonText:"Mục này sẽ có ở giai đoạn sau.",days30:"30 ngày qua"}
 };
 const STAGE = {
-  zh:{adcvd:"双反程序（阶段见 PDF）",investigation:"双反调查",admin_review:"行政复审",sunset:"日落复审",circumvention:"反规避",scope:"范围裁定",
-      changed_circumstances:"情势变更复审",new_shipper:"新出口商复审",section_232:"232 调查",section_301:"301 调查",section_201:"201 保障措施",section_337:"337 调查",
-      opportunity:"复审申请机会",scheduling:"排期",continuation:"继续征税",initiation:"立案",preliminary:"初裁/初步结果",final:"终裁/最终结果",order:"征税令",rescission:"撤销",revocation:"撤销征税令",correction:"更正",amended:"修正"},
-  en:{adcvd:"AD/CVD (phase in PDF)",investigation:"AD/CVD investigation",admin_review:"Administrative review",sunset:"Sunset review",circumvention:"Circumvention",scope:"Scope",
-      changed_circumstances:"Changed circumstances",new_shipper:"New shipper",section_232:"Section 232",section_301:"Section 301",section_201:"Section 201",section_337:"Section 337",
-      opportunity:"Opportunity to request review",scheduling:"Scheduling",continuation:"Continuation",initiation:"Initiation",preliminary:"Preliminary",final:"Final",order:"Order",rescission:"Rescission",revocation:"Revocation",correction:"Correction",amended:"Amended"},
-  vi:{adcvd:"CBPG/CTC (giai đoạn trong PDF)",investigation:"Điều tra CBPG/CTC",admin_review:"Rà soát hành chính",sunset:"Rà soát cuối kỳ",circumvention:"Chống lẩn tránh",scope:"Phạm vi",
-      changed_circumstances:"Thay đổi hoàn cảnh",new_shipper:"Nhà xuất khẩu mới",section_232:"Mục 232",section_301:"Mục 301",section_201:"Mục 201",section_337:"Mục 337",
-      opportunity:"Cơ hội yêu cầu rà soát",scheduling:"Lên lịch",continuation:"Tiếp tục áp thuế",initiation:"Khởi xướng",preliminary:"Sơ bộ",final:"Cuối cùng",order:"Lệnh áp thuế",rescission:"Hủy bỏ",revocation:"Thu hồi",correction:"Đính chính",amended:"Sửa đổi"}
+  zh:{adcvd:"双反程序",investigation:"原审调查",admin_review:"行政复审",sunset:"日落复审",circumvention:"反规避",scope:"范围程序",changed_circumstances:"情势变更复审",
+      new_shipper:"新出口商复审",section_232:"232 条款",section_301:"301 条款",section_201:"201 保障措施",section_337:"337 调查",opportunity:"复审申请机会",
+      initiation:"立案",scheduling:"排期",preliminary:"初裁",amended_preliminary:"修正初裁",amended_final:"修正终裁",final:"终裁",rescission:"撤销复审",
+      revocation:"撤销征税令",correction:"更正",continuation:"继续征税",determination:"裁定",order:"征税令"},
+  en:{adcvd:"AD/CVD",investigation:"Investigation",admin_review:"Admin. review",sunset:"Sunset review",circumvention:"Circumvention",scope:"Scope",changed_circumstances:"Changed circ.",
+      new_shipper:"New shipper",section_232:"Sec. 232",section_301:"Sec. 301",section_201:"Sec. 201",section_337:"Sec. 337",opportunity:"Opportunity",initiation:"Initiation",
+      scheduling:"Scheduling",preliminary:"Preliminary",amended_preliminary:"Amended prelim.",amended_final:"Amended final",final:"Final",rescission:"Rescission",
+      revocation:"Revocation",correction:"Correction",continuation:"Continuation",determination:"Determination",order:"Order"},
+  vi:{adcvd:"CBPG/CTC",investigation:"Điều tra",admin_review:"Rà soát HC",sunset:"Rà soát cuối kỳ",circumvention:"Chống lẩn tránh",scope:"Phạm vi",changed_circumstances:"Thay đổi HC",
+      new_shipper:"NXK mới",section_232:"Mục 232",section_301:"Mục 301",section_201:"Mục 201",section_337:"Mục 337",opportunity:"Cơ hội rà soát",initiation:"Khởi xướng",
+      scheduling:"Lên lịch",preliminary:"Sơ bộ",amended_preliminary:"Sơ bộ sửa đổi",amended_final:"Cuối cùng sửa đổi",final:"Cuối cùng",rescission:"Hủy bỏ",
+      revocation:"Thu hồi",correction:"Đính chính",continuation:"Tiếp tục",determination:"Quyết định",order:"Lệnh"}
 };
-const stageText = st => (st||"").split(":").filter(Boolean).map(k => STAGE[lang][k] || k).join(" · ");
-let showLow = false;
-let lang = (()=>{try{return localStorage.getItem("ts_lang")||"zh"}catch{return "zh"}})(), view = "pi";
-const t = k => T[lang][k] || T.en[k] || k;
-const bj = iso => iso ? new Date(iso).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",hour12:false}) + " 北京" : "—";
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const tagClass = s => s==="pi_special"?"t-special":s==="pi_regular"?"t-regular":s==="published"?"t-published":"t-other";
-const tagText = s => t({pi_special:"special",pi_regular:"regular"}[s] || s);
+const COUNTRY = { // name per language, map position (lon, lat)
+  US:{zh:"美国",en:"United States",vi:"Hoa Kỳ",p:[-98,39]}, CN:{zh:"中国",en:"China",vi:"Trung Quốc",p:[104,35]},
+  VN:{zh:"越南",en:"Vietnam",vi:"Việt Nam",p:[106,16]}, MX:{zh:"墨西哥",en:"Mexico",vi:"Mexico",p:[-102,23]},
+  KR:{zh:"韩国",en:"Korea",vi:"Hàn Quốc",p:[128,36]}, JP:{zh:"日本",en:"Japan",vi:"Nhật Bản",p:[138,36]},
+  CA:{zh:"加拿大",en:"Canada",vi:"Canada",p:[-106,56]}, IN:{zh:"印度",en:"India",vi:"Ấn Độ",p:[78,22]},
+  MY:{zh:"马来西亚",en:"Malaysia",vi:"Malaysia",p:[102,4]}, TH:{zh:"泰国",en:"Thailand",vi:"Thái Lan",p:[101,15]},
+  KH:{zh:"柬埔寨",en:"Cambodia",vi:"Campuchia",p:[105,12]}, ID:{zh:"印度尼西亚",en:"Indonesia",vi:"Indonesia",p:[117,-2]},
+  TW:{zh:"台湾",en:"Taiwan",vi:"Đài Loan",p:[121,24]}, EU:{zh:"欧盟",en:"European Union",vi:"EU",p:[10,50]}
+};
+const AGENCY_TAG = {"International Trade Administration":"ITA","International Trade Commission":"USITC","U.S. Customs and Border Protection":"CBP",
+  "Trade Representative, Office of United States":"USTR","Industry and Security Bureau":"BIS","Foreign Assets Control Office":"OFAC",
+  "Committee for the Implementation of Textile Agreements":"CITA","Executive Office of the President":"WH","Food and Drug Administration":"FDA"};
+const KIND_TAG = {csms:"CBP",court_opinion:"CIT",customs_ruling:"CROSS",news:"NEWS"};
 
-function nav(){
-  document.getElementById("nav").innerHTML = ["overview","pi","news","health"]
-    .map(v=>`<button class="${v===view?"on":""}" data-v="${v}">${t(v)}</button>`).join("");
-}
+// ---------------------------------------------------------------- state & helpers
+let lang = (()=>{try{return localStorage.getItem("ts_lang")||"zh"}catch{return "zh"}})();
+let route = location.hash.replace(/^#\/?/,"") || "home", showLow = false;
+const t = k => T[lang][k] ?? T.en[k] ?? k;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pj = (s, d) => { try { return JSON.parse(s||"") ?? d } catch { return d } };
+const safeUrl = u => /^https:\/\//.test(u||"") ? u : null;
+const day = iso => !iso ? "—" : /^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso :
+  new Date(iso).toLocaleDateString("sv-SE",{timeZone:"Asia/Shanghai"});
+const bj = iso => !iso ? "—" : /^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso :
+  new Date(iso).toLocaleString("sv-SE",{timeZone:"Asia/Shanghai",hour12:false}).slice(0,16) + " BJT";
+const stageText = s => (s||"").split(":").filter(Boolean).map(k => STAGE[lang][k] || k).join(" · ");
 async function get(path){ const r = await fetch(path,{credentials:"same-origin"}); if(r.status===401){location.href="/login";return null} return r.json(); }
 
-async function render(){
-  nav(); const m = document.getElementById("main");
-  if(view==="pi" || view==="overview"){
-    const d = await get("/api/pi?days=30" + (showLow ? "&all=1" : "")); if(!d) return;
-    const rows = d.results || [];
-    m.innerHTML = `<p class="meta"><span>${t("piCount")}: ${rows.length}</span>
-      <label><input type="checkbox" id="lowbox" ${showLow?"checked":""}> ${t("showLow")}</label></p>` + (rows.length ? rows.map(r=>`
-      <div class="card" style="${r.relevance==="low"?"opacity:.6":""}"><h3><span class="tag ${tagClass(r.status)}">${esc(tagText(r.status))}</span>${esc(r.subject||r.title)}</h3>
-      ${r.heading?`<div class="meta" style="margin-bottom:4px">${esc(r.heading)}</div>`:""}
-      <div class="meta"><span>${esc(JSON.parse(r.agencies||"[]").join(" · "))}</span><span>FR ${esc(r.document_number)}</span>
-      ${(r.stage_detail||r.stage)?`<span>${esc(stageText(r.stage_detail||r.stage))}</span>`:""}
-      ${r.case_numbers?`<span>${t("cases")}: ${esc(JSON.parse(r.case_numbers).join(", "))}</span>`:""}
-      ${r.effective_on?`<span>${t("effective")}: ${esc(r.effective_on==="on_publication"?t("onPub"):r.effective_on)}</span>`:""}
-      ${r.published_at?`<span>${t("pubd")}: ${esc(r.published_at)}</span>`:""}<span>${t("seen")}: ${bj(r.pi_first_seen_at)}</span>
-      <span>${t("sched")}: ${esc(r.scheduled_pub_date||"—")}</span>
-      ${/^https:\/\//.test(r.pi_pdf_url||"")?`<a href="${esc(r.pi_pdf_url)}" target="_blank" rel="noopener noreferrer">${t("pdf")}</a>`:""}</div></div>`).join("")
-      : `<div class="empty">${t("none")}</div>`);
-  } else if(view==="health"){
-    const d = await get("/api/health"); if(!d) return;
-    m.innerHTML = (d.sources||[]).map(s=>`<div class="card"><h3>${esc(s.name)} <span class="meta">${esc(s.source_id)} · ${esc(s.level)} · ${esc(s.track)}</span></h3>
-      <div class="meta"><span>${t("lastCheck")}: ${bj(s.last_checked_at)}</span><span>${t("lastOk")}: ${bj(s.last_success_at)}</span>
-      <span>${t("fails")}: ${s.consecutive_failures}</span></div></div>`).join("") || `<div class="empty">${t("none")}</div>`;
-  } else {
-    m.innerHTML = `<div class="empty">${t("soon")}</div>`;
-  }
+// one row model for FR documents and other items
+function frRow(r){
+  const ag = pj(r.agencies, []);
+  return { kind:"fr", tag: AGENCY_TAG[ag[0]] || "FR", cred: r.status==="published"?"A1":"A2", low: r.relevance==="low",
+    when: r.pi_first_seen_at, title: r.subject || r.title, sub: stageText(r.stage_detail || r.stage),
+    summary: r["summary_"+lang] || "", url: safeUrl(r.published_url) || safeUrl(r.pi_pdf_url), status: r.status,
+    meta: [`FR ${r.document_number}`, ...pj(r.case_numbers,[])] };
 }
-document.getElementById("main").addEventListener("change", e=>{ if(e.target.id==="lowbox"){ showLow=e.target.checked; render(); } });
-document.getElementById("nav").addEventListener("click", e=>{ const v=e.target.dataset.v; if(v){view=v;render();} });
-const sel = document.getElementById("lang"); sel.value = lang;
-sel.addEventListener("change", ()=>{ lang = sel.value; try{localStorage.setItem("ts_lang",lang)}catch{} render(); });
+function itemRow(r){
+  return { kind: r.doc_kind || "news", tag: KIND_TAG[r.doc_kind] || "—", cred: r.credibility, low: r.relevance < 0.5,
+    when: r.published_at || r.first_seen_at, title: r.title, sub: "", summary: r["summary_"+lang] || "",
+    url: safeUrl(r.canonical_url), status: null, meta: pj(r.tags, []).slice(0,4) };
+}
+function rowHtml(x){
+  return `<div class="row ${x.low?"low":""}" data-open="1">
+    <span class="d">${esc(day(x.when))}</span>
+    <span class="tagc"><span class="tag k-${esc(x.kind)}">${esc(x.tag)}</span></span>
+    <span class="tt">${esc(x.title)}${x.sub?`<small>${esc(x.sub)}</small>`:""}</span>
+    <span class="src">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${t("orig")} ↗</a>`:""}</span>
+    <div class="detail">
+      <div><span class="badge k-${esc(x.kind)}" style="color:var(--kc)">${esc(t(x.kind))}</span><span class="badge c${esc(x.cred)}">${esc(t(x.cred))}</span>${
+        x.status?`<span class="badge st-${["pi_special","pi_regular","published"].includes(x.status)?x.status:"other"}">${esc(t(x.status))}</span>`:""}</div>
+      <div style="margin-top:6px">${esc(x.summary)}</div>
+      <div class="m"><span>${t("seen")}: ${esc(bj(x.when))}</span>${x.meta.map(m=>`<span>${esc(m)}</span>`).join("")}</div>
+    </div></div>`;
+}
+const rowsOrEmpty = rows => rows.length ? `<div class="rows">${rows.map(rowHtml).join("")}</div>` : `<div class="empty">${t("none")}</div>`;
+const lowToggle = () => `<label><input type="checkbox" id="lowbox" ${showLow?"checked":""}> ${t("showLow")}</label>`;
+
+// ---------------------------------------------------------------- map (schematic, equirectangular)
+function mapSvg(countries){
+  const W=900,H=330, X=lon=>(lon+180)/360*W, Y=lat=>(68-lat)/90*H;
+  const dots=[]; for(let x=12;x<W;x+=18) for(let y=12;y<H;y+=18) dots.push(`<circle cx="${x}" cy="${y}" r="1" fill="#1d3a48"/>`);
+  const us = COUNTRY.US.p, ux=X(us[0]), uy=Y(us[1]);
+  const max = Math.max(1, ...Object.values(countries));
+  const arcs=[], nodes=[];
+  for(const [code,n] of Object.entries(countries)){
+    const c = COUNTRY[code]; if(!c || code==="US") continue;
+    // draw eastward over the Pacific for Asia, directly for the Americas/Europe
+    let cx=X(c.p[0]), cy=Y(c.p[1]);
+    const r = 4 + 8*Math.sqrt(n/max);
+    const arc = d => `<path d="${d}" fill="none" stroke="#2dd4bf" stroke-width="1.3" stroke-dasharray="4 4" stroke-opacity=".75"/>`;
+    if(c.p[0] > 60){ // Asia: leave the US westward across the Pacific and re-enter from the right edge
+      arcs.push(arc(`M${ux} ${uy} Q ${ux/2} ${uy-70} 0 ${uy-30}`));
+      arcs.push(arc(`M${W} ${uy-30} Q ${(W+cx)/2} ${Math.min(cy,uy)-70} ${cx} ${cy}`));
+    } else {
+      arcs.push(arc(`M${ux} ${uy} Q ${(ux+cx)/2} ${Math.min(uy,cy)-80} ${cx} ${cy}`));
+    }
+    nodes.push(`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#2dd4bf" fill-opacity=".18" stroke="#2dd4bf"/><circle cx="${cx}" cy="${cy}" r="2.5" fill="#2dd4bf"/>
+      <text x="${cx}" y="${code==="MX"||code==="ID"||code==="MY" ? cy+r+15 : cy-r-6}" fill="#cfe9e4" font-size="13" text-anchor="middle">${esc(c[lang])}</text>`);
+  }
+  const usNode = `<circle cx="${ux}" cy="${uy}" r="9" fill="#2dd4bf" fill-opacity=".25" stroke="#2dd4bf" stroke-width="2"/><circle cx="${ux}" cy="${uy}" r="3.5" fill="#2dd4bf"/>
+    <text x="${ux-16}" y="${uy+5}" fill="#e6eef3" font-size="14" font-weight="600" text-anchor="end">${esc(COUNTRY.US[lang])}</text>`;
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(t("mapTitle"))}">${dots.join("")}
+    <g stroke="#16303d" stroke-width="1">${[-120,-60,0,60,120].map(l=>`<line x1="${X(l)}" y1="0" x2="${X(l)}" y2="${H}"/>`).join("")}
+    ${[60,30,0].map(l=>`<line x1="0" y1="${Y(l)}" x2="${W}" y2="${Y(l)}"/>`).join("")}</g>
+    ${arcs.join("")}${nodes.join("")}${usNode}</svg>`;
+}
+
+// ---------------------------------------------------------------- views
+const MENU = [["home","◎"],["news","○"],["pi","◫"],["csms","▤"],["court_opinion","§"],["customs_ruling","✓"],["health","◌"],["dates","▦",1],["watch","☆",1],["work","◇",1]];
+function chrome(){
+  document.getElementById("sideLabel").textContent = t("ws");
+  document.getElementById("menu").innerHTML = MENU.map(([k,ic,soon]) =>
+    `<button class="${k===route?"on":""} ${soon?"soon":""}" data-r="${soon?"":k}" title="${soon?t("soon"):""}"><span class="ic">${ic}</span>${t(k)}</button>`).join("");
+  document.getElementById("crumb").innerHTML = `${t("crumbRoot")}<span>/</span>${t(route)}`;
+  document.getElementById("notice").textContent = t("notice");
+  document.querySelectorAll("#langs button").forEach(b => b.classList.toggle("on", b.dataset.l===lang));
+  document.documentElement.lang = lang==="zh"?"zh-CN":lang;
+  document.getElementById("sideFoot").innerHTML = `<div><span class="dot"></span>${t("foot1")}</div><div>${t("foot2")}</div><div>${t("foot3")}</div>`;
+}
+
+async function viewHome(v){
+  const all = showLow ? "&all=1" : "";
+  const [pi, it, st] = await Promise.all([get("/api/pi?days=14"+all), get("/api/items?days=14"+all), get("/api/stats?days=30")]);
+  if(!pi||!it||!st) return;
+  const rows = [...(pi.results||[]).map(frRow), ...(it.results||[]).map(itemRow)]
+    .sort((a,b)=>String(b.when).localeCompare(String(a.when))).slice(0, 12);
+  const h = st.health || {};
+  const tiles = [["news",null],["pi",st.tiles.fr||0],["csms",st.tiles.csms||0],["court_opinion",st.tiles.court_opinion||0],["customs_ruling",st.tiles.customs_ruling||0]];
+  const markets = Object.entries(st.countries||{}).filter(([c])=>c!=="US").sort((a,b)=>b[1]-a[1]);
+  v.innerHTML = `
+    <div class="eyebrow">${t("eyebrow")}</div><h1>${t("title")}</h1><div class="lead">${t("lead")}</div>
+    <div class="status">${T[lang].statusFmt(esc(bj(h.last_success)), Number(h.failing||0), Number(h.sources||0))}</div>
+    <section class="panel"><div class="panel-h"><h2>${t("latest")}</h2>
+      <span style="display:flex;gap:12px;align-items:center;font-size:12px;color:var(--quiet)">${lowToggle()}<button class="pill" data-r="pi">${t("pi")} · ${st.tiles.fr||0}</button></span></div>
+      ${rowsOrEmpty(rows)}</section>
+    <div class="tiles">${tiles.map(([k,n])=>`<button class="tile" data-r="${k}"><span>${t(k)}</span>${n===null?`<b class="na">${t("soon")}</b>`:`<b>${n}</b>`}</button>`).join("")}</div>
+    <section class="panel"><div class="panel-h" style="border:0;padding-bottom:6px"><div><div class="eyebrow" style="margin:0 0 4px">${t("mapEyebrow")}</div>
+      <h2>${t("mapTitle")}</h2><div class="lead" style="margin:4px 0 0">${t("mapLead")}</div></div><span class="pill">${t("days30")}</span></div>
+      <div class="mapwrap"><div class="map"><span class="chip">● ${t("mapChip")}</span>${mapSvg(st.countries||{})}</div>
+        <div class="markets"><div class="eyebrow">MENTIONED MARKETS</div><h3>${t("markets")}</h3>
+          ${markets.length?markets.map(([c,n])=>`<div class="mk"><span>${esc((COUNTRY[c]||{})[lang]||c)}</span><b>${n}</b></div>`).join(""):`<div class="empty">${t("none")}</div>`}
+        </div></div></section>`;
+}
+
+async function viewList(v, kind){
+  const all = showLow ? "&all=1" : "";
+  let rows = [];
+  if(kind==="pi"){ const d = await get("/api/pi?days=30"+all); if(!d) return; rows = (d.results||[]).map(frRow); }
+  else { const d = await get(`/api/items?days=90&kind=${kind}${all}`); if(!d) return; rows = (d.results||[]).map(itemRow); }
+  v.innerHTML = `<div class="eyebrow">${t("eyebrow")}</div><h1>${t(kind)}</h1><div class="lead">${t("notice")}</div>
+    <section class="panel"><div class="panel-h"><h2>${t(kind)}</h2><span class="pill">${rows.length} ${t("count")}</span></div>
+    <div class="bar">${lowToggle()}</div>${rowsOrEmpty(rows)}</section>`;
+}
+
+async function viewHealth(v){
+  const d = await get("/api/health"); if(!d) return;
+  v.innerHTML = `<div class="eyebrow">${t("eyebrow")}</div><h1>${t("health")}</h1>
+    <section class="panel health"><div class="rows">
+    <div class="row" style="color:var(--quiet);font-size:12px"><span>${t("src")}</span><span>${t("lastCheck")}</span><span>${t("lastOk")}</span><span>${t("fails")}</span></div>
+    ${(d.sources||[]).map(s=>`<div class="row"><span>${esc(s.name)}<br><small style="color:var(--quiet)">${esc(s.source_id)} · ${esc(s.level)} · ${esc(s.track)}</small></span>
+      <span class="d">${esc(bj(s.last_checked_at))}</span><span class="d">${esc(bj(s.last_success_at))}</span>
+      <span style="color:${s.consecutive_failures?"var(--red)":"var(--teal)"}">${s.consecutive_failures}</span></div>`).join("")}</div></section>`;
+}
+
+async function render(){
+  chrome();
+  const v = document.getElementById("view");
+  if(route==="home") return viewHome(v);
+  if(["pi","csms","court_opinion","customs_ruling"].includes(route)) return viewList(v, route);
+  if(route==="health") return viewHealth(v);
+  v.innerHTML = `<div class="eyebrow">${t("eyebrow")}</div><h1>${t(route)}</h1><section class="panel"><div class="empty">${t("soonText")}</div></section>`;
+}
+
+// ---------------------------------------------------------------- events
+document.addEventListener("click", e => {
+  const r = e.target.closest("[data-r]"); if(r && r.dataset.r){ route = r.dataset.r; location.hash = "/"+route; return; }
+  const row = e.target.closest(".row[data-open]"); if(row && !e.target.closest("a")) row.classList.toggle("open");
+});
+document.addEventListener("change", e => { if(e.target.id==="lowbox"){ showLow = e.target.checked; render(); } });
+document.getElementById("langs").addEventListener("click", e => { const l = e.target.dataset.l; if(l){ lang = l; try{localStorage.setItem("ts_lang",l)}catch{} render(); } });
+window.addEventListener("hashchange", () => { route = location.hash.replace(/^#\/?/,"") || "home"; render(); });
 render();
 </script>
 </body>
