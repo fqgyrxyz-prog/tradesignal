@@ -19,6 +19,7 @@ jobs:
     steps:
       - name: Skip when Cloudflare is not configured yet
         if: ${{ env.CLOUDFLARE_API_TOKEN == '' }}
+        working-directory: ${{ runner.temp }}   # worker/ does not exist before checkout
         run: echo "CLOUDFLARE_API_TOKEN not set - skipping deploy."
       - uses: actions/checkout@v4
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
