@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.env
+.env*
+__pycache__/
+.pytest_cache/
+*.pyc
+# Never commit: data exports, client blacklist, secrets
+data/
+backups/
+local/
+client_blacklist*.txt

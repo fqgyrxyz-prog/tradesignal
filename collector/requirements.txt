@@ -1,0 +1,3 @@
+# Main-track collector (Python 3.12+). M1 needs only the standard library + pytest.
+# Added in M2: httpx, feedparser, selectolax, trafilatura, PyMuPDF
+pytest>=8

@@ -1,0 +1,214 @@
+// TradeSignal 2.0 Worker: fast track (cron), read API, write endpoints for collectors, login gate.
+import { bearer, hasValidSession, makeSessionCookie, safeEqual } from "./auth";
+import { diff, parseDoc, PI_CURRENT_URL, shouldPoll, type PIDoc, type StoredRow } from "./frpi";
+
+export interface Env {
+  DB: D1Database;
+  ASSETS: Fetcher;
+  AUTH_MODE?: string;        // "password" (built-in login) | "access" (Cloudflare Access in front)
+  SITE_PASSWORD?: string;    // secret, password mode
+  SESSION_SECRET?: string;   // secret, password mode
+  INGEST_TOKEN?: string;     // secret, main track
+  EDITOR_TOKEN?: string;     // secret, editorial layer
+  USER_AGENT?: string;
+}
+
+const json = (data: unknown, status = 200) =>
+  new Response(JSON.stringify(data), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex" },
+  });
+const nowIso = () => new Date().toISOString().replace(/\.\d{3}Z$/, "Z");
+
+// ---------------------------------------------------------------- auth gate
+async function isHuman(req: Request, env: Env): Promise<boolean> {
+  // "access" mode is disabled until Cf-Access-Jwt-Assertion signature verification is implemented:
+  // a bare header check could be spoofed by anyone reaching the workers.dev hostname directly.
+  if (env.AUTH_MODE === "access") return false;
+  if (env.AUTH_MODE === "password" && env.SESSION_SECRET) return hasValidSession(req, env.SESSION_SECRET);
+  return false; // auth not configured -> nothing is served
+}
+
+const LOGIN_PAGE = `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>贸观 TradeSignal · 登录</title>
+<style>body{font:15px system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#0f172a;color:#e2e8f0}
+form{background:#1e293b;padding:28px;border-radius:12px;width:280px}input,button{width:100%;box-sizing:border-box;padding:10px;margin-top:12px;border-radius:8px;border:1px solid #334155;font:inherit}
+button{background:#2563eb;color:#fff;border:0;cursor:pointer}p{color:#f87171;min-height:1em;margin:8px 0 0}</style>
+<form method="post" action="/login"><b>贸观 TradeSignal</b><input type="password" name="password" placeholder="密码 / Password" autofocus required><button>登录</button><p>__MSG__</p></form></html>`;
+
+async function handleLogin(req: Request, env: Env): Promise<Response> {
+  const html = (msg: string, status = 200) =>
+    new Response(LOGIN_PAGE.replace("__MSG__", msg), { status, headers: { "content-type": "text/html; charset=utf-8" } });
+  if (env.AUTH_MODE !== "password" || !env.SITE_PASSWORD || !env.SESSION_SECRET) return html("登录未配置", 503);
+  if (req.method !== "POST") return html("");
+  const form = await req.formData();
+  if (!safeEqual(String(form.get("password") || ""), env.SITE_PASSWORD)) {
+    await new Promise((r) => setTimeout(r, 1200)); // slow down guessing
+    return html("密码错误", 401);
+  }
+  return new Response(null, { status: 303, headers: { location: "/", "set-cookie": await makeSessionCookie(env.SESSION_SECRET) } });
+}
+
+// ---------------------------------------------------------------- read API
+async function apiPI(url: URL, env: Env): Promise<Response> {
+  const days = Math.min(Math.max(Number(url.searchParams.get("days") || 30), 1), 90);
+  const since = new Date(Date.now() - days * 864e5).toISOString();
+  const { results } = await env.DB.prepare(
+    `SELECT document_number, title, doc_type, agencies, filing_type, status, stage,
+            pi_first_seen_at, pi_filed_at, scheduled_pub_date, published_at, pi_pdf_url, published_url
+       FROM fr_documents
+      WHERE trade_relevant = 1 AND pi_first_seen_at >= ?
+      ORDER BY pi_first_seen_at DESC LIMIT 500`,
+  ).bind(since).all();
+  return json({ days, results });
+}
+
+async function apiHealth(env: Env): Promise<Response> {
+  const { results } = await env.DB.prepare(
+    `SELECT source_id, name, level, track, enabled, last_checked_at, last_success_at, consecutive_failures, disabled_reason
+       FROM sources ORDER BY level, source_id`,
+  ).all();
+  return json({ generated_at: nowIso(), sources: results });
+}
+
+// ---------------------------------------------------------------- write API (machines)
+async function apiIngest(req: Request, env: Env): Promise<Response> {
+  if (!env.INGEST_TOKEN || !safeEqual(bearer(req), env.INGEST_TOKEN)) return json({ error: "unauthorized" }, 401);
+  const body = (await req.json()) as { items?: any[]; entities?: any[]; runs?: any[] };
+  const items = (body.items || []).slice(0, 200);
+  const entities = (body.entities || []).slice(0, 2000);
+  const stmts: D1PreparedStatement[] = [];
+  for (const it of items) {
+    stmts.push(env.DB.prepare(
+      `INSERT INTO items (item_id, source_id, canonical_url, title, lang, published_at, published_tz, first_seen_at,
+                          content_hash, title_simhash, summary, credibility, relevance, relevance_hits, status, is_statement)
+       VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+       ON CONFLICT(item_id) DO UPDATE SET title=excluded.title, summary=excluded.summary,
+            published_at=COALESCE(excluded.published_at, items.published_at), content_hash=excluded.content_hash`,
+    ).bind(it.item_id, it.source_id, it.canonical_url, it.title, it.lang ?? null, it.published_at ?? null,
+           it.published_tz ?? null, it.first_seen_at, it.content_hash ?? null, it.title_simhash ?? null,
+           it.summary ?? null, it.credibility, it.relevance ?? 0, JSON.stringify(it.relevance_hits ?? []),
+           it.status ?? "active", it.is_statement ? 1 : 0));
+  }
+  for (const e of entities) {
+    stmts.push(env.DB.prepare(
+      `INSERT OR IGNORE INTO item_entities (item_id, type, value, snippet) VALUES (?,?,?,?)`,
+    ).bind(e.item_id, e.type, e.value, e.snippet ?? null));
+  }
+  for (const r of body.runs || []) stmts.push(runStmt(env, r));
+  if (stmts.length) await env.DB.batch(stmts);
+  return json({ ok: true, items: items.length, entities: entities.length });
+}
+
+async function apiAnnotations(req: Request, env: Env): Promise<Response> {
+  if (!env.EDITOR_TOKEN || !safeEqual(bearer(req), env.EDITOR_TOKEN)) return json({ error: "unauthorized" }, 401);
+  const body = (await req.json()) as { annotations?: any[] };
+  const rows = (body.annotations || []).slice(0, 200);
+  const stmts = rows.map((a) => env.DB.prepare(
+    `INSERT INTO annotations (target_type, target_id, title_zh, title_en, title_vi, summary_zh, importance,
+                              importance_reason, merge_suggestion, producer, created_at)
+     VALUES (?,?,?,?,?,?,?,?,?,'claude',?)`,
+  ).bind(a.target_type, a.target_id, a.title_zh ?? null, a.title_en ?? null, a.title_vi ?? null,
+         a.summary_zh ?? null, a.importance ?? null, a.importance_reason ?? null, a.merge_suggestion ?? null, nowIso()));
+  if (stmts.length) await env.DB.batch(stmts);
+  return json({ ok: true, annotations: rows.length });
+}
+
+function runStmt(env: Env, r: any): D1PreparedStatement {
+  return env.DB.prepare(
+    `INSERT OR REPLACE INTO runs (run_id, track, source_id, started_at, finished_at, read_count, new_count,
+                                  changed_count, filtered_count, error_type, error_detail, cost_note)
+     VALUES (?,?,?,?,?,?,?,?,?,?,?,?)`,
+  ).bind(r.run_id, r.track, r.source_id ?? null, r.started_at, r.finished_at ?? null, r.read_count ?? 0,
+         r.new_count ?? 0, r.changed_count ?? 0, r.filtered_count ?? 0, r.error_type ?? null,
+         r.error_detail ?? null, r.cost_note ?? null);
+}
+
+// ---------------------------------------------------------------- fast track: FR public inspection
+export async function pollPublicInspection(env: Env, fetcher: typeof fetch = fetch): Promise<Record<string, unknown>> {
+  const started = nowIso();
+  const runId = `fast-pi-${started}`;
+  const source = "US-FR-PI";
+  try {
+    const res = await fetcher(PI_CURRENT_URL, {
+      headers: { "user-agent": env.USER_AGENT || "TradeSignal/0.1 (private research monitor)", accept: "application/json" },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const payload = (await res.json()) as { results?: any[] };
+    const all = (payload.results || []).map(parseDoc).filter((d): d is PIDoc => d !== null);
+    const relevant = all.filter((d) => d.relevance !== "none");
+
+    const { results: storedRows } = await env.DB.prepare(
+      `SELECT document_number, title, status FROM fr_documents WHERE status IN ('pi_regular','pi_special')`,
+    ).all<StoredRow>();
+    const changes = diff(relevant, storedRows || []);
+    const ts = nowIso();
+    const byNum = new Map(relevant.map((d) => [d.document_number, d]));
+    const stmts: D1PreparedStatement[] = [];
+    for (const c of changes) {
+      if (c.kind === "missing_check") {
+        stmts.push(env.DB.prepare(`UPDATE fr_documents SET status='missing_check', updated_at=? WHERE document_number=?`)
+          .bind(ts, c.document_number));
+      } else {
+        const d = byNum.get(c.document_number)!;
+        stmts.push(env.DB.prepare(
+          `INSERT INTO fr_documents (document_number, title, doc_type, agencies, filing_type, pi_first_seen_at, pi_filed_at,
+                                     pi_pdf_url, pi_last_seen_at, scheduled_pub_date, status, trade_relevant, stage, updated_at)
+           VALUES (?,?,?,?,?,?,?,?,?,?,?,1,?,?)
+           ON CONFLICT(document_number) DO UPDATE SET title=excluded.title, filing_type=excluded.filing_type,
+                pi_pdf_url=excluded.pi_pdf_url, pi_last_seen_at=excluded.pi_last_seen_at, status=excluded.status,
+                stage=excluded.stage, updated_at=excluded.updated_at`,
+        ).bind(d.document_number, d.title, d.doc_type, JSON.stringify(d.agencies), d.filing_type, ts, d.filed_at,
+               d.pdf_url, ts, d.scheduled_pub_date, d.status,
+               [d.proceeding, d.phase].filter(Boolean).join(":") || null, ts));
+      }
+      stmts.push(env.DB.prepare(
+        `INSERT OR IGNORE INTO fr_document_versions (document_number, observed_at, status, title, pdf_url, note) VALUES (?,?,?,?,?,?)`,
+      ).bind(c.document_number, ts, c.kind, byNum.get(c.document_number)?.title ?? null,
+             byNum.get(c.document_number)?.pdf_url ?? null, c.detail));
+    }
+    stmts.push(runStmt(env, { run_id: runId, track: "fast", source_id: source, started_at: started, finished_at: nowIso(),
+      read_count: all.length, new_count: changes.filter((c) => c.kind === "new").length,
+      changed_count: changes.filter((c) => c.kind !== "new").length, filtered_count: all.length - relevant.length }));
+    stmts.push(env.DB.prepare(
+      `UPDATE sources SET last_checked_at=?, last_success_at=?, consecutive_failures=0 WHERE source_id=?`,
+    ).bind(ts, ts, source));
+    await env.DB.batch(stmts);
+    return { ok: true, read: all.length, relevant: relevant.length, changes: changes.length };
+  } catch (err) {
+    const ts = nowIso();
+    await env.DB.batch([
+      runStmt(env, { run_id: runId, track: "fast", source_id: source, started_at: started, finished_at: ts,
+        error_type: "fetch_or_parse", error_detail: String(err).slice(0, 500) }),
+      // last_success_at is NOT advanced on failure; stored rows are left untouched.
+      env.DB.prepare(`UPDATE sources SET last_checked_at=?, consecutive_failures=consecutive_failures+1 WHERE source_id=?`)
+        .bind(ts, source),
+    ]);
+    return { ok: false, error: String(err) };
+  }
+}
+
+// ---------------------------------------------------------------- entry points
+export default {
+  async fetch(req: Request, env: Env): Promise<Response> {
+    const url = new URL(req.url);
+    if (url.pathname === "/robots.txt") return new Response("User-agent: *\nDisallow: /\n");
+    if (url.pathname === "/login") return handleLogin(req, env);
+    if (req.method === "POST" && url.pathname === "/api/ingest") return apiIngest(req, env);
+    if (req.method === "POST" && url.pathname === "/api/annotations") return apiAnnotations(req, env);
+
+    if (!(await isHuman(req, env))) {
+      if (url.pathname.startsWith("/api/")) return json({ error: "login required" }, 401);
+      return env.AUTH_MODE === "password" ? Response.redirect(new URL("/login", url).toString(), 302)
+                                          : new Response("Authentication is not configured.", { status: 503 });
+    }
+    if (url.pathname === "/api/pi") return apiPI(url, env);
+    if (url.pathname === "/api/health") return apiHealth(env);
+    if (url.pathname.startsWith("/api/")) return json({ error: "not found" }, 404);
+    return env.ASSETS.fetch(req);
+  },
+
+  async scheduled(controller: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
+    if (shouldPoll(new Date(controller.scheduledTime))) ctx.waitUntil(pollPublicInspection(env));
+  },
+};

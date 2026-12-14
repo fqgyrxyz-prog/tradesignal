@@ -1,0 +1,516 @@
+{
+  "_note": "Shared rules for the fast track (Worker, TypeScript) and the main track (Python). Edit here only; both read this file.",
+  "version": 1,
+  "fr_trade_agencies": [
+    "International Trade Administration",
+    "International Trade Commission",
+    "U.S. Customs and Border Protection",
+    "Trade Representative, Office of United States",
+    "Industry and Security Bureau",
+    "Foreign Assets Control Office",
+    "Foreign-Trade Zones Board",
+    "Forced Labor Enforcement Task Force"
+  ],
+  "fr_trade_title_keywords": [
+    "tariff",
+    "duty",
+    "duties",
+    "import",
+    "imports",
+    "export",
+    "exports",
+    "trade",
+    "antidumping",
+    "anti-dumping",
+    "countervailing",
+    "customs",
+    "country of origin",
+    "harmonized tariff schedule",
+    "htsus",
+    "section 232",
+    "section 301",
+    "section 201",
+    "section 122",
+    "ieepa",
+    "reciprocal",
+    "de minimis",
+    "forced labor",
+    "uflpa",
+    "entity list",
+    "sanctions",
+    "usmca"
+  ],
+  "proceeding_patterns": [
+    [
+      "section_337",
+      "section 337|337-ta-"
+    ],
+    [
+      "section_232",
+      "section 232"
+    ],
+    [
+      "section_301",
+      "section 301"
+    ],
+    [
+      "section_201",
+      "section 201|safeguard"
+    ],
+    [
+      "circumvention",
+      "circumvention"
+    ],
+    [
+      "scope",
+      "scope (ruling|inquiry|determination)"
+    ],
+    [
+      "changed_circumstances",
+      "changed circumstances"
+    ],
+    [
+      "new_shipper",
+      "new shipper"
+    ],
+    [
+      "sunset",
+      "sunset review|five-year review|expedited sunset"
+    ],
+    [
+      "admin_review",
+      "administrative review"
+    ],
+    [
+      "investigation",
+      "less[- ]than[- ]fair[- ]value|countervailing duty investigation|antidumping duty investigation|investigations?\\b"
+    ]
+  ],
+  "phase_patterns": [
+    [
+      "opportunity",
+      "opportunity to request administrative review"
+    ],
+    [
+      "initiation",
+      "initiation of|institution of"
+    ],
+    [
+      "preliminary",
+      "preliminary (affirmative |negative )?(determination|results)"
+    ],
+    [
+      "final",
+      "final (affirmative |negative )?(determination|results)"
+    ],
+    [
+      "order",
+      "(antidumping|countervailing) duty orders?\\b(?! .*results)"
+    ],
+    [
+      "rescission",
+      "rescission|partial rescission"
+    ],
+    [
+      "revocation",
+      "revocation"
+    ],
+    [
+      "correction",
+      "correction"
+    ],
+    [
+      "amended",
+      "amended (final|preliminary)"
+    ]
+  ],
+  "entity_patterns": {
+    "fr_doc": "\\b(20\\d{2}-\\d{5})\\b",
+    "adcvd_case": "\\b([ACR]-\\d{3}-\\d{3})\\b",
+    "eapa_case": "\\bEAPA\\s+(?:Cons(?:olidated)?\\.?\\s+)?(?:Case\\s+)?(?:No\\.?\\s*|Number\\s*)?(\\d{4})\\b",
+    "legal_basis": "\\b(Section\\s+(?:232|301|201|122|337|781)|IEEPA|UFLPA)\\b",
+    "hts": "\\b(?:HTSUS|HTS|subheadings?|headings?)\\s*(?:no\\.?\\s*)?((?:\\d{4}\\.\\d{2}(?:\\.\\d{2}(?:\\.?\\d{2})?)?)|\\d{4}(?![\\d.]))",
+    "itc_case": "\\b((?:701|731|337)-TA-\\d{2,4}(?:-\\d{1,4})?)\\b"
+  },
+  "countries": {
+    "CN": {
+      "en": [
+        "China",
+        "Chinese",
+        "PRC"
+      ],
+      "zh": [
+        "中国"
+      ],
+      "vi": [
+        "Trung Quốc"
+      ],
+      "priority": 0
+    },
+    "VN": {
+      "en": [
+        "Vietnam",
+        "Viet Nam",
+        "Vietnamese"
+      ],
+      "zh": [
+        "越南"
+      ],
+      "vi": [
+        "Việt Nam"
+      ],
+      "priority": 0
+    },
+    "MY": {
+      "en": [
+        "Malaysia",
+        "Malaysian"
+      ],
+      "zh": [
+        "马来西亚"
+      ],
+      "vi": [
+        "Malaysia"
+      ],
+      "priority": 1
+    },
+    "TH": {
+      "en": [
+        "Thailand",
+        "Thai"
+      ],
+      "zh": [
+        "泰国"
+      ],
+      "vi": [
+        "Thái Lan"
+      ],
+      "priority": 1
+    },
+    "KH": {
+      "en": [
+        "Cambodia",
+        "Cambodian"
+      ],
+      "zh": [
+        "柬埔寨"
+      ],
+      "vi": [
+        "Campuchia"
+      ],
+      "priority": 1
+    },
+    "ID": {
+      "en": [
+        "Indonesia",
+        "Indonesian"
+      ],
+      "zh": [
+        "印度尼西亚",
+        "印尼"
+      ],
+      "vi": [
+        "Indonesia"
+      ],
+      "priority": 1
+    },
+    "MX": {
+      "en": [
+        "Mexico",
+        "Mexican"
+      ],
+      "zh": [
+        "墨西哥"
+      ],
+      "vi": [
+        "Mexico"
+      ],
+      "priority": 1
+    },
+    "IN": {
+      "en": [
+        "India",
+        "Indian"
+      ],
+      "zh": [
+        "印度"
+      ],
+      "vi": [
+        "Ấn Độ"
+      ],
+      "priority": 1
+    },
+    "KR": {
+      "en": [
+        "Korea",
+        "Korean"
+      ],
+      "zh": [
+        "韩国"
+      ],
+      "vi": [
+        "Hàn Quốc"
+      ],
+      "priority": 2
+    },
+    "JP": {
+      "en": [
+        "Japan",
+        "Japanese"
+      ],
+      "zh": [
+        "日本"
+      ],
+      "vi": [
+        "Nhật Bản"
+      ],
+      "priority": 2
+    },
+    "CA": {
+      "en": [
+        "Canada",
+        "Canadian"
+      ],
+      "zh": [
+        "加拿大"
+      ],
+      "vi": [
+        "Canada"
+      ],
+      "priority": 2
+    },
+    "TW": {
+      "en": [
+        "Taiwan"
+      ],
+      "zh": [
+        "台湾"
+      ],
+      "vi": [
+        "Đài Loan"
+      ],
+      "priority": 2
+    },
+    "EU": {
+      "en": [
+        "European Union",
+        "EU"
+      ],
+      "zh": [
+        "欧盟"
+      ],
+      "vi": [
+        "Liên minh châu Âu",
+        "EU"
+      ],
+      "priority": 2
+    }
+  },
+  "products": {
+    "furniture": {
+      "en": [
+        "furniture",
+        "seating",
+        "chair",
+        "chairs",
+        "upholstered",
+        "mattress",
+        "mattresses"
+      ],
+      "zh": [
+        "家具",
+        "座椅",
+        "床垫"
+      ],
+      "vi": [
+        "đồ gỗ",
+        "nội thất",
+        "ghế"
+      ]
+    },
+    "wood": {
+      "en": [
+        "plywood",
+        "hardwood",
+        "wood",
+        "cabinets",
+        "vanities"
+      ],
+      "zh": [
+        "胶合板",
+        "木制品",
+        "橱柜"
+      ],
+      "vi": [
+        "gỗ dán",
+        "gỗ"
+      ]
+    },
+    "steel": {
+      "en": [
+        "steel",
+        "iron",
+        "pipe",
+        "tube",
+        "wire rod",
+        "rebar"
+      ],
+      "zh": [
+        "钢",
+        "钢铁",
+        "钢管"
+      ],
+      "vi": [
+        "thép"
+      ]
+    },
+    "aluminum": {
+      "en": [
+        "aluminum",
+        "aluminium",
+        "extrusions"
+      ],
+      "zh": [
+        "铝"
+      ],
+      "vi": [
+        "nhôm"
+      ]
+    },
+    "solar": {
+      "en": [
+        "solar",
+        "photovoltaic",
+        "crystalline silicon",
+        "polysilicon"
+      ],
+      "zh": [
+        "光伏",
+        "太阳能",
+        "多晶硅"
+      ],
+      "vi": [
+        "pin mặt trời",
+        "năng lượng mặt trời"
+      ]
+    },
+    "footwear": {
+      "en": [
+        "footwear",
+        "shoes"
+      ],
+      "zh": [
+        "鞋"
+      ],
+      "vi": [
+        "giày dép"
+      ]
+    },
+    "appliances": {
+      "en": [
+        "appliance",
+        "appliances",
+        "heater",
+        "heaters",
+        "refrigerator",
+        "washer"
+      ],
+      "zh": [
+        "家电",
+        "电暖器",
+        "取暖器"
+      ],
+      "vi": [
+        "thiết bị gia dụng",
+        "máy sưởi"
+      ]
+    },
+    "textiles": {
+      "en": [
+        "textile",
+        "textiles",
+        "apparel",
+        "garment",
+        "fabric",
+        "yarn"
+      ],
+      "zh": [
+        "纺织",
+        "服装",
+        "面料"
+      ],
+      "vi": [
+        "dệt may",
+        "may mặc",
+        "vải"
+      ]
+    },
+    "stone": {
+      "en": [
+        "quartz",
+        "granite",
+        "stone",
+        "ceramic",
+        "tile",
+        "tiles"
+      ],
+      "zh": [
+        "石材",
+        "石英石",
+        "瓷砖",
+        "陶瓷"
+      ],
+      "vi": [
+        "đá",
+        "gạch"
+      ]
+    },
+    "batteries": {
+      "en": [
+        "lithium",
+        "battery",
+        "batteries"
+      ],
+      "zh": [
+        "锂电池",
+        "电池"
+      ],
+      "vi": [
+        "pin lithium",
+        "pin"
+      ]
+    },
+    "auto_parts": {
+      "en": [
+        "auto parts",
+        "automobile",
+        "vehicle parts",
+        "tires",
+        "tyres"
+      ],
+      "zh": [
+        "汽车零部件",
+        "轮胎"
+      ],
+      "vi": [
+        "phụ tùng ô tô",
+        "lốp"
+      ]
+    },
+    "semiconductors": {
+      "en": [
+        "semiconductor",
+        "semiconductors",
+        "chips"
+      ],
+      "zh": [
+        "半导体",
+        "芯片"
+      ],
+      "vi": [
+        "bán dẫn",
+        "chip"
+      ]
+    }
+  }
+}

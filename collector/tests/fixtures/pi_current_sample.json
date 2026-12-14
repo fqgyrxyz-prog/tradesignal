@@ -1,0 +1,68 @@
+{
+  "_note": "SYNTHETIC test fixture shaped like the FederalRegister.gov public-inspection current.json response. Titles and numbers are invented for testing and do not describe real documents.",
+  "count": 7,
+  "results": [
+    {
+      "document_number": "2099-90001",
+      "title": "Certain Steel Nails From the Socialist Republic of Vietnam: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+      "type": "Notice",
+      "filing_type": "regular",
+      "filed_at": "2099-01-05T08:45:00.000-05:00",
+      "publication_date": "2099-01-06",
+      "pdf_url": "https://public-inspection.federalregister.gov/2099-90001.pdf?1",
+      "html_url": "https://www.federalregister.gov/public-inspection/2099-90001/example",
+      "agencies": [{"name": "International Trade Administration", "raw_name": "DEPARTMENT OF COMMERCE"}, {"name": "Commerce Department"}]
+    },
+    {
+      "document_number": "2099-90002",
+      "title": "Certain Upholstered Furniture From China and Vietnam; Institution of Antidumping and Countervailing Duty Investigations and Scheduling of Preliminary Phase Investigations",
+      "type": "Notice",
+      "filing_type": "special",
+      "filed_at": "2099-01-05T16:15:00.000-05:00",
+      "publication_date": "2099-01-07",
+      "pdf_url": "https://public-inspection.federalregister.gov/2099-90002.pdf?1",
+      "html_url": "https://www.federalregister.gov/public-inspection/2099-90002/example",
+      "agencies": [{"name": "International Trade Commission"}]
+    },
+    {
+      "document_number": "2099-90003",
+      "title": "Notice of Issuance of Final Determination Concerning Certain Space Heaters",
+      "type": "Notice",
+      "filing_type": "regular",
+      "publication_date": "2099-01-06",
+      "agency_names": ["U.S. Customs and Border Protection", "Homeland Security Department"]
+    },
+    {
+      "document_number": "2099-90004",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod in the Bering Sea",
+      "type": "Rule",
+      "filing_type": "regular",
+      "publication_date": "2099-01-06",
+      "agencies": [{"name": "National Oceanic and Atmospheric Administration"}, {"name": "Commerce Department"}]
+    },
+    {
+      "document_number": "2099-90005",
+      "title": "Hours of Service of Drivers; Application for Exemption",
+      "type": "Notice",
+      "filing_type": "regular",
+      "publication_date": "2099-01-06",
+      "agencies": [{"name": "Federal Motor Carrier Safety Administration"}]
+    },
+    {
+      "document_number": "2099-90006",
+      "title": "Adjusting Imports of Timber, Lumber, and Their Derivative Products Into the United States",
+      "type": "Presidential Document",
+      "filing_type": "special",
+      "publication_date": "2099-01-08",
+      "agencies": [{"name": "Executive Office of the President"}]
+    },
+    {
+      "document_number": "2099-90007",
+      "title": "Additions to the Entity List",
+      "type": "Rule",
+      "filing_type": "regular",
+      "publication_date": "2099-01-06",
+      "agencies": [{"name": "Industry and Security Bureau"}]
+    }
+  ]
+}

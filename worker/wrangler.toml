@@ -1,0 +1,25 @@
+# Cloudflare Worker for TradeSignal 2.0 (free plan).
+name = "tradesignal"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true          # every request passes the login gate first
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tradesignal"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"   # filled in at M0 deployment
+migrations_dir = "../schema"
+
+[triggers]
+crons = ["*/5 * * * *"]           # one trigger; shouldPoll() decides whether this tick runs
+
+[vars]
+AUTH_MODE = "password"            # "password" (built-in login) or "access" (Cloudflare Access)
+USER_AGENT = "TradeSignal/0.1 (private research monitor)"
+
+# Secrets (set with `wrangler secret put NAME`, never committed):
+#   SITE_PASSWORD, SESSION_SECRET, INGEST_TOKEN, EDITOR_TOKEN

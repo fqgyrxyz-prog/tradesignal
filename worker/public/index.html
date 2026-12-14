@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>贸观 TradeSignal</title>
+<style>
+  :root{--bg:#0f172a;--panel:#111c33;--line:#24324d;--ink:#e2e8f0;--quiet:#94a3b8;--accent:#3b82f6;--orange:#f59e0b;--red:#ef4444;--green:#22c55e}
+  *{box-sizing:border-box} body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+  header{display:flex;align-items:center;gap:16px;padding:12px 20px;border-bottom:1px solid var(--line)}
+  header b{font-size:16px} nav{display:flex;gap:4px;flex-wrap:wrap} nav button,select{background:none;border:1px solid var(--line);color:var(--ink);padding:6px 12px;border-radius:8px;cursor:pointer;font:inherit}
+  nav button.on{background:var(--accent);border-color:var(--accent)} .sp{flex:1}
+  main{max-width:1100px;margin:0 auto;padding:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+  .card h3{margin:0 0 6px;font-size:14px;font-weight:600} .meta{color:var(--quiet);font-size:12px;display:flex;gap:12px;flex-wrap:wrap}
+  .tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin-right:6px}
+  .t-special{color:var(--red)} .t-regular{color:var(--orange)} .t-published{color:var(--green)} .t-other{color:var(--quiet)}
+  a{color:#93c5fd} .empty{color:var(--quiet);padding:40px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <b>贸观 TradeSignal</b>
+  <nav id="nav"></nav>
+  <span class="sp"></span>
+  <select id="lang" aria-label="language">
+    <option value="zh">简体中文</option><option value="en">English</option><option value="vi">Tiếng Việt</option>
+  </select>
+</header>
+<main id="main"></main>
+<script>
+const T = {
+  zh:{overview:"今日概览",pi:"FR 预公开",news:"全球贸易快讯",health:"来源健康",
+      special:"特别预公开",regular:"预公开",published:"已正式发布",missing_check:"待核实去向",withdrawn:"已撤回",revised:"已修订",
+      seen:"首次发现",sched:"计划刊登",pdf:"预公开 PDF",none:"暂无记录",soon:"建设中（M2 上线）",
+      lastOk:"上次成功",lastCheck:"上次检查",fails:"连续失败",piCount:"近 30 天贸易相关预公开文件"},
+  en:{overview:"Overview",pi:"FR Public Inspection",news:"Global Trade News",health:"Source Health",
+      special:"Special filing",regular:"Public inspection",published:"Published",missing_check:"Left PI – checking",withdrawn:"Withdrawn",revised:"Revised",
+      seen:"First seen",sched:"Scheduled",pdf:"PI PDF",none:"No records yet",soon:"Coming in M2",
+      lastOk:"Last success",lastCheck:"Last check",fails:"Consecutive failures",piCount:"Trade-related PI documents, last 30 days"},
+  vi:{overview:"Tổng quan",pi:"FR công bố trước",news:"Tin thương mại toàn cầu",health:"Tình trạng nguồn",
+      special:"Nộp đặc biệt",regular:"Công bố trước",published:"Đã đăng chính thức",missing_check:"Đang kiểm tra",withdrawn:"Đã rút",revised:"Đã sửa đổi",
+      seen:"Phát hiện lần đầu",sched:"Dự kiến đăng",pdf:"PDF công bố trước",none:"Chưa có dữ liệu",soon:"Sẽ có ở M2",
+      lastOk:"Thành công gần nhất",lastCheck:"Kiểm tra gần nhất",fails:"Lỗi liên tiếp",piCount:"Văn bản thương mại công bố trước, 30 ngày"}
+};
+let lang = (()=>{try{return localStorage.getItem("ts_lang")||"zh"}catch{return "zh"}})(), view = "pi";
+const t = k => T[lang][k] || T.en[k] || k;
+const bj = iso => iso ? new Date(iso).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",hour12:false}) + " 北京" : "—";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tagClass = s => s==="pi_special"?"t-special":s==="pi_regular"?"t-regular":s==="published"?"t-published":"t-other";
+const tagText = s => t({pi_special:"special",pi_regular:"regular"}[s] || s);
+
+function nav(){
+  document.getElementById("nav").innerHTML = ["overview","pi","news","health"]
+    .map(v=>`<button class="${v===view?"on":""}" data-v="${v}">${t(v)}</button>`).join("");
+}
+async function get(path){ const r = await fetch(path,{credentials:"same-origin"}); if(r.status===401){location.href="/login";return null} return r.json(); }
+
+async function render(){
+  nav(); const m = document.getElementById("main");
+  if(view==="pi" || view==="overview"){
+    const d = await get("/api/pi?days=30"); if(!d) return;
+    const rows = d.results || [];
+    m.innerHTML = `<p class="meta">${t("piCount")}: ${rows.length}</p>` + (rows.length ? rows.map(r=>`
+      <div class="card"><h3><span class="tag ${tagClass(r.status)}">${esc(tagText(r.status))}</span>${esc(r.title)}</h3>
+      <div class="meta"><span>${esc(JSON.parse(r.agencies||"[]").join(" · "))}</span><span>FR ${esc(r.document_number)}</span>
+      ${r.stage?`<span>${esc(r.stage)}</span>`:""}<span>${t("seen")}: ${bj(r.pi_first_seen_at)}</span>
+      <span>${t("sched")}: ${esc(r.scheduled_pub_date||"—")}</span>
+      ${/^https:\/\//.test(r.pi_pdf_url||"")?`<a href="${esc(r.pi_pdf_url)}" target="_blank" rel="noopener noreferrer">${t("pdf")}</a>`:""}</div></div>`).join("")
+      : `<div class="empty">${t("none")}</div>`);
+  } else if(view==="health"){
+    const d = await get("/api/health"); if(!d) return;
+    m.innerHTML = (d.sources||[]).map(s=>`<div class="card"><h3>${esc(s.name)} <span class="meta">${esc(s.source_id)} · ${esc(s.level)} · ${esc(s.track)}</span></h3>
+      <div class="meta"><span>${t("lastCheck")}: ${bj(s.last_checked_at)}</span><span>${t("lastOk")}: ${bj(s.last_success_at)}</span>
+      <span>${t("fails")}: ${s.consecutive_failures}</span></div></div>`).join("") || `<div class="empty">${t("none")}</div>`;
+  } else {
+    m.innerHTML = `<div class="empty">${t("soon")}</div>`;
+  }
+}
+document.getElementById("nav").addEventListener("click", e=>{ const v=e.target.dataset.v; if(v){view=v;render();} });
+const sel = document.getElementById("lang"); sel.value = lang;
+sel.addEventListener("change", ()=>{ lang = sel.value; try{localStorage.setItem("ts_lang",lang)}catch{} render(); });
+render();
+</script>
+</body>
+</html>
