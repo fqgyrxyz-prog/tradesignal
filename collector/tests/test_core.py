@@ -123,3 +123,45 @@ def test_near_duplicate_variants():
     assert near_duplicate("美国对越南家具发起反倾销调查", "美国对越南家具发起反倾销调查 | 新华网")
     assert near_duplicate("Mỹ điều tra chống bán phá giá đồ gỗ Việt Nam", "Mỹ điều tra chống bán phá giá đồ gỗ Việt Nam - VnExpress")
     assert not near_duplicate("美国对越南家具发起反倾销调查", "美国商务部公布钢钉终裁结果")
+
+
+# --- Rules against the first live run (2026-12-14) ------------------------------------------
+
+LIVE = Path(__file__).parent / "fixtures" / "pi_live_20261214.json"
+
+
+def live_docs():
+    return {d.document_number: d for d in parse_current(json.loads(LIVE.read_text(encoding="utf-8")))}
+
+
+def test_live_relevance_and_noise():
+    docs = live_docs()
+    low = {n for n, d in docs.items() if d.relevance == "low"}
+    assert low == {"2026-25309", "2026-25319", "2026-25321", "2026-25325"}   # information-collection notices
+    assert all(d.relevance != "none" for d in docs.values())
+    assert docs["2026-25322"].relevance == "agency"                           # CITA now a trade agency
+
+
+def test_live_stage_no_false_investigation():
+    docs = live_docs()
+    for n in ("2026-25274", "2026-25275", "2026-25276", "2026-25279", "2026-25372", "2026-25375"):
+        assert docs[n].stage == {"proceeding": "adcvd", "phase": None}, n   # phase only in the PDF
+    assert docs["2026-25277"].stage["proceeding"] == "adcvd"
+    assert docs["2026-25318"].stage["proceeding"] == "section_337"
+    assert docs["2026-25552"].stage["proceeding"] == "section_232"
+    assert docs["2026-25447"].stage["proceeding"] is None
+
+
+def test_live_subject_and_countries():
+    docs = live_docs()
+    d = docs["2026-25274"]
+    assert d.heading.startswith("Antidumping or Countervailing")
+    assert d.subject == "Carbon and Certain Alloy Steel Wire Rod from Mexico"
+    countries = lambda n: {e.value for e in docs[n].entities if e.type == "country"}
+    assert countries("2026-25274") == {"MX"}
+    assert countries("2026-25275") == {"KR"}
+    assert countries("2026-25276") == {"CN"}
+    assert countries("2026-25398") == {"IN", "KR"}
+    assert countries("2026-25372") == {"CA"}
+    assert "solar" in {e.value for e in docs["2026-25374"].entities if e.type == "product"}
+    assert "batteries" in {e.value for e in docs["2026-25552"].entities if e.type == "product"}

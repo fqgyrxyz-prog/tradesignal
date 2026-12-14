@@ -9,7 +9,8 @@
     "Industry and Security Bureau",
     "Foreign Assets Control Office",
     "Foreign-Trade Zones Board",
-    "Forced Labor Enforcement Task Force"
+    "Forced Labor Enforcement Task Force",
+    "Committee for the Implementation of Textile Agreements"
   ],
   "fr_trade_title_keywords": [
     "tariff",
@@ -43,7 +44,7 @@
   "proceeding_patterns": [
     [
       "section_337",
-      "section 337|337-ta-"
+      "section 337|337-ta-|products containing (the )?same"
     ],
     [
       "section_232",
@@ -83,7 +84,7 @@
     ],
     [
       "investigation",
-      "less[- ]than[- ]fair[- ]value|countervailing duty investigation|antidumping duty investigation|investigations?\\b"
+      "less[- ]than[- ]fair[- ]value investigation|(antidumping|countervailing) duty investigations?"
     ]
   ],
   "phase_patterns": [
@@ -512,5 +513,40 @@
         "chip"
       ]
     }
-  }
+  },
+  "fr_title_headings": [
+    [
+      "Antidumping or Countervailing Duty Investigations, Orders, or Reviews",
+      "adcvd"
+    ],
+    [
+      "Sales at Less Than Fair Value; Determinations, Investigations, etc.",
+      "adcvd"
+    ],
+    [
+      "Investigations; Determinations, Modifications, and Rulings, etc.",
+      "itc"
+    ],
+    [
+      "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "noise"
+    ],
+    [
+      "Agency Information Collection Activities",
+      "noise"
+    ],
+    [
+      "Privacy Act of 1974",
+      "noise"
+    ],
+    [
+      "Sunshine Act Meetings",
+      "noise"
+    ],
+    [
+      "Meetings; Sunshine Act",
+      "noise"
+    ]
+  ],
+  "_headings_note": "FR titles often start with a fixed category heading followed by ': '. Stage detection runs on the part after the heading only. Headings marked 'noise' are stored with relevance 'low' and hidden by default."
 }

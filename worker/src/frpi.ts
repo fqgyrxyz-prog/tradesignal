@@ -14,7 +14,10 @@ export interface PIDoc {
   scheduled_pub_date: string | null;
   pdf_url: string | null;
   html_url: string | null;
-  relevance: "agency" | "keyword" | "none";
+  relevance: "agency" | "keyword" | "low" | "none";
+  heading: string | null;
+  heading_kind: string | null;
+  subject: string;
   proceeding: string | null;
   phase: string | null;
   status: "pi_regular" | "pi_special";
@@ -27,6 +30,21 @@ const titleKeywords = rules.fr_trade_title_keywords.map(
 );
 const proceeding = rules.proceeding_patterns.map(([k, p]) => [k, new RegExp(p, "i")] as const);
 const phase = rules.phase_patterns.map(([k, p]) => [k, new RegExp(p, "i")] as const);
+const headings = [...rules.fr_title_headings].sort((a, b) => b[0].length - a[0].length);
+
+/** Split a fixed FR category heading off the title (see rules.json fr_title_headings). */
+export function splitHeading(title: string): { heading: string | null; kind: string | null; subject: string } {
+  const low = title.toLowerCase();
+  for (const [h, kind] of headings) {
+    if (low.startsWith(h.toLowerCase())) {
+      const rest = title.slice(h.length).trimStart();
+      if (!rest || rest.startsWith(":") || rest.startsWith(";")) {
+        return { heading: h, kind, subject: rest.replace(/^[:;\s]+/, "").trim() };
+      }
+    }
+  }
+  return { heading: null, kind: null, subject: title };
+}
 
 function agencyNames(raw: any): string[] {
   const fromObjs = Array.isArray(raw.agencies)
@@ -40,12 +58,15 @@ export function parseDoc(raw: any): PIDoc | null {
   const title = String(raw?.title || "").trim();
   if (!number || !title) return null;
   const agencies = agencyNames(raw);
-  const lowerTitle = title.toLowerCase();
+  const { heading, kind, subject } = splitHeading(title);
+  const lowerSubject = subject.toLowerCase();
   let relevance: PIDoc["relevance"] = "none";
   if (agencies.some((a) => tradeAgencies.has(a.toLowerCase()))) relevance = "agency";
-  else if (titleKeywords.some((re) => re.test(lowerTitle))) relevance = "keyword";
-  const proc = relevance === "none" ? null : proceeding.find(([, re]) => re.test(title))?.[0] ?? null;
-  const ph = relevance === "none" ? null : phase.find(([, re]) => re.test(title))?.[0] ?? null;
+  else if (titleKeywords.some((re) => re.test(lowerSubject))) relevance = "keyword";
+  if (relevance !== "none" && kind === "noise") relevance = "low";
+  let proc = relevance === "none" ? null : proceeding.find(([, re]) => re.test(subject))?.[0] ?? null;
+  if (relevance !== "none" && proc === null && kind === "adcvd") proc = "adcvd"; // phase is only in the PDF
+  const ph = relevance === "none" ? null : phase.find(([, re]) => re.test(subject))?.[0] ?? null;
   return {
     document_number: number,
     title,
@@ -57,6 +78,9 @@ export function parseDoc(raw: any): PIDoc | null {
     pdf_url: raw.pdf_url ?? null,
     html_url: raw.html_url ?? null,
     relevance,
+    heading,
+    heading_kind: kind,
+    subject,
     proceeding: proc,
     phase: ph,
     status: String(raw.filing_type || "").toLowerCase() === "special" ? "pi_special" : "pi_regular",

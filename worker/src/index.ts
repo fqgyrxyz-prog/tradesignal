@@ -53,14 +53,15 @@ async function handleLogin(req: Request, env: Env): Promise<Response> {
 async function apiPI(url: URL, env: Env): Promise<Response> {
   const days = Math.min(Math.max(Number(url.searchParams.get("days") || 30), 1), 90);
   const since = new Date(Date.now() - days * 864e5).toISOString();
+  const includeLow = url.searchParams.get("all") === "1";   // routine notices are hidden unless asked for
   const { results } = await env.DB.prepare(
-    `SELECT document_number, title, doc_type, agencies, filing_type, status, stage,
+    `SELECT document_number, title, heading, subject, relevance, doc_type, agencies, filing_type, status, stage,
             pi_first_seen_at, pi_filed_at, scheduled_pub_date, published_at, pi_pdf_url, published_url
        FROM fr_documents
-      WHERE trade_relevant = 1 AND pi_first_seen_at >= ?
+      WHERE (trade_relevant = 1 OR ?) AND pi_first_seen_at >= ?
       ORDER BY pi_first_seen_at DESC LIMIT 500`,
-  ).bind(since).all();
-  return json({ days, results });
+  ).bind(includeLow ? 1 : 0, since).all();
+  return json({ days, include_low: includeLow, results });
 }
 
 async function apiHealth(env: Env): Promise<Response> {
@@ -153,14 +154,16 @@ export async function pollPublicInspection(env: Env, fetcher: typeof fetch = fet
         const d = byNum.get(c.document_number)!;
         stmts.push(env.DB.prepare(
           `INSERT INTO fr_documents (document_number, title, doc_type, agencies, filing_type, pi_first_seen_at, pi_filed_at,
-                                     pi_pdf_url, pi_last_seen_at, scheduled_pub_date, status, trade_relevant, stage, updated_at)
-           VALUES (?,?,?,?,?,?,?,?,?,?,?,1,?,?)
+                                     pi_pdf_url, pi_last_seen_at, scheduled_pub_date, status, trade_relevant, stage,
+                                     heading, subject, relevance, updated_at)
+           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
            ON CONFLICT(document_number) DO UPDATE SET title=excluded.title, filing_type=excluded.filing_type,
                 pi_pdf_url=excluded.pi_pdf_url, pi_last_seen_at=excluded.pi_last_seen_at, status=excluded.status,
-                stage=excluded.stage, updated_at=excluded.updated_at`,
+                trade_relevant=excluded.trade_relevant, stage=excluded.stage, heading=excluded.heading,
+                subject=excluded.subject, relevance=excluded.relevance, updated_at=excluded.updated_at`,
         ).bind(d.document_number, d.title, d.doc_type, JSON.stringify(d.agencies), d.filing_type, ts, d.filed_at,
-               d.pdf_url, ts, d.scheduled_pub_date, d.status,
-               [d.proceeding, d.phase].filter(Boolean).join(":") || null, ts));
+               d.pdf_url, ts, d.scheduled_pub_date, d.status, d.relevance === "low" ? 0 : 1,
+               [d.proceeding, d.phase].filter(Boolean).join(":") || null, d.heading, d.subject, d.relevance, ts));
       }
       stmts.push(env.DB.prepare(
         `INSERT OR IGNORE INTO fr_document_versions (document_number, observed_at, status, title, pdf_url, note) VALUES (?,?,?,?,?,?)`,

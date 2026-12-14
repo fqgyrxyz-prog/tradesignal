@@ -30,7 +30,10 @@ class PIDocument:
     scheduled_pub_date: str | None
     pdf_url: str | None
     html_url: str | None
-    relevance: str = "none"          # "agency" | "keyword" | "none"
+    relevance: str = "none"          # "agency" | "keyword" | "low" | "none"
+    heading: str | None = None       # fixed FR category heading, if the title starts with one
+    heading_kind: str | None = None  # "adcvd" | "itc" | "noise"
+    subject: str = ""                # title without the heading
     keyword_hits: list[str] = field(default_factory=list)
     stage: dict = field(default_factory=dict)
     entities: list[Entity] = field(default_factory=list)
@@ -64,19 +67,37 @@ def parse_document(raw: dict) -> PIDocument | None:
     )
 
 
+def split_heading(title: str, rules: Rules | None = None) -> tuple[str | None, str | None, str]:
+    """'Antidumping ... or Reviews: Steel Wire Rod from Mexico' -> (heading, 'adcvd', 'Steel Wire Rod from Mexico')."""
+    rules = rules or load_rules()
+    low = title.lower()
+    for heading, kind in rules.headings:
+        if low.startswith(heading.lower()):
+            rest = title[len(heading):].lstrip()
+            if rest.startswith(":") or rest.startswith(";") or not rest:
+                return heading, kind, rest.lstrip(":; ").strip()
+    return None, None, title
+
+
 def classify(doc: PIDocument, rules: Rules | None = None) -> PIDocument:
     rules = rules or load_rules()
+    doc.heading, doc.heading_kind, doc.subject = split_heading(doc.title, rules)
     agencies_l = {a.lower() for a in doc.agencies}
-    title_l = doc.title.lower()
-    hits = [k for k in rules.title_keywords if re.search(r"(?<![a-z])" + re.escape(k) + r"(?![a-z])", title_l)]
+    subject_l = doc.subject.lower()
+    hits = [k for k in rules.title_keywords if re.search(r"(?<![a-z])" + re.escape(k) + r"(?![a-z])", subject_l)]
     if agencies_l & rules.trade_agencies:
         doc.relevance = "agency"
     elif hits:
         doc.relevance = "keyword"
+    if doc.relevance != "none" and doc.heading_kind == "noise":
+        doc.relevance = "low"   # routine paperwork / meeting notices: stored, hidden by default
     doc.keyword_hits = hits
     if doc.relevance != "none":
-        doc.stage = detect_stage(doc.title, rules)
-        doc.entities = extract_entities(doc.title, rules)
+        stage = detect_stage(doc.subject, rules)
+        if stage["proceeding"] is None and doc.heading_kind == "adcvd":
+            stage["proceeding"] = "adcvd"   # PI titles carry no phase; the PDF does (main track)
+        doc.stage = stage
+        doc.entities = extract_entities(doc.subject, rules)
     return doc
 
 

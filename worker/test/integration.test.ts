@@ -8,7 +8,7 @@ const { DatabaseSync } = createRequire(import.meta.url)("node:sqlite");
 
 function fakeD1() {
   const db = new DatabaseSync(":memory:");
-  for (const f of ["0001_init.sql", "0002_seed_sources.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
+  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
   const prep = (sql: string, args: unknown[] = []) => ({
     bind: (...a: unknown[]) => prep(sql, a),
     all: async () => ({ results: db.prepare(sql).all(...(args as any[])) }),

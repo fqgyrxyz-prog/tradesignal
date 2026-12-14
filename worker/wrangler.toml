@@ -14,6 +14,9 @@ database_name = "tradesignal"
 database_id = "0045db88-5900-4d6c-9220-ef04fd976931"
 migrations_dir = "../schema"
 
+[observability]
+enabled = true                    # keep Worker logs (free plan: 200k events/day)
+
 [triggers]
 crons = ["*/5 * * * *"]           # one trigger; shouldPoll() decides whether this tick runs
 

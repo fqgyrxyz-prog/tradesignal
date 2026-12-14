@@ -20,6 +20,7 @@ class Rules:
     entity: dict[str, re.Pattern]
     countries: dict
     products: dict
+    headings: tuple[tuple[str, str], ...] = ()
 
 
 @lru_cache(maxsize=1)
@@ -37,4 +38,7 @@ def load_rules(path: str | None = None) -> Rules:
                 for k, v in raw["entity_patterns"].items()},
         countries=raw["countries"],
         products=raw["products"],
+        # longest first so the more specific heading wins
+        headings=tuple(sorted(((h, k) for h, k in raw.get("fr_title_headings", [])),
+                              key=lambda x: -len(x[0]))),
     )

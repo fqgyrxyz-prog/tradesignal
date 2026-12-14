@@ -34,16 +34,29 @@ const T = {
   zh:{overview:"今日概览",pi:"FR 预公开",news:"全球贸易快讯",health:"来源健康",
       special:"特别预公开",regular:"预公开",published:"已正式发布",missing_check:"待核实去向",withdrawn:"已撤回",revised:"已修订",
       seen:"首次发现",sched:"计划刊登",pdf:"预公开 PDF",none:"暂无记录",soon:"建设中（M2 上线）",
-      lastOk:"上次成功",lastCheck:"上次检查",fails:"连续失败",piCount:"近 30 天贸易相关预公开文件"},
+      lastOk:"上次成功",lastCheck:"上次检查",fails:"连续失败",piCount:"近 30 天贸易相关预公开文件",showLow:"显示例行公告"},
   en:{overview:"Overview",pi:"FR Public Inspection",news:"Global Trade News",health:"Source Health",
       special:"Special filing",regular:"Public inspection",published:"Published",missing_check:"Left PI – checking",withdrawn:"Withdrawn",revised:"Revised",
       seen:"First seen",sched:"Scheduled",pdf:"PI PDF",none:"No records yet",soon:"Coming in M2",
-      lastOk:"Last success",lastCheck:"Last check",fails:"Consecutive failures",piCount:"Trade-related PI documents, last 30 days"},
+      lastOk:"Last success",lastCheck:"Last check",fails:"Consecutive failures",piCount:"Trade-related PI documents, last 30 days",showLow:"Show routine notices"},
   vi:{overview:"Tổng quan",pi:"FR công bố trước",news:"Tin thương mại toàn cầu",health:"Tình trạng nguồn",
       special:"Nộp đặc biệt",regular:"Công bố trước",published:"Đã đăng chính thức",missing_check:"Đang kiểm tra",withdrawn:"Đã rút",revised:"Đã sửa đổi",
       seen:"Phát hiện lần đầu",sched:"Dự kiến đăng",pdf:"PDF công bố trước",none:"Chưa có dữ liệu",soon:"Sẽ có ở M2",
-      lastOk:"Thành công gần nhất",lastCheck:"Kiểm tra gần nhất",fails:"Lỗi liên tiếp",piCount:"Văn bản thương mại công bố trước, 30 ngày"}
+      lastOk:"Thành công gần nhất",lastCheck:"Kiểm tra gần nhất",fails:"Lỗi liên tiếp",piCount:"Văn bản thương mại công bố trước, 30 ngày",showLow:"Hiện thông báo thường lệ"}
 };
+const STAGE = {
+  zh:{adcvd:"双反程序（阶段见 PDF）",investigation:"双反调查",admin_review:"行政复审",sunset:"日落复审",circumvention:"反规避",scope:"范围裁定",
+      changed_circumstances:"情势变更复审",new_shipper:"新出口商复审",section_232:"232 调查",section_301:"301 调查",section_201:"201 保障措施",section_337:"337 调查",
+      opportunity:"复审申请机会",initiation:"立案",preliminary:"初裁/初步结果",final:"终裁/最终结果",order:"征税令",rescission:"撤销",revocation:"撤销征税令",correction:"更正",amended:"修正"},
+  en:{adcvd:"AD/CVD (phase in PDF)",investigation:"AD/CVD investigation",admin_review:"Administrative review",sunset:"Sunset review",circumvention:"Circumvention",scope:"Scope",
+      changed_circumstances:"Changed circumstances",new_shipper:"New shipper",section_232:"Section 232",section_301:"Section 301",section_201:"Section 201",section_337:"Section 337",
+      opportunity:"Opportunity to request review",initiation:"Initiation",preliminary:"Preliminary",final:"Final",order:"Order",rescission:"Rescission",revocation:"Revocation",correction:"Correction",amended:"Amended"},
+  vi:{adcvd:"CBPG/CTC (giai đoạn trong PDF)",investigation:"Điều tra CBPG/CTC",admin_review:"Rà soát hành chính",sunset:"Rà soát cuối kỳ",circumvention:"Chống lẩn tránh",scope:"Phạm vi",
+      changed_circumstances:"Thay đổi hoàn cảnh",new_shipper:"Nhà xuất khẩu mới",section_232:"Mục 232",section_301:"Mục 301",section_201:"Mục 201",section_337:"Mục 337",
+      opportunity:"Cơ hội yêu cầu rà soát",initiation:"Khởi xướng",preliminary:"Sơ bộ",final:"Cuối cùng",order:"Lệnh áp thuế",rescission:"Hủy bỏ",revocation:"Thu hồi",correction:"Đính chính",amended:"Sửa đổi"}
+};
+const stageText = st => (st||"").split(":").filter(Boolean).map(k => STAGE[lang][k] || k).join(" · ");
+let showLow = false;
 let lang = (()=>{try{return localStorage.getItem("ts_lang")||"zh"}catch{return "zh"}})(), view = "pi";
 const t = k => T[lang][k] || T.en[k] || k;
 const bj = iso => iso ? new Date(iso).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",hour12:false}) + " 北京" : "—";
@@ -60,12 +73,14 @@ async function get(path){ const r = await fetch(path,{credentials:"same-origin"}
 async function render(){
   nav(); const m = document.getElementById("main");
   if(view==="pi" || view==="overview"){
-    const d = await get("/api/pi?days=30"); if(!d) return;
+    const d = await get("/api/pi?days=30" + (showLow ? "&all=1" : "")); if(!d) return;
     const rows = d.results || [];
-    m.innerHTML = `<p class="meta">${t("piCount")}: ${rows.length}</p>` + (rows.length ? rows.map(r=>`
-      <div class="card"><h3><span class="tag ${tagClass(r.status)}">${esc(tagText(r.status))}</span>${esc(r.title)}</h3>
+    m.innerHTML = `<p class="meta"><span>${t("piCount")}: ${rows.length}</span>
+      <label><input type="checkbox" id="lowbox" ${showLow?"checked":""}> ${t("showLow")}</label></p>` + (rows.length ? rows.map(r=>`
+      <div class="card" style="${r.relevance==="low"?"opacity:.6":""}"><h3><span class="tag ${tagClass(r.status)}">${esc(tagText(r.status))}</span>${esc(r.subject||r.title)}</h3>
+      ${r.heading?`<div class="meta" style="margin-bottom:4px">${esc(r.heading)}</div>`:""}
       <div class="meta"><span>${esc(JSON.parse(r.agencies||"[]").join(" · "))}</span><span>FR ${esc(r.document_number)}</span>
-      ${r.stage?`<span>${esc(r.stage)}</span>`:""}<span>${t("seen")}: ${bj(r.pi_first_seen_at)}</span>
+      ${r.stage?`<span>${esc(stageText(r.stage))}</span>`:""}<span>${t("seen")}: ${bj(r.pi_first_seen_at)}</span>
       <span>${t("sched")}: ${esc(r.scheduled_pub_date||"—")}</span>
       ${/^https:\/\//.test(r.pi_pdf_url||"")?`<a href="${esc(r.pi_pdf_url)}" target="_blank" rel="noopener noreferrer">${t("pdf")}</a>`:""}</div></div>`).join("")
       : `<div class="empty">${t("none")}</div>`);
@@ -78,6 +93,7 @@ async function render(){
     m.innerHTML = `<div class="empty">${t("soon")}</div>`;
   }
 }
+document.getElementById("main").addEventListener("change", e=>{ if(e.target.id==="lowbox"){ showLow=e.target.checked; render(); } });
 document.getElementById("nav").addEventListener("click", e=>{ const v=e.target.dataset.v; if(v){view=v;render();} });
 const sel = document.getElementById("lang"); sel.value = lang;
 sel.addEventListener("change", ()=>{ lang = sel.value; try{localStorage.setItem("ts_lang",lang)}catch{} render(); });
