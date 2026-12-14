@@ -34,11 +34,18 @@ def fetch_cross(get) -> list[Item]:
     return list(seen.values())
 
 
-ADAPTERS: list[tuple[str, Callable]] = [
+ALL_ADAPTERS: list[tuple[str, Callable]] = [
     (csms.SOURCE_ID, fetch_csms),
     (cit.SOURCE_ID, fetch_cit),
     (cross.SOURCE_ID, fetch_cross),
 ]
+
+
+def enabled_adapters() -> list[tuple[str, Callable]]:
+    """CROSS stays off unless rules.json cross.enabled is true (it answered 403 on 2026-12-14)."""
+    from .rules import load_rules
+    cross_on = bool(load_rules().raw.get("cross", {}).get("enabled", False))
+    return [(sid, f) for sid, f in ALL_ADAPTERS if sid != cross.SOURCE_ID or cross_on]
 
 
 def to_payload(it: Item, first_seen: str) -> tuple[dict, list[dict]]:
@@ -57,11 +64,11 @@ def needs_refresh(it: Item) -> bool:
     return bool(it.extra.get("public_version_pending"))
 
 
-def run(api_base: str, token: str, *, get=None, api_post=None) -> dict:
+def run(api_base: str, token: str, *, get=None, api_post=None, adapters=None) -> dict:
     get = get or (lambda url: _request(url))
     api_post = api_post or (lambda path, body: _request(api_base + path, token=token, body=body))
     report = {}
-    for source_id, fetch in ADAPTERS:
+    for source_id, fetch in (adapters if adapters is not None else enabled_adapters()):
         started = now_iso()
         run_rec = {"run_id": f"main-{source_id}-{started}", "track": "main", "source_id": source_id,
                    "started_at": started}

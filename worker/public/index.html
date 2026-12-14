@@ -125,7 +125,7 @@ const T = {
       seen:"首次发现",date:"日期",showLow:"显示例行/低相关",count:"条",none:"暂无记录",
       A1:"正式文件",A2:"官方消息",B1:"多源印证",B2:"媒体报道",C:"专业解读",D:"待核实",
       pi_special:"特别预公开",pi_regular:"预公开",published:"已正式刊登",missing_check:"待核实去向",withdrawn:"已撤回",revised:"已修订",
-      src:"来源",lastCheck:"上次检查",lastOk:"上次成功",fails:"连续失败",soonText:"该栏目将在后续阶段上线。",days30:"近 30 天"},
+      src:"来源",lastCheck:"上次检查",lastOk:"上次成功",fails:"连续失败",soonText:"该栏目将在后续阶段上线。",disabled:"已停用",days30:"近 30 天"},
   en:{ws:"Private workspace",crumbRoot:"US monitor",home:"Home",news:"Global Trade News",pi:"FR Public Inspection",official:"Official updates",
       csms:"CBP CSMS",court_opinion:"Court opinions",customs_ruling:"Customs rulings",health:"Data & checks",dates:"Key dates",watch:"My watchlist",work:"Analysis workspace",
       fr:"FR public inspection",all:"All",soon:"Coming",
@@ -138,7 +138,7 @@ const T = {
       seen:"First seen",date:"Date",showLow:"Show routine / low relevance",count:"items",none:"No records yet",
       A1:"Official document",A2:"Official notice",B1:"Corroborated",B2:"Media report",C:"Expert view",D:"Unverified",
       pi_special:"Special filing",pi_regular:"Public inspection",published:"Published",missing_check:"Left PI – checking",withdrawn:"Withdrawn",revised:"Revised",
-      src:"Source",lastCheck:"Last check",lastOk:"Last success",fails:"Failures",soonText:"This section arrives in a later phase.",days30:"Last 30 days"},
+      src:"Source",lastCheck:"Last check",lastOk:"Last success",fails:"Failures",soonText:"This section arrives in a later phase.",disabled:"Disabled",days30:"Last 30 days"},
   vi:{ws:"Không gian riêng",crumbRoot:"Giám sát Hoa Kỳ",home:"Trang chủ",news:"Tin thương mại toàn cầu",pi:"FR công bố trước",official:"Cập nhật chính thức",
       csms:"Thông báo CSMS",court_opinion:"Phán quyết tòa án",customs_ruling:"Quyết định hải quan",health:"Dữ liệu & kiểm tra",dates:"Ngày quan trọng",watch:"Theo dõi",work:"Phân tích",
       fr:"FR công bố trước",all:"Tất cả",soon:"Sắp có",
@@ -151,7 +151,7 @@ const T = {
       seen:"Phát hiện",date:"Ngày",showLow:"Hiện mục thường lệ",count:"mục",none:"Chưa có dữ liệu",
       A1:"Văn bản chính thức",A2:"Thông báo chính thức",B1:"Nhiều nguồn",B2:"Báo chí",C:"Chuyên gia",D:"Chưa xác minh",
       pi_special:"Nộp đặc biệt",pi_regular:"Công bố trước",published:"Đã đăng",missing_check:"Đang kiểm tra",withdrawn:"Đã rút",revised:"Đã sửa đổi",
-      src:"Nguồn",lastCheck:"Kiểm tra",lastOk:"Thành công",fails:"Lỗi",soonText:"Mục này sẽ có ở giai đoạn sau.",days30:"30 ngày qua"}
+      src:"Nguồn",lastCheck:"Kiểm tra",lastOk:"Thành công",fails:"Lỗi",soonText:"Mục này sẽ có ở giai đoạn sau.",disabled:"Đã tắt",days30:"30 ngày qua"}
 };
 const STAGE = {
   zh:{adcvd:"双反程序",investigation:"原审调查",admin_review:"行政复审",sunset:"日落复审",circumvention:"反规避",scope:"范围程序",changed_circumstances:"情势变更复审",
@@ -308,7 +308,7 @@ async function viewHealth(v){
     <div class="row" style="color:var(--quiet);font-size:12px"><span>${t("src")}</span><span>${t("lastCheck")}</span><span>${t("lastOk")}</span><span>${t("fails")}</span></div>
     ${(d.sources||[]).map(s=>`<div class="row"><span>${esc(s.name)}<br><small style="color:var(--quiet)">${esc(s.source_id)} · ${esc(s.level)} · ${esc(s.track)}</small></span>
       <span class="d">${esc(bj(s.last_checked_at))}</span><span class="d">${esc(bj(s.last_success_at))}</span>
-      <span style="color:${s.consecutive_failures?"var(--red)":"var(--teal)"}">${s.consecutive_failures}</span></div>`).join("")}</div></section>`;
+      <span style="color:${s.consecutive_failures?"var(--red)":"var(--teal)"}">${s.enabled?s.consecutive_failures:`<span style="color:var(--quiet)" title="${esc(s.disabled_reason||"")}">${t("disabled")}</span>`}</span></div>`).join("")}</div></section>`;
 }
 
 async function render(){

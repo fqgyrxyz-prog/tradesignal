@@ -68,7 +68,7 @@ async function apiPI(url: URL, env: Env): Promise<Response> {
 async function apiHealth(env: Env): Promise<Response> {
   const { results } = await env.DB.prepare(
     `SELECT source_id, name, level, track, enabled, last_checked_at, last_success_at, consecutive_failures, disabled_reason
-       FROM sources ORDER BY level, source_id`,
+       FROM sources ORDER BY enabled DESC, level, source_id`,
   ).all();
   return json({ generated_at: nowIso(), sources: results });
 }

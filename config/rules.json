@@ -635,7 +635,7 @@
     ]
   },
   "cross": {
-    "_note": "Experimental. Endpoint and field names are confirmed on the first GitHub run (see run log).",
+    "_note": "Disabled 2026-12-14: rulings.cbp.gov answered HTTP 403 to the GitHub runner. Not worked around (compliance rule). Origin final determinations still arrive via the Federal Register.",
     "search_url": "https://rulings.cbp.gov/api/search?term={term}&collection=ALL&commodityGrouping=ALL&sortBy=DATE_DESC&pageSize=30&page=1",
     "ruling_url": "https://rulings.cbp.gov/ruling/{number}",
     "queries": [
@@ -654,7 +654,8 @@
       "substantial transformation",
       "marking",
       "origin"
-    ]
+    ],
+    "enabled": false
   },
   "agency_names": {
     "International Trade Administration": {

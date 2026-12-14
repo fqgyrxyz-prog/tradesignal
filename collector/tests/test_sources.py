@@ -145,7 +145,7 @@ def test_runner_isolates_failures_and_skips_known():
             return json.dumps({"known": [i for i in body["item_ids"] if i in (known_csms, known_cit_pending)]}).encode()
         return b"{}"
 
-    report = main_sources.run("https://api.test", "tok", get=get, api_post=api_post)
+    report = main_sources.run("https://api.test", "tok", get=get, api_post=api_post, adapters=main_sources.ALL_ADAPTERS)
     assert report["US-CBP-CSMS"] == {"read": 4, "sent": 3}
     assert report["US-CIT-SLIP"] == {"read": 3, "sent": 3}                            # pending one is re-sent
     assert "RuntimeError" in report["US-CBP-CROSS"]["error"]
@@ -154,3 +154,8 @@ def test_runner_isolates_failures_and_skips_known():
     assert cross_run["error_type"] == "RuntimeError"
     ok_run = [r for r in runs if r["source_id"] == "US-CBP-CSMS"][0]
     assert ok_run["new_count"] == 3 and ok_run.get("error_type") is None
+
+
+def test_cross_disabled_by_default():
+    ids = [sid for sid, _ in main_sources.enabled_adapters()]
+    assert ids == ["US-CBP-CSMS", "US-CIT-SLIP"]
