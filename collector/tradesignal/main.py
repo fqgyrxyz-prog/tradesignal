@@ -9,7 +9,7 @@ import os
 import sys
 import traceback
 
-from . import main_fr, main_sources
+from . import main_fr, main_sources, main_zh
 
 
 def main() -> int:
@@ -24,6 +24,11 @@ def main() -> int:
         traceback.print_exc()
         out["federal_register"] = {"error": f"{type(e).__name__}: {e}"[:300]}
     out.update(main_sources.run(base, token))
+    try:
+        out["chinese"] = main_zh.run(base, token)
+    except Exception as e:
+        traceback.print_exc()
+        out["chinese"] = {"error": f"{type(e).__name__}: {e}"[:300]}
     print(json.dumps(out, ensure_ascii=False, indent=1))
     return 0
 

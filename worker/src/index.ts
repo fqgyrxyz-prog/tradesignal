@@ -57,7 +57,7 @@ async function apiPI(url: URL, env: Env): Promise<Response> {
   const { results } = await env.DB.prepare(
     `SELECT document_number, title, heading, subject, relevance, doc_type, agencies, filing_type, status, stage,
             stage_detail, case_numbers, countries, products, effective_on, published_title, summary_zh, summary_en, summary_vi,
-            pi_first_seen_at, pi_filed_at, scheduled_pub_date, published_at, pi_pdf_url, published_url
+            abstract_en, title_zh, abstract_zh, zh_method, pi_first_seen_at, pi_filed_at, scheduled_pub_date, published_at, pi_pdf_url, published_url
        FROM fr_documents
       WHERE (trade_relevant = 1 OR ?) AND pi_first_seen_at >= ?
       ORDER BY pi_first_seen_at DESC LIMIT 500`,
@@ -174,13 +174,16 @@ async function apiCollectorUpdate(req: Request, env: Env): Promise<Response> {
           pdf_parser_version = COALESCE(?12, pdf_parser_version),
           pdf_error = CASE WHEN ?5 = 1 THEN NULL ELSE COALESCE(?13, pdf_error) END,
           resolve_checked_at = COALESCE(?14, resolve_checked_at), updated_at = ?15,
-          summary_zh = COALESCE(?17, summary_zh), summary_en = COALESCE(?18, summary_en), summary_vi = COALESCE(?19, summary_vi)
+          summary_zh = COALESCE(?17, summary_zh), summary_en = COALESCE(?18, summary_en), summary_vi = COALESCE(?19, summary_vi),
+          abstract_en = CASE WHEN ?5 = 1 THEN ?20 ELSE COALESCE(?20, abstract_en) END,
+          zh_version = CASE WHEN ?5 = 1 THEN NULL ELSE zh_version END
         WHERE document_number = ?16`,
     ).bind(status, u.published_at ?? null, u.published_url ?? null, u.published_title ?? null, p,
            u.stage_detail ?? null, arr(u.case_numbers), arr(u.countries), arr(u.products), u.effective_on ?? null,
            u.pdf_checked_at ?? null, Number.isInteger(u.pdf_parser_version) ? u.pdf_parser_version : null,
            u.pdf_error ?? null, u.resolve_checked_at ?? null, ts, u.document_number,
-           u.summary_zh ?? null, u.summary_en ?? null, u.summary_vi ?? null));
+           u.summary_zh ?? null, u.summary_en ?? null, u.summary_vi ?? null,
+           typeof u.abstract_en === "string" ? u.abstract_en.slice(0, 2000) : null));
   }
   for (const r of body.runs || []) stmts.push(runStmt(env, r), ...sourceHealthStmts(env, r));
   if (stmts.length) await env.DB.batch(stmts);
@@ -193,6 +196,49 @@ function sourceHealthStmts(env: Env, r: any): D1PreparedStatement[] {
   return [r.error_type
     ? env.DB.prepare(`UPDATE sources SET last_checked_at=?, consecutive_failures=consecutive_failures+1 WHERE source_id=?`).bind(ts, r.source_id)
     : env.DB.prepare(`UPDATE sources SET last_checked_at=?, last_success_at=?, consecutive_failures=0 WHERE source_id=?`).bind(ts, ts, r.source_id)];
+}
+
+/** Records whose Chinese title is missing or older than the collector's current method. */
+async function apiZhWork(req: Request, url: URL, env: Env): Promise<Response> {
+  if (!env.INGEST_TOKEN || !safeEqual(bearer(req), env.INGEST_TOKEN)) return json({ error: "unauthorized" }, 401);
+  const limit = Math.min(Math.max(Number(url.searchParams.get("limit") || 60), 1), 200);
+  const version = Math.max(Number(url.searchParams.get("version") || 1), 1);
+  // FR documents wait until their PDF has been read, so the abstract can be translated together with the title.
+  const fr = await env.DB.prepare(
+    `SELECT document_number, title, subject, abstract_en FROM fr_documents
+      WHERE trade_relevant = 1 AND status <> 'withdrawn' AND pdf_checked_at IS NOT NULL
+        AND (zh_version IS NULL OR zh_version < ?)
+      ORDER BY pi_first_seen_at DESC LIMIT ?`,
+  ).bind(version, limit).all();
+  const items = await env.DB.prepare(
+    `SELECT item_id, doc_kind, title, summary FROM items
+      WHERE status = 'active' AND (zh_version IS NULL OR zh_version < ?)
+      ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT ?`,
+  ).bind(version, limit).all();
+  return json({ generated_at: nowIso(), fr: fr.results, items: items.results });
+}
+
+async function apiZhUpdate(req: Request, env: Env): Promise<Response> {
+  if (!env.INGEST_TOKEN || !safeEqual(bearer(req), env.INGEST_TOKEN)) return json({ error: "unauthorized" }, 401);
+  const body = (await req.json()) as { fr?: any[]; items?: any[] };
+  const str = (v: unknown, n: number) => (typeof v === "string" && v.trim() ? v.trim().slice(0, n) : null);
+  const method = (v: unknown) => (typeof v === "string" && /^(rule|failed|mt:[\w.\-]{1,40})$/.test(v) ? v : "failed");
+  const ver = (v: unknown) => (Number.isInteger(v) ? (v as number) : 1);
+  const stmts: D1PreparedStatement[] = [];
+  for (const u of (body.fr || []).slice(0, 200)) {
+    if (!u?.document_number) continue;
+    stmts.push(env.DB.prepare(
+      `UPDATE fr_documents SET title_zh = ?, abstract_zh = ?, zh_method = ?, zh_version = ? WHERE document_number = ?`,
+    ).bind(str(u.title_zh, 400), str(u.abstract_zh, 2000), method(u.zh_method), ver(u.zh_version), u.document_number));
+  }
+  for (const u of (body.items || []).slice(0, 200)) {
+    if (!u?.item_id) continue;
+    stmts.push(env.DB.prepare(
+      `UPDATE items SET title_zh = ?, abstract_zh = ?, zh_method = ?, zh_version = ? WHERE item_id = ?`,
+    ).bind(str(u.title_zh, 400), str(u.abstract_zh, 2000), method(u.zh_method), ver(u.zh_version), u.item_id));
+  }
+  if (stmts.length) await env.DB.batch(stmts);
+  return json({ ok: true, fr: (body.fr || []).length, items: (body.items || []).length });
 }
 
 /** Which of these item ids are already stored? Lets collectors skip unchanged items (saves D1 writes). */
@@ -218,9 +264,10 @@ async function apiItems(url: URL, env: Env): Promise<Response> {
   const includeLow = url.searchParams.get("all") === "1";
   const { results } = await env.DB.prepare(
     `SELECT item_id, source_id, doc_kind, canonical_url, title, published_at, first_seen_at, credibility, relevance,
-            tags, extra, summary_zh, summary_en, summary_vi
+            tags, extra, summary_zh, summary_en, summary_vi, title_zh, abstract_zh, zh_method,
+            CASE WHEN doc_kind = 'csms' THEN substr(summary, 1, 600) END AS body_excerpt
        FROM items
-      WHERE first_seen_at >= ? AND status = 'active' AND (? = '' OR doc_kind = ?) AND (relevance >= 0.5 OR ?)
+      WHERE COALESCE(published_at, first_seen_at) >= ? AND status = 'active' AND (? = '' OR doc_kind = ?) AND (relevance >= 0.5 OR ?)
       ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT 300`,
   ).bind(since, kind, kind, includeLow ? 1 : 0).all();
   return json({ days, kind, include_low: includeLow, results });
@@ -232,12 +279,13 @@ async function apiStats(url: URL, env: Env): Promise<Response> {
   const since = new Date(Date.now() - days * 864e5).toISOString();
   const [fr, kinds, frCountries, itemCountries, health] = await env.DB.batch([
     env.DB.prepare(`SELECT COUNT(*) AS n FROM fr_documents WHERE trade_relevant = 1 AND pi_first_seen_at >= ?`).bind(since),
-    env.DB.prepare(`SELECT doc_kind AS kind, COUNT(*) AS n FROM items WHERE first_seen_at >= ? AND relevance >= 0.5
-                    AND status = 'active' GROUP BY doc_kind`).bind(since),
+    env.DB.prepare(`SELECT doc_kind AS kind, COUNT(*) AS n FROM items WHERE COALESCE(published_at, first_seen_at) >= ?
+                    AND relevance >= 0.5 AND status = 'active' GROUP BY doc_kind`).bind(since),
     env.DB.prepare(`SELECT j.value AS country, COUNT(*) AS n FROM fr_documents f, json_each(f.countries) j
                     WHERE f.trade_relevant = 1 AND f.pi_first_seen_at >= ? AND f.countries IS NOT NULL GROUP BY j.value`).bind(since),
     env.DB.prepare(`SELECT e.value AS country, COUNT(DISTINCT e.item_id) AS n FROM item_entities e JOIN items i ON i.item_id = e.item_id
-                    WHERE e.type = 'country' AND i.first_seen_at >= ? AND i.relevance >= 0.5 GROUP BY e.value`).bind(since),
+                    WHERE e.type = 'country' AND COALESCE(i.published_at, i.first_seen_at) >= ? AND i.relevance >= 0.5
+                    GROUP BY e.value`).bind(since),
     env.DB.prepare(`SELECT MAX(last_success_at) AS last_success, SUM(CASE WHEN consecutive_failures > 0 THEN 1 ELSE 0 END) AS failing,
                     COUNT(*) AS sources FROM sources WHERE enabled = 1`),
   ]);
@@ -337,6 +385,8 @@ export default {
     if (req.method === "GET" && url.pathname === "/api/collector/fr-work") return apiCollectorWork(req, url, env);
     if (req.method === "POST" && url.pathname === "/api/collector/fr-update") return apiCollectorUpdate(req, env);
     if (req.method === "POST" && url.pathname === "/api/collector/known") return apiCollectorKnown(req, env);
+    if (req.method === "GET" && url.pathname === "/api/collector/zh-work") return apiZhWork(req, url, env);
+    if (req.method === "POST" && url.pathname === "/api/collector/zh-update") return apiZhUpdate(req, env);
 
     if (!(await isHuman(req, env))) {
       if (url.pathname.startsWith("/api/")) return json({ error: "login required" }, 401);

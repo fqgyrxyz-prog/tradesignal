@@ -8,7 +8,7 @@ const { DatabaseSync } = createRequire(import.meta.url)("node:sqlite");
 
 function fakeD1() {
   const db = new DatabaseSync(":memory:");
-  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql", "0004_main_track.sql", "0005_parser_version.sql", "0006_items_sources.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
+  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql", "0004_main_track.sql", "0005_parser_version.sql", "0006_items_sources.sql", "0007_disable_cross.sql", "0008_chinese.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
   const prep = (sql: string, args: unknown[] = []) => ({
     bind: (...a: unknown[]) => prep(sql, a),
     all: async () => ({ results: db.prepare(sql).all(...(args as any[])) }),
@@ -168,5 +168,40 @@ describe("generic items", () => {
     expect(stats.tiles.fr).toBe(5);
     expect(stats.tiles.csms).toBe(1);
     expect(stats.countries).toEqual({ VN: 2, CN: 1 });
+  });
+});
+
+describe("chinese layer", () => {
+  const call = (env: Env, path: string, init: RequestInit = {}) =>
+    worker.fetch(new Request(`https://x.test${path}`, { ...init, headers: { authorization: "Bearer tok", "content-type": "application/json" } }), env);
+  it("lists records without a current Chinese title and stores translations", async () => {
+    const { db, d1 } = fakeD1();
+    const env = { DB: d1, INGEST_TOKEN: "tok" } as unknown as Env;
+    await pollPublicInspection(env, okFetch);
+    await call(env, "/api/ingest", { method: "POST", body: JSON.stringify({ items: [{ item_id: "c1", source_id: "US-CIT-SLIP",
+      canonical_url: "https://x/c1", title: "CIT Slip Op. 26-1: A v. United States", first_seen_at: "2026-12-14T05:00:00Z",
+      credibility: "A1", relevance: 1, doc_kind: "court_opinion" }] }) });
+    // FR documents only once their PDF has been read
+    let work = (await (await call(env, "/api/collector/zh-work?version=1")).json()) as any;
+    expect(work.fr.length).toBe(0);
+    expect(work.items.map((i: any) => i.item_id)).toEqual(["c1"]);
+    await call(env, "/api/collector/fr-update", { method: "POST", body: JSON.stringify({ updates: [{ document_number: "2099-90002",
+      pdf_parsed: true, pdf_parser_version: 5, pdf_checked_at: "2026-12-14T06:00:00Z", abstract_en: "The Department determines X." }] }) });
+    work = (await (await call(env, "/api/collector/zh-work?version=1")).json()) as any;
+    expect(work.fr.map((d: any) => [d.document_number, d.abstract_en])).toEqual([["2099-90002", "The Department determines X."]]);
+    const r = await call(env, "/api/collector/zh-update", { method: "POST", body: JSON.stringify({
+      fr: [{ document_number: "2099-90002", title_zh: "标题", abstract_zh: "摘要", zh_method: "mt:opus-mt-en-zh", zh_version: 1 }],
+      items: [{ item_id: "c1", title_zh: "国际贸易法院判决", zh_method: "rule; DROP TABLE", zh_version: 1 }] }) });
+    expect(r.status).toBe(200);
+    expect(db.prepare("SELECT title_zh, zh_method FROM fr_documents WHERE document_number='2099-90002'").get())
+      .toEqual({ title_zh: "标题", zh_method: "mt:opus-mt-en-zh" });
+    expect((db.prepare("SELECT zh_method FROM items WHERE item_id='c1'").get() as any).zh_method).toBe("failed");
+    work = (await (await call(env, "/api/collector/zh-work?version=1")).json()) as any;
+    expect(work.fr.length + work.items.length).toBe(0);
+    // a fresh PDF read queues the document for translation again
+    await call(env, "/api/collector/fr-update", { method: "POST", body: JSON.stringify({ updates: [{ document_number: "2099-90002",
+      pdf_parsed: true, pdf_parser_version: 6, pdf_checked_at: "2026-12-15T06:00:00Z", abstract_en: "New." }] }) });
+    work = (await (await call(env, "/api/collector/zh-work?version=1")).json()) as any;
+    expect(work.fr.length).toBe(1);
   });
 });

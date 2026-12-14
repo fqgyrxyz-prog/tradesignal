@@ -126,6 +126,7 @@ def process_document(doc: dict, get: Callable[[str], bytes], today: str) -> dict
                 "countries": facts.countries or None,
                 "products": facts.products or None,
                 "effective_on": effective,
+                "abstract_en": facts.abstract,
                 "pdf_checked_at": now_iso(),
             })
             upd.pop("pdf_error", None)

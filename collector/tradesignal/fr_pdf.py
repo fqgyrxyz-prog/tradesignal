@@ -44,6 +44,7 @@ class NoticeFacts:
     countries: list[str] = field(default_factory=list)
     products: list[str] = field(default_factory=list)
     effective_on: str | None = None
+    abstract: str | None = None          # the notice's own SUMMARY: paragraph (English), if it has one
 
     @property
     def stage_detail(self) -> str | None:
@@ -92,6 +93,25 @@ def parse_effective(text: str) -> str | None:
         return None
 
 
+_SUMMARY = re.compile(r"SUMMARY:\s*(.+?)(?=\n\s*(?:DATES?|EFFECTIVE DATES?|FOR FURTHER INFORMATION|SUPPLEMENTARY INFORMATION|ADDRESSES)\s*:|$)", re.S)
+
+
+def extract_abstract(text: str, limit: int = 1200) -> str | None:
+    """The SUMMARY: paragraph of a Federal Register notice, whitespace-normalised.
+    USITC notices have none (they start with BACKGROUND), so None is a normal answer."""
+    m = _SUMMARY.search(normalize_dashes(text[:12000]))
+    if not m:
+        return None
+    para = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", m.group(1))      # re-join words hyphenated at line ends
+    para = re.sub(r"\s+", " ", para).strip()
+    if len(para) < 40:
+        return None
+    if len(para) > limit:                                           # cut at a sentence end
+        cut = para.rfind(". ", 0, limit)
+        para = para[: cut + 1] if cut > 200 else para[:limit].rstrip() + "…"
+    return para
+
+
 def parse_notice_text(text: str, rules: Rules | None = None) -> NoticeFacts:
     rules = rules or load_rules()
     head = header_block(text)
@@ -107,4 +127,5 @@ def parse_notice_text(text: str, rules: Rules | None = None) -> NoticeFacts:
         countries=sorted({e.value for e in ents if e.type == "country"}),
         products=sorted({e.value for e in ents if e.type == "product"}),
         effective_on=parse_effective(text[:6000]),
+        abstract=extract_abstract(text),
     )
