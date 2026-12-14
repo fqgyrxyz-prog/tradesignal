@@ -53,11 +53,11 @@ jobs:
           else
             git worktree add --orphan -b editorial "$ED"
           fi
-          python -m tradesignal.editorial "$ED"
+          python -m tradesignal.editorial "$ED" ../editorial/outbox
           cd "$ED"
           git add -A
           if git diff --cached --quiet; then echo "no editorial changes"; exit 0; fi
-          git commit -q -m "editorial: refresh queue, apply outbox"
+          git commit -q -m "editorial: refresh queue, record applied outbox files"
           for i in 1 2 3; do
             git push origin editorial && exit 0
             git pull --rebase -q origin editorial || true
