@@ -74,7 +74,18 @@ def test_fr_with_mt_mocked(monkeypatch):
     u = zh.for_fr({"document_number": "2026-25373", "subject": "Certain Oil Country Tubular Goods From Mexico",
                    "abstract_en": "The period of review is November 1, 2023, through October 31, 2024."})
     assert u["title_zh"] == "来自墨西哥的石油专用管材（OCTG）"
-    assert "复审期" in u["abstract_zh"] and u["zh_method"].startswith("mt:") and u["zh_version"] == zh.ZH_VERSION
+    assert u["zh_method"] == "rule" and u["zh_version"] == zh.ZH_VERSION
+
+
+def test_fr_abstract_templates():
+    a = ("The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to "
+         "producers and exporters of certain hot-rolled steel flat products from the Republic of Korea during the period of review "
+         "(POR), January 1, 2024, through December 31, 2024. In addition, Commerce is partially rescinding this review with respect "
+         "to 13 companies. Interested parties are invited to comment on these preliminary results.")
+    assert zh.fr_abstract_rule(a, "来自韩国的热轧扁平钢材") == (
+        "美国商务部初步认定，来自韩国的热轧扁平钢材的生产商和出口商获得了可抵消补贴，复审期为2024年1月1日至2024年12月31日。"
+        "商务部同时部分撤销对 13 家公司的复审。欢迎利害关系方就上述结果提交评论。")
+    assert zh.fr_abstract_rule("Something the patterns do not know.", "X") is None
 
 
 def test_fr_title_partial_keeps_english_product(monkeypatch):

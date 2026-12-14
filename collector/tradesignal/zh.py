@@ -15,7 +15,7 @@ from pathlib import Path
 
 from . import translate
 
-ZH_VERSION = 7          # 2: glossary; 3: segment retry; 4: CSMS terms + codes; 5: numeric placeholders, CSMS title rules; 6: dates/times by rule; 7: placeholder-tolerant check, quota/maintenance rules
+ZH_VERSION = 8          # 2: glossary; 3: segment retry; 4: CSMS terms + codes; 5: numeric placeholders, CSMS title rules; 6: dates/times by rule; 7: quota/maintenance rules; 8: FR abstracts by sentence templates (MT mangles placeholders in long text)
 
 FAILURES: list[dict] = []   # why texts were kept in English during this run (printed in the run log)
 
@@ -371,17 +371,86 @@ def for_item(row: dict) -> dict | None:
             "zh_method": translate.METHOD if t else "failed", "zh_version": ZH_VERSION}
 
 
+# --- FR abstracts by sentence templates ------------------------------------------------------------
+# The local model rewrites placeholders in long legal sentences (seen in the run log: XQZC -> XC, invented
+# numbers), so FR SUMMARY paragraphs are rendered sentence by sentence from fixed patterns instead.
+# Only sentences that match a pattern are rendered; the rest are left out and the original is one click away.
+_COMMERCE = r"(?:The\s+)?(?:U\.S\.\s+)?(?:Department of Commerce|Commerce)(?:\s*\(Commerce\))?"
+_WHEN = {"preliminarily": "初步", "finally": "最终", "": ""}
+
+
+def _period(text: str) -> str | None:
+    m = re.search(r"(?i)period of (review|investigation)[^.]*?(" + _DATE.pattern[4:] + r")[,\s]+through\s+(" + _DATE.pattern[4:] + ")", text)
+    if not m:
+        return None
+    d = [_DATE.sub(_date_zh, x) for x in (m.group(2), m.group(7))]
+    return f"{'复审期' if m.group(1).lower() == 'review' else '调查期'}为{d[0]}至{d[1]}"
+
+
+def fr_abstract_rule(abstract: str, subject_zh: str, kind: str | None = None) -> str | None:
+    text = re.sub(r"\s+", " ", abstract or "").strip()
+    if not text:
+        return None
+    out: list[str] = []
+    period = _period(text)
+    for sent in translate.split_sentences(text):
+        m = re.match(rf"(?i){_COMMERCE}\s+(preliminarily |finally )?determines? that .*?(?:were|have been) made at "
+                     r"(?:prices below normal value|less than (?:normal|fair) value)", sent)
+        if m:
+            when = _WHEN[(m.group(1) or "").strip().lower()]
+            out.append(f"美国商务部{when}认定，{subject_zh}存在以低于正常价值销售（倾销）的情况" + (f"，{period}" if period else "") + "。")
+            continue
+        m = re.match(rf"(?i){_COMMERCE}\s+(preliminarily |finally )?determines? that countervailable subsidies (?:were|are being|have been) provided", sent)
+        if m:
+            when = _WHEN[(m.group(1) or "").strip().lower()]
+            out.append(f"美国商务部{when}认定，{subject_zh}的生产商和出口商获得了可抵消补贴" + (f"，{period}" if period else "") + "。")
+            continue
+        m = re.search(r"(?i)(partially )?rescind(?:ing|s)? (?:this|the) (?:administrative )?review(?: with respect to| for)? (\d+|one|two|three|four|five|six|seven|eight|nine|ten) compan", sent)
+        if m:
+            n = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}.get(m.group(2).lower(), m.group(2))
+            out.append(f"商务部同时{'部分' if m.group(1) else ''}撤销对 {n} 家公司的复审。")
+            continue
+        if re.search(r"(?i)interested parties are invited to comment|invite interested parties to comment", sent):
+            out.append("欢迎利害关系方就上述结果提交评论。")
+            continue
+        m = re.search(r"(?i)amending the (final|preliminary) results.*?to correct (?:a |certain )?ministerial errors?", sent)
+        if m:
+            out.append(f"美国商务部正在修正{subject_zh}相关复审的{'最终' if m.group(1).lower() == 'final' else '初步'}结果，以更正计算或文书性错误（ministerial errors）" + (f"；{period}" if period else "") + "。")
+            continue
+        m = re.search(r"(?i)is issuing (?:an? )?(antidumping|countervailing)(?: duty)? orders? on", sent)
+        if m:
+            out.append(f"基于美国商务部和美国国际贸易委员会的肯定性终裁，商务部对{subject_zh}发布{'反倾销' if m.group(1).lower() == 'antidumping' else '反补贴'}税令。")
+            continue
+        m = re.search(r"(?i)revocation of the .*?orders? would (?:be )?likely (?:to )?lead to (?:the )?continuation or recurrence of (dumping|countervailable subsidies)", sent)
+        if m:
+            what = "倾销" if m.group(1).lower() == "dumping" else "可抵消补贴"
+            out.append(f"美国商务部认定，若撤销对{subject_zh}的现行税令，可能导致{what}继续或再度发生。")
+            continue
+        m = re.search(r"(?i)\b(is|are) initiating (?:a |an )?(less-than-fair-value|antidumping duty|countervailing duty|circumvention|changed circumstances|new shipper) (investigation|inquiry|review)", sent)
+        if m:
+            label = {"less-than-fair-value": "反倾销（低于公平价值）", "antidumping duty": "反倾销", "countervailing duty": "反补贴",
+                     "circumvention": "反规避", "changed circumstances": "情势变更", "new shipper": "新出口商"}[m.group(2).lower()]
+            out.append(f"美国商务部对{subject_zh}发起{label}{'调查' if m.group(3).lower() != 'review' else '复审'}。")
+            continue
+    # de-duplicate (the period may be appended twice)
+    seen, uniq = set(), []
+    for o in out:
+        if o not in seen:
+            seen.add(o)
+            uniq.append(o)
+    return "".join(uniq) or None
+
+
 def for_fr(doc: dict) -> dict | None:
     """doc: document_number, subject, title, abstract_en."""
     subject = doc.get("subject") or doc.get("title")
     rule = fr_title_rule(subject)
-    if not translate.available():
-        if rule and not doc.get("abstract_en"):
-            return {"document_number": doc["document_number"], "title_zh": rule, "abstract_zh": None,
-                    "zh_method": "rule", "zh_version": ZH_VERSION}
+    t = rule or (fr_title_partial(subject) if translate.available() else None) or \
+        (_mt(subject, doc["document_number"]) if translate.available() else None)
+    if not t and not translate.available():
         return None
-    t = rule or fr_title_partial(subject) or _mt(subject, doc["document_number"])
-    a = _mt(doc.get("abstract_en"), doc["document_number"] + ":abstract") if doc.get("abstract_en") else None
-    method = translate.METHOD if (a or (t and not rule)) else ("rule" if rule else "failed")
+    subj_zh = rule or (t if t and not re.search(r"[A-Za-z]{4,}", t) else None) or f"涉案产品（{subject}）"
+    a = fr_abstract_rule(doc.get("abstract_en") or "", subj_zh)
+    method = "rule" if rule else (translate.METHOD if t else "failed")
     return {"document_number": doc["document_number"], "title_zh": t, "abstract_zh": a,
             "zh_method": method, "zh_version": ZH_VERSION}
