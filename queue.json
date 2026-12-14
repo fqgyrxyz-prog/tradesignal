@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:19:24Z",
+ "generated_at": "2026-12-14T21:38:53Z",
  "fr": [
   {
    "document_number": "2026-25429",
@@ -158,18 +158,6 @@
    "title_zh": "国际贸易法院判决 Slip Op. 26-135：American All. for Solar Mfg. Trade Comm. 诉 美国",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "0ee580547270a3ac3c7124961dff1928b427ab3f",
-   "doc_kind": "csms",
-   "source_id": "US-CBP-CSMS",
-   "title": "CSMS #70329550 - ACE Statement Issue",
-   "body": "Cargo Systems Messaging Service CSMS # 70329550 - ACE Statement Issue On October 28th and October 29th, certain trade participants may have received statements in error. CBP has addressed this issue in ACE. The following guidance is being sent to assist the affected trade participants. If filers have recently received statements for July 29th or July 30th, these should be ignored. If filers attempt to authorize the statement generated erroneously, it will be rejected. For some entry summaries that were submitted to CBP on October 23rd, 27th, or 28th with a scheduled statement print date [JR1.1]on or before October 30th, filers may have received two statements. In this instance, they can either reschedule the entry summary to a different statement date or use ACE Reports, specifically the REV-104 Daily Statement Entry Summary List report, to identify the correct statement number. For some entry summaries that were submitted to CBP on October 23rd, 27th, or 28th but are scheduled for a future date, filers may have received statements prior to the scheduled print date. Filers should ignore these statements. The correct statement will automatically be sent on the appropriate scheduled statement date. Filers are encouraged to confirm their scheduled statement print date. Additionally, if filers receive errors submitting a payment authorization (via RM EDI) or think they received a statement in error, they should use the REV-104 report referenced above to confirm that the statement",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43124ce",
-   "seen": "2026-10-30T20:23:26Z",
-   "title_zh": "CSMS #70329550：ACE 声明问题",
-   "abstract_zh": "10月28日和29日,某些贸易参与者可能收到错误的报表。海关和边境保护局已在ACE中处理这一问题。以下指引人被派往援助受影响的贸易参与者。如果申报人最近收到7月29日或7月30日的声明,这些声明应不予理睬。如果申报人试图授权错误生成的报表,则该报表将被否决。",
-   "zh_method": "mt:opus-mt-en-zh"
   }
  ]
 }
