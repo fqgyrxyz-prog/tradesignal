@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:08:54Z",
+ "generated_at": "2026-12-14T11:25:25Z",
  "fr": [
   {
    "document_number": "2026-25274",
@@ -92,21 +92,6 @@
    "seen": "2026-12-14T03:30:55Z"
   },
   {
-   "document_number": "2026-25318",
-   "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Glass Substrates for Liquid Crystal Displays, Products Containing the Same, and  Methods for Manufacturing the Same",
-   "subject": "Certain Glass Substrates for Liquid Crystal Displays, Products Containing the Same, and  Methods for Manufacturing the Same",
-   "agencies": "[\"International Trade Commission\"]",
-   "stage_detail": "section_337:final",
-   "case_numbers": "[\"337-TA-1433\"]",
-   "countries": null,
-   "abstract_en": "Notice is hereby given that the U.S. International Trade Commission (“Commission”) has found a violation of section 337 in the above-captioned investigation. The Commission has determined to issue a limited exclusion order (“LEO”) prohibiting the unlicensed entry of certain glass substrates for liquid crystal displays, products containing the same, and methods for manufacturing the same that are manufactured by or on behalf of, or imported by or on behalf of, certain respondents. The investigation is terminated. FOR FURTHER INFORMATION CONTACT: Panyin A. Hughes, Esq., Office of the General Counsel, U.S. International Trade Commission, 500 E Street S.W., Washington, D.C. 20436, telephone (202) 205-3042. Copies of non-confidential documents filed in connection with this investigation may be viewed on the Commission’s electronic docket (EDIS) at https://edis.usitc.gov. For help accessing EDIS, please email EDIS3Help@usitc.gov. General information concerning the Commission may also be obtained by accessing its Internet server at https://www.usitc.gov.",
-   "title_zh": "液晶显示器、含有相同内容的产品和制造相同内容的方法的某些玻璃子质",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
-   "url": "https://public-inspection.federalregister.gov/2026-25318.pdf",
-   "seen": "2026-12-14T03:30:55Z"
-  },
-  {
    "document_number": "2026-25322",
    "title": "Limitation of Duty-free Imports of Apparel Articles Assembled in Haiti under the Caribbean Basin Economic Recovery Act",
    "subject": "Limitation of Duty-free Imports of Apparel Articles Assembled in Haiti under the Caribbean Basin Economic Recovery Act",
@@ -149,21 +134,6 @@
    "abstract_zh": "美国商务部正在修正来自墨西哥的石油专用管材（OCTG）相关复审的最终结果，以更正计算或文书性错误（ministerial errors）；复审期为2023年11月1日至2024年10月31日。",
    "zh_method": "rule",
    "url": "https://public-inspection.federalregister.gov/2026-25373.pdf",
-   "seen": "2026-12-14T03:30:55Z"
-  },
-  {
-   "document_number": "2026-25374",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, from the People's Republic of China",
-   "subject": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, from the People's Republic of China",
-   "agencies": "[\"International Trade Administration\"]",
-   "stage_detail": "admin_review:final",
-   "case_numbers": "[\"C-570-980\"]",
-   "countries": "[\"CN\"]",
-   "abstract_en": "The U.S. Department of Commerce (Commerce) determines that countervailable subsidies are being provided to producers/exporters of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells), from the People’s Republic of China (China) during the period of review (POR) January 1, 2023, through December 31, 2023.",
-   "title_zh": "来自中国的晶体硅光伏电池（无论是否组装成组件）,（Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules,）",
-   "abstract_zh": "美国商务部认定，涉案产品（Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, from the People's Republic of China）的生产商和出口商获得了可抵消补贴，复审期为2023年1月1日至2023年12月31日。",
-   "zh_method": "mt:opus-mt-en-zh",
-   "url": "https://public-inspection.federalregister.gov/2026-25374.pdf",
    "seen": "2026-12-14T03:30:55Z"
   },
   {
@@ -212,21 +182,6 @@
    "seen": "2026-12-14T03:30:55Z"
   },
   {
-   "document_number": "2026-25491",
-   "title": "Procedures to Apply for Company-Specific Onshoring Agreements to Obtain Tariff Adjustments for Unmanned Aircraft Systems under Proclamation 11055",
-   "subject": "Procedures to Apply for Company-Specific Onshoring Agreements to Obtain Tariff Adjustments for Unmanned Aircraft Systems under Proclamation 11055",
-   "agencies": "[\"Industry and Security Bureau\"]",
-   "stage_detail": null,
-   "case_numbers": null,
-   "countries": null,
-   "abstract_en": "This notice announces the procedures for companies that manufacture Unmanned Aircraft Systems (UAS) and UAS components to apply for company-specific agreements with the Department of Commerce (Commerce) to onshore in the United States manufacturing of such products. Companies that enter into such agreements are eligible for a reduction of Section 232 Tariffs for imports of their UAS and UAS components.",
-   "title_zh": "申请具体公司船运协议的程序,以获得关税项对公告 11055岁以下无人驾驶飞机系统的调整",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
-   "url": "https://public-inspection.federalregister.gov/2026-25491.pdf",
-   "seen": "2026-12-14T03:30:55Z"
-  },
-  {
    "document_number": "2026-25552",
    "title": "Section 232 National Security Investigation of Imports of Batteries and their Derivatives",
    "subject": "Section 232 National Security Investigation of Imports of Batteries and their Derivatives",
@@ -243,18 +198,6 @@
   }
  ],
  "items": [
-  {
-   "item_id": "b21df25085190a97ebeb314dd5abc978d5095a17",
-   "doc_kind": "csms",
-   "source_id": "US-CBP-CSMS",
-   "title": "CSMS #70652318 - Flexibility for Initial Implementation of the Interim Final Rule (IFR) for Heightened Requirements for Foreign Importers of Record",
-   "body": "Cargo Systems Messaging Service CSMS # 70652318 - Flexibility for Initial Implementation of the Interim Final Rule (IFR) for Heightened Requirements for Foreign Importers of Record U.S. Customs and Border Protection (CBP) is announcing flexibility for initial implementation of the Interim Final Rule (IFR) for Heightened Requirements for Foreign Importers of Record, which was published on November 6, 2026 and becomes effective on January 5, 2027. CBP is adopting a flexible approach during the initial implementation of this rule to support a smooth transition for the trade community while maintaining supply chain security. Key areas of transition support include: Temporary Customs Trade Partnership Against Terrorism (CTPAT) Exemption for Brokers: Foreign importers of record (IORs) will be temporarily permitted to enter goods into the United States using either a CTPAT certified or CTPAT validated licensed customs broker. CBP will establish and publicly announce a reasonable cutoff date by which a broker must submit a CTPAT application to be eligible for this temporary exemption. Phased Enforcement: Beginning January 5, 2027 , IORs must declare whether they qualify as a U.S. or foreign IOR. During the phased enforcement period, the Automated Commercial Environment (ACE) will generate warning messages until May 5, 2027, instead of rejecting entries. CBP will continue to provide guidance, FAQs, and updates regarding these requirements. Visit Strengthening Customs Enforcement webpa",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e",
-   "seen": "2026-12-11T19:54:24Z",
-   "title_zh": "CSMS #70652318：初步执行第关于境外登记进口商强化要求的临时最终规则（IFR）号决定的灵活性",
-   "abstract_zh": "第美国海关与边境保护局（CBP）号公告宣布了初步实施第关于境外登记进口商强化要求的临时最终规则（IFR）号公告的灵活性,该公告于2026年11月6日年公布,并于2027年1月5日年生效。",
-   "zh_method": "mt:opus-mt-en-zh"
-  },
   {
    "item_id": "0335c8b8e12a78bfafbaa91b506b6f4712d71e0f",
    "doc_kind": "court_opinion",
@@ -505,18 +448,6 @@
    "seen": "2026-11-13T21:36:13Z",
    "title_zh": "CSMS #70435061：协调制度更新（HSU）2627",
    "abstract_zh": "在2026年11月10日上创建,包含2个统一的关税记录和6个ABI记录。 HSU 2627包含301 条款中国排除扩展更新。详情请见联邦登记处:公共监察产品排除扩展: 中国与技术转让、知识产权和创新有关的法律、政策和做法",
-   "zh_method": "mt:opus-mt-en-zh"
-  },
-  {
-   "item_id": "507146962ecb09fa18e75cac9dc295cf08cc57f1",
-   "doc_kind": "csms",
-   "source_id": "US-CBP-CSMS",
-   "title": "CSMS #70435180 - Updated Guidance #5: Implementation of Jones Act Waiver issued to the Department of War, dated March 17, 2026",
-   "body": "Cargo Systems Messaging Service CSMS # 70435180 - Updated Guidance #5: Implementation of Jones Act Waiver issued to the Department of War, dated March 17, 2026 U.S. Customs and Border Protection (CBP) is providing updated guidance to CSMS #68096516, CSMS #68180454, CSMS #68370692, CSMS #68448732; and CSMS #69519766. This guidance serves as notice that the Department of Homeland Security (DHS) has approved a third extension of the waiver, dated March 17, 2026, at the request of the Department of War (DOW). The waiver will be extended for an additional 90-day period commencing on November 16, 2026, at 12:00 a.m. Eastern Time. CBP has determined that to be compliant with the extended waiver, any covered product must be loaded onboard the relevant vessel before the deadline expires at 11:59 pm Eastern Time on Sunday, February 14, 2027. With notice of this extension, CBP is also providing the list of potentially covered products (attached) as of November 16, 2026. The process for this waiver continues as follows. Prior to initiating a voyage, any member of the trade community who considers conducting a transportation on a foreign-flag vessel authorized under the parameters of the November 16, 2026, waiver, must first send a written request, with the subject line “VESSEL AVAILABILITY REQUEST,” to DOW ( osd.mc-alex.ousd-a-s.mesg.jones-act-waivers@mail.mil ) , MARAD ( marad.milcargo@dot.gov ), and, for situational awareness only, CBP ( jonesact@cbp.dhs.gov ) with the following inform",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/432c16c",
-   "seen": "2026-11-13T21:29:14Z",
-   "title_zh": "CSMS #70435180：更新指引#5:2026年3月17日号发给美国战争部号船的《琼斯法案》豁免号船的执行情况",
-   "abstract_zh": "美国海关与边境保护局（CBP）向......提供更新指引至......;和。这份指引号通知表明,国土安全部已应美国战争部号命令的要求,批准第三次延长日期为2026年3月17日号的豁免。豁免将再延长90天,从2026年11月16日起至上午12:00起。",
    "zh_method": "mt:opus-mt-en-zh"
   },
   {
