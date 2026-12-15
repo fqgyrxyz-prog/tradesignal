@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:10:22Z",
+ "generated_at": "2026-12-15T05:41:15Z",
  "fr": [],
  "items": [
   {
@@ -95,6 +95,90 @@
    "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1111_bulletin_vol_60_no_36.pdf#page=1",
    "seen": "2026-11-11",
    "title_zh": "海关公报 60-36：享有许可证的马耳他快艇",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "e00a6eddffe250cf2813b844a6d01d6f08c9c9a2",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "Customs Bulletin and Decisions Vol. 60, No. 35 (2026-11-04)",
+   "body": "Notices: Accreditation of Sgs North America, Inc. (Reserve, LA), as a Commercial Laboratory; Accreditation and Approval of Sgs North America, Inc. (Carteret, NJ), as a Commercial Gauger and Laboratory; Accreditation and Approval of Amspec, LLC (La Porte, TX), as a Commercial Gauger and Laboratory; Accreditation and Approval of Sgs North America, Inc. (St. Rose, LA), as a Commercial Gauger and Laboratory; Modification of the Test of the New Electronic Informal Entry Process for Mail; Indefinite Suspension of the De Minimis Exemption for Mail Shipments and New Postal Informal Entry Process; Delayed Compliance Extension",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf",
+   "seen": "2026-11-04",
+   "title_zh": "海关公报 第 60 卷第 35 期（2026年11月4日）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "a39b564e69229149d7f377d5e6223a9b3f09fe6e",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-35: Accreditation of Sgs North America, Inc. (Reserve, LA), as a Commercial Laboratory",
+   "body": "ACTION: Notice of accreditation of SGS North America, Inc. (Reserve, LA), as a commercial laboratory. SUMMARY: Notice is hereby given, pursuant to CBP regulations, that SGS North America, Inc. (Reserve, LA), has been accredited to test petroleum and certain petroleum products for customs purposes for the next three years as of May 28, 2025.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=1",
+   "seen": "2026-11-04",
+   "title_zh": "海关公报 60-35：认可北美Sgs公司(保留地,洛杉矶)为商业实验室",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "364a4d0934ba3da3260981dac27256936f0fea8a",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-35: Accreditation and Approval of Sgs North America, Inc. (Carteret, NJ), as a Commercial Gauger and Laboratory",
+   "body": "ACTION: Notice of accreditation and approval of SGS North America, Inc. (Carteret, NJ), as a commercial gauger and laboratory. SUMMARY: Notice is hereby given, pursuant to CBP regulations, that SGS North America, Inc. (Carteret, NJ), has been approved to gauge petroleum and certain petroleum products and accredited to test petroleum and certain petroleum products for customs purposes for the next three years as of September 5, 2025.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=3",
+   "seen": "2026-11-04",
+   "title_zh": "海关公报 60-35：北美Sgs公司(Carteret,NJ)作为商用高格公司和实验室的认证和核准",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "f0f2966bf43c0d1dec78b41afb0ebc9bb3746be7",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-35: Accreditation and Approval of Amspec, LLC (La Porte, TX), as a Commercial Gauger and Laboratory",
+   "body": "ACTION: Notice of accreditation and approval of AmSpec, LLC (La Porte, TX), as a commercial gauger and laboratory. SUMMARY: Notice is hereby given, pursuant to CBP regulations, that AmSpec, LLC (La Porte, TX), has been approved to gauge petroleum and certain petroleum products and accredited to test petroleum and certain petroleum products for customs purposes for the next three years as of July 7, 2026.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=6",
+   "seen": "2026-11-04",
+   "title_zh": "海关公报 60-35：认证和批准Ampec、LLC(La Porte、TX)作为商业实验室",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "18c1ee1c98c82f6632ff0ffdb05c3c594503dea0",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-35: Accreditation and Approval of Sgs North America, Inc. (St. Rose, LA), as a Commercial Gauger and Laboratory",
+   "body": "ACTION: Notice of accreditation and approval of SGS North America, Inc. (St. Rose, LA), as a commercial gauger and laboratory. SUMMARY: Notice is hereby given, pursuant to CBP regulations, that SGS North America, Inc. (St. Rose, LA), has been approved to gauge petroleum and certain petroleum products and accredited to test petroleum and certain petroleum products for customs purposes for the next three years as of May 29, 2025.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=8",
+   "seen": "2026-11-04",
+   "title_zh": "海关公报 60-35：北美Sgs股份有限公司(圣罗斯,洛杉矶)作为商用高格公司和实验室的认证和核准",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "bbf07516b4a586721c6980244806f0fa7cb6d0dd",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-35: Modification of the Test of the New Electronic Informal Entry Process for Mail",
+   "body": "ACTION: General notice. SUMMARY: This document announces that U.S. Customs and Border Protection (CBP) is modifying the test of the new electronic informal entry type for merchandise entering the United States through the international mail process to permit transmission of the entry with or without electronic Partner Government Agency (PGA) data.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=11",
+   "seen": "2026-11-04",
+   "title_zh": "海关公报 60-35：修改邮件新的非正式电子输入程序测试",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "b9826dd8e2a31aaaaf70e43d16eb681ea38fab42",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-35: Indefinite Suspension of the De Minimis Exemption for Mail Shipments and New Postal Informal Entry Process; Delayed Compliance Extension",
+   "body": "ACTION: Final rule; extension of compliance date. SUMMARY: This document announces that U.S. Customs and Border Protection (CBP) will extend the compliance date for the regulatory provisions mandating the formal entry of merchandise arriving through the international postal network that is subject to partner government agency requirements, subject to duties under Chapter 98 or Chapter 99 of the Harmonized Tariff Schedule of the United States (HTSUS), or for which duty-free treatment is claimed under Chapter 98 of the HTSUS or pursuant to a Free Trade Agreement, which were published in the Federal Register on June 24, 2026. We believe the public will benefit from more time to prepare for compliance with these changes.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=13",
+   "seen": "2026-11-04",
+   "title_zh": "海关公报 60-35：无限期暂停对小额豁免号邮件的豁免和新的邮政非正式入境程序;推迟履约延期",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
   },
