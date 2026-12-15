@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:36:05Z",
+ "generated_at": "2026-12-15T04:48:30Z",
  "fr": [],
  "items": [
   {
@@ -63,16 +63,154 @@
    "zh_method": "mt:opus-mt-en-zh"
   },
   {
-   "item_id": "0f420185a13586781b7718711d1d4b33bf1c93b0",
+   "item_id": "5a86e55d8c714a15e8226f2e6be25eb892b411d5",
    "doc_kind": "customs_bulletin",
    "source_id": "US-CBP-BULLETIN",
-   "title": "Customs Bulletin and Decisions Vol. 60, No. 39 (2026-12-02)",
-   "body": "No CBP notices found",
-   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1202_bulletin_vol_60_no_39.pdf",
-   "seen": "2026-12-02",
-   "title_zh": "海关公报 第 60 卷第 39 期（2026年12月2日）",
+   "title": "Customs Bulletin and Decisions Vol. 60, No. 38 (2026-11-25)",
+   "body": "Notices: Heightened Requirements for Foreign Importers of Record; Revocation of One Ruling Letter and Revocation of Treatment Relating to the Country of Origin of Outdoor Split Air Conditioning Units; Document Image System (Dis) Pilot for Used Self-propelled Vehicles Export Document Submission: Renewal of Test",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1125_bulletin_vol_60_no_38.pdf",
+   "seen": "2026-11-25",
+   "title_zh": "海关公报 第 60 卷第 38 期（2026年11月25日）",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "8ee385068195ae9dece3f347efb1ae38a2a5cd06",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-38: Heightened Requirements for Foreign Importers of Record",
+   "body": "ACTION: Interim ﬁnal rule; request for comments. SUMMARY: This document amends the U.S. Customs and Border Protection (CBP) regulations, consistent with Section 2 of Executive Order 14411, ‘‘Strengthening Customs Enforcement,’’ by establishing new requirements for foreign importers of record (IORs) when making entry, and corresponding responsibilities for licensed customs brokers with regard to their clients. The new regulations also set forth consequences for foreign IORs and customs brokers who fail to comply with the new requirements.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1125_bulletin_vol_60_no_38.pdf#page=1",
+   "seen": "2026-11-25",
+   "title_zh": "海关公报 60-38：境外登记进口商强化要求",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "c47cde2025b46e6633a92b7f88aee6458ce89088",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-38: Revocation of One Ruling Letter and Revocation of Treatment Relating to the Country of Origin of Outdoor Split Air Conditioning Units",
+   "body": "ACTION: Notice of revocation of one ruling letter, and of revocation of treatment relating to the country of origin of outdoor split air conditioning units. SUMMARY: Pursuant to section 625(c), Tariff Act of 1930 (19 U.S.C. § 1625(c)), as amended by section 623 of title VI (Customs Modernization) of the North American Free Trade Agreement Implementation Act (Pub. L. 103–182, 107 Stat. 2057), this notice advises interested parties that U.S. Customs and Border Protection (CBP) is revoking one ruling letter concerning the country of origin of outdoor split air conditioning units under the Harmonized Tariff Schedule of the United States (HTSUS). Similarly, CBP is revoking any treatment previously accorded by CBP to substantially identical transactions. Notice of the proposed action was published in the Customs Bulletin, Vol. 60, No. 27, September 9, 2026. No comments were received in response to that notice.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1125_bulletin_vol_60_no_38.pdf#page=71",
+   "seen": "2026-11-25",
+   "title_zh": "海关公报 60-38：撤销一份裁定函及撤销相关待遇（室外分开式空调设备（Outdoor Split Air Conditioning Units）的原产国认定）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "9c1a2f830a8411452a1e3d8971093276ce60104c",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-38: Document Image System (Dis) Pilot for Used Self-propelled Vehicles Export Document Submission: Renewal of Test",
+   "body": "ACTION: General notice. SUMMARY: This notice announces that U.S. Customs and Border Protection (CBP) is renewing the Document Image System (DIS) Pilot for Used Self-Propelled Vehicles (USPV) Export Document Submission (DIS USPV Test) for an additional two years. This voluntary pilot evaluates the feasibility of using the DIS to allow participants to submit the required vehicle ownership documentation for USPVs to CBP. This notice includes a description of the pilot, the eligibility requirements for participation, and invites public comment on any aspect of the pilot.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1125_bulletin_vol_60_no_38.pdf#page=78",
+   "seen": "2026-11-25",
+   "title_zh": "海关公报 60-38：废旧自行推进车辆出口文件提交文档文档的文档图像系统(Dis)试点项目:测试的更新",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "efa59ef2061a1937fcbb322b814ffafd27d47bc5",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "Customs Bulletin and Decisions Vol. 60, No. 37 (2026-11-18)",
+   "body": "Notices: Announcement of the Client Representative Technical Assistance Portal (Crtap) Test",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1118_bulletin_vol_60_no_37.pdf",
+   "seen": "2026-11-18",
+   "title_zh": "海关公报 第 60 卷第 37 期（2026年11月18日）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "9f6a9b7e9804fc25f19e41c3faf5564dcccb8f6d",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-37: Announcement of the Client Representative Technical Assistance Portal (Crtap) Test",
+   "body": "ACTION: General notice. SUMMARY: This document announces that U.S. Customs and Border Protection (CBP) will conduct a test regarding the Client Representative Technical Assistance Portal (CRTAP), a new case management system that is designed to provide a secure centralized location and standardized method for information capture, that may replace the submission of technical assistance requests by telephone or by email. This voluntary test will permit CBP to examine whether the CRTAP meets its intended use and function. This notice describes the test, invites trade members to participate, and sets forth participation criteria.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1118_bulletin_vol_60_no_37.pdf#page=1",
+   "seen": "2026-11-18",
+   "title_zh": "海关公报 60-37：公布客户代表技术援助门户(Crtap)测试",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "28f6cd59fcd76714c11107a33b7ab1bf6f99e7b7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "India - US trade deal provides safeguards against future tariffs : Trade Minister Piyush Goyal",
+   "body": null,
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-provides-safeguards-against-future-tariffs-trade-minister-piyush-goyal-says/articleshow/136745108.cms",
+   "extra": "{\"domain\":\"economictimes.indiatimes.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-15T03:30:00Z",
+   "title_zh": "印度 - 美国贸易协议针对未来关税提供保障:贸易部长Piyush Goyal",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "608aa003cd5cef6c21ee920006cbd355b9cee8c9",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US , India sign trade deal worth $500bn on G20 summit sidelines",
+   "body": null,
+   "url": "https://geo.tv/latest/695113-us-india-sign-trade-deal-worth-500bn-on-g20-summit-sidelines",
+   "extra": "{\"domain\":\"geo.tv\",\"sourcecountry\":\"Pakistan\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-15T03:30:00Z",
+   "title_zh": "美国,印度签署交易价值500bn 在G20峰会旁",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "a55502230c1e30314bb9581d5442ea6ab20e8514",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Sheinbaum rules out US - Mexico trade deal during G20",
+   "body": null,
+   "url": "https://jamaicaobserver.com/2026/12/14/sheinbaum-rules-us-mexico-trade-deal-g20",
+   "extra": "{\"domain\":\"jamaicaobserver.com\",\"sourcecountry\":\"Jamaica\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-15T03:30:00Z",
+   "title_zh": "Sheinbaum在G20期间排除了美国 - 墨西哥的交易",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "f427593b935b1aad8603ad65177003c5c9a355dd",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump and To Lam sign gold standard US - Vietnam trade deal , vowing tariff cuts and major purchases",
+   "body": null,
+   "url": "https://news.webindia123.com/news/Articles/World/20261215/4532832.html",
+   "extra": "{\"domain\":\"news.webindia123.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-15T03:30:00Z",
+   "title_zh": "Trump和To Lam签署黄金标准美国 - 越南交易, 誓言削减关税和大宗采购",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "2e504f71ce6d4efbb1334a393bf6a7f5f5e443b3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "17 % US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
+   "body": null,
+   "url": "https://bangladeshsun.com/news/279504005/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal",
+   "extra": "{\"domain\":\"bangladeshsun.com\",\"sourcecountry\":\"Bangladesh\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-15T03:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "failed"
+  },
+  {
+   "item_id": "9fa58e51b6fe0839ed756be220e49317d67d0f8e",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "India - US trade pact to open wider Indian market for American companies : USISPF",
+   "body": null,
+   "url": "https://news.webindia123.com/news/Articles/Business/20261215/4532838.html",
+   "extra": "{\"domain\":\"news.webindia123.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-15T03:30:00Z",
+   "title_zh": "印度 - 美国贸易协定,为美国公司开放更广泛的印度市场:Usispf",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
   }
  ]
 }
