@@ -28,6 +28,7 @@
 - [x] 中文显示层（2026-12-14）：规则 + 术语表（`config/glossary_zh.json`）+ 本地开源机器翻译（数字与术语核对，迁移 0008）；FR 摘要按固定句式生成
 - [x] 中文编辑层（2026-12-14）：Claude 定时任务每日 07:47 / 12:47 撰写中文标题与摘要；经 `editorial` 分支（待写清单）与 `editorial/outbox/`（成果，由 Victor 推送）交换，`EDITOR_TOKEN` 仅能写中文字段
 - [ ] M2b 全球贸易快讯（GDELT DOC 2.0，迁移 0012）：5 组主题检索、每 30 分钟、只存标题与链接（B2 媒体报道）；标题同时含贸易措施与美国才显示；同稿多发按标题相似度合并；待 GitHub 首跑确认
+- [ ] M2d USITC 新立案（IDS 开放数据 ids.usitc.gov/investigations.json，迁移 0014）：近 45 天立案的 701/731、337、201、332 调查；数据结构首跑后按 diagnostics/itc_ids_schema.json 校正
 - [ ] M2c CBP 海关公报（Customs Bulletin and Decisions，迁移 0009）：代码与测试完成（合成样本），待 GitHub 首跑确认 www.cbp.gov 是否允许访问；若返回 403，在 `config/rules.json` 将 `bulletin.enabled` 设为 false
 
 ## 本地测试

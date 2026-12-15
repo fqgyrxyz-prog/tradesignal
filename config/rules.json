@@ -711,5 +711,9 @@
   "gdelt": {
     "enabled": true,
     "_note": "GDELT DOC 2.0 global news (titles and links only). Topic queries live in collector/tradesignal/sources/gdelt.py."
+  },
+  "itc_ids": {
+    "enabled": true,
+    "_note": "USITC Investigations Database System open data (ids.usitc.gov/investigations.json): new investigations in the last 45 days."
   }
 }

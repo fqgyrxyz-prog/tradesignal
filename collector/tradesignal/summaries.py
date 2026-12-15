@@ -53,6 +53,8 @@ SOURCE_KIND = {
     "csms": ("CBP 执行通知（CSMS）", "CBP CSMS message", "Thông báo CSMS của CBP"),
     "court_opinion": ("美国国际贸易法院判决", "U.S. Court of International Trade opinion", "Phán quyết của Tòa Thương mại Quốc tế Hoa Kỳ"),
     "customs_ruling": ("CBP 海关裁定", "CBP customs ruling", "Quyết định hải quan của CBP"),
+    "itc_case": ("USITC 新立案（调查数据库 IDS）", "New USITC investigation (Investigations Database System)",
+                 "Vụ điều tra mới của USITC (cơ sở dữ liệu IDS)"),
     "news": ("媒体报道（经 GDELT 全球新闻库发现）", "Media report (found via the GDELT global news index)",
              "Bài báo (phát hiện qua cơ sở dữ liệu tin tức GDELT)"),
     "customs_bulletin": ("CBP 海关公报（Customs Bulletin and Decisions）", "CBP Customs Bulletin and Decisions",
@@ -79,6 +81,10 @@ _LABEL = {
     "legal": ("涉及", "Concerns", "Liên quan"),
     "issue": ("期号", "Issue", "Số"),
     "outlet": ("媒体", "Outlet", "Cơ quan báo chí"),
+    "inv_no": ("调查编号", "Investigation No.", "Số vụ điều tra"),
+    "phase": ("阶段", "Phase", "Giai đoạn"),
+    "instituted": ("立案日期", "Instituted", "Ngày khởi xướng"),
+    "inv_kind": ("类别", "Type", "Loại"),
     "outlet_country": ("媒体所在国", "Outlet country", "Quốc gia"),
     "language": ("语言", "Language", "Ngôn ngữ"),
     "page": ("页码", "Page", "Trang"),
@@ -223,4 +229,20 @@ def news_summary(domain: str, country: str, language: str) -> dict:
         lang_name = _LANG_NAMES.get(language, (language,) * 3)[i] if language else ""
         out[f"summary_{lang}"] = _join([SOURCE_KIND["news"][i], _kv("outlet", domain, lang),
                                         _kv("outlet_country", country, lang), _kv("language", lang_name, lang)], lang)
+    return out
+
+
+_ITC_KIND = {"adcvd": ("反倾销／反补贴（701/731）", "AD/CVD (701/731)", "Chống bán phá giá / trợ cấp (701/731)"),
+             "section_337": ("337 调查（知识产权）", "Section 337 (IP)", "Điều tra 337 (sở hữu trí tuệ)"),
+             "safeguard": ("保障措施（201）", "Safeguard (201)", "Tự vệ (201)"),
+             "factfinding": ("事实调查（332）", "Factfinding (332)", "Điều tra thực tế (332)"),
+             "other": ("其他", "Other", "Khác")}
+
+
+def itc_summary(number: str, phase: str, instituted: str, kind: str) -> dict:
+    out = {}
+    for lang in LANGS:
+        i = _i(lang)
+        out[f"summary_{lang}"] = _join([SOURCE_KIND["itc_case"][i], _kv("inv_no", number, lang), _kv("phase", phase or "", lang),
+                                        _kv("instituted", instituted or "", lang), _kv("inv_kind", _ITC_KIND[kind][i], lang)], lang)
     return out

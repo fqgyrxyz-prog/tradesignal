@@ -59,7 +59,7 @@
   .row .d{color:var(--quiet);font-size:13px;font-variant-numeric:tabular-nums}
   .tag{display:inline-block;text-align:center;border:1px solid var(--kc,var(--line2));color:var(--kc,var(--ink2));background:rgba(255,255,255,.02);
        border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600;min-width:58px}
-  .k-fr{--kc:var(--k-fr)} .k-csms{--kc:var(--k-csms)} .k-court_opinion{--kc:var(--k-court)} .k-customs_ruling{--kc:var(--k-ruling)} .k-customs_bulletin{--kc:var(--k-ruling)} .k-news{--kc:var(--k-news)}
+  .k-fr{--kc:var(--k-fr)} .k-csms{--kc:var(--k-csms)} .k-court_opinion{--kc:var(--k-court)} .k-customs_ruling{--kc:var(--k-ruling)} .k-customs_bulletin{--kc:var(--k-ruling)} .k-itc_case{--kc:var(--k-fr)} .k-news{--kc:var(--k-news)}
   .row .tt{font-size:15px;color:var(--ink)} .row .tt small{color:var(--quiet);font-size:12px;margin-left:8px}
   .row .src{font-size:13px;white-space:nowrap}
   .detail{grid-column:3 / 5;color:var(--ink2);font-size:13px;display:none;padding-top:6px}
@@ -130,7 +130,7 @@
 // ---------------------------------------------------------------- text
 const T = {
   zh:{ws:"私有工作空间",crumbRoot:"美国监测",home:"监测首页",news:"全球贸易快讯",pi:"FR 预公开",official:"官方动态",
-      csms:"CBP 执行通知",court_opinion:"法院判决",customs_ruling:"海关裁定",customs_bulletin:"海关公报",health:"数据与核验",dates:"关键日期",watch:"我的关注",work:"分析工作区",
+      csms:"CBP 执行通知",court_opinion:"法院判决",customs_ruling:"海关裁定",customs_bulletin:"海关公报",itc_case:"USITC 新立案",health:"数据与核验",dates:"关键日期",watch:"我的关注",work:"分析工作区",
       fr:"FR 预公开",all:"全部",soon:"建设中",newsNote:"媒体报道，经 GDELT 全球新闻库发现，仅存标题与链接；以官方文件为准",
       notice:"中文与越南语内容为非官方导读，法律效力和适用范围以英文原文为准。",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"美国贸易政策与新闻",lead:"美国官方来源 · 联邦公报预公开 · 海关执行通知 · 国际贸易法院 · 海关裁定",
@@ -143,7 +143,7 @@ const T = {
       pi_special:"特别预公开",pi_regular:"预公开",published:"已正式刊登",missing_check:"待核实去向",withdrawn:"已撤回",revised:"已修订",
       src:"来源",lastCheck:"上次检查",lastOk:"上次成功",fails:"连续失败",soonText:"该栏目将在后续阶段上线。",disabled:"已停用",days30:"近 30 天"},
   en:{ws:"Private workspace",crumbRoot:"US monitor",home:"Home",news:"Global Trade News",pi:"FR Public Inspection",official:"Official updates",
-      csms:"CBP CSMS",court_opinion:"Court opinions",customs_ruling:"Customs rulings",customs_bulletin:"Customs Bulletin",health:"Data & checks",dates:"Key dates",watch:"My watchlist",work:"Analysis workspace",
+      csms:"CBP CSMS",court_opinion:"Court opinions",customs_ruling:"Customs rulings",customs_bulletin:"Customs Bulletin",itc_case:"New USITC cases",health:"Data & checks",dates:"Key dates",watch:"My watchlist",work:"Analysis workspace",
       fr:"FR public inspection",all:"All",soon:"Coming",newsNote:"Media reports found via GDELT; titles and links only. Official documents prevail.",
       notice:"Chinese and Vietnamese text is an unofficial guide; the English original governs legal effect and scope.",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"US Trade Policy & News",lead:"US official sources · Federal Register public inspection · CBP CSMS · Court of International Trade · CBP rulings",
@@ -156,7 +156,7 @@ const T = {
       pi_special:"Special filing",pi_regular:"Public inspection",published:"Published",missing_check:"Left PI – checking",withdrawn:"Withdrawn",revised:"Revised",
       src:"Source",lastCheck:"Last check",lastOk:"Last success",fails:"Failures",soonText:"This section arrives in a later phase.",disabled:"Disabled",days30:"Last 30 days"},
   vi:{ws:"Không gian riêng",crumbRoot:"Giám sát Hoa Kỳ",home:"Trang chủ",news:"Tin thương mại toàn cầu",pi:"FR công bố trước",official:"Cập nhật chính thức",
-      csms:"Thông báo CSMS",court_opinion:"Phán quyết tòa án",customs_ruling:"Quyết định hải quan",customs_bulletin:"Công báo Hải quan",health:"Dữ liệu & kiểm tra",dates:"Ngày quan trọng",watch:"Theo dõi",work:"Phân tích",
+      csms:"Thông báo CSMS",court_opinion:"Phán quyết tòa án",customs_ruling:"Quyết định hải quan",customs_bulletin:"Công báo Hải quan",itc_case:"Vụ việc mới USITC",health:"Dữ liệu & kiểm tra",dates:"Ngày quan trọng",watch:"Theo dõi",work:"Phân tích",
       fr:"FR công bố trước",all:"Tất cả",soon:"Sắp có",newsNote:"Tin báo chí qua GDELT; chỉ lưu tiêu đề và liên kết. Văn bản chính thức là căn cứ.",
       notice:"Nội dung tiếng Trung và tiếng Việt chỉ mang tính hướng dẫn không chính thức; bản gốc tiếng Anh có giá trị pháp lý.",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"Chính sách & tin tức thương mại Hoa Kỳ",lead:"Nguồn chính thức Hoa Kỳ · Công báo Liên bang · CSMS của CBP · Tòa Thương mại Quốc tế · Quyết định CBP",
@@ -195,7 +195,7 @@ const COUNTRY = { // name per language, map position (lon, lat)
 const AGENCY_TAG = {"International Trade Administration":"ITA","International Trade Commission":"USITC","U.S. Customs and Border Protection":"CBP",
   "Trade Representative, Office of United States":"USTR","Industry and Security Bureau":"BIS","Foreign Assets Control Office":"OFAC",
   "Committee for the Implementation of Textile Agreements":"CITA","Executive Office of the President":"WH","Food and Drug Administration":"FDA"};
-const KIND_TAG = {csms:"CBP",court_opinion:"CIT",customs_ruling:"CROSS",customs_bulletin:"CB",news:"NEWS"};
+const KIND_TAG = {csms:"CBP",court_opinion:"CIT",customs_ruling:"CROSS",customs_bulletin:"CB",itc_case:"ITC",news:"NEWS"};
 
 // ---------------------------------------------------------------- state & helpers
 let lang = (()=>{try{return localStorage.getItem("ts_lang")||"zh"}catch{return "zh"}})();
@@ -309,7 +309,7 @@ function mapSvg(countries){
 }
 
 // ---------------------------------------------------------------- views
-const MENU = [["home","◎"],["news","○"],["pi","◫"],["csms","▤"],["court_opinion","§"],["customs_ruling","✓"],["customs_bulletin","❒"],["health","◌"],["dates","▦",1],["watch","☆",1],["work","◇",1]];
+const MENU = [["home","◎"],["news","○"],["pi","◫"],["csms","▤"],["court_opinion","§"],["customs_ruling","✓"],["customs_bulletin","❒"],["itc_case","⚑"],["health","◌"],["dates","▦",1],["watch","☆",1],["work","◇",1]];
 function chrome(){
   document.getElementById("sideLabel").textContent = t("ws");
   document.getElementById("menu").innerHTML = MENU.map(([k,ic,soon]) =>
@@ -377,7 +377,7 @@ async function render(){
   chrome();
   const v = document.getElementById("view");
   if(route==="home") return viewHome(v);
-  if(["pi","news","csms","court_opinion","customs_ruling","customs_bulletin"].includes(route)) return viewList(v, route);
+  if(["pi","news","csms","court_opinion","customs_ruling","customs_bulletin","itc_case"].includes(route)) return viewList(v, route);
   if(route==="health") return viewHealth(v);
   v.innerHTML = `<div class="eyebrow">${t("eyebrow")}</div><h1>${t(route)}</h1><section class="panel"><div class="empty">${t("soonText")}</div></section>`;
 }

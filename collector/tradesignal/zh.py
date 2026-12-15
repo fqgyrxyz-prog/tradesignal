@@ -422,9 +422,36 @@ def bulletin_title_zh(row: dict) -> str | None:
     return f"海关公报 {m.group(1)}-{m.group(2)}：{zh_}" if zh_ else None
 
 
+_ITC_PHASE = {"preliminary": "初步调查阶段", "final": "终裁调查阶段", "review": "复审", "full review": "全面复审",
+              "expedited review": "快速复审", "remand": "发回重审", "violation": "违法调查", "advisory": "咨询意见",
+              "enforcement": "执行程序", "modification": "修改程序"}
+
+
+def itc_title_zh(title: str) -> str | None:
+    """'USITC 701-TA-808 and 731-TA-1809 (Preliminary): Amine Compounds from China'
+    -> 'USITC 新立案 701-TA-808、731-TA-1809（初步调查阶段）：来自中国的 Amine Compounds'."""
+    m = re.match(r"^USITC (.+?)(?: \(([^)]+)\))?(?:: (.+))?$", title or "")
+    if not m:
+        return None
+    numbers = re.sub(r"\s*(?:,|and|&)\s*", "、", m.group(1)).strip("、")
+    phase = _ITC_PHASE.get((m.group(2) or "").strip().lower(), m.group(2) or "")
+    subject = (m.group(3) or "").strip()
+    if subject:
+        parts = split_subject(subject)
+        subj_zh = fr_title_rule(subject) or (f"来自{'、'.join(parts[1])}的 {re.sub(r'(?i)^certain ', '', parts[0])}" if parts else subject)
+    else:
+        subj_zh = ""
+    head = f"USITC 新立案 {numbers}" + (f"（{phase}）" if phase else "")
+    return f"{head}：{subj_zh}" if subj_zh else head
+
+
 def for_item(row: dict) -> dict | None:
     """row: item_id, doc_kind, title, summary. Returns an update, or None to retry on a later run."""
     kind, title = row.get("doc_kind"), row.get("title") or ""
+    if kind == "itc_case":
+        t = itc_title_zh(title)
+        return {"item_id": row["item_id"], "title_zh": t, "abstract_zh": None,
+                "zh_method": "rule" if t else "editor", "zh_version": ZH_VERSION}
     if kind == "news":
         try:
             lang = (json.loads(row.get("extra") or "{}") or {}).get("language", "")

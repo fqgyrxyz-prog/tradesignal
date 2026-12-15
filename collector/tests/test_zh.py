@@ -157,3 +157,12 @@ def test_news_titles(monkeypatch):
     assert zh.for_item(vi_row)["zh_method"] == "editor" and zh.for_item(vi_row)["title_zh"] is None
     en_row = {"item_id": "n3", "doc_kind": "news", "title": "US raises tariffs", "extra": '{"language": "English"}'}
     assert zh.for_item(en_row)["zh_method"] == "editor"      # no machine translation for headlines
+
+
+def test_itc_titles():
+    assert zh.itc_title_zh("USITC 701-TA-808 and 731-TA-1809 (Preliminary): Amine Compounds from China") == \
+        "USITC 新立案 701-TA-808、731-TA-1809（初步调查阶段）：来自中国的 Amine Compounds"
+    assert zh.itc_title_zh("USITC 731-TA-1900 (Preliminary): Hardwood Plywood from Vietnam") == \
+        "USITC 新立案 731-TA-1900（初步调查阶段）：来自越南的硬木胶合板"
+    assert zh.itc_title_zh("USITC 337-TA-1520: Certain Vehicle Space Guards") == \
+        "USITC 新立案 337-TA-1520：Certain Vehicle Space Guards"
