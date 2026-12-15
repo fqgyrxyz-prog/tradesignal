@@ -15,7 +15,7 @@
   *{box-sizing:border-box} html,body{margin:0;height:100%}
   body{font:14px/1.6 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
   a{color:var(--teal)} button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-  .app{display:grid;grid-template-columns:200px 1fr;min-height:100vh;background:linear-gradient(90deg,var(--side) 200px,var(--bg) 200px)}
+  .app{min-height:100vh;background:var(--bg)}
   /* sidebar */
   aside{background:var(--side);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:26px 12px 18px;position:sticky;top:0;height:100vh}
   .brand{display:flex;align-items:center;gap:10px;padding:0 8px}
@@ -34,9 +34,12 @@
   .side-foot{margin-top:auto;border-top:1px solid var(--line);padding:14px 8px 0;font-size:11px;color:var(--quiet);line-height:1.7}
   .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-right:6px}
   /* main */
-  main{padding:22px 40px 60px;max-width:1500px;width:100%}
+  main{padding:22px 40px 60px;max-width:1500px;width:100%;margin:0 auto;display:block}
   .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .crumb{color:var(--quiet);font-size:13px} .crumb span{margin:0 8px;opacity:.6}
+  .crumb{color:var(--quiet);font-size:13px} .crumb span{margin:0 8px;opacity:.6} .crumb a{color:var(--quiet);cursor:pointer} .crumb a:hover{color:var(--teal)}
+  .brand{background:none;border:0;cursor:pointer;color:inherit;padding:0} .brand b{font-size:22px}
+  .toplink{background:none;border:0;color:var(--quiet);font-size:13px;cursor:pointer} .toplink:hover{color:var(--teal)}
+  .panel-h h2 .hlink{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0} .panel-h h2 .hlink:hover{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
   .langs{display:flex;border:1px solid var(--line2);border-radius:10px;padding:3px;background:var(--bg2)}
   .langs button{padding:6px 14px;border-radius:7px;font-weight:600;color:var(--ink2)}
   .langs button.on{background:var(--teal2);color:#04221e}
@@ -78,7 +81,7 @@
   .badge{display:inline-block;font-size:11px;padding:0 7px;border-radius:999px;border:1px solid currentColor;margin-right:6px}
   .cA1{color:#22c55e}.cA2{color:#84cc16}.cB1,.cB2{color:#f59e0b}.cC{color:#a78bfa}.cD{color:#ef4444}
   .st-pi_special{color:#f87171}.st-pi_regular{color:#f5b041}.st-published{color:#22c55e}.st-other{color:var(--quiet)}
-  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:22px}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:22px}
   .secgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,620px),1fr));gap:0 16px}
   .tile{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line2);border-radius:12px;padding:20px;display:flex;justify-content:space-between;align-items:center;text-align:left}
   .tile:hover{border-color:var(--teal2)} .tile span{font-size:16px} .tile b{font-size:28px;color:var(--teal);font-weight:500;font-family:Georgia,serif}
@@ -102,24 +105,23 @@
   @keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
   @media (prefers-reduced-motion:reduce){.flowmap .flow,.flowmap .pulse{animation:none}.flowmap .light{display:none}}
   .health .row{grid-template-columns:1.6fr 1fr 1fr .6fr;cursor:default}
-  @media (max-width:900px){ .app{grid-template-columns:1fr} aside{position:static;height:auto} main{padding:16px}
+  @media (max-width:900px){ main{padding:16px}
     .row{grid-template-columns:86px 1fr;gap:8px} .row .tagc,.row .src{display:none} .detail{grid-column:1/3} .mapwrap{grid-template-columns:1fr} }
 </style>
 </head>
 <body>
 <div class="app">
-  <aside>
-    <div class="brand"><span class="logo"><i></i></span><b>贸观</b></div>
-    <div class="brand-sub">TRADE SIGNAL /<br>INTELLIGENCE</div>
-    <div class="side-label" id="sideLabel"></div>
-    <nav class="menu" id="menu"></nav>
-    <div class="side-foot" id="sideFoot"></div>
-  </aside>
   <main>
     <div class="top">
-      <div class="crumb" id="crumb"></div>
+      <div style="display:flex;align-items:center;gap:22px;flex-wrap:wrap">
+        <button class="brand" data-r="home" title="监测首页"><span class="logo"><i></i></span><b>贸观</b></button>
+        <div class="crumb" id="crumb"></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <button class="toplink" data-r="health" id="healthLink"></button>
       <div class="langs" id="langs">
         <button data-l="zh">简体中文</button><button data-l="en">English</button><button data-l="vi">Tiếng Việt</button>
+      </div>
       </div>
     </div>
     <hr class="sep">
@@ -312,14 +314,12 @@ function mapSvg(countries){
 // ---------------------------------------------------------------- views
 const MENU = [["home","◎"],["news","○"],["wh_action","★"],["ustr_press","◆"],["pi","◫"],["csms","▤"],["court_opinion","§"],["customs_ruling","✓"],["customs_bulletin","❒"],["itc_case","⚑"],["health","◌"],["dates","▦",1],["watch","☆",1],["work","◇",1]];
 function chrome(){
-  document.getElementById("sideLabel").textContent = t("ws");
-  document.getElementById("menu").innerHTML = MENU.map(([k,ic,soon]) =>
-    `<button class="${k===route?"on":""} ${soon?"soon":""}" data-r="${soon?"":k}" title="${soon?t("soon"):""}"><span class="ic">${ic}</span>${t(k)}</button>`).join("");
-  document.getElementById("crumb").innerHTML = `${t("crumbRoot")}<span>/</span>${t(route)}`;
+  document.getElementById("crumb").innerHTML = route==="home" ? `${t("crumbRoot")}<span>/</span>${t("home")}`
+    : `<a data-r="home">${t("home")}</a><span>/</span>${t(route)}`;
+  document.getElementById("healthLink").textContent = t("health");
   document.getElementById("notice").textContent = t("notice");
   document.querySelectorAll("#langs button").forEach(b => b.classList.toggle("on", b.dataset.l===lang));
   document.documentElement.lang = lang==="zh"?"zh-CN":lang;
-  document.getElementById("sideFoot").innerHTML = `<div><span class="dot"></span>${t("foot1")}</div><div>${t("foot2")}</div><div>${t("foot3")}</div>`;
 }
 
 const HOME_SECTIONS = ["news","pi","wh_action","ustr_press","itc_case","csms","court_opinion","customs_bulletin"];
@@ -345,7 +345,7 @@ async function viewHome(v){
         </div></div></section>
     <div class="status" style="margin-top:22px">${T[lang].statusFmt(esc(bj(h.last_success)), Number(h.failing||0), Number(h.sources||0))}</div>
     <div class="tiles">${HOME_SECTIONS.map(k=>`<button class="tile" data-r="${k}"><span>${t(k)}</span><b>${count(k)}</b></button>`).join("")}</div>
-    <div class="secgrid">${HOME_SECTIONS.map(k=>`<section class="panel"><div class="panel-h"><h2>${t(k)}</h2>
+    <div class="secgrid">${HOME_SECTIONS.map(k=>`<section class="panel"><div class="panel-h"><h2><button class="hlink" data-r="${k}">${t(k)}</button></h2>
       <span style="display:flex;gap:10px;align-items:center">${k==="news"?`<span style="font-size:12px;color:var(--quiet)">${t("newsNote")}</span>`:""}
       <button class="pill" data-r="${k}">${t("allItems")} · ${count(k)} ›</button></span></div>
       ${rowsOrEmpty(rowsOf[k])}</section>`).join("")}</div>`;
