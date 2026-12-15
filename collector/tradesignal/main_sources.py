@@ -57,27 +57,34 @@ def fetch_bulletin(get, known=None, get_pdf=None, today=None) -> list[Item]:
     vol, year = bulletin.current_volume(today), (today.year if today else datetime.now(timezone.utc).year)
     html_text = get(bulletin.PAGE_URL).decode("utf-8", "replace")
     links = bulletin.page_links(html_text)
-    issues = bulletin.parse_listing(html_text, min_vol=vol - 1)
-    visited = []
-    if not issues:
-        for url in bulletin.subpage_candidates(links, vol, year):
-            visited.append(url)
-            sub = get(url).decode("utf-8", "replace")
-            issues = bulletin.parse_listing(sub, base_url=url, min_vol=vol - 1)
-            if issues:
-                break
+    visited: list[str] = []
+    # current layout (2026-12-15): main page lists one document page per issue; the PDF is on that page
+    issues = bulletin.parse_issue_links(links, min_vol=vol - 1)
+    if not issues:                         # older layouts: PDFs on the main page or on a volume/year page
+        issues = bulletin.parse_listing(html_text, min_vol=vol - 1)
+        if not issues:
+            for url in bulletin.subpage_candidates(links, vol, year):
+                visited.append(url)
+                issues = bulletin.parse_listing(get(url).decode("utf-8", "replace"), base_url=url, min_vol=vol - 1)
+                if issues:
+                    break
     issues = issues[:bulletin.CONSIDER_LATEST]
-    _diag("bulletin_links.json", {"page": bulletin.PAGE_URL, "followed": visited, "issues_found": [i["pdf"] for i in issues],
+    _diag("bulletin_links.json", {"page": bulletin.PAGE_URL, "followed": visited,
+                                  "issues_found": [i.get("pdf") or i.get("page") for i in issues],
                                   "links": [{"href": h, "text": t[:120]} for h, t in links
                                             if any(k in (h + t).lower() for k in ("bulletin", "vol", ".pdf", str(year)))][:150]})
     if not issues:
-        raise ValueError(f"Customs Bulletin: no Vol. {vol - 1}/{vol} issue PDFs found (see diagnostics/bulletin_links.json)")
+        raise ValueError(f"Customs Bulletin: no Vol. {vol - 1}/{vol} issues found (see diagnostics/bulletin_links.json)")
     ids = {bulletin.issue_item_id(i["key"]): i for i in issues}
     seen = known(list(ids)) if known else set()
     todo = [i for iid, i in ids.items() if iid not in seen][:bulletin.NEW_ISSUES_PER_RUN]
     get_pdf = get_pdf or (lambda url: _request(url, timeout=90, max_bytes=bulletin.MAX_PDF_BYTES))
     out: list[Item] = []
     for issue in todo:
+        if not issue.get("pdf"):           # document page -> PDF link
+            issue["pdf"] = bulletin.pdf_from_issue_page(get(issue["page"]).decode("utf-8", "replace"), issue["page"], issue["key"])
+            if not issue["pdf"]:           # not posted yet: try again next run
+                continue
         try:
             pages = bulletin.pdf_pages(get_pdf(issue["pdf"]))
         except (ValueError, RuntimeError) as e:

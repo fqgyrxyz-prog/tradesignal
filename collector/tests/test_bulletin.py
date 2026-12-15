@@ -167,3 +167,39 @@ def test_no_current_issues_fails_visibly(tmp_path, monkeypatch):
     with pytest.raises(ValueError, match="no Vol"):
         main_sources.fetch_bulletin(get, known=lambda ids: set())
     assert (tmp_path / "bulletin_links.json").exists()
+
+
+# Link layout of the real listing page as captured by the diagnostics file on 2026-12-15 (public page)
+REAL_MAIN = """
+<a href="https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-9-2026-no-40">Customs Bulletin Weekly Vol 60, December 9, 2026, No. 40</a>
+<a href="https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-2-2026-no-39">Customs Bulletin Weekly Vol 60, December 2, 2026, No. 39</a>
+<a href="https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-59-july-16-2024-no-29">Customs Bulletin Weekly, Vol. 59, July 16, 2025, No. 29</a>
+<a href="https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-57-january-3-2024-no-49">Customs Bulletin Weekly, Vol. 57, January 3, 2024, No. 49</a>
+<a href="/sites/default/files/assets/documents/2019-Feb/Vol_53_No_3_Index_0.pdf">Vol 53 No 3 Index</a>"""
+
+
+def test_issue_links_from_real_layout():
+    issues = bulletin.parse_issue_links(bulletin.page_links(REAL_MAIN), min_vol=59)
+    assert [(i["key"], i["date"]) for i in issues] == [("60-40", "2026-12-09"), ("60-39", "2026-12-02"), ("59-29", "2025-07-16")]
+
+
+def test_fetch_via_issue_document_pages(tmp_path, monkeypatch):
+    from datetime import datetime
+    monkeypatch.setattr(main_sources, "DIAG_DIR", str(tmp_path))
+    p40 = "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-9-2026-no-40"
+    p39 = "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-2-2026-no-39"
+    pages = {bulletin.PAGE_URL: REAL_MAIN,
+             p40: '<a href="/sites/default/files/2026-12/vol_60_no_40_complete.pdf">Download</a>',
+             p39: '<p>no file yet</p>'}
+    got_pdf = []
+    items = main_sources.fetch_bulletin(lambda u: pages[u].encode(), known=lambda ids: set(),
+                                        get_pdf=lambda u: got_pdf.append(u) or make_pdf(), today=datetime(2026, 12, 15))
+    assert got_pdf == ["https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf"]
+    keys = [i.key for i in items]
+    assert keys == ["60-40", "60-40-1", "60-40-2"]      # 60-39 has no PDF yet: skipped, retried next run
+
+
+def test_smart_title_parentheses_and_states():
+    assert bulletin.smart_title("ACCREDITATION AND APPROVAL OF INTERTEK USA, INC. (TEXAS CITY, TX), AS A COMMERCIAL "
+                                "GAUGER AND LABORATORY") == \
+        "Accreditation and Approval of Intertek USA, Inc. (Texas City, TX), as a Commercial Gauger and Laboratory"

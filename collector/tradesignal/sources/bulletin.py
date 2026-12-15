@@ -38,7 +38,8 @@ _NOT_HEADING = re.compile(r"^(\d+\s+CFR\s+PARTS?\b.*|\[.*\]|CBP DEC\..*|GENERAL 
                           r"DEPARTMENT OF HOMELAND SECURITY|DEPARTMENT OF THE TREASURY|U\.S\. CUSTOMS AND BORDER PROTECTION|"
                           r"BUREAU OF CUSTOMS AND BORDER PROTECTION|RIN\s+\d.*|DOCKET NO\..*|BILLING CODE.*)$", re.I)
 _SMALL = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the", "to", "with", "under", "into"}
-_KEEP_UPPER = {"LED", "LCD", "OLED", "USB", "PVC", "HDPE", "PET", "GPS", "AC", "DC", "TV", "UAS", "EV", "NY", "HQ", "CBP", "COAC", "CTPAT", "ACE", "HTSUS", "U.S.", "USMCA", "NAFTA", "CF", "TSR", "CFR", "UFLPA", "EAPA", "II", "III"}
+_STATES = set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC PR".split())
+_KEEP_UPPER = {"USA", "LLC", "LED", "LCD", "OLED", "USB", "PVC", "HDPE", "PET", "GPS", "AC", "DC", "TV", "UAS", "EV", "NY", "HQ", "CBP", "COAC", "CTPAT", "ACE", "HTSUS", "U.S.", "USMCA", "NAFTA", "CF", "TSR", "CFR", "UFLPA", "EAPA", "II", "III"}
 
 
 class _Links(HTMLParser):
@@ -93,6 +94,42 @@ def parse_listing(html_text: str, base_url: str = PAGE_URL, min_vol: int = 0) ->
     return sorted(seen.values(), key=lambda d: (d["vol"], d["no"]), reverse=True)
 
 
+_ISSUE_HREF = re.compile(r"customs-bulletin-weekly-vol-(\d+)-.*?-no-(\d+)", re.I)
+_ISSUE_TEXT = re.compile(r"Vol\.?\s*(\d+).*?No\.?\s*(\d+)", re.I)
+_TEXT_DATE = re.compile(r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),\s*(\d{4})", re.I)
+
+
+def parse_issue_links(links: list[tuple[str, str]], min_vol: int = 0) -> list[dict]:
+    """Per-issue document pages listed on the main page (layout seen 2026-12-15), e.g.
+    /document/bulletins/customs-bulletin-weekly-vol-60-december-9-2026-no-40
+    'Customs Bulletin Weekly Vol 60, December 9, 2026, No. 40'. The link text wins over the URL slug,
+    because some slugs carry the wrong year (e.g. '...-vol-59-july-16-2024-no-29' for a 2025 issue)."""
+    seen: dict[str, dict] = {}
+    for href, text in links:
+        mh = _ISSUE_HREF.search(href)
+        if not mh:
+            continue
+        mt = _ISSUE_TEXT.search(text)
+        vol, no = (int(mt.group(1)), int(mt.group(2))) if mt else (int(mh.group(1)), int(mh.group(2)))
+        if vol < min_vol:
+            continue
+        md = _TEXT_DATE.search(text)
+        date = _iso(f"{md.group(1)} {md.group(2)}, {md.group(3)}") if md else None
+        key = f"{vol}-{no}"
+        seen.setdefault(key, {"vol": vol, "no": no, "key": key, "page": href.split("#")[0], "label": text, "date": date})
+    return sorted(seen.values(), key=lambda d: (d["vol"], d["no"]), reverse=True)
+
+
+def pdf_from_issue_page(html_text: str, base_url: str, key: str) -> str | None:
+    """The issue PDF on its document page: the link whose vol/no matches, else the only '.pdf' link."""
+    pdfs = [(urljoin(base_url, h), t) for h, t in page_links(html_text, base_url) if ".pdf" in h.lower()]
+    for h, t in pdfs:
+        m = _VOLNO.search(h) or _VOLNO.search(t)
+        if m and f"{int(m.group(1))}-{int(m.group(2))}" == key:
+            return h
+    return pdfs[0][0] if len(pdfs) == 1 else None
+
+
 def subpage_candidates(links: list[tuple[str, str]], vol: int, year: int) -> list[str]:
     """Non-PDF links that look like the page for the current volume or year (e.g. 'Volume 60, 2026')."""
     out = []
@@ -117,8 +154,12 @@ def smart_title(heading: str) -> str:
             out.append(w)
         elif i and core.lower() in _SMALL:
             out.append(w.lower())
+        elif core in _STATES and (w.endswith((")", ",")) or i == len(words) - 1):
+            out.append(w)
         else:
-            out.append(w[:1].upper() + w[1:].lower())
+            low = w.lower()
+            k = next((n for n, c in enumerate(low) if c.isalpha()), 0)
+            out.append(low[:k] + low[k:k + 1].upper() + low[k + 1:])
     return " ".join(out)
 
 
@@ -197,7 +238,7 @@ def relevance(heading: str) -> tuple[float, list[str]]:
 def build_items(issue_meta: dict, parsed: dict) -> list[Item]:
     vol = parsed["vol"] or issue_meta["vol"]
     no = parsed["no"] or issue_meta["no"]
-    key, date, pdf = issue_meta["key"], parsed["date"], issue_meta["pdf"]   # listing key = "already seen" marker
+    key, date, pdf = issue_meta["key"], parsed["date"] or issue_meta.get("date"), issue_meta["pdf"]   # listing key = "already seen" marker
     label = f"Customs Bulletin and Decisions Vol. {vol}, No. {no}" + (f" ({date})" if date else "")
     items: list[Item] = []
     for idx, n in enumerate(parsed["notices"], start=1):
