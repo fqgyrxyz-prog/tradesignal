@@ -1,7 +1,19 @@
 {
- "generated_at": "2026-12-15T09:41:49Z",
+ "generated_at": "2026-12-15T10:11:57Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "c14d8a9ec834e3b1de727f0992d8ad9a35f89282",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC DN 3960 (Section 337 complaint): Certain 3D NAND Flash Memory Chips and Products Containing the Same",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain 3D NAND Flash Memory Chips and Products Containing the Same, DN 3960; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25506/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-12-15",
+   "title_zh": "USITC 收到 337 申诉 DN 3960（尚未立案）：Certain 3D NAND Flash Memory Chips and Products Containing the Same",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "7fd134fb2120d594b97dfe79ea8694c19f7ede39",
    "doc_kind": "wh_action",
@@ -51,6 +63,30 @@
    "zh_method": "editor"
   },
   {
+   "item_id": "2f589fdb8607026a306182d51f8e1028e23f86b8",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC 337-TA-1530 (Section 337): Certain Electronic Control Units and Products Containing the Same",
+   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 5, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Honeywell Aerospace US LLC of Phoenix, Arizona. The complaint alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain electronic control units and products containing the same by reason of the infringement of certain claims of U.S. Patent No. 7,908,053 (\"the '053 patent\"); U.S. Patent No. 8,258,936 (\"the '936 patent\"); and U.S. Patent No. 10,867,522 (\"the '522 patent\"). The complaint further alleges that an industry in the United States exists as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25180/certain-electronic-control-units-and-products-containing-the-same-notice-of-institution-of",
+   "seen": "2026-12-11",
+   "title_zh": "USITC 新立案 337-TA-1530（337 调查立案）：Certain Electronic Control Units and Products Containing the Same",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "76b2013d8ba113e1e0ea04e94228291da26504bb",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC 337-TA-1529 (Section 337): Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Same, and Components Thereof",
+   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 5, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Netlist, Inc. of Irvine, California. A supplement to the complaint was filed on November 23, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain dynamic random access memory (DRAM) devices and NAND flash memory devices, products containing the same, and components thereof by reason of the infringement of certain claims of U.S. Patent No. 10,025,731 (\"the '731 patent\"); U.S. Patent No. 12,675,407 (\"the '407 patent\"); U.S. Patent No. 11,200,120 (\"the '120 patent\"); and U.S. Patent No. 11,914,481 (\"the '481 patent\"). The complaint further alleges that an industry in the United States exists or is in the process of being established as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25179/certain-dynamic-random-access-memory-dram-devices-and-nand-flash-memory-devices-products-containing",
+   "seen": "2026-12-11",
+   "title_zh": "USITC 新立案 337-TA-1529（337 调查立案）：Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Same, and Components Thereof",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
    "item_id": "96d724d74e899e3657bff2be259fe66622d25b3b",
    "doc_kind": "ustr_press",
    "source_id": "US-USTR-PRESS",
@@ -61,30 +97,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "2f589fdb8607026a306182d51f8e1028e23f86b8",
-   "doc_kind": "itc_case",
-   "source_id": "US-ITC-FR",
-   "title": "USITC new case (Section 337): Certain Electronic Control Units and Products Containing the Same",
-   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 5, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Honeywell Aerospace US LLC of Phoenix, Arizona. The complaint alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain electronic control units and products containing the same by reason of the infringement of certain claims of U.S. Patent No. 7,908,053 (\"the '053 patent\"); U.S. Patent No. 8,258,936 (\"the '936 patent\"); and U.S. Patent No. 10,867,522 (\"the '522 patent\"). The complaint further alleges that an industry in the United States exists as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
-   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25180/certain-electronic-control-units-and-products-containing-the-same-notice-of-institution-of",
-   "seen": "2026-12-11",
-   "title_zh": "USITC 新立案（337 调查立案）：Certain Electronic Control Units and Products Containing the Same",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "76b2013d8ba113e1e0ea04e94228291da26504bb",
-   "doc_kind": "itc_case",
-   "source_id": "US-ITC-FR",
-   "title": "USITC new case (Section 337): Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Same, and Components Thereof",
-   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 5, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Netlist, Inc. of Irvine, California. A supplement to the complaint was filed on November 23, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain dynamic random access memory (DRAM) devices and NAND flash memory devices, products containing the same, and components thereof by reason of the infringement of certain claims of U.S. Patent No. 10,025,731 (\"the '731 patent\"); U.S. Patent No. 12,675,407 (\"the '407 patent\"); U.S. Patent No. 11,200,120 (\"the '120 patent\"); and U.S. Patent No. 11,914,481 (\"the '481 patent\"). The complaint further alleges that an industry in the United States exists or is in the process of being established as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
-   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25179/certain-dynamic-random-access-memory-dram-devices-and-nand-flash-memory-devices-products-containing",
-   "seen": "2026-12-11",
-   "title_zh": "USITC 新立案（337 调查立案）：Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Same, and Components Thereof",
-   "abstract_zh": null,
-   "zh_method": "rule"
   },
   {
    "item_id": "4a2d6578d7b0a33af1b3a5f485fdfb801ce09a91",
@@ -99,14 +111,62 @@
    "zh_method": "editor"
   },
   {
+   "item_id": "1918839799042e8f0d15959a4679689b7abb0bf9",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC DN 3959 (Section 337 complaint): Certain Cellular Temperature and Humidity Monitoring Devices and Components Thereof",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Cellular Temperature and Humidity Monitoring Devices and Components Thereof, DN 3959; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24990/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-12-09",
+   "title_zh": "USITC 收到 337 申诉 DN 3959（尚未立案）：Certain Cellular Temperature and Humidity Monitoring Devices and Components Thereof",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "a226ce66d5723d2f33022bccf42134e91fb1bf89",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC DN 3958 (Section 337 complaint): Certain Secondary Batteries, Products Containing the Same, and Components Thereof",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Secondary Batteries, Products Containing the Same, and Components Thereof, DN 3958; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24658/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-12-04",
+   "title_zh": "USITC 收到 337 申诉 DN 3958（尚未立案）：Certain Secondary Batteries, Products Containing the Same, and Components Thereof",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "2dbeebe06d5e4b18eab65c97ee69ed5eb3ecfba6",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC DN 3957 (Section 337 complaint): Certain Quick Disconnect Devices, Products Containing the Same, and Component Thereof",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Quick Disconnect Devices, Products Containing the Same, and Component Thereof, DN 3957; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24538/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-12-03",
+   "title_zh": "USITC 收到 337 申诉 DN 3957（尚未立案）：Certain Quick Disconnect Devices, Products Containing the Same, and Component Thereof",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
    "item_id": "abbc3e9e6cf3abdafcce7fca9015e77d631eb179",
    "doc_kind": "itc_case",
    "source_id": "US-ITC-FR",
-   "title": "USITC 701-TA-813 and 731-TA-1815 (Preliminary): Gas Powered Pressure Washers From Thailand, Institution of Antidumping and Countervailing Duty Investigations and Scheduling of Preliminary Phase Investigations",
+   "title": "USITC 701-TA-813 and 731-TA-1815 (Preliminary): Gas Powered Pressure Washers From Thailand",
    "body": "The Commission hereby gives notice of the institution of investigations and commencement of preliminary phase antidumping and countervailing duty investigation Nos. 701-TA-813 and 731-TA-1815 (Preliminary) pursuant to the Tariff Act of 1930 to determine whether there is a reasonable indication that an industry in the United States is materially injured or threatened with material injury, or the establishment of an industry in the United States is materially retarded, by reason of imports of gas powered pressure washers from Thailand, provided for in subheading 8424.30.90 of the Harmonized Tariff Schedule of the United States, that are alleged to be sold in the United States at less than fair value and alleged to be subsidized by the government of Thailand. Unless the Department of Commerce (\"Commerce\") extends the time for initiation, the Commission must reach preliminary determinations in antidumping and countervailing duty investigations in 45 days, or in this case by January 14, 2027. The Commission's views must be transmitted to Commerce within five business days thereafter, or by January 22, 2027.",
    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24471/gas-powered-pressure-washers-from-thailand-institution-of-antidumping-and-countervailing-duty",
    "seen": "2026-12-03",
-   "title_zh": "USITC 新立案 701-TA-813、731-TA-1815（初步调查阶段）：Gas Powered Pressure Washers From Thailand, Institution of Antidumping and Countervailing Duty Investigations and Scheduling of Preliminary Phase Investigations",
+   "title_zh": "USITC 新立案 701-TA-813、731-TA-1815（初步调查阶段）：来自泰国的 Gas Powered Pressure Washers",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "c01a2a060b0977ae6a211318e1a4d987a8699730",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC 701-TA-810 and 731-TA-1811-1812 (Preliminary): Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From Georgia and India",
+   "body": null,
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24470/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-georgia-and-india",
+   "seen": "2026-12-03",
+   "title_zh": "USITC 新立案 701-TA-810、731-TA-1811-1812（初步调查阶段）：Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From Georgia and India",
    "abstract_zh": null,
    "zh_method": "rule"
   },
@@ -157,6 +217,18 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
+  },
+  {
+   "item_id": "b6b78e3a9674d8a39e03392d3bc8264441a38c4f",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC DN 3955 (Section 337 complaint): Certain Semiconductor Devices, Computing Products Containing the Same, and Components Thereof II",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Semiconductor Devices, Computing Products Containing the Same, and Components Thereof II, DN 3955; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24265/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-11-30",
+   "title_zh": "USITC 收到 337 申诉 DN 3955（尚未立案）：Certain Semiconductor Devices, Computing Products Containing the Same, and Components Thereof II",
+   "abstract_zh": null,
+   "zh_method": "rule"
   },
   {
    "item_id": "5f12011c76f12ccab918182c9e6b6f6df335f47e",
@@ -243,6 +315,18 @@
    "zh_method": "mt:opus-mt-en-zh"
   },
   {
+   "item_id": "456d2c8dbb425c567cfd3ad1a6825bcff038cba1",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC DN 3954 (Section 337 complaint): Certain Athletic Footwear",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Athletic Footwear, DN 3954; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23816/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-11-23",
+   "title_zh": "USITC 收到 337 申诉 DN 3954（尚未立案）：Certain Athletic Footwear",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
    "item_id": "4f5a5f91d365e99428592a0cfbca3c089034ec8e",
    "doc_kind": "itc_case",
    "source_id": "US-ITC-FR",
@@ -251,6 +335,30 @@
    "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23751/plastic-balloons-from-china-institution-of-antidumping-and-countervailing-duty-investigations-and",
    "seen": "2026-11-23",
    "title_zh": "USITC 新立案 701-TA-812、731-TA-1814（初步调查阶段）：来自中国的塑料气球",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "bdd1731dfd0384495b2d8215f9e6280a08e3ae21",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC DN 3952 (Section 337 complaint): Certain Mammography Systems and Components Thereof",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Mammography Systems and Components Thereof, DN 3952; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23627/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-11-20",
+   "title_zh": "USITC 收到 337 申诉 DN 3952（尚未立案）：Certain Mammography Systems and Components Thereof",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "152843c21d805aa9d1fca7731522da17cefd57b7",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC DN 3951 (Section 337 complaint): Certain Mammography Systems with Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Mammography Systems with Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes, DN 3951; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23619/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-11-20",
+   "title_zh": "USITC 收到 337 申诉 DN 3951（尚未立案）：Certain Mammography Systems with Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes",
    "abstract_zh": null,
    "zh_method": "rule"
   },
@@ -315,6 +423,18 @@
    "zh_method": "mt:opus-mt-en-zh"
   },
   {
+   "item_id": "5483e862fedd811d32c73a34ab721ad55c409744",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC 337-TA-1528 (Section 337): Certain Spectral Flow Cytometry Systems and Components Thereof",
+   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on October 8, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Cytek Biosciences, Inc. of Fremont, California. A supplement to the complaint was filed on October 26, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain spectral flow cytometry systems and components thereof by reason of the infringement of certain claims of U.S. Patent No. 12,754,128 (\"the '128 patent\"); U.S. Patent No. 12,487,167 (\"the '167 patent\"); and U.S. Patent No. 10,739,245 (\"the '245 patent\"). The complaint further alleges that an industry in the United States exists as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
+   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23254/certain-spectral-flow-cytometry-systems-and-components-thereof-notice-of-institution-of",
+   "seen": "2026-11-16",
+   "title_zh": "USITC 新立案 337-TA-1528（337 调查立案）：Certain Spectral Flow Cytometry Systems and Components Thereof",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
    "item_id": "32bb4658314ebfa2fae6565db3659fbe55ef97e9",
    "doc_kind": "ustr_press",
    "source_id": "US-USTR-PRESS",
@@ -327,14 +447,14 @@
    "zh_method": "editor"
   },
   {
-   "item_id": "5483e862fedd811d32c73a34ab721ad55c409744",
+   "item_id": "fb2028db1ea634d9ac660457cf6309a99a07ddce",
    "doc_kind": "itc_case",
    "source_id": "US-ITC-FR",
-   "title": "USITC new case (Section 337): Certain Spectral Flow Cytometry Systems and Components Thereof",
-   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on October 8, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Cytek Biosciences, Inc. of Fremont, California. A supplement to the complaint was filed on October 26, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain spectral flow cytometry systems and components thereof by reason of the infringement of certain claims of U.S. Patent No. 12,754,128 (\"the '128 patent\"); U.S. Patent No. 12,487,167 (\"the '167 patent\"); and U.S. Patent No. 10,739,245 (\"the '245 patent\"). The complaint further alleges that an industry in the United States exists as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
-   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23254/certain-spectral-flow-cytometry-systems-and-components-thereof-notice-of-institution-of",
-   "seen": "2026-11-16",
-   "title_zh": "USITC 新立案（337 调查立案）：Certain Spectral Flow Cytometry Systems and Components Thereof",
+   "title": "USITC DN 3950 (Section 337 complaint): Certain Streaming Devices and Components Thereof",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Streaming Devices and Components Thereof, DN 3950; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23178/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-11-13",
+   "title_zh": "USITC 收到 337 申诉 DN 3950（尚未立案）：Certain Streaming Devices and Components Thereof",
    "abstract_zh": null,
    "zh_method": "rule"
   },
@@ -351,134 +471,14 @@
    "zh_method": "editor"
   },
   {
-   "item_id": "744a7ab5e9681983e8097e23f1fc70476470ecd0",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "Customs Bulletin and Decisions Vol. 60, No. 36 (2026-11-11)",
-   "body": "Notices: Pleasure Vessels of Malta Entitled to Cruising Licenses",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1111_bulletin_vol_60_no_36.pdf",
-   "seen": "2026-11-11",
-   "title_zh": "海关公报 第 60 卷第 36 期（2026年11月11日）",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "c87e2446b74f5e4f70c393f8b83f0f56ab53af49",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "CB 60-36: Pleasure Vessels of Malta Entitled to Cruising Licenses",
-   "body": "ACTION: Final rule. SUMMARY: This document amends U.S. Customs and Border Protection (CBP) regulations by adding the Republic of Malta (Malta) to the list of countries whose pleasure vessels may be issued U.S. cruising licenses. The U.S. Department of State has notified CBP that yachts used and employed exclusively as pleasure vessels and belonging to any resident of the United States are allowed to arrive at and depart from Maltese ports, and to cruise in Maltese waters without complying with formal entry and clearance procedures. Therefore, CBP is extending reciprocal cruising privileges to Maltese-flagged pleasure vessels.",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1111_bulletin_vol_60_no_36.pdf#page=1",
-   "seen": "2026-11-11",
-   "title_zh": "海关公报 60-36：享有许可证的马耳他快艇",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
-  },
-  {
-   "item_id": "b327dd1990a249d7d74cb2968f0dbac2cf484b41",
-   "doc_kind": "ustr_press",
-   "source_id": "US-USTR-PRESS",
-   "title": "Readout of Ambassador Greer’s Call with China’s Vice Premier He Lifeng",
-   "body": null,
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-ambassador-greers-call-chinas-vice-premier-he-lifeng",
-   "seen": "2026-11-06",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "e00a6eddffe250cf2813b844a6d01d6f08c9c9a2",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "Customs Bulletin and Decisions Vol. 60, No. 35 (2026-11-04)",
-   "body": "Notices: Accreditation of Sgs North America, Inc. (Reserve, LA), as a Commercial Laboratory; Accreditation and Approval of Sgs North America, Inc. (Carteret, NJ), as a Commercial Gauger and Laboratory; Accreditation and Approval of Amspec, LLC (La Porte, TX), as a Commercial Gauger and Laboratory; Accreditation and Approval of Sgs North America, Inc. (St. Rose, LA), as a Commercial Gauger and Laboratory; Modification of the Test of the New Electronic Informal Entry Process for Mail; Indefinite Suspension of the De Minimis Exemption for Mail Shipments and New Postal Informal Entry Process; Delayed Compliance Extension",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf",
-   "seen": "2026-11-04",
-   "title_zh": "海关公报 第 60 卷第 35 期（2026年11月4日）",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "a39b564e69229149d7f377d5e6223a9b3f09fe6e",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "CB 60-35: Accreditation of Sgs North America, Inc. (Reserve, LA), as a Commercial Laboratory",
-   "body": "ACTION: Notice of accreditation of SGS North America, Inc. (Reserve, LA), as a commercial laboratory. SUMMARY: Notice is hereby given, pursuant to CBP regulations, that SGS North America, Inc. (Reserve, LA), has been accredited to test petroleum and certain petroleum products for customs purposes for the next three years as of May 28, 2025.",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=1",
-   "seen": "2026-11-04",
-   "title_zh": "海关公报 60-35：认可北美Sgs公司(保留地,洛杉矶)为商业实验室",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
-  },
-  {
-   "item_id": "364a4d0934ba3da3260981dac27256936f0fea8a",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "CB 60-35: Accreditation and Approval of Sgs North America, Inc. (Carteret, NJ), as a Commercial Gauger and Laboratory",
-   "body": "ACTION: Notice of accreditation and approval of SGS North America, Inc. (Carteret, NJ), as a commercial gauger and laboratory. SUMMARY: Notice is hereby given, pursuant to CBP regulations, that SGS North America, Inc. (Carteret, NJ), has been approved to gauge petroleum and certain petroleum products and accredited to test petroleum and certain petroleum products for customs purposes for the next three years as of September 5, 2025.",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=3",
-   "seen": "2026-11-04",
-   "title_zh": "海关公报 60-35：北美Sgs公司(Carteret,NJ)作为商用高格公司和实验室的认证和核准",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
-  },
-  {
-   "item_id": "f0f2966bf43c0d1dec78b41afb0ebc9bb3746be7",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "CB 60-35: Accreditation and Approval of Amspec, LLC (La Porte, TX), as a Commercial Gauger and Laboratory",
-   "body": "ACTION: Notice of accreditation and approval of AmSpec, LLC (La Porte, TX), as a commercial gauger and laboratory. SUMMARY: Notice is hereby given, pursuant to CBP regulations, that AmSpec, LLC (La Porte, TX), has been approved to gauge petroleum and certain petroleum products and accredited to test petroleum and certain petroleum products for customs purposes for the next three years as of July 7, 2026.",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=6",
-   "seen": "2026-11-04",
-   "title_zh": "海关公报 60-35：认证和批准Ampec、LLC(La Porte、TX)作为商业实验室",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
-  },
-  {
-   "item_id": "18c1ee1c98c82f6632ff0ffdb05c3c594503dea0",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "CB 60-35: Accreditation and Approval of Sgs North America, Inc. (St. Rose, LA), as a Commercial Gauger and Laboratory",
-   "body": "ACTION: Notice of accreditation and approval of SGS North America, Inc. (St. Rose, LA), as a commercial gauger and laboratory. SUMMARY: Notice is hereby given, pursuant to CBP regulations, that SGS North America, Inc. (St. Rose, LA), has been approved to gauge petroleum and certain petroleum products and accredited to test petroleum and certain petroleum products for customs purposes for the next three years as of May 29, 2025.",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=8",
-   "seen": "2026-11-04",
-   "title_zh": "海关公报 60-35：北美Sgs股份有限公司(圣罗斯,洛杉矶)作为商用高格公司和实验室的认证和核准",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
-  },
-  {
-   "item_id": "bbf07516b4a586721c6980244806f0fa7cb6d0dd",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "CB 60-35: Modification of the Test of the New Electronic Informal Entry Process for Mail",
-   "body": "ACTION: General notice. SUMMARY: This document announces that U.S. Customs and Border Protection (CBP) is modifying the test of the new electronic informal entry type for merchandise entering the United States through the international mail process to permit transmission of the entry with or without electronic Partner Government Agency (PGA) data.",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=11",
-   "seen": "2026-11-04",
-   "title_zh": "海关公报 60-35：修改邮件新的非正式电子输入程序测试",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
-  },
-  {
-   "item_id": "b9826dd8e2a31aaaaf70e43d16eb681ea38fab42",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "CB 60-35: Indefinite Suspension of the De Minimis Exemption for Mail Shipments and New Postal Informal Entry Process; Delayed Compliance Extension",
-   "body": "ACTION: Final rule; extension of compliance date. SUMMARY: This document announces that U.S. Customs and Border Protection (CBP) will extend the compliance date for the regulatory provisions mandating the formal entry of merchandise arriving through the international postal network that is subject to partner government agency requirements, subject to duties under Chapter 98 or Chapter 99 of the Harmonized Tariff Schedule of the United States (HTSUS), or for which duty-free treatment is claimed under Chapter 98 of the HTSUS or pursuant to a Free Trade Agreement, which were published in the Federal Register on June 24, 2026. We believe the public will benefit from more time to prepare for compliance with these changes.",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1104_bulletin_vol_60_no_35.pdf#page=13",
-   "seen": "2026-11-04",
-   "title_zh": "海关公报 60-35：无限期暂停对小额豁免号邮件的豁免和新的邮政非正式入境程序;推迟履约延期",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
-  },
-  {
-   "item_id": "46239c564acc2a93f06e82ea0a9ee52d67af2888",
+   "item_id": "ba863b3b9ad51a787e1de478f9f4c96636c7c5d4",
    "doc_kind": "itc_case",
    "source_id": "US-ITC-FR",
-   "title": "USITC new case (Section 337): Certain Extrusion-Coated Magnet Wire",
-   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on September 29, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Essex Solutions Inc. of Atlanta, Georgia and Essex Solutions USA LLC of Atlanta, Georgia. A supplement was filed on October 13, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain extrusion-coated magnet wire by reason of the infringement of certain claims of U.S. Patent No. 8,847,075 (\"the '075 patent\"), U.S. Patent No. 9,224,523 (\"the '523 patent\"), and U.S. Patent No. 10,210,966 (\"the '966 patent\"). The complaint further alleges that an industry in the United States exists or is in the process of being established as required by the applicable Federal Statute. The complainants request that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
-   "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22372/certain-extrusion-coated-magnet-wire-notice-of-institution-of-investigation",
-   "seen": "2026-11-03",
-   "title_zh": "USITC 新立案（337 调查立案）：Certain Extrusion-Coated Magnet Wire",
+   "title": "USITC DN 3949 (Section 337 complaint): Certain Organ Preservation Systems and Components Thereof",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Organ Preservation Systems and Components Thereof, DN 3949; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23043/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-11-12",
+   "title_zh": "USITC 收到 337 申诉 DN 3949（尚未立案）：Certain Organ Preservation Systems and Components Thereof",
    "abstract_zh": null,
    "zh_method": "rule"
   },

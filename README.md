@@ -3,6 +3,7 @@
 * `queue.json` — records that still need a Chinese title / abstract written by the editor.
   Refreshed by the Collect workflow every 30 minutes.
 * `applied.json` — outbox files already written to the site.
+* `health.json` — source status, errors and new records of the last 24 hours (for the monitoring task).
 * The editor's work lives on **main** in `editorial/outbox/<UTC timestamp>.json`, in this shape:
 
 ```json
