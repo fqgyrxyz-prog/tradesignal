@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:48:14Z",
+ "generated_at": "2026-12-15T11:11:24Z",
  "recent_items_72h": [
   {
    "item_id": "c14d8a9ec834e3b1de727f0992d8ad9a35f89282",
@@ -5481,8 +5481,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T10:48:03Z",
-   "last_success_at": "2026-12-15T10:48:03Z",
+   "last_checked_at": "2026-12-15T11:11:13Z",
+   "last_success_at": "2026-12-15T11:11:13Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5490,8 +5490,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T10:42:35Z",
-   "last_success_at": "2026-12-15T10:42:35Z",
+   "last_checked_at": "2026-12-15T11:06:55Z",
+   "last_success_at": "2026-12-15T11:06:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5508,8 +5508,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T10:42:32Z",
-   "last_success_at": "2026-12-15T10:42:32Z",
+   "last_checked_at": "2026-12-15T11:06:54Z",
+   "last_success_at": "2026-12-15T11:06:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5517,17 +5517,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T10:42:34Z",
+   "last_checked_at": "2026-12-15T11:06:54Z",
    "last_success_at": "2026-12-15T10:42:34Z",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T10:42:24Z",
-   "last_success_at": "2026-12-15T10:42:24Z",
+   "last_checked_at": "2026-12-15T11:06:46Z",
+   "last_success_at": "2026-12-15T11:06:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5535,8 +5535,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T10:30:56Z",
-   "last_success_at": "2026-12-15T10:30:56Z",
+   "last_checked_at": "2026-12-15T11:00:55Z",
+   "last_success_at": "2026-12-15T11:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5544,8 +5544,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T10:48:04Z",
-   "last_success_at": "2026-12-15T10:48:04Z",
+   "last_checked_at": "2026-12-15T11:11:14Z",
+   "last_success_at": "2026-12-15T11:11:14Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5562,8 +5562,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T10:48:05Z",
-   "last_success_at": "2026-12-15T10:48:05Z",
+   "last_checked_at": "2026-12-15T11:11:16Z",
+   "last_success_at": "2026-12-15T11:11:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5571,13 +5571,19 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T10:48:05Z",
-   "last_success_at": "2026-12-15T10:48:05Z",
+   "last_checked_at": "2026-12-15T11:11:15Z",
+   "last_success_at": "2026-12-15T11:11:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
  ],
  "errors_24h": [
+  {
+   "source_id": "US-CIT-SLIP",
+   "started_at": "2026-12-15T11:06:54Z",
+   "error_type": "RemoteDisconnected",
+   "error_detail": "Remote end closed connection without response"
+  },
   {
    "source_id": "GL-GDELT",
    "started_at": "2026-12-15T09:07:05Z",
@@ -5642,31 +5648,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 16,
+   "runs": 17,
    "failed": 1,
    "new_items": 27
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 21,
+   "runs": 22,
    "failed": 0,
    "new_items": 32
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 33,
+   "runs": 32,
    "failed": 0,
    "new_items": 4
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 33,
-   "failed": 1,
+   "runs": 32,
+   "failed": 2,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 33,
+   "runs": 32,
    "failed": 0,
    "new_items": 0
   },
@@ -5678,7 +5684,7 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 5,
+   "runs": 6,
    "failed": 0,
    "new_items": 35
   },
@@ -5690,13 +5696,13 @@
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 5,
+   "runs": 6,
    "failed": 0,
    "new_items": 30
   },
   {
    "source_id": "US-WH",
-   "runs": 5,
+   "runs": 6,
    "failed": 0,
    "new_items": 11
   }
