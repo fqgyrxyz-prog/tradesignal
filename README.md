@@ -45,7 +45,8 @@ cd worker && npm install && npx tsc --noEmit && npx vitest run
 2. 新建 D1 数据库：`npx wrangler d1 create tradesignal`，把返回的 `database_id` 填进 `worker/wrangler.toml`。
 3. 设置 Worker 密钥（逐条输入，不进仓库）：
    ```bash
-   npx wrangler secret put SITE_PASSWORD    # 网站登录密码
+   npx wrangler secret put SITE_PASSWORD    # 网站登录密码（本人）
+   npx wrangler secret put GUEST_PASSWORD   # 可选：访客密码（同事用，至少 8 位；修改或删除即让所有访客退出）
    npx wrangler secret put SESSION_SECRET   # 随机长字符串
    npx wrangler secret put INGEST_TOKEN     # 主轨写入用
    npx wrangler secret put EDITOR_TOKEN     # 编辑层写入用（只能写 annotations 表）

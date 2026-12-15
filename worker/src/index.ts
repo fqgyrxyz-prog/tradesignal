@@ -6,7 +6,8 @@ export interface Env {
   DB: D1Database;
   ASSETS: Fetcher;
   AUTH_MODE?: string;        // "password" (built-in login) | "access" (Cloudflare Access in front)
-  SITE_PASSWORD?: string;    // secret, password mode
+  SITE_PASSWORD?: string;    // secret, password mode (owner)
+  GUEST_PASSWORD?: string;   // secret, optional visitor password for colleagues; change or delete it to revoke all visitor sessions
   SESSION_SECRET?: string;   // secret, password mode
   INGEST_TOKEN?: string;     // secret, main track
   EDITOR_TOKEN?: string;     // secret, editorial layer
@@ -26,7 +27,10 @@ async function isHuman(req: Request, env: Env): Promise<boolean> {
   // "access" mode is disabled until Cf-Access-Jwt-Assertion signature verification is implemented:
   // a bare header check could be spoofed by anyone reaching the workers.dev hostname directly.
   if (env.AUTH_MODE === "access") return false;
-  if (env.AUTH_MODE === "password" && env.SESSION_SECRET) return hasValidSession(req, env.SESSION_SECRET);
+  if (env.AUTH_MODE === "password" && env.SESSION_SECRET) {
+    if (await hasValidSession(req, env.SESSION_SECRET)) return true;
+    return !!env.GUEST_PASSWORD && hasValidSession(req, guestSecret(env));
+  }
   return false; // auth not configured -> nothing is served
 }
 
@@ -37,17 +41,27 @@ form{background:#1e293b;padding:28px;border-radius:12px;width:280px}input,button
 button{background:#2563eb;color:#fff;border:0;cursor:pointer}p{color:#f87171;min-height:1em;margin:8px 0 0}</style>
 <form method="post" action="/login"><b>贸观 TradeSignal</b><input type="password" name="password" placeholder="密码 / Password" autofocus required><button>登录</button><p>__MSG__</p></form></html>`;
 
+/** Visitor sessions are signed with a key that depends on the visitor password, so changing or deleting
+ *  GUEST_PASSWORD ends every visitor session at once while the owner stays signed in. */
+function guestSecret(env: Env): string {
+  return `${env.SESSION_SECRET}|guest|${env.GUEST_PASSWORD}`;
+}
+
 async function handleLogin(req: Request, env: Env): Promise<Response> {
   const html = (msg: string, status = 200) =>
     new Response(LOGIN_PAGE.replace("__MSG__", msg), { status, headers: { "content-type": "text/html; charset=utf-8" } });
   if (env.AUTH_MODE !== "password" || !env.SITE_PASSWORD || !env.SESSION_SECRET) return html("登录未配置", 503);
   if (req.method !== "POST") return html("");
   const form = await req.formData();
-  if (!safeEqual(String(form.get("password") || ""), env.SITE_PASSWORD)) {
+  const pw = String(form.get("password") || "");
+  let secret: string | null = null;
+  if (safeEqual(pw, env.SITE_PASSWORD)) secret = env.SESSION_SECRET;
+  else if (env.GUEST_PASSWORD && env.GUEST_PASSWORD.length >= 8 && safeEqual(pw, env.GUEST_PASSWORD)) secret = guestSecret(env);
+  if (!secret) {
     await new Promise((r) => setTimeout(r, 1200)); // slow down guessing
     return html("密码错误", 401);
   }
-  return new Response(null, { status: 303, headers: { location: "/", "set-cookie": await makeSessionCookie(env.SESSION_SECRET) } });
+  return new Response(null, { status: 303, headers: { location: "/", "set-cookie": await makeSessionCookie(secret) } });
 }
 
 // ---------------------------------------------------------------- read API
@@ -280,6 +294,43 @@ async function apiEditorWork(req: Request, url: URL, env: Env): Promise<Response
   return json({ generated_at: nowIso(), fr: fr.results, items: [...items.results, ...news.results] });
 }
 
+/** Operational health for the monitoring task (exported to the public editorial branch; public facts only). */
+async function apiEditorHealth(req: Request, env: Env): Promise<Response> {
+  if (!env.EDITOR_TOKEN || !safeEqual(bearer(req), env.EDITOR_TOKEN)) return json({ error: "unauthorized" }, 401);
+  const day = new Date(Date.now() - 864e5).toISOString();
+  const since72 = new Date(Date.now() - 3 * 864e5).toISOString();
+  const [sources, errors, runs, newItems, newFr, pendingItems, pendingFr, recentItems, recentFr] = await env.DB.batch([
+    env.DB.prepare(`SELECT source_id, name, enabled, last_checked_at, last_success_at, consecutive_failures, disabled_reason
+                      FROM sources ORDER BY source_id`),
+    env.DB.prepare(`SELECT source_id, started_at, error_type, substr(error_detail, 1, 300) AS error_detail FROM runs
+                     WHERE started_at >= ? AND error_type IS NOT NULL ORDER BY started_at DESC LIMIT 40`).bind(day),
+    env.DB.prepare(`SELECT source_id, COUNT(*) AS runs, SUM(CASE WHEN error_type IS NULL THEN 0 ELSE 1 END) AS failed,
+                           SUM(new_count) AS new_items FROM runs WHERE started_at >= ? GROUP BY source_id`).bind(day),
+    env.DB.prepare(`SELECT doc_kind, COUNT(*) AS n FROM items WHERE first_seen_at >= ? GROUP BY doc_kind`).bind(day),
+    env.DB.prepare(`SELECT COUNT(*) AS n FROM fr_documents WHERE pi_first_seen_at >= ? AND trade_relevant = 1`).bind(day),
+    env.DB.prepare(`SELECT doc_kind, zh_method, COUNT(*) AS n FROM items
+                     WHERE status = 'active' AND relevance >= 0.5 AND (zh_method IS NULL OR zh_method IN ('editor', 'failed'))
+                       AND COALESCE(published_at, first_seen_at) >= ? GROUP BY doc_kind, zh_method`)
+      .bind(new Date(Date.now() - 7 * 864e5).toISOString()),
+    env.DB.prepare(`SELECT COALESCE(zh_method, 'none') AS zh_method, COUNT(*) AS n FROM fr_documents
+                     WHERE trade_relevant = 1 AND pi_first_seen_at >= ? GROUP BY zh_method`)
+      .bind(new Date(Date.now() - 7 * 864e5).toISOString()),
+    // what the site holds for the last 72 hours, so the monitor can compare it with the sources themselves
+    env.DB.prepare(`SELECT item_id, source_id, doc_kind, substr(title, 1, 300) AS title, canonical_url AS url, published_at,
+                           first_seen_at, relevance, status, substr(title_zh, 1, 300) AS title_zh, substr(abstract_zh, 1, 600) AS abstract_zh,
+                           zh_method FROM items WHERE first_seen_at >= ? OR COALESCE(published_at, '') >= ?
+                     ORDER BY first_seen_at DESC LIMIT 400`).bind(since72, since72),
+    env.DB.prepare(`SELECT document_number, substr(title, 1, 300) AS title, trade_relevant, status, pi_first_seen_at, published_at,
+                           substr(title_zh, 1, 300) AS title_zh, substr(abstract_zh, 1, 600) AS abstract_zh, zh_method,
+                           COALESCE(published_url, pi_pdf_url) AS url
+                      FROM fr_documents WHERE pi_first_seen_at >= ? ORDER BY pi_first_seen_at DESC LIMIT 400`).bind(since72),
+  ]);
+  return json({ generated_at: nowIso(), recent_items_72h: recentItems.results, recent_fr_72h: recentFr.results,
+                sources: sources.results, errors_24h: errors.results, runs_24h: runs.results,
+                new_items_24h: newItems.results, new_fr_24h: Number((newFr.results as any[])[0]?.n || 0),
+                zh_items_7d_untranslated: pendingItems.results, zh_fr_7d_by_method: pendingFr.results });
+}
+
 async function apiEditorUpdate(req: Request, env: Env): Promise<Response> {
   if (!env.EDITOR_TOKEN || !safeEqual(bearer(req), env.EDITOR_TOKEN)) return json({ error: "unauthorized" }, 401);
   const body = (await req.json()) as { fr?: any[]; items?: any[] };
@@ -472,6 +523,7 @@ export default {
     if (req.method === "POST" && url.pathname === "/api/collector/known") return apiCollectorKnown(req, env);
     if (req.method === "GET" && url.pathname === "/api/collector/zh-work") return apiZhWork(req, url, env);
     if (req.method === "GET" && url.pathname === "/api/editor/work") return apiEditorWork(req, url, env);
+    if (req.method === "GET" && url.pathname === "/api/editor/health") return apiEditorHealth(req, env);
     if (req.method === "POST" && url.pathname === "/api/editor/update") return apiEditorUpdate(req, env);
     if (req.method === "POST" && url.pathname === "/api/collector/zh-update") return apiZhUpdate(req, env);
 

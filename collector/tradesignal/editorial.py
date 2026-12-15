@@ -29,6 +29,7 @@ README = """# 贸观 editorial exchange (generated, do not edit by hand)
 * `queue.json` — records that still need a Chinese title / abstract written by the editor.
   Refreshed by the Collect workflow every 30 minutes.
 * `applied.json` — outbox files already written to the site.
+* `health.json` — source status, errors and new records of the last 24 hours (for the monitoring task).
 * The editor's work lives on **main** in `editorial/outbox/<UTC timestamp>.json`, in this shape:
 
 ```json
@@ -82,6 +83,11 @@ def run(directory: str, api_base: str, token: str, outbox_dir: str | None = None
     applied_file.write_text(json.dumps(sorted(done), ensure_ascii=False, indent=0), encoding="utf-8")
     (d / "queue.json").write_text(json.dumps(work, ensure_ascii=False, indent=1), encoding="utf-8")
     (d / "README.md").write_text(README, encoding="utf-8")
+    try:                                       # operational health for the monitoring task (public facts only)
+        (d / "health.json").write_text(json.dumps(json.loads(api_get("/api/editor/health")), ensure_ascii=False, indent=1),
+                                       encoding="utf-8")
+    except Exception as e:
+        (d / "health.json").write_text(json.dumps({"error": f"{type(e).__name__}: {e}"[:300]}), encoding="utf-8")
     diag_src = Path(os.environ.get("TS_DIAG_DIR", Path(tempfile.gettempdir()) / "tradesignal-diag"))
     if diag_src.is_dir():                      # collector diagnostics (public page structure only), for the developer
         (d / "diagnostics").mkdir(exist_ok=True)

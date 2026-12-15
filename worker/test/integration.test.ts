@@ -228,6 +228,11 @@ describe("editorial layer", () => {
     expect(mt.items.length).toBe(0);
     const again = (await (await call(env, "/api/editor/work", "ed")).json()) as any;
     expect(again.items.length).toBe(0);
+    expect((await call(env, "/api/editor/health", "tok")).status).toBe(401);
+    const health = (await (await call(env, "/api/editor/health", "ed")).json()) as any;
+    expect(health.sources.length).toBeGreaterThan(5);
+    expect(health.new_items_24h).toEqual([{ doc_kind: "csms", n: 1 }]);
+    expect(health.recent_items_72h.map((r: any) => [r.item_id, r.title_zh, r.zh_method])).toEqual([["m1", "CSMS #1：指引", "claude"]]);
   });
 });
 
@@ -250,5 +255,25 @@ describe("customs bulletin end to end", () => {
     const notice = rows.find((x: any) => x.title.startsWith("CB 60-49: Proposed Revocation"));
     expect(notice.body_excerpt.startsWith("ACTION: Notice of proposed revocation")).toBe(true);
     expect(notice.summary_zh).toContain("第 60 卷第 49 期");
+  });
+});
+
+describe("visitor password", () => {
+  const login = (env: Env, pw: string) => worker.fetch(new Request("https://x.test/login", { method: "POST",
+    body: new URLSearchParams({ password: pw }) }), env);
+  const page = (env: Env, cookie: string) => worker.fetch(new Request("https://x.test/api/stats?days=30", { headers: { cookie } }), env);
+  it("lets colleagues in with GUEST_PASSWORD and revokes them when it changes, owner unaffected", async () => {
+    const { d1 } = fakeD1();
+    const base = { DB: d1, AUTH_MODE: "password", SESSION_SECRET: "s", SITE_PASSWORD: "owner-pass-1" };
+    const env = { ...base, GUEST_PASSWORD: "guest-pass-1" } as unknown as Env;
+    expect((await login(env, "wrong-pass")).status).toBe(401);
+    const owner = ((await login(env, "owner-pass-1")).headers.get("set-cookie") || "").split(";")[0];
+    const guest = ((await login(env, "guest-pass-1")).headers.get("set-cookie") || "").split(";")[0];
+    expect((await page(env, guest)).status).toBe(200);
+    const changed = { ...base, GUEST_PASSWORD: "guest-pass-2" } as unknown as Env;
+    expect((await page(changed, guest)).status).not.toBe(200);      // old visitor session ended
+    expect((await page(changed, owner)).status).toBe(200);          // owner still signed in
+    const removed = { ...base } as unknown as Env;
+    expect((await login(removed, "guest-pass-1")).status).toBe(401);
   });
 });

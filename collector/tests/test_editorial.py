@@ -23,6 +23,7 @@ def test_exchange(tmp_path):
     assert res["applied_files"] == ["20261214T1000Z.json"] and res["rejected_files"][0]["file"] == "bad.json"
     assert json.loads((wt / "applied.json").read_text(encoding="utf-8")) == ["20261214T1000Z.json"]
     assert json.loads((wt / "queue.json").read_text(encoding="utf-8"))["fr"] == [{"x": 1}]
+    assert "fr" in json.loads((wt / "health.json").read_text(encoding="utf-8"))   # same fake GET answers the health call
     # second run: the applied file is not sent again
     res2 = editorial.run(str(wt), "", "", str(box), api_get=get, post=post)
     assert len(posted) == 1 and res2["applied_files"] == []
