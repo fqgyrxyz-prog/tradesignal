@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:40:58Z",
+ "generated_at": "2026-12-15T14:11:55Z",
  "recent_items_72h": [
   {
    "item_id": "e4a6bfca20f16d5820bc3793ffbd6cf882e5634c",
@@ -5170,112 +5170,184 @@
  ],
  "recent_fr_72h": [
   {
+   "document_number": "2026-25558",
+   "title": "Determination: Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-15T13:45:55Z",
+   "published_at": null,
+   "title_zh": "确定:301 条款对墨西哥年与制造业部门结构过剩能力和生产有关的法律、政策和做法的调查",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25558.pdf"
+  },
+  {
+   "document_number": "2026-25584",
+   "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Bicycle Trainers and Components Thereof",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-15T13:45:55Z",
+   "published_at": null,
+   "title_zh": "某些自行车教练及其部件",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25584.pdf"
+  },
+  {
+   "document_number": "2026-25621",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Aluminum Foil from the Sultanate of Oman",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-15T13:45:55Z",
+   "published_at": null,
+   "title_zh": "阿曼苏丹国的铝箔人",
+   "abstract_zh": "美国商务部初步认定，阿曼苏丹国的铝箔人的生产商和出口商获得了可抵消补贴，复审期为2024年1月1日至2024年12月31日。欢迎利害关系方就上述结果提交评论。",
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25621.pdf"
+  },
+  {
+   "document_number": "2026-25622",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Passenger Vehicle and Light Truck Tires from the Socialist Republic of Vietnam",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-15T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自越南的客车和轻型卡车轮胎（Passenger Vehicle and Light Truck Tires）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25622.pdf"
+  },
+  {
+   "document_number": "2026-25623",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Softwood Lumber Products from Canada",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-15T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自加拿大的软木木材产品",
+   "abstract_zh": null,
+   "zh_method": "rule",
+   "url": "https://public-inspection.federalregister.gov/2026-25623.pdf"
+  },
+  {
+   "document_number": "2026-25624",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Strontium Chromate from Austria",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-15T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自奥地利的铬（Strontium Chromate）",
+   "abstract_zh": "欢迎利害关系方就上述结果提交评论。",
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25624.pdf"
+  },
+  {
    "document_number": "2026-25429",
    "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Flash-Spun Nonwoven Materials and Products Containing Same",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": "某些闪蒸纺非织造材料及含有该材料的产品（337-TA-1424，终裁）",
    "abstract_zh": "美国国际贸易委员会认定，存在违反1930年《关税法》（经修订）第337条的行为，依据为商业秘密盗用和侵占（conversion），以及侵犯美国商标注册号817,194、818,688和818,737（合称“TYVEK文字商标”）。委员会决定的救济措施为：(i) 两项普遍排除令，禁止闪蒸纺非织造材料及含有该材料的产品进口美国，一项基于商业秘密TS-15和TS-18被盗用及文件CX-2659C和CX-2655C被侵占，另一项基于侵犯TYVEK文字商标；(ii) 针对加利福尼亚州洛杉矶的被申请人Impak Corporation（Impak）的禁止令（cease and desist order）。总统审查期内涉案产品进口须缴纳百分之百（100%）保证金。本调查（337-TA-1424）终止。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25429.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25429/certain-flash-spun-nonwoven-materials-and-products-containing-same-notice-of-final-determination"
   },
   {
    "document_number": "2026-25450",
    "title": "Sanctions Action",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": "制裁行动",
    "abstract_zh": "美国财政部海外资产控制办公室（OFAC）公布已解除财产及财产权益冻结、并从特别指定国民和被封锁人员名单（SDN名单）中移除的人员名称及船舶。OFAC同时公布此前被认定为SDN名单所列人员被封锁财产、现已从SDN名单中移除的船舶名称，以及SDN名单上财产及财产权益仍处于被封锁状态的一个或多个人员或财产的识别信息更新。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25450.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25450/notice-of-ofac-sanctions-actions"
   },
   {
    "document_number": "2026-25486",
    "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: e-Allegations",
    "trade_relevant": 0,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null,
-   "url": "https://public-inspection.federalregister.gov/2026-25486.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25486/agency-information-collection-activities-extension-e-allegations"
   },
   {
    "document_number": "2026-25497",
    "title": "Determination: Trade Surplus in Certain Sugar and Syrup Goods and Sugar-Containing Products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": "裁定：智利、摩洛哥、哥斯达黎加、多米尼加共和国、萨尔瓦多、危地马拉、洪都拉斯、尼加拉瓜、秘鲁、哥伦比亚和巴拿马的某些糖及糖浆产品和含糖产品的贸易顺差",
    "abstract_zh": "美国贸易代表办公室（USTR）依据《美国协调关税表》（HTSUS），公布其对智利、摩洛哥、哥斯达黎加、多米尼加共和国、萨尔瓦多、危地马拉、洪都拉斯、尼加拉瓜、秘鲁、哥伦比亚和巴拿马某些糖及糖浆产品和含糖产品贸易顺差的裁定。一国在上述产品上的贸易顺差水平，关系到美国依据《美国—智利自由贸易协定》、《美国—摩洛哥自由贸易协定》、《多米尼加—中美洲—美国自由贸易协定》（CAFTA-DR）、《美国—秘鲁贸易促进协定》、《美国—哥伦比亚贸易促进协定》和《美国—巴拿马贸易促进协定》给予优惠关税待遇的糖及糖浆产品和含糖产品数量。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25497.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25497/determination-of-trade-surplus-in-certain-sugar-and-syrup-goods-and-sugar-containing-products-of"
   },
   {
    "document_number": "2026-25506",
    "title": "Complaint",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": "申诉（某些3D NAND闪存芯片及含有该芯片的产品，DN 3960）",
    "abstract_zh": "美国国际贸易委员会收到题为“某些3D NAND闪存芯片及含有该芯片的产品”的申诉（DN 3960），现依据《委员会业务规则和程序》，就该申诉或申诉人提交文件所涉及的公共利益问题征求意见。申诉公开版本可在委员会电子文件信息系统（EDIS）查阅。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25506.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25506/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest"
   },
   {
    "document_number": "2026-25522",
    "title": "Proposed Production Activity: Coherent, Inc., Foreign-Trade Zone 71, Bloomfield, CT",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": "拟议生产活动：Coherent, Inc.，第71号对外贸易区，康涅狄格州布卢姆菲尔德",
    "abstract_zh": "对外贸易区委员会发布关于Coherent, Inc.在第71号对外贸易区（康涅狄格州布卢姆菲尔德）拟议生产活动的通知。具体内容见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25522.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25522/foreign-trade-zone-ftz-71-notification-of-proposed-production-activity-coherent-inc-carbon-dioxide"
   },
   {
    "document_number": "2026-25525",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Common Alloy Aluminum Sheet from Bahrain",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": "来自巴林的普通合金铝板（反补贴 C-525-002）",
    "abstract_zh": "美国商务部公布对来自巴林的普通合金铝板反补贴行政复审最终结果（案号 C-525-002）。商务部认定，部分出口商／生产商在2024年1月1日至2024年12月31日复审期内获得了可抵消补贴。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25525.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25525/common-alloy-aluminum-sheet-from-bahrain-final-results-of-countervailing-duty-administrative-review"
   },
   {
    "document_number": "2026-25527",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Circular Welded Carbon-Quality Steel Pipe from the Sultanate of Oman",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": "来自阿曼苏丹国的碳素钢圆形焊管（反倾销 A-523-812）",
    "abstract_zh": "美国商务部公布对来自阿曼苏丹国的碳素钢圆形焊管反倾销行政复审初步结果（案号 A-523-812）。商务部初步认定，Al Jazeera Steel Products Co. SAOG（Al Jazeera）在2024年12月1日至2025年11月30日复审期内以低于正常价值的价格销售涉案商品。利害关系方可就本次复审初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25527.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25527/circular-welded-carbon-quality-steel-pipe-from-the-sultanate-of-oman-preliminary-results-of"
   },
   {
    "document_number": "2026-25528",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe from India",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": "来自印度的无缝碳钢及合金钢标准管、管线管和压力管（反补贴 C-533-957）",
    "abstract_zh": "美国商务部就来自印度的无缝碳钢及合金钢标准管、管线管和压力管反补贴调查发布初裁（案号 C-533-957）。裁定结果、调查范围及后续程序见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25528.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25528/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-india-postponement-of"
   },
   {
    "document_number": "2026-25274",
@@ -5485,25 +5557,25 @@
    "document_number": "2026-25447",
    "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
    "trade_relevant": 1,
-   "status": "pi_special",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T03:30:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": "关键量子和半导体技术若干管制措施的实施",
    "abstract_zh": "工业与安全局（BIS）对美国国家安全至关重要的某些关键量子和半导体物项、软件和技术实施全球许可要求，涉及大型氦制冷系统、低温电子计算机设计自动化（Cryo-ECAD）软件、超稳定谐振腔，以及背面供电（BSPD）软件和技术。本临时最终规则在商业管制清单（CCL）中新增四个出口管制分类编号（ECCN）并修订四个现有ECCN，相应修订《出口管理条例》（EAR）。BIS就上述措施征求公众意见。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25447.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
   },
   {
    "document_number": "2026-25491",
    "title": "Procedures to Apply for Company-Specific Onshoring Agreements to Obtain Tariff Adjustments for Unmanned Aircraft Systems under Proclamation 11055",
    "trade_relevant": 1,
-   "status": "pi_special",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T03:30:55Z",
-   "published_at": null,
+   "published_at": "2026-12-15",
    "title_zh": "无人机系统（UAS）企业申请专项回流协议、以获得第 11055 号总统公告项下关税调整的程序",
    "abstract_zh": "本通知公布无人机系统（UAS）及其零部件制造企业向美国商务部申请企业专项协议的程序，协议目的是将此类产品的制造回流至美国。签订协议的企业，其进口的 UAS 及 UAS 零部件可获得 232 条款关税减让。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25491.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas"
   },
   {
    "document_number": "2026-25552",
@@ -5523,8 +5595,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T13:40:45Z",
-   "last_success_at": "2026-12-15T13:40:45Z",
+   "last_checked_at": "2026-12-15T14:11:43Z",
+   "last_success_at": "2026-12-15T14:11:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5532,8 +5604,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T13:37:09Z",
-   "last_success_at": "2026-12-15T13:37:09Z",
+   "last_checked_at": "2026-12-15T14:07:10Z",
+   "last_success_at": "2026-12-15T14:07:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5550,8 +5622,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T13:37:06Z",
-   "last_success_at": "2026-12-15T13:37:06Z",
+   "last_checked_at": "2026-12-15T14:07:08Z",
+   "last_success_at": "2026-12-15T14:07:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5559,8 +5631,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T13:37:08Z",
-   "last_success_at": "2026-12-15T13:37:08Z",
+   "last_checked_at": "2026-12-15T14:07:09Z",
+   "last_success_at": "2026-12-15T14:07:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5568,8 +5640,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T13:36:56Z",
-   "last_success_at": "2026-12-15T13:36:56Z",
+   "last_checked_at": "2026-12-15T14:06:58Z",
+   "last_success_at": "2026-12-15T14:06:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5577,8 +5649,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T13:40:56Z",
-   "last_success_at": "2026-12-15T13:40:56Z",
+   "last_checked_at": "2026-12-15T14:10:55Z",
+   "last_success_at": "2026-12-15T14:10:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5586,8 +5658,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T13:40:46Z",
-   "last_success_at": "2026-12-15T13:40:46Z",
+   "last_checked_at": "2026-12-15T14:11:44Z",
+   "last_success_at": "2026-12-15T14:11:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5604,8 +5676,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T13:40:48Z",
-   "last_success_at": "2026-12-15T13:40:48Z",
+   "last_checked_at": "2026-12-15T14:11:46Z",
+   "last_success_at": "2026-12-15T14:11:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5613,8 +5685,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T13:40:47Z",
-   "last_success_at": "2026-12-15T13:40:47Z",
+   "last_checked_at": "2026-12-15T14:11:45Z",
+   "last_success_at": "2026-12-15T14:11:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5708,13 +5780,13 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 23,
+   "runs": 24,
    "failed": 2,
    "new_items": 30
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 28,
+   "runs": 29,
    "failed": 0,
    "new_items": 32
   },
@@ -5740,11 +5812,11 @@
    "source_id": "US-FR-PI",
    "runs": 56,
    "failed": 0,
-   "new_items": 9
+   "new_items": 6
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 12,
+   "runs": 13,
    "failed": 0,
    "new_items": 35
   },
@@ -5756,13 +5828,13 @@
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 12,
+   "runs": 13,
    "failed": 0,
    "new_items": 30
   },
   {
    "source_id": "US-WH",
-   "runs": 12,
+   "runs": 13,
    "failed": 0,
    "new_items": 11
   }
@@ -5793,7 +5865,7 @@
    "n": 11
   }
  ],
- "new_fr_24h": 8,
+ "new_fr_24h": 6,
  "zh_items_7d_untranslated": [
   {
    "doc_kind": "news",
@@ -5815,6 +5887,14 @@
   {
    "zh_method": "claude",
    "n": 24
+  },
+  {
+   "zh_method": "mt:opus-mt-en-zh",
+   "n": 5
+  },
+  {
+   "zh_method": "rule",
+   "n": 1
   }
  ]
 }
