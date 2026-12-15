@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-15T15:41:13Z",
+ "generated_at": "2026-12-15T16:09:34Z",
  "recent_items_72h": [
+  {
+   "item_id": "b528a304fa1c522a68e30667525504cf294987b3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US trade pact , FPI return to support manufacturing and MSMEs in 2027 : Kotak Neo Shripal Shah",
+   "url": "https://southeastasiapost.com/news/279505205/us-trade-pact-fpi-return-to-support-manufacturing-and-msmes-in-2027-kotak-neo-shripal-shah",
+   "published_at": "2026-12-15T15:30:00Z",
+   "first_seen_at": "2026-12-15T16:09:21Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "e4a6bfca20f16d5820bc3793ffbd6cf882e5634c",
    "source_id": "GL-GDELT",
@@ -5595,8 +5609,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T15:41:02Z",
-   "last_success_at": "2026-12-15T15:41:02Z",
+   "last_checked_at": "2026-12-15T16:09:21Z",
+   "last_success_at": "2026-12-15T16:09:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5604,8 +5618,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T15:36:49Z",
-   "last_success_at": "2026-12-15T15:36:49Z",
+   "last_checked_at": "2026-12-15T16:06:35Z",
+   "last_success_at": "2026-12-15T16:06:35Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5622,8 +5636,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T15:36:46Z",
-   "last_success_at": "2026-12-15T15:36:46Z",
+   "last_checked_at": "2026-12-15T16:06:32Z",
+   "last_success_at": "2026-12-15T16:06:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5631,8 +5645,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T15:36:47Z",
-   "last_success_at": "2026-12-15T15:36:47Z",
+   "last_checked_at": "2026-12-15T16:06:34Z",
+   "last_success_at": "2026-12-15T16:06:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5640,8 +5654,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T15:36:37Z",
-   "last_success_at": "2026-12-15T15:36:37Z",
+   "last_checked_at": "2026-12-15T16:06:23Z",
+   "last_success_at": "2026-12-15T16:06:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5649,8 +5663,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T15:30:56Z",
-   "last_success_at": "2026-12-15T15:30:56Z",
+   "last_checked_at": "2026-12-15T16:00:56Z",
+   "last_success_at": "2026-12-15T16:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5658,8 +5672,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T15:41:04Z",
-   "last_success_at": "2026-12-15T15:41:04Z",
+   "last_checked_at": "2026-12-15T16:09:22Z",
+   "last_success_at": "2026-12-15T16:09:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5676,8 +5690,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T15:41:06Z",
-   "last_success_at": "2026-12-15T15:41:06Z",
+   "last_checked_at": "2026-12-15T16:09:25Z",
+   "last_success_at": "2026-12-15T16:09:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5685,8 +5699,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T15:41:05Z",
-   "last_success_at": "2026-12-15T15:41:05Z",
+   "last_checked_at": "2026-12-15T16:09:23Z",
+   "last_success_at": "2026-12-15T16:09:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5780,13 +5794,13 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 28,
+   "runs": 29,
    "failed": 2,
-   "new_items": 30
+   "new_items": 31
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 33,
+   "runs": 34,
    "failed": 0,
    "new_items": 32
   },
@@ -5816,7 +5830,7 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 17,
+   "runs": 18,
    "failed": 0,
    "new_items": 35
   },
@@ -5828,13 +5842,13 @@
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 17,
+   "runs": 18,
    "failed": 0,
    "new_items": 30
   },
   {
    "source_id": "US-WH",
-   "runs": 17,
+   "runs": 18,
    "failed": 0,
    "new_items": 11
   }
@@ -5854,7 +5868,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 30
+   "n": 31
   },
   {
    "doc_kind": "ustr_press",
@@ -5870,7 +5884,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 22
+   "n": 23
   },
   {
    "doc_kind": "ustr_press",

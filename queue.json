@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:41:13Z",
+ "generated_at": "2026-12-15T16:09:34Z",
  "fr": [
   {
    "document_number": "2026-25558",
@@ -572,6 +572,19 @@
    "title_zh": "USITC 收到 337 申诉 DN 3948（尚未立案）：Certain Handheld Three- Dimensional (\"3D\") Drawing Devices",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "b528a304fa1c522a68e30667525504cf294987b3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US trade pact , FPI return to support manufacturing and MSMEs in 2027 : Kotak Neo Shripal Shah",
+   "body": null,
+   "url": "https://southeastasiapost.com/news/279505205/us-trade-pact-fpi-return-to-support-manufacturing-and-msmes-in-2027-kotak-neo-shripal-shah",
+   "extra": "{\"domain\":\"southeastasiapost.com\",\"sourcecountry\":\"Pakistan\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-15T15:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "e4a6bfca20f16d5820bc3793ffbd6cf882e5634c",
