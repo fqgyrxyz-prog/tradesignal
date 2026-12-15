@@ -1,5 +1,6 @@
 // TradeSignal 2.0 Worker: fast track (cron), read API, write endpoints for collectors, login gate.
 import { bearer, hasValidSession, makeSessionCookie, safeEqual } from "./auth";
+import rules from "../../config/rules.json";
 import { diff, parseDoc, PI_CURRENT_URL, shouldPoll, type PIDoc, type StoredRow } from "./frpi";
 
 export interface Env {
@@ -388,7 +389,24 @@ async function apiItems(url: URL, env: Env): Promise<Response> {
   return json({ days, kind, include_low: includeLow, results });
 }
 
-/** Counts for the home page: tiles per content type and countries mentioned (FR + other sources). */
+const COUNTRY_NAMES = (rules as any).countries as Record<string, { en?: string[]; zh?: string[]; vi?: string[] }>;
+const countryPatterns = new Map<string, RegExp[]>();
+/** True when the title names the country (aliases from config/rules.json; Latin names need word boundaries). */
+export function namesCountry(title: string, code: string): boolean {
+  let pats = countryPatterns.get(code);
+  if (!pats) {
+    const names = COUNTRY_NAMES[code] || {};
+    pats = [...(names.en || []), ...(names.zh || []), ...(names.vi || [])].map((n) =>
+      n === "EU" ? /(?<![A-Za-z])EU(?![A-Za-z])/
+        : /^[A-Za-z0-9 .\-]+$/.test(n) ? new RegExp(`(?<![A-Za-z])${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z])`, "i")
+        : new RegExp(n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+    countryPatterns.set(code, pats);
+  }
+  const t = title.replace(/[\u2010-\u2014\u2212]/g, "-");
+  return pats.some((p) => p.test(t));
+}
+
+/** Counts for the home page: tiles per content type and countries named in record titles (FR + other sources). */
 async function apiStats(url: URL, env: Env): Promise<Response> {
   const days = Math.min(Math.max(Number(url.searchParams.get("days") || 30), 1), 365);
   const since = new Date(Date.now() - days * 864e5).toISOString();
@@ -396,18 +414,19 @@ async function apiStats(url: URL, env: Env): Promise<Response> {
     env.DB.prepare(`SELECT COUNT(*) AS n FROM fr_documents WHERE trade_relevant = 1 AND pi_first_seen_at >= ?`).bind(since),
     env.DB.prepare(`SELECT doc_kind AS kind, COUNT(*) AS n FROM items WHERE COALESCE(published_at, first_seen_at) >= ?
                     AND relevance >= 0.5 AND status = 'active' GROUP BY doc_kind`).bind(since),
-    env.DB.prepare(`SELECT j.value AS country, COUNT(*) AS n FROM fr_documents f, json_each(f.countries) j
-                    WHERE f.trade_relevant = 1 AND f.pi_first_seen_at >= ? AND f.countries IS NOT NULL GROUP BY j.value`).bind(since),
-    env.DB.prepare(`SELECT e.value AS country, COUNT(DISTINCT e.item_id) AS n FROM item_entities e JOIN items i ON i.item_id = e.item_id
+    env.DB.prepare(`SELECT j.value AS country, f.title AS title FROM fr_documents f, json_each(f.countries) j
+                    WHERE f.trade_relevant = 1 AND f.pi_first_seen_at >= ? AND f.countries IS NOT NULL`).bind(since),
+    env.DB.prepare(`SELECT DISTINCT e.value AS country, e.item_id AS id, i.title AS title FROM item_entities e JOIN items i ON i.item_id = e.item_id
                     WHERE e.type = 'country' AND COALESCE(i.published_at, i.first_seen_at) >= ? AND i.relevance >= 0.5
-                      AND i.doc_kind <> 'news'
-                    GROUP BY e.value`).bind(since),
+                      AND i.doc_kind <> 'news' AND i.status = 'active'`).bind(since),
     env.DB.prepare(`SELECT MAX(last_success_at) AS last_success, SUM(CASE WHEN consecutive_failures > 0 THEN 1 ELSE 0 END) AS failing,
                     COUNT(*) AS sources FROM sources WHERE enabled = 1`),
   ]);
   const countries: Record<string, number> = {};
+  // a record counts for a country only when the country is named in its title (directly concerned),
+  // not when it is merely mentioned in the body (e.g. a comparison country)
   for (const r of [...(frCountries.results as any[]), ...(itemCountries.results as any[])]) {
-    countries[r.country] = (countries[r.country] || 0) + Number(r.n);
+    if (namesCountry(String(r.title || ""), r.country)) countries[r.country] = (countries[r.country] || 0) + 1;
   }
   const tiles: Record<string, number> = { fr: Number((fr.results as any[])[0]?.n || 0) };
   for (const r of kinds.results as any[]) tiles[r.kind || "other"] = Number(r.n);

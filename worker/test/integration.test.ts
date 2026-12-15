@@ -167,7 +167,7 @@ describe("generic items", () => {
     const stats = (await (await statsFor(env)).json()) as any;
     expect(stats.tiles.fr).toBe(5);
     expect(stats.tiles.csms).toBe(1);
-    expect(stats.countries).toEqual({ VN: 2, CN: 1 });
+    expect(stats.countries).toEqual({ VN: 1, CN: 1 });   // the CSMS item names no country in its title, so it does not count
   });
 });
 
@@ -275,5 +275,16 @@ describe("visitor password", () => {
     expect((await page(changed, owner)).status).toBe(200);          // owner still signed in
     const removed = { ...base } as unknown as Env;
     expect((await login(removed, "guest-pass-1")).status).toBe(401);
+  });
+});
+
+describe("map country counts", () => {
+  it("counts a country only when the title names it", async () => {
+    const { namesCountry } = await import("../src/index");
+    expect(namesCountry("Hardwood Plywood From the Socialist Republic of Vietnam", "VN")).toBe(true);
+    expect(namesCountry("Certain Steel Nails From India: Final Results", "CN")).toBe(false);
+    expect(namesCountry("Fact Sheet: President Donald J. Trump Bolsters Economic Relationship With Vietnam", "VN")).toBe(true);
+    expect(namesCountry("Steel Wheels From China", "CN")).toBe(true);
+    expect(namesCountry("Thailand Widgets", "TH")).toBe(namesCountry("Thailand Widgets", "TH"));
   });
 });
