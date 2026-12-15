@@ -346,7 +346,7 @@ async function viewHome(v){
     <div class="status" style="margin-top:22px">${T[lang].statusFmt(esc(bj(h.last_success)), Number(h.failing||0), Number(h.sources||0))}</div>
     <div class="tiles">${HOME_SECTIONS.map(k=>`<button class="tile" data-r="${k}"><span>${t(k)}</span><b>${count(k)}</b></button>`).join("")}</div>
     <div class="secgrid">${HOME_SECTIONS.map(k=>`<section class="panel"><div class="panel-h"><h2><button class="hlink" data-r="${k}">${t(k)}</button></h2>
-      <span style="display:flex;gap:10px;align-items:center">${k==="news"?`<span style="font-size:12px;color:var(--quiet)">${t("newsNote")}</span>`:""}
+      <span style="display:flex;gap:10px;align-items:center">${k==="news"?`<span style="font-size:12px;color:var(--quiet)">${t("newsNote")} · <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener" style="color:var(--quiet)">GDELT Project ↗</a></span>`:""}
       <button class="pill" data-r="${k}">${t("allItems")} · ${count(k)} ›</button></span></div>
       ${rowsOrEmpty(rowsOf[k])}</section>`).join("")}</div>`;
 }
@@ -356,7 +356,7 @@ async function viewList(v, kind){
   let rows = [];
   if(kind==="pi"){ const d = await get("/api/pi?days=30"+all); if(!d) return; rows = (d.results||[]).map(frRow); }
   else { const d = await get(`/api/items?days=90&kind=${kind}${all}`); if(!d) return; rows = (d.results||[]).map(itemRow); }
-  v.innerHTML = `<div class="eyebrow">${t("eyebrow")}</div><h1>${t(kind)}</h1><div class="lead">${t("notice")}</div>
+  v.innerHTML = `<div class="eyebrow">${t("eyebrow")}</div><h1>${t(kind)}</h1><div class="lead">${t("notice")}${kind==="news"?`<br>${t("newsNote")} · <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">GDELT Project ↗</a>`:""}</div>
     <section class="panel"><div class="panel-h"><h2>${t(kind)}</h2><span class="pill">${rows.length} ${t("count")}</span></div>
     <div class="bar">${lowToggle()}</div>${rowsOrEmpty(rows)}</section>`;
 }
