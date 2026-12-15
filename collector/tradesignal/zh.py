@@ -457,6 +457,9 @@ def for_item(row: dict) -> dict | None:
         t = itc_title_zh(title)
         return {"item_id": row["item_id"], "title_zh": t, "abstract_zh": None,
                 "zh_method": "rule" if t else "editor", "zh_version": ZH_VERSION}
+    if kind in ("wh_action", "ustr_press"):
+        # official titles, short and policy-heavy: the local model renders them poorly, so the Claude editor writes them
+        return {"item_id": row["item_id"], "title_zh": None, "abstract_zh": None, "zh_method": "editor", "zh_version": ZH_VERSION}
     if kind == "news":
         try:
             lang = (json.loads(row.get("extra") or "{}") or {}).get("language", "")

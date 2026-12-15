@@ -53,8 +53,10 @@ SOURCE_KIND = {
     "csms": ("CBP 执行通知（CSMS）", "CBP CSMS message", "Thông báo CSMS của CBP"),
     "court_opinion": ("美国国际贸易法院判决", "U.S. Court of International Trade opinion", "Phán quyết của Tòa Thương mại Quốc tế Hoa Kỳ"),
     "customs_ruling": ("CBP 海关裁定", "CBP customs ruling", "Quyết định hải quan của CBP"),
-    "itc_case": ("USITC 新立案（调查数据库 IDS）", "New USITC investigation (Investigations Database System)",
-                 "Vụ điều tra mới của USITC (cơ sở dữ liệu IDS)"),
+    "itc_case": ("USITC 新立案（联邦公报公告）", "New USITC case (Federal Register notice)",
+                 "Vụ việc mới của USITC (thông báo trên Công báo Liên bang)"),
+    "wh_action": ("白宫发布", "White House release", "Thông cáo của Nhà Trắng"),
+    "ustr_press": ("USTR 新闻稿", "USTR press release", "Thông cáo báo chí của USTR"),
     "news": ("媒体报道（经 GDELT 全球新闻库发现）", "Media report (found via the GDELT global news index)",
              "Bài báo (phát hiện qua cơ sở dữ liệu tin tức GDELT)"),
     "customs_bulletin": ("CBP 海关公报（Customs Bulletin and Decisions）", "CBP Customs Bulletin and Decisions",
@@ -85,6 +87,7 @@ _LABEL = {
     "phase": ("阶段", "Phase", "Giai đoạn"),
     "instituted": ("立案日期", "Instituted", "Ngày khởi xướng"),
     "inv_kind": ("类别", "Type", "Loại"),
+    "wh_type": ("文件类型", "Document type", "Loại văn bản"),
     "outlet_country": ("媒体所在国", "Outlet country", "Quốc gia"),
     "language": ("语言", "Language", "Ngôn ngữ"),
     "page": ("页码", "Page", "Trang"),
@@ -246,4 +249,30 @@ def itc_summary(number: str, phase: str, instituted: str, kind: str) -> dict:
         i = _i(lang)
         out[f"summary_{lang}"] = _join([SOURCE_KIND["itc_case"][i], _kv("inv_no", number, lang), _kv("phase", phase or "", lang),
                                         _kv("instituted", instituted or "", lang), _kv("inv_kind", _ITC_KIND[kind][i], lang)], lang)
+    return out
+
+
+_WH_TYPE = {"Executive Orders": ("行政命令", "Executive order", "Sắc lệnh hành pháp"),
+            "Proclamations": ("总统公告", "Proclamation", "Tuyên bố của Tổng thống"),
+            "Presidential Memoranda": ("总统备忘录", "Presidential memorandum", "Bị vong lục của Tổng thống"),
+            "Nominations & Withdrawals": ("提名与撤回", "Nominations & withdrawals", "Đề cử và rút đề cử"),
+            "Fact Sheets": ("情况说明（Fact Sheet）", "Fact sheet", "Tài liệu tóm tắt (Fact Sheet)")}
+
+
+def wh_type_label(category: str, lang: str) -> str:
+    return _WH_TYPE.get(category, (category,) * 3)[_i(lang)] if category else ""
+
+
+def wh_summary(category: str, date: str) -> dict:
+    out = {}
+    for lang in LANGS:
+        out[f"summary_{lang}"] = _join([SOURCE_KIND["wh_action"][_i(lang)], _kv("wh_type", wh_type_label(category, lang), lang),
+                                        _kv("date", date or "", lang)], lang)
+    return out
+
+
+def ustr_summary(date: str) -> dict:
+    out = {}
+    for lang in LANGS:
+        out[f"summary_{lang}"] = _join([SOURCE_KIND["ustr_press"][_i(lang)], _kv("date", date or "", lang)], lang)
     return out
