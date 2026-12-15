@@ -6,6 +6,7 @@ is not yet posted) are sent, to keep D1 writes low.
 """
 from __future__ import annotations
 
+import inspect
 import json
 import traceback
 from dataclasses import asdict
@@ -13,7 +14,7 @@ from typing import Callable
 
 from .main_fr import _request, now_iso
 from .normalize import content_hash
-from .sources import Item, cit, cross, csms
+from .sources import Item, bulletin, cit, cross, csms
 
 RECENT_REFRESH_DAYS = 14
 
@@ -34,18 +35,44 @@ def fetch_cross(get) -> list[Item]:
     return list(seen.values())
 
 
+def fetch_bulletin(get, known=None, get_pdf=None) -> list[Item]:
+    """Lists the issues, then downloads only issues not seen before (newest first, bounded per run)."""
+    issues = bulletin.parse_listing(get(bulletin.PAGE_URL).decode("utf-8", "replace"))[:bulletin.CONSIDER_LATEST]
+    if not issues:
+        raise ValueError("Customs Bulletin page: no issue PDFs found (page layout changed?)")
+    ids = {bulletin.issue_item_id(i["key"]): i for i in issues}
+    seen = known(list(ids)) if known else set()
+    todo = [i for iid, i in ids.items() if iid not in seen][:bulletin.NEW_ISSUES_PER_RUN]
+    get_pdf = get_pdf or (lambda url: _request(url, timeout=90, max_bytes=bulletin.MAX_PDF_BYTES))
+    out: list[Item] = []
+    for issue in todo:
+        try:
+            pages = bulletin.pdf_pages(get_pdf(issue["pdf"]))
+        except (ValueError, RuntimeError) as e:
+            # too large / unreadable PDF: store the issue record with the reason, so it is not retried every run
+            out.append(bulletin.unreadable_issue(issue, f"{type(e).__name__}: {e}"[:200]))
+            continue
+        out.extend(bulletin.build_items(issue, bulletin.parse_issue_pages(pages)))
+    return out
+
+
 ALL_ADAPTERS: list[tuple[str, Callable]] = [
     (csms.SOURCE_ID, fetch_csms),
     (cit.SOURCE_ID, fetch_cit),
     (cross.SOURCE_ID, fetch_cross),
+    (bulletin.SOURCE_ID, fetch_bulletin),
 ]
 
 
 def enabled_adapters() -> list[tuple[str, Callable]]:
-    """CROSS stays off unless rules.json cross.enabled is true (it answered 403 on 2026-12-14)."""
+    """CROSS stays off unless rules.json cross.enabled is true (it answered 403 on 2026-12-14).
+    The Customs Bulletin runs unless rules.json bulletin.enabled is false (switch it off if cbp.gov refuses)."""
     from .rules import load_rules
-    cross_on = bool(load_rules().raw.get("cross", {}).get("enabled", False))
-    return [(sid, f) for sid, f in ALL_ADAPTERS if sid != cross.SOURCE_ID or cross_on]
+    raw = load_rules().raw
+    cross_on = bool(raw.get("cross", {}).get("enabled", False))
+    bulletin_on = bool(raw.get("bulletin", {}).get("enabled", True))
+    return [(sid, f) for sid, f in ALL_ADAPTERS
+            if (sid != cross.SOURCE_ID or cross_on) and (sid != bulletin.SOURCE_ID or bulletin_on)]
 
 
 def to_payload(it: Item, first_seen: str) -> tuple[dict, list[dict]]:
@@ -73,9 +100,10 @@ def run(api_base: str, token: str, *, get=None, api_post=None, adapters=None) ->
         run_rec = {"run_id": f"main-{source_id}-{started}", "track": "main", "source_id": source_id,
                    "started_at": started}
         try:
-            items = fetch(get)
+            known_of = lambda ids: set(json.loads(api_post("/api/collector/known", {"item_ids": ids})).get("known", [])) if ids else set()
+            items = fetch(get, known=known_of) if "known" in inspect.signature(fetch).parameters else fetch(get)
             ids = [it.item_id for it in items]
-            known = set(json.loads(api_post("/api/collector/known", {"item_ids": ids})).get("known", [])) if ids else set()
+            known = known_of(ids)
             send = [it for it in items if it.item_id not in known or needs_refresh(it)]
             payload, ents = [], []
             for it in send:

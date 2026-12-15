@@ -703,5 +703,9 @@
       "en": "Food and Drug Administration",
       "vi": "Cục Quản lý Thực phẩm và Dược phẩm (FDA)"
     }
+  },
+  "bulletin": {
+    "enabled": true,
+    "_note": "CBP Customs Bulletin adapter; set false if www.cbp.gov answers 403 to the GitHub runner (do not work around it)."
   }
 }

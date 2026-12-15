@@ -158,4 +158,4 @@ def test_runner_isolates_failures_and_skips_known():
 
 def test_cross_disabled_by_default():
     ids = [sid for sid, _ in main_sources.enabled_adapters()]
-    assert ids == ["US-CBP-CSMS", "US-CIT-SLIP"]
+    assert ids == ["US-CBP-CSMS", "US-CIT-SLIP", "US-CBP-BULLETIN"]

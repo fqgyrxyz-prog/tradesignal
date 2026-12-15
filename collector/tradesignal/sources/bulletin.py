@@ -1,0 +1,219 @@
+"""CBP Customs Bulletin and Decisions (weekly; www.cbp.gov/trade/rulings/bulletin-decisions).
+
+Each weekly issue is one PDF. CBP's general notices in it matter most for import compliance:
+proposed and final revocations / modifications of ruling letters (tariff classification, country of
+origin, marking), lever-rule protection, broker notices. Court decisions reprinted in the issue are
+skipped (the CIT source already covers them) and routine Paperwork Reduction Act notices are kept
+but hidden (relevance < 0.5).
+
+Records produced per issue:
+  * one issue record   (key "60-49")      - title, date, list of notices; also the "already seen" marker;
+  * one record per CBP notice (key "60-49-n") - notice heading, ACTION / SUMMARY excerpt, link to its page.
+
+The listing page and PDFs are public U.S. government publications. If the site refuses automated
+requests (HTTP 403), the adapter fails visibly and must be disabled, never worked around.
+"""
+from __future__ import annotations
+
+import re
+from datetime import datetime
+from html.parser import HTMLParser
+from urllib.parse import urljoin
+
+from ..entities import extract_entities
+from ..summaries import bulletin_summary
+from . import Item
+
+SOURCE_ID = "US-CBP-BULLETIN"
+PAGE_URL = "https://www.cbp.gov/trade/rulings/bulletin-decisions"
+MAX_PDF_BYTES = 40 * 1024 * 1024
+NEW_ISSUES_PER_RUN = 2          # weekly publication: two per run is plenty and bounds the work
+CONSIDER_LATEST = 6             # never back-fill further than the six newest issues
+
+_VOLNO = re.compile(r"(?i)vol(?:ume)?[\s_.%20-]*(\d{1,3})[\s_.,%20-]*n(?:o|umber)[\s_.%20-]*(\d{1,3})")
+_HEADER = re.compile(r"CUSTOMS BULLETIN AND DECISIONS,\s*VOL\.\s*(\d+),\s*NO\.\s*(\d+),\s*([A-Z]+\s+\d{1,2},\s*\d{4})")
+_LABEL_LINE = re.compile(r"^(AGENCY|ACTION|SUMMARY|DATES?|EFFECTIVE DATES?|ADDRESSES|FOR FURTHER INFORMATION CONTACT|SUPPLEMENTARY INFORMATION|BACKGROUND)\s*:")
+# capitals lines that sit above a notice heading but are not part of it
+_NOT_HEADING = re.compile(r"^(\d+\s+CFR\s+PARTS?\b.*|\[.*\]|CBP DEC\..*|GENERAL NOTICES?|CBP DECISIONS?|"
+                          r"DEPARTMENT OF HOMELAND SECURITY|DEPARTMENT OF THE TREASURY|U\.S\. CUSTOMS AND BORDER PROTECTION|"
+                          r"BUREAU OF CUSTOMS AND BORDER PROTECTION|RIN\s+\d.*|DOCKET NO\..*|BILLING CODE.*)$", re.I)
+_SMALL = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the", "to", "with", "under", "into"}
+_KEEP_UPPER = {"LED", "LCD", "OLED", "USB", "PVC", "HDPE", "PET", "GPS", "AC", "DC", "TV", "UAS", "EV", "NY", "HQ", "CBP", "COAC", "CTPAT", "ACE", "HTSUS", "U.S.", "USMCA", "NAFTA", "CF", "TSR", "CFR", "UFLPA", "EAPA", "II", "III"}
+
+
+class _Links(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links: list[tuple[str, str]] = []
+        self._href, self._text = None, []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self._href, self._text = dict(attrs).get("href"), []
+
+    def handle_data(self, data):
+        if self._href is not None:
+            self._text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self._href is not None:
+            self.links.append((self._href, re.sub(r"\s+", " ", "".join(self._text)).strip()))
+            self._href = None
+
+
+def parse_listing(html_text: str, base_url: str = PAGE_URL) -> list[dict]:
+    """Issues linked from the listing page, newest first: [{vol, no, key, pdf, label}]."""
+    p = _Links()
+    p.feed(html_text)
+    seen: dict[str, dict] = {}
+    for href, text in p.links:
+        if not href or ".pdf" not in href.lower():
+            continue
+        m = _VOLNO.search(href) or _VOLNO.search(text)
+        if not m:
+            continue
+        vol, no = int(m.group(1)), int(m.group(2))
+        key = f"{vol}-{no}"
+        seen.setdefault(key, {"vol": vol, "no": no, "key": key, "pdf": urljoin(base_url, href), "label": text})
+    return sorted(seen.values(), key=lambda d: (d["vol"], d["no"]), reverse=True)
+
+
+def smart_title(heading: str) -> str:
+    """'PROPOSED REVOCATION OF ONE RULING LETTER ... OF CERTAIN LED LAMPS' -> readable title case."""
+    words = heading.split()
+    out = []
+    for i, w in enumerate(words):
+        core = w.strip("(),;:\"'")
+        if core in _KEEP_UPPER or re.fullmatch(r"[A-Z]?\d[\dA-Z.\-/]*", core):
+            out.append(w)
+        elif i and core.lower() in _SMALL:
+            out.append(w.lower())
+        else:
+            out.append(w[:1].upper() + w[1:].lower())
+    return " ".join(out)
+
+
+def _is_upper_line(line: str) -> bool:
+    letters = [c for c in line if c.isalpha()]
+    return len(letters) >= 4 and sum(c.isupper() for c in letters) / len(letters) >= 0.9
+
+
+def _iso(us_date: str) -> str | None:
+    try:
+        return datetime.strptime(re.sub(r"\s+", " ", us_date.title()), "%B %d, %Y").strftime("%Y-%m-%d")
+    except ValueError:
+        return None
+
+
+def _section(body: str, label: str, stops: str) -> str | None:
+    m = re.search(rf"{label}:\s*(.+?)(?=\n?\s*(?:{stops}):|\Z)", body, re.S)
+    if not m:
+        return None
+    return re.sub(r"\s+", " ", re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", m.group(1))).strip()
+
+
+def parse_issue_pages(pages: list[str]) -> dict:
+    """Split the issue text into CBP notices. A notice starts with an all-capitals heading that is
+    followed within a few lines by 'AGENCY:'. Court decisions (no AGENCY: line) are not notices."""
+    date, vol, no = None, None, None
+    lines: list[tuple[int, str]] = []
+    for pno, text in enumerate(pages, start=1):
+        for raw in text.splitlines():
+            line = raw.strip()
+            h = _HEADER.search(line)
+            if h:
+                vol, no, date = vol or int(h.group(1)), no or int(h.group(2)), date or _iso(h.group(3))
+                continue                                    # running header, not content
+            if not line or re.fullmatch(r"[\W_]{1,3}|\d{1,4}", line):
+                continue                                    # separators and page numbers
+            lines.append((pno, line))
+    notices = []
+    i = 0
+    while i < len(lines):
+        if lines[i][1].startswith("AGENCY:"):
+            j = i - 1                                       # walk back over the capitals heading
+            head: list[str] = []
+            while j >= 0 and _is_upper_line(lines[j][1]) and not _LABEL_LINE.match(lines[j][1]) and len(head) < 8:
+                head.insert(0, lines[j][1])
+                j -= 1
+            head = [h for h in head if not _NOT_HEADING.match(h)]
+            if head:
+                notices.append({"start": i, "head_start": j + 1, "page": lines[j + 1][0] if j + 1 < len(lines) else lines[i][0],
+                                "heading": re.sub(r"\s+", " ", " ".join(head)).strip()})
+        i += 1
+    for n, nxt in zip(notices, notices[1:] + [None]):
+        end = nxt["head_start"] if nxt else len(lines)
+        body = "\n".join(l for _, l in lines[n["start"]:max(end, n["start"] + 1)])
+        n["action"] = _section(body, "ACTION", "SUMMARY|DATES?|ADDRESSES|FOR FURTHER INFORMATION CONTACT")
+        n["summary"] = _section(body, "SUMMARY", "DATES?|EFFECTIVE DATES?|ADDRESSES|FOR FURTHER INFORMATION CONTACT|SUPPLEMENTARY INFORMATION|BACKGROUND")
+        n.pop("start"), n.pop("head_start")
+    slip_ops = sorted(set(re.findall(r"Slip Op\.\s*(\d{2}-\d{1,3})", "\n".join(pages))))
+    return {"vol": vol, "no": no, "date": date, "notices": notices, "slip_ops": slip_ops}
+
+
+def relevance(heading: str) -> tuple[float, list[str]]:
+    h = heading.upper()
+    if "INFORMATION COLLECTION" in h:
+        return 0.3, []
+    hits = [k for k in ("RULING", "CLASSIFICATION", "COUNTRY OF ORIGIN", "ORIGIN", "MARKING", "LEVER-RULE",
+                        "REVOCATION", "MODIFICATION", "BROKER", "VALUATION", "DRAWBACK", "FORCED LABOR",
+                        "ANTIDUMPING", "COUNTERVAILING", "SECTION 232", "SECTION 301") if k in h]
+    if hits:
+        return 1.0, hits
+    if "MEETING" in h or "COMMITTEE" in h:
+        return 0.5, []
+    return 0.7, []
+
+
+def build_items(issue_meta: dict, parsed: dict) -> list[Item]:
+    vol = parsed["vol"] or issue_meta["vol"]
+    no = parsed["no"] or issue_meta["no"]
+    key, date, pdf = issue_meta["key"], parsed["date"], issue_meta["pdf"]   # listing key = "already seen" marker
+    label = f"Customs Bulletin and Decisions Vol. {vol}, No. {no}" + (f" ({date})" if date else "")
+    items: list[Item] = []
+    for idx, n in enumerate(parsed["notices"], start=1):
+        title = smart_title(n["heading"])
+        rel, hits = relevance(n["heading"])
+        excerpt = " ".join(x for x in (f"ACTION: {n['action']}" if n.get("action") else "",
+                                       f"SUMMARY: {n['summary']}" if n.get("summary") else "") if x)[:2400] or None
+        it = Item(source_id=SOURCE_ID, doc_kind="customs_bulletin", key=f"{key}-{idx}",
+                  canonical_url=f"{pdf}#page={n['page']}", title=f"CB {vol}-{no}: {title}", published_at=date,
+                  credibility="A1", relevance=rel, relevance_hits=hits,
+                  tags=["ruling_revocation"] if ("RULING" in n["heading"].upper() and
+                                                 ("REVOCATION" in n["heading"].upper() or "MODIFICATION" in n["heading"].upper())) else [],
+                  extra={"vol": vol, "no": no, "notice": idx, "page": n["page"], "issue_pdf": pdf, "heading": n["heading"]},
+                  summary=excerpt)
+        it.entities = extract_entities(f"{n['heading']} {excerpt or ''}")
+        it.summaries = bulletin_summary(vol, no, date or "", page=n["page"])
+        items.append(it)
+    contents = "; ".join(smart_title(n["heading"]) for n in parsed["notices"])
+    issue = Item(source_id=SOURCE_ID, doc_kind="customs_bulletin", key=key, canonical_url=pdf, title=label,
+                 published_at=date, credibility="A1", relevance=0.6, tags=["issue"],
+                 extra={"vol": vol, "no": no, "issue": True, "notices": len(parsed["notices"]),
+                        "slip_ops": parsed["slip_ops"]},
+                 summary=(f"Notices: {contents}" if contents else "No CBP notices found") +
+                         (f". Court decisions reprinted: Slip Op. {', '.join(parsed['slip_ops'])}" if parsed["slip_ops"] else ""))
+    issue.summaries = bulletin_summary(vol, no, date or "", notices=len(parsed["notices"]), slip_ops=parsed["slip_ops"])
+    return [issue] + items
+
+
+def pdf_pages(data: bytes) -> list[str]:
+    import pymupdf
+    with pymupdf.open(stream=data, filetype="pdf") as doc:
+        return [page.get_text() for page in doc]
+
+
+def issue_item_id(key: str) -> str:
+    return Item(source_id=SOURCE_ID, doc_kind="customs_bulletin", key=key, canonical_url="", title="",
+                published_at=None, credibility="A1", relevance=0).item_id
+
+
+def unreadable_issue(issue_meta: dict, reason: str) -> Item:
+    """Issue record for a PDF that could not be read; keeps the link so a person can open it."""
+    it = Item(source_id=SOURCE_ID, doc_kind="customs_bulletin", key=issue_meta["key"], canonical_url=issue_meta["pdf"],
+              title=f"Customs Bulletin and Decisions Vol. {issue_meta['vol']}, No. {issue_meta['no']}",
+              published_at=None, credibility="A1", relevance=0.6, tags=["issue", "unread"],
+              extra={"vol": issue_meta["vol"], "no": issue_meta["no"], "issue": True, "error": reason},
+              summary=f"The issue PDF could not be read automatically ({reason}); open the original.")
+    it.summaries = bulletin_summary(issue_meta["vol"], issue_meta["no"], "")
+    return it

@@ -8,7 +8,7 @@ const { DatabaseSync } = createRequire(import.meta.url)("node:sqlite");
 
 function fakeD1() {
   const db = new DatabaseSync(":memory:");
-  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql", "0004_main_track.sql", "0005_parser_version.sql", "0006_items_sources.sql", "0007_disable_cross.sql", "0008_chinese.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
+  for (const f of ["0001_init.sql", "0002_seed_sources.sql", "0003_headings.sql", "0004_main_track.sql", "0005_parser_version.sql", "0006_items_sources.sql", "0007_disable_cross.sql", "0008_chinese.sql", "0009_customs_bulletin.sql"]) db.exec(readFileSync(`../schema/${f}`, "utf8"));
   const prep = (sql: string, args: unknown[] = []) => ({
     bind: (...a: unknown[]) => prep(sql, a),
     all: async () => ({ results: db.prepare(sql).all(...(args as any[])) }),
@@ -228,5 +228,27 @@ describe("editorial layer", () => {
     expect(mt.items.length).toBe(0);
     const again = (await (await call(env, "/api/editor/work", "ed")).json()) as any;
     expect(again.items.length).toBe(0);
+  });
+});
+
+describe("customs bulletin end to end", () => {
+  it("stores the collector payload and serves it with its excerpt", async () => {
+    const { d1 } = fakeD1();
+    const env = { DB: d1, INGEST_TOKEN: "tok", AUTH_MODE: "password", SESSION_SECRET: "s" } as unknown as Env;
+    // payload produced by the Python collector from the synthetic test issue (collector/tests/test_bulletin.py)
+    const payload = JSON.parse(readFileSync(new URL("./bulletin_payload.json", import.meta.url), "utf8"));
+    const r = await worker.fetch(new Request("https://x.test/api/ingest", { method: "POST",
+      headers: { authorization: "Bearer tok", "content-type": "application/json" },
+      body: JSON.stringify({ items: payload, entities: [], runs: [] }) }), env);
+    expect(r.status).toBe(200);
+    const { makeSessionCookie } = await import("../src/auth");
+    const cookie = (await makeSessionCookie("s")).split(";")[0];
+    const res = await worker.fetch(new Request("https://x.test/api/items?days=400&kind=customs_bulletin", { headers: { cookie } }), env);
+    const body = (await res.json()) as any;
+    const rows = body.items ?? body.results ?? body;
+    expect(rows.length).toBe(2);                               // issue + ruling notice; the PRA notice is hidden
+    const notice = rows.find((x: any) => x.title.startsWith("CB 60-49: Proposed Revocation"));
+    expect(notice.body_excerpt.startsWith("ACTION: Notice of proposed revocation")).toBe(true);
+    expect(notice.summary_zh).toContain("第 60 卷第 49 期");
   });
 });

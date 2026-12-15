@@ -23,8 +23,11 @@
 - [x] M0 部署（2026-12-14）：tradesignal.fqgyrxyz.workers.dev，密码登录
 - [x] M1 快轨上线（2026-12-14）：首次真实采集读取 128 份、判定 20 份贸易相关；FR 分类标题规则按真实数据修正（迁移 0003）
 - [x] M1 主轨代码：`collector/tradesignal/main_fr.py` 读取 PDF 文头（案号、程序与阶段、适用日期），核对离开预公开的文件是否已刊登或撤回（迁移 0004，工作流 `collect.yml`）
-- [ ] M1 验收：走通一条真实的「预公开 → 正式刊登」，核对 PDF 解析结果（解析版本 v4，人工核对见 `docs/verification_log.md`）
-- [x] M2a 代码：CBP CSMS（GovDelivery RSS）、CIT 判决表、CBP CROSS 原产地/标记裁定（实验性，首跑核对接口），三语模板摘要，按内容类型区分的新版网页（迁移 0006）
+- [x] M1 验收（2026-12-15）：2026-25274 等 16 份文件自动从「预公开」转为「已正式刊登」（91 FR 82193），链接切换到 federalregister.gov 正式页面；PDF 解析版本 v5（含 SUMMARY 段）
+- [x] M2a 代码：CBP CSMS（GovDelivery RSS）、CIT 判决表、CBP CROSS 原产地/标记裁定（实验性，首跑核对接口），三语模板摘要，按内容类型区分的新版网页（迁移 0006）；CROSS 因 HTTP 403 停用（迁移 0007）
+- [x] 中文显示层（2026-12-14）：规则 + 术语表（`config/glossary_zh.json`）+ 本地开源机器翻译（数字与术语核对，迁移 0008）；FR 摘要按固定句式生成
+- [x] 中文编辑层（2026-12-14）：Claude 定时任务每日 07:47 / 12:47 撰写中文标题与摘要；经 `editorial` 分支（待写清单）与 `editorial/outbox/`（成果，由 Victor 推送）交换，`EDITOR_TOKEN` 仅能写中文字段
+- [ ] M2c CBP 海关公报（Customs Bulletin and Decisions，迁移 0009）：代码与测试完成（合成样本），待 GitHub 首跑确认 www.cbp.gov 是否允许访问；若返回 403，在 `config/rules.json` 将 `bulletin.enabled` 设为 false
 
 ## 本地测试
 

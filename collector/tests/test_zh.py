@@ -128,3 +128,21 @@ def test_csms_rules():
     assert zh.quota_abstract("Quota Bulletin 27-501 2027 Animal Feed has been published on our webpage at the following link.") \
         .startswith("CBP 已在其网站发布配额公告 27-501：2027 年度 动物饲料（Animal Feed）")
     assert zh.csms_title_rule("Harmonized System Update (HSU) 2629") == "协调制度更新（HSU）2629"
+
+
+def test_bulletin_titles(monkeypatch):
+    from tradesignal import translate
+    monkeypatch.setattr(translate, "available", lambda: False)
+    assert zh.bulletin_heading_zh("PROPOSED REVOCATION OF ONE RULING LETTER AND PROPOSED REVOCATION OF TREATMENT RELATING TO "
+                                  "THE TARIFF CLASSIFICATION OF CERTAIN LED LAMPS") == \
+        "拟撤销一份裁定函及拟撤销相关待遇（Certain LED Lamps的税则归类）"
+    assert zh.bulletin_heading_zh("PROPOSED MODIFICATION OF ONE RULING LETTER, PROPOSED REVOCATION OF ONE RULING LETTER, AND "
+                                  "PROPOSED REVOCATION OF TREATMENT RELATING TO THE COUNTRY OF ORIGIN OF STEEL WHEELS") == \
+        "拟修改一份裁定函、拟撤销一份裁定函及拟撤销相关待遇（钢制车轮的原产国认定）"
+    assert zh.bulletin_heading_zh('GRANT OF "LEVER-RULE" PROTECTION') is None
+    u = zh.for_item({"item_id": "i", "doc_kind": "customs_bulletin", "title": "Customs Bulletin and Decisions Vol. 60, No. 49 (2026-12-09)"})
+    assert u["title_zh"] == "海关公报 第 60 卷第 49 期（2026年12月9日）" and u["zh_method"] == "rule"
+    u = zh.for_item({"item_id": "j", "doc_kind": "customs_bulletin",
+                     "title": "CB 60-49: Modification of Two Ruling Letters and Revocation of Treatment Relating to the Tariff Classification of Hardwood Plywood"})
+    assert u["title_zh"] == "海关公报 60-49：修改两份裁定函及撤销相关待遇（硬木胶合板的税则归类）" and u["zh_method"] == "rule"
+    assert zh.for_item({"item_id": "k", "doc_kind": "customs_bulletin", "title": 'CB 60-49: Grant of "Lever-Rule" Protection'}) is None

@@ -53,6 +53,8 @@ SOURCE_KIND = {
     "csms": ("CBP 执行通知（CSMS）", "CBP CSMS message", "Thông báo CSMS của CBP"),
     "court_opinion": ("美国国际贸易法院判决", "U.S. Court of International Trade opinion", "Phán quyết của Tòa Thương mại Quốc tế Hoa Kỳ"),
     "customs_ruling": ("CBP 海关裁定", "CBP customs ruling", "Quyết định hải quan của CBP"),
+    "customs_bulletin": ("CBP 海关公报（Customs Bulletin and Decisions）", "CBP Customs Bulletin and Decisions",
+                         "Công báo Hải quan CBP (Customs Bulletin and Decisions)"),
 }
 
 _SEP = {"zh": "；", "en": "; ", "vi": "; "}
@@ -73,6 +75,10 @@ _LABEL = {
     "tariffs": ("税号", "Tariff Nos.", "Mã số thuế"),
     "subject": ("标题", "Subject", "Tiêu đề"),
     "legal": ("涉及", "Concerns", "Liên quan"),
+    "issue": ("期号", "Issue", "Số"),
+    "page": ("页码", "Page", "Trang"),
+    "notices": ("通知数", "Notices", "Số thông báo"),
+    "slip_ops": ("转载判决", "Court decisions reprinted", "Phán quyết đăng lại"),
 }
 
 
@@ -180,5 +186,20 @@ def ruling_summary(number: str, date: str, subject: str, categories: list[str], 
             _kv("categories", ", ".join(categories), lang),
             _kv("tariffs", ", ".join(tariffs[:6]), lang),
             _kv("country", country_names(countries, lang), lang),
+        ], lang)
+    return out
+
+
+def bulletin_summary(vol, no, date: str, page=None, notices=None, slip_ops=None) -> dict:
+    """Key facts for a Customs Bulletin issue (notices given) or one notice in it (page given)."""
+    out = {}
+    for lang in LANGS:
+        issue = f"第 {vol} 卷第 {no} 期" if lang == "zh" else (f"Vol. {vol}, No. {no}" if lang == "en" else f"Tập {vol}, số {no}")
+        out[f"summary_{lang}"] = _join([
+            SOURCE_KIND["customs_bulletin"][_i(lang)],
+            _kv("issue", issue, lang), _kv("date", date or "", lang),
+            _kv("page", str(page) if page else "", lang),
+            _kv("notices", str(notices) if notices is not None else "", lang),
+            _kv("slip_ops", ", ".join(slip_ops or []), lang),
         ], lang)
     return out

@@ -1,0 +1,92 @@
+[
+ {
+  "item_id": "3911c3711991fe6e9032922281a590622937ee2a",
+  "source_id": "US-CBP-BULLETIN",
+  "canonical_url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_49_complete.pdf",
+  "title": "Customs Bulletin and Decisions Vol. 60, No. 49 (2026-12-09)",
+  "lang": "en",
+  "published_at": "2026-12-09",
+  "first_seen_at": "2026-12-15T00:30:00Z",
+  "content_hash": "8d4394e21802dae8ff182e2ac7d0d7aac5752e61",
+  "summary": "Notices: Proposed Revocation of One Ruling Letter and Proposed Revocation of Treatment Relating to the Tariff Classification of Certain LED Lamps; Agency Information Collection Activities: Extension; Entry of Articles for Exhibition. Court decisions reprinted: Slip Op. 26-140",
+  "credibility": "A1",
+  "relevance": 0.6,
+  "relevance_hits": [],
+  "tags": [
+   "issue"
+  ],
+  "extra": {
+   "vol": 60,
+   "no": 49,
+   "issue": true,
+   "notices": 2,
+   "slip_ops": [
+    "26-140"
+   ]
+  },
+  "doc_kind": "customs_bulletin",
+  "summary_zh": "CBP \u6d77\u5173\u516c\u62a5\uff08Customs Bulletin and Decisions\uff09\uff1b\u671f\u53f7\uff1a\u7b2c 60 \u5377\u7b2c 49 \u671f\uff1b\u65e5\u671f\uff1a2026-12-09\uff1b\u901a\u77e5\u6570\uff1a2\uff1b\u8f6c\u8f7d\u5224\u51b3\uff1a26-140",
+  "summary_en": "CBP Customs Bulletin and Decisions; Issue: Vol. 60, No. 49; Date: 2026-12-09; Notices: 2; Court decisions reprinted: 26-140",
+  "summary_vi": "C\u00f4ng b\u00e1o H\u1ea3i quan CBP (Customs Bulletin and Decisions); S\u1ed1: T\u1eadp 60, s\u1ed1 49; Ng\u00e0y: 2026-12-09; S\u1ed1 th\u00f4ng b\u00e1o: 2; Ph\u00e1n quy\u1ebft \u0111\u0103ng l\u1ea1i: 26-140"
+ },
+ {
+  "item_id": "75d8a8c30f0dfd20e1d6b3585f0c22afda71d270",
+  "source_id": "US-CBP-BULLETIN",
+  "canonical_url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_49_complete.pdf#page=1",
+  "title": "CB 60-49: Proposed Revocation of One Ruling Letter and Proposed Revocation of Treatment Relating to the Tariff Classification of Certain LED Lamps",
+  "lang": "en",
+  "published_at": "2026-12-09",
+  "first_seen_at": "2026-12-15T00:30:00Z",
+  "content_hash": "8d0e5c14dac4b651e3518e62a37a7e705018b1c4",
+  "summary": "ACTION: Notice of proposed revocation of one ruling letter, and proposed revocation of treatment relating to the tariff classification of certain LED lamps. SUMMARY: Pursuant to section 625(c), Tariff Act of 1930 (19 U.S.C. 1625(c)), CBP intends to revoke New York Ruling Letter (NY) N312345 concerning the tariff classification of certain LED lamps under heading 9405, HTSUS.",
+  "credibility": "A1",
+  "relevance": 1.0,
+  "relevance_hits": [
+   "RULING",
+   "CLASSIFICATION",
+   "REVOCATION"
+  ],
+  "tags": [
+   "ruling_revocation"
+  ],
+  "extra": {
+   "vol": 60,
+   "no": 49,
+   "notice": 1,
+   "page": 1,
+   "issue_pdf": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_49_complete.pdf",
+   "heading": "PROPOSED REVOCATION OF ONE RULING LETTER AND PROPOSED REVOCATION OF TREATMENT RELATING TO THE TARIFF CLASSIFICATION OF CERTAIN LED LAMPS"
+  },
+  "doc_kind": "customs_bulletin",
+  "summary_zh": "CBP \u6d77\u5173\u516c\u62a5\uff08Customs Bulletin and Decisions\uff09\uff1b\u671f\u53f7\uff1a\u7b2c 60 \u5377\u7b2c 49 \u671f\uff1b\u65e5\u671f\uff1a2026-12-09\uff1b\u9875\u7801\uff1a1",
+  "summary_en": "CBP Customs Bulletin and Decisions; Issue: Vol. 60, No. 49; Date: 2026-12-09; Page: 1",
+  "summary_vi": "C\u00f4ng b\u00e1o H\u1ea3i quan CBP (Customs Bulletin and Decisions); S\u1ed1: T\u1eadp 60, s\u1ed1 49; Ng\u00e0y: 2026-12-09; Trang: 1"
+ },
+ {
+  "item_id": "37d5f0e9551c263b5975e6c890ddec74500cf5f3",
+  "source_id": "US-CBP-BULLETIN",
+  "canonical_url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_49_complete.pdf#page=2",
+  "title": "CB 60-49: Agency Information Collection Activities: Extension; Entry of Articles for Exhibition",
+  "lang": "en",
+  "published_at": "2026-12-09",
+  "first_seen_at": "2026-12-15T00:30:00Z",
+  "content_hash": "b85fcf30e36677c404d7ab13bf8732688a05ab77",
+  "summary": "ACTION: 60-Day notice and request for comments; extension of an existing collection of information. SUMMARY: The Department of Homeland Security will be submitting the following information collection request.",
+  "credibility": "A1",
+  "relevance": 0.3,
+  "relevance_hits": [],
+  "tags": [],
+  "extra": {
+   "vol": 60,
+   "no": 49,
+   "notice": 2,
+   "page": 2,
+   "issue_pdf": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_49_complete.pdf",
+   "heading": "AGENCY INFORMATION COLLECTION ACTIVITIES: EXTENSION; ENTRY OF ARTICLES FOR EXHIBITION"
+  },
+  "doc_kind": "customs_bulletin",
+  "summary_zh": "CBP \u6d77\u5173\u516c\u62a5\uff08Customs Bulletin and Decisions\uff09\uff1b\u671f\u53f7\uff1a\u7b2c 60 \u5377\u7b2c 49 \u671f\uff1b\u65e5\u671f\uff1a2026-12-09\uff1b\u9875\u7801\uff1a2",
+  "summary_en": "CBP Customs Bulletin and Decisions; Issue: Vol. 60, No. 49; Date: 2026-12-09; Page: 2",
+  "summary_vi": "C\u00f4ng b\u00e1o H\u1ea3i quan CBP (Customs Bulletin and Decisions); S\u1ed1: T\u1eadp 60, s\u1ed1 49; Ng\u00e0y: 2026-12-09; Trang: 2"
+ }
+]

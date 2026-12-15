@@ -15,7 +15,7 @@ from pathlib import Path
 
 from . import translate
 
-ZH_VERSION = 8          # 2: glossary; 3: segment retry; 4: CSMS terms + codes; 5: numeric placeholders, CSMS title rules; 6: dates/times by rule; 7: quota/maintenance rules; 8: FR abstracts by sentence templates (MT mangles placeholders in long text)
+ZH_VERSION = 8          # 2: glossary; 3: segment retry; 4: CSMS terms + codes; 5: numeric placeholders, CSMS title rules; 6: dates/times by rule; 7: quota/maintenance rules; 8: FR abstract templates (Customs Bulletin rules added without a bump: its records are new)
 
 FAILURES: list[dict] = []   # why texts were kept in English during this run (printed in the run log)
 
@@ -345,9 +345,93 @@ def csms_title_rule(subject: str, ref: str = "") -> str | None:
     return None
 
 
+# --- CBP Customs Bulletin ------------------------------------------------------------------------
+_NUMW = {"ONE": "一", "TWO": "两", "THREE": "三", "FOUR": "四", "FIVE": "五", "SIX": "六", "SEVEN": "七",
+         "EIGHT": "八", "NINE": "九", "TEN": "十"}
+_ACT = {"REVOCATION": "撤销", "MODIFICATION": "修改"}
+_SUBJECT = [("TARIFF CLASSIFICATION", "税则归类"), ("COUNTRY OF ORIGIN MARKING", "原产国标记"),
+            ("COUNTRY OF ORIGIN", "原产国认定"), ("ELIGIBILITY", "优惠资格"), ("VALUATION", "海关估价"),
+            ("MARKING", "原产地标记")]
+_RULING_ACT = re.compile(r"(PROPOSED\s+)?(REVOCATION|MODIFICATION)\s+OF\s+(?:(\w+)\s+RULING\s+LETTERS?|TREATMENT)")
+
+
+_BULLETIN_MT_USED: list[bool] = []
+
+
+def _bulletin_product(x: str) -> str:
+    x = x.strip().rstrip(".")
+    certain = bool(re.match(r"(?i)^certain\s+", x))
+    core = re.sub(r"(?i)^certain\s+", "", x)
+    hit = _lookup(core)
+    if hit:
+        return ("某些" if certain else "") + hit
+    mt = _mt(core.lower(), "bulletin-product") if translate.available() else None
+    if mt:
+        _BULLETIN_MT_USED.append(True)
+        return f"{'某些' if certain else ''}{mt}（{smart_title_en(core)}）"
+    return smart_title_en(x)                       # product kept in English, e.g. "Certain LED Lamps"
+
+
+def smart_title_en(text: str) -> str:
+    from .sources.bulletin import smart_title
+    return smart_title(text.upper())
+
+
+def bulletin_heading_zh(heading: str) -> str | None:
+    """'PROPOSED REVOCATION OF ONE RULING LETTER AND PROPOSED REVOCATION OF TREATMENT RELATING TO THE TARIFF
+    CLASSIFICATION OF CERTAIN LED LAMPS' -> '拟撤销一份裁定函及拟撤销相关待遇（某些LED灯的税则归类）'."""
+    h = re.sub(r"\s+", " ", heading.upper()).strip()
+    subjects = "|".join(re.escape(en) for en, _ in _SUBJECT)
+    m = re.match(rf"^(.+?)\s+RELATING TO (?:THE )?({subjects})\s+OF\s+(.+)$", h)
+    if not m:
+        return None
+    acts_txt, subj_txt, product = m.groups()
+    acts = []
+    for a in _RULING_ACT.finditer(acts_txt):
+        verb = ("拟" if a.group(1) else "") + _ACT[a.group(2)]
+        if a.group(3):
+            n = _NUMW.get(a.group(3)) or (a.group(3) if a.group(3).isdigit() else None)
+            if not n:
+                return None
+            acts.append(f"{verb}{n}份裁定函")
+        else:
+            acts.append(f"{verb}相关待遇")
+    leftover = re.sub(r"[\s,;]|AND", "", _RULING_ACT.sub("", acts_txt))
+    subj = next((zh_ for en, zh_ in _SUBJECT if subj_txt == en), None)
+    if not acts or leftover or not subj:
+        return None
+    joined = "、".join(acts[:-1]) + ("及" if len(acts) > 1 else "") + acts[-1]
+    return f"{joined}（{_bulletin_product(product)}的{subj}）"
+
+
+def bulletin_title_zh(row: dict) -> str | None:
+    title = row.get("title") or ""
+    m = re.match(r"^Customs Bulletin and Decisions Vol\. (\d+), No\. (\d+)(?: \((\d{4})-(\d{2})-(\d{2})\))?$", title)
+    if m:
+        date = f"（{m.group(3)}年{int(m.group(4))}月{int(m.group(5))}日）" if m.group(3) else ""
+        return f"海关公报 第 {m.group(1)} 卷第 {m.group(2)} 期{date}"
+    m = re.match(r"^CB (\d+)-(\d+): (.+)$", title)
+    if not m:
+        return None
+    heading = m.group(3)
+    zh_ = bulletin_heading_zh(heading)
+    if not zh_ and translate.available():
+        zh_ = _mt(heading, row.get("item_id", ""))
+        if zh_:
+            _BULLETIN_MT_USED.append(True)
+    return f"海关公报 {m.group(1)}-{m.group(2)}：{zh_}" if zh_ else None
+
+
 def for_item(row: dict) -> dict | None:
     """row: item_id, doc_kind, title, summary. Returns an update, or None to retry on a later run."""
     kind, title = row.get("doc_kind"), row.get("title") or ""
+    if kind == "customs_bulletin":
+        _BULLETIN_MT_USED.clear()
+        t = bulletin_title_zh(row)
+        if t is None and not translate.available():
+            return None
+        method = (translate.METHOD if _BULLETIN_MT_USED else "rule") if t else "failed"
+        return {"item_id": row["item_id"], "title_zh": t, "abstract_zh": None, "zh_method": method, "zh_version": ZH_VERSION}
     if kind == "court_opinion":
         t = court_title_zh(title)
         return {"item_id": row["item_id"], "title_zh": t, "abstract_zh": None,
