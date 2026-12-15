@@ -120,7 +120,7 @@
     <div class="top">
       <div style="display:flex;align-items:center;gap:22px;flex-wrap:wrap">
         <div class="brandbox">
-          <button class="brand" data-r="home" title="监测首页"><span class="logo"><i></i></span><b>贸观</b></button>
+          <button class="brand" data-r="home" title="监测首页"><span class="logo"><i></i></span><b id="brandName">贸观</b></button>
           <div class="lastupd" id="lastUpd"></div>
         </div>
         <div class="crumb" id="crumb"></div>
@@ -322,9 +322,13 @@ function mapSvg(countries){
 // ---------------------------------------------------------------- views
 const MENU = [["home","◎"],["news","○"],["wh_action","★"],["ustr_press","◆"],["pi","◫"],["csms","▤"],["court_opinion","§"],["customs_ruling","✓"],["customs_bulletin","❒"],["itc_case","⚑"],["health","◌"],["dates","▦",1],["watch","☆",1],["work","◇",1]];
 function chrome(){
-  document.getElementById("crumb").innerHTML = route==="home" ? `${t("crumbRoot")}<span>/</span>${t("home")}`
+  document.getElementById("crumb").innerHTML = route==="home" ? `${t("home")}`
     : `<a data-r="home">${t("home")}</a><span>/</span>${t(route)}`;
   document.getElementById("healthLink").textContent = t("health");
+  const BRAND = { zh: "贸观", en: "TradeSignal", vi: "Quan sát Thương mại" };
+  document.getElementById("brandName").textContent = BRAND[lang] || BRAND.en;
+  document.querySelector(".brand").title = t("home");
+  document.title = `${BRAND[lang] || BRAND.en} · ${t("home")}`;
   showLastUpdate();
   document.getElementById("notice").textContent = t("notice");
   document.querySelectorAll("#langs button").forEach(b => b.classList.toggle("on", b.dataset.l===lang));
