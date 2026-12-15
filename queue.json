@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:12:30Z",
+ "generated_at": "2026-12-15T13:40:57Z",
  "fr": [],
  "items": [
   {
@@ -481,6 +481,19 @@
    "title_zh": "USITC 收到 337 申诉 DN 3948（尚未立案）：Certain Handheld Three- Dimensional (\"3D\") Drawing Devices",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "e4a6bfca20f16d5820bc3793ffbd6cf882e5634c",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "India , US Seal Interim Trade Pact ; Modi Calls It a New Chapter in Bilateral Ties – The Indian Awaaz",
+   "body": null,
+   "url": "https://theindianawaaz.com/india-us-seal-interim-trade-pact-modi-calls-it-a-new-chapter-in-bilateral-ties",
+   "extra": "{\"domain\":\"theindianawaaz.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-15T11:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "74f6d76c8ff392eb618092834fb79c43839cfa85",
