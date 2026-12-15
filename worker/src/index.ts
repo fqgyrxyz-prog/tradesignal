@@ -325,14 +325,15 @@ async function apiItems(url: URL, env: Env): Promise<Response> {
   const since = new Date(Date.now() - days * 864e5).toISOString();
   const kind = url.searchParams.get("kind") || "";
   const includeLow = url.searchParams.get("all") === "1";
+  const limit = Math.min(Math.max(Number(url.searchParams.get("limit") || 300), 1), 300);
   const { results } = await env.DB.prepare(
     `SELECT item_id, source_id, doc_kind, canonical_url, title, published_at, first_seen_at, credibility, relevance,
             tags, extra, summary_zh, summary_en, summary_vi, title_zh, abstract_zh, zh_method,
             CASE WHEN doc_kind IN ('csms', 'customs_bulletin') THEN substr(summary, 1, 600) END AS body_excerpt
        FROM items
       WHERE COALESCE(published_at, first_seen_at) >= ? AND status = 'active' AND (? = '' OR doc_kind = ?) AND (relevance >= 0.5 OR ?)
-      ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT 300`,
-  ).bind(since, kind, kind, includeLow ? 1 : 0).all();
+      ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT ?`,
+  ).bind(since, kind, kind, includeLow ? 1 : 0, limit).all();
   return json({ days, kind, include_low: includeLow, results });
 }
 

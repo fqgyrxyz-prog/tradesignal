@@ -79,6 +79,7 @@
   .cA1{color:#22c55e}.cA2{color:#84cc16}.cB1,.cB2{color:#f59e0b}.cC{color:#a78bfa}.cD{color:#ef4444}
   .st-pi_special{color:#f87171}.st-pi_regular{color:#f5b041}.st-published{color:#22c55e}.st-other{color:var(--quiet)}
   .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:22px}
+  .secgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,620px),1fr));gap:0 16px}
   .tile{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line2);border-radius:12px;padding:20px;display:flex;justify-content:space-between;align-items:center;text-align:left}
   .tile:hover{border-color:var(--teal2)} .tile span{font-size:16px} .tile b{font-size:28px;color:var(--teal);font-weight:500;font-family:Georgia,serif}
   .tile b.na{font-size:13px;color:var(--quiet);font-family:inherit}
@@ -321,36 +322,33 @@ function chrome(){
   document.getElementById("sideFoot").innerHTML = `<div><span class="dot"></span>${t("foot1")}</div><div>${t("foot2")}</div><div>${t("foot3")}</div>`;
 }
 
+const HOME_SECTIONS = ["news","pi","wh_action","ustr_press","itc_case","csms","court_opinion","customs_bulletin"];
+const HOME_ROWS = 3;
+
 async function viewHome(v){
-  const all = showLow ? "&all=1" : "";
-  const [pi, it, st, nw] = await Promise.all([get("/api/pi?days=14"+all), get("/api/items?days=14"+all), get("/api/stats?days=30"),
-                                              get("/api/items?days=3&kind=news")]);
-  if(!pi||!it||!st) return;
-  const official = (it.results||[]).filter(r => r.doc_kind !== "news");    // media reports get their own panel
-  const news = ((nw && nw.results) || []).map(itemRow).slice(0, 6);
-  // balance: the FR list can be long on busy days; keep room for CSMS and court items
+  const kinds = HOME_SECTIONS.filter(k => k !== "pi");
+  const [st, pi, ...lists] = await Promise.all([get("/api/stats?days=30"), get("/api/pi?days=30"),
+    ...kinds.map(k => get(`/api/items?days=${k==="news"?3:30}&kind=${k}&limit=${HOME_ROWS}`))]);
+  if(!st||!pi) return;
   const byDate = (a,b)=>String(b.when).localeCompare(String(a.when));
-  const rows = [...(pi.results||[]).map(frRow).sort(byDate).slice(0, 6),
-                ...official.map(itemRow).sort(byDate).slice(0, 8)].sort(byDate);
+  const rowsOf = {pi: (pi.results||[]).map(frRow).sort(byDate).slice(0, HOME_ROWS)};
+  kinds.forEach((k,i) => { rowsOf[k] = ((lists[i] && lists[i].results) || []).map(itemRow).slice(0, HOME_ROWS); });
+  const count = k => k==="pi" ? (st.tiles.fr||0) : (st.tiles[k]||0);
   const h = st.health || {};
-  const tiles = [["news",st.tiles.news||0],["pi",st.tiles.fr||0],["csms",st.tiles.csms||0],["court_opinion",st.tiles.court_opinion||0],["customs_bulletin",st.tiles.customs_bulletin||0]];
   const markets = Object.entries(st.countries||{}).filter(([c])=>c!=="US").sort((a,b)=>b[1]-a[1]);
   v.innerHTML = `
-    <div class="eyebrow">${t("eyebrow")}</div><h1>${t("title")}</h1><div class="lead">${t("lead")}</div>
-    <div class="status">${T[lang].statusFmt(esc(bj(h.last_success)), Number(h.failing||0), Number(h.sources||0))}</div>
-    <section class="panel"><div class="panel-h"><h2>${t("latest")}</h2>
-      <span style="display:flex;gap:12px;align-items:center;font-size:12px;color:var(--quiet)">${lowToggle()}<button class="pill" data-r="pi">${t("pi")} · ${st.tiles.fr||0}</button></span></div>
-      ${rowsOrEmpty(rows)}</section>
-    ${news.length?`<section class="panel"><div class="panel-h"><h2>${t("news")}</h2>
-      <span style="font-size:12px;color:var(--quiet)">${t("newsNote")}</span><button class="pill" data-r="news">${t("allItems")} · ${st.tiles.news||0}</button></div>
-      ${rowsOrEmpty(news)}</section>`:""}
-    <div class="tiles">${tiles.map(([k,n])=>`<button class="tile" data-r="${k}"><span>${t(k)}</span>${n===null?`<b class="na">${t("soon")}</b>`:`<b>${n}</b>`}</button>`).join("")}</div>
-    <section class="panel"><div class="panel-h" style="border:0;padding-bottom:6px"><div><div class="eyebrow" style="margin:0 0 4px">${t("mapEyebrow")}</div>
+    <section class="panel" style="margin-top:0"><div class="panel-h" style="border:0;padding-bottom:6px"><div><div class="eyebrow" style="margin:0 0 4px">${t("mapEyebrow")}</div>
       <h2>${t("mapTitle")}</h2><div class="lead" style="margin:4px 0 0">${t("mapLead")}</div></div><span class="pill">${t("days30")}</span></div>
       <div class="mapwrap"><div class="map"><span class="chip">● ${t("mapChip")}</span>${mapSvg(st.countries||{})}</div>
         <div class="markets"><div class="eyebrow">MENTIONED MARKETS</div><h3>${t("markets")}</h3>
           ${markets.length?markets.map(([c,n])=>`<div class="mk"><span>${esc((COUNTRY[c]||{})[lang]||c)}</span><b>${n}</b></div>`).join(""):`<div class="empty">${t("none")}</div>`}
-        </div></div></section>`;
+        </div></div></section>
+    <div class="status" style="margin-top:22px">${T[lang].statusFmt(esc(bj(h.last_success)), Number(h.failing||0), Number(h.sources||0))}</div>
+    <div class="tiles">${HOME_SECTIONS.map(k=>`<button class="tile" data-r="${k}"><span>${t(k)}</span><b>${count(k)}</b></button>`).join("")}</div>
+    <div class="secgrid">${HOME_SECTIONS.map(k=>`<section class="panel"><div class="panel-h"><h2>${t(k)}</h2>
+      <span style="display:flex;gap:10px;align-items:center">${k==="news"?`<span style="font-size:12px;color:var(--quiet)">${t("newsNote")}</span>`:""}
+      <button class="pill" data-r="${k}">${t("allItems")} · ${count(k)} ›</button></span></div>
+      ${rowsOrEmpty(rowsOf[k])}</section>`).join("")}</div>`;
 }
 
 async function viewList(v, kind){
