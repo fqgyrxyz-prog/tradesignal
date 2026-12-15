@@ -150,7 +150,8 @@ def smart_title(heading: str) -> str:
     out = []
     for i, w in enumerate(words):
         core = w.strip("(),;:\"'")
-        if core in _KEEP_UPPER or re.fullmatch(r"[A-Z]?\d[\dA-Z.\-/]*", core):
+        if core in _KEEP_UPPER or re.fullmatch(r"[A-Z]?\d[\dA-Z.\-/]*", core) or \
+                (w.startswith("(") and w.rstrip(",;:").endswith(")") and re.fullmatch(r"[A-Z]{2,8}s?", core)):   # (DIS), (CRTAP)
             out.append(w)
         elif i and core.lower() in _SMALL:
             out.append(w.lower())
@@ -268,9 +269,12 @@ def build_items(issue_meta: dict, parsed: dict) -> list[Item]:
 
 
 def pdf_pages(data: bytes) -> list[str]:
+    import unicodedata
+
     import pymupdf
     with pymupdf.open(stream=data, filetype="pdf") as doc:
-        return [page.get_text() for page in doc]
+        # NFKC turns typographic ligatures ("ﬁnal" with U+FB01) into plain letters
+        return [unicodedata.normalize("NFKC", page.get_text()) for page in doc]
 
 
 def issue_item_id(key: str) -> str:

@@ -219,3 +219,15 @@ def test_issue_without_notices_leaves_diagnostics(tmp_path, monkeypatch):
     assert [i.key for i in items] == ["60-40"]
     d = json.loads((tmp_path / "bulletin_issue_60-40.json").read_text(encoding="utf-8"))
     assert d["agency_lines"] == 0 and d["slip_ops"] == ["26-150"] and "Slip Op. 26-150" in d["first_pages"][0]
+
+
+def test_smart_title_keeps_acronyms_in_parentheses():
+    assert bulletin.smart_title("DOCUMENT IMAGE SYSTEM (DIS) PILOT FOR USED SELF-PROPELLED VEHICLES") == \
+        "Document Image System (DIS) Pilot for Used Self-propelled Vehicles"
+    assert bulletin.smart_title("ANNOUNCEMENT OF THE CLIENT REPRESENTATIVE TECHNICAL ASSISTANCE PORTAL (CRTAP) TEST") == \
+        "Announcement of the Client Representative Technical Assistance Portal (CRTAP) Test"
+
+
+def test_ligatures_normalised():
+    import unicodedata
+    assert unicodedata.normalize("NFKC", "Interim \ufb01nal rule") == "Interim final rule"   # what pdf_pages applies
