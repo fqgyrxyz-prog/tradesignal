@@ -235,6 +235,7 @@ def news_summary(domain: str, country: str, language: str) -> dict:
 _ITC_KIND = {"adcvd": ("反倾销／反补贴（701/731）", "AD/CVD (701/731)", "Chống bán phá giá / trợ cấp (701/731)"),
              "section_337": ("337 调查（知识产权）", "Section 337 (IP)", "Điều tra 337 (sở hữu trí tuệ)"),
              "safeguard": ("保障措施（201）", "Safeguard (201)", "Tự vệ (201)"),
+             "sunset": ("日落复审（五年复审）", "Five-year (sunset) review", "Rà soát cuối kỳ (5 năm)"),
              "factfinding": ("事实调查（332）", "Factfinding (332)", "Điều tra thực tế (332)"),
              "other": ("其他", "Other", "Khác")}
 

@@ -18,7 +18,7 @@ from typing import Callable
 
 from .main_fr import _request, now_iso
 from .normalize import content_hash
-from .sources import Item, bulletin, cit, cross, csms, gdelt, itc_ids
+from .sources import Item, bulletin, cit, cross, csms, gdelt, itc_fr, itc_ids
 
 RECENT_REFRESH_DAYS = 14
 
@@ -109,6 +109,7 @@ ALL_ADAPTERS: list[tuple[str, Callable]] = [
     (cross.SOURCE_ID, fetch_cross),
     (bulletin.SOURCE_ID, fetch_bulletin),
     (gdelt.SOURCE_ID, lambda get: gdelt.fetch(get)),
+    (itc_fr.SOURCE_ID, lambda get: itc_fr.fetch(get)),
     (itc_ids.SOURCE_ID, lambda get: itc_ids.fetch(lambda url: _request(url, timeout=120, max_bytes=itc_ids.MAX_BYTES), diag=_diag)),
 ]
 
@@ -121,7 +122,7 @@ def enabled_adapters() -> list[tuple[str, Callable]]:
     cross_on = bool(raw.get("cross", {}).get("enabled", False))
     bulletin_on = bool(raw.get("bulletin", {}).get("enabled", True))
     gdelt_on = bool(raw.get("gdelt", {}).get("enabled", True))
-    ids_on = bool(raw.get("itc_ids", {}).get("enabled", True))
+    ids_on = bool(raw.get("itc_ids", {}).get("enabled", False))
     return [(sid, f) for sid, f in ALL_ADAPTERS
             if (sid != cross.SOURCE_ID or cross_on) and (sid != bulletin.SOURCE_ID or bulletin_on)
             and (sid != gdelt.SOURCE_ID or gdelt_on) and (sid != itc_ids.SOURCE_ID or ids_on)]

@@ -422,7 +422,9 @@ def bulletin_title_zh(row: dict) -> str | None:
     return f"海关公报 {m.group(1)}-{m.group(2)}：{zh_}" if zh_ else None
 
 
-_ITC_PHASE = {"preliminary": "初步调查阶段", "final": "终裁调查阶段", "review": "复审", "full review": "全面复审",
+_ITC_PHASE = {"section 337 complaint": "收到 337 申诉，尚未立案", "section 337": "337 调查立案",
+              "five-year review": "日落复审启动", "factfinding": "332 事实调查", "safeguard": "保障措施调查",
+              "preliminary": "初步调查阶段", "final": "终裁调查阶段", "review": "复审", "full review": "全面复审",
               "expedited review": "快速复审", "remand": "发回重审", "violation": "违法调查", "advisory": "咨询意见",
               "enforcement": "执行程序", "modification": "修改程序"}
 
@@ -433,7 +435,7 @@ def itc_title_zh(title: str) -> str | None:
     m = re.match(r"^USITC (.+?)(?: \(([^)]+)\))?(?:: (.+))?$", title or "")
     if not m:
         return None
-    numbers = re.sub(r"\s*(?:,|and|&)\s*", "、", m.group(1)).strip("、")
+    numbers = "" if m.group(1) == "new case" else re.sub(r"\s*(?:,| and |&)\s*", "、", m.group(1)).strip("、")
     phase = _ITC_PHASE.get((m.group(2) or "").strip().lower(), m.group(2) or "")
     subject = (m.group(3) or "").strip()
     if subject:
@@ -441,7 +443,10 @@ def itc_title_zh(title: str) -> str | None:
         subj_zh = fr_title_rule(subject) or (f"来自{'、'.join(parts[1])}的 {re.sub(r'(?i)^certain ', '', parts[0])}" if parts else subject)
     else:
         subj_zh = ""
-    head = f"USITC 新立案 {numbers}" + (f"（{phase}）" if phase else "")
+    if (m.group(2) or "").strip().lower() == "section 337 complaint":
+        head = "USITC 收到 337 申诉（尚未立案）" + (f" {numbers}" if numbers else "")
+    else:
+        head = ("USITC 新立案" + (f" {numbers}" if numbers else "")) + (f"（{phase}）" if phase else "")
     return f"{head}：{subj_zh}" if subj_zh else head
 
 
