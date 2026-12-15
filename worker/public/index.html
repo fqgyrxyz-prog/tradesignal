@@ -135,7 +135,7 @@ const T = {
       notice:"中文与越南语内容为非官方导读，法律效力和适用范围以英文原文为准。",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"美国贸易政策与新闻",lead:"美国官方来源 · 联邦公报预公开 · 海关执行通知 · 国际贸易法院 · 海关裁定",
       statusFmt:(ok,f,n)=>`自动检查 · FR 预公开每 5–30 分钟 · 其他来源每 30 分钟 · 上次成功 ${ok} · ${n} 个来源${f?`，<span class="bad">${f} 个异常</span>`:"运行正常"}`,
-      latest:"最新动态",allItems:"全部",orig:"原文",origTitle:"原标题",abstract:"摘要",mtNote:"机器翻译，仅供参考，以原文为准",aiNote:"中文非官方译文，以原文为准",zhPending:"中文标题生成中",zhFailed:"机译未通过核对，显示原文",facts:"要素",openOrig:"阅读原文",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"美国贸易政策监测地图",
+      latest:"最新动态",allItems:"全部",orig:"原文",origTitle:"原标题",abstract:"摘要",mtNote:"机器翻译，仅供参考，以原文为准",aiNote:"中文非官方译文，以原文为准",zhPending:"中文标题生成中",zhFailed:"机译未通过核对，显示原文",zhEditor:"中文待编辑",facts:"要素",openOrig:"阅读原文",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"美国贸易政策监测地图",
       mapLead:"近 30 天官方信息涉及的国家与地区",mapChip:"美国 → 相关国家与地区",markets:"涉及国家与地区",
       foot1:"私有访问 · 密码登录",foot2:"FR 与官方来源 · 定时更新",foot3:"零新增费用运行",
       seen:"首次发现",date:"日期",showLow:"显示例行/低相关",count:"条",none:"暂无记录",
@@ -148,7 +148,7 @@ const T = {
       notice:"Chinese and Vietnamese text is an unofficial guide; the English original governs legal effect and scope.",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"US Trade Policy & News",lead:"US official sources · Federal Register public inspection · CBP CSMS · Court of International Trade · CBP rulings",
       statusFmt:(ok,f,n)=>`Automatic checks · FR public inspection every 5–30 min · other sources every 30 min · last success ${ok} · ${n} sources${f?`, <span class="bad">${f} failing</span>`:" healthy"}`,
-      latest:"Latest updates",allItems:"All",orig:"Source",origTitle:"Original title",abstract:"Summary",mtNote:"",aiNote:"",zhPending:"",zhFailed:"",facts:"Key facts",openOrig:"Read the original",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"US trade policy monitoring map",
+      latest:"Latest updates",allItems:"All",orig:"Source",origTitle:"Original title",abstract:"Summary",mtNote:"",aiNote:"",zhPending:"",zhFailed:"",zhEditor:"",facts:"Key facts",openOrig:"Read the original",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"US trade policy monitoring map",
       mapLead:"Countries and regions named in official items, last 30 days",mapChip:"US → related markets",markets:"Markets mentioned",
       foot1:"Private access · password",foot2:"FR & official sources · scheduled",foot3:"Runs at zero added cost",
       seen:"First seen",date:"Date",showLow:"Show routine / low relevance",count:"items",none:"No records yet",
@@ -161,7 +161,7 @@ const T = {
       notice:"Nội dung tiếng Trung và tiếng Việt chỉ mang tính hướng dẫn không chính thức; bản gốc tiếng Anh có giá trị pháp lý.",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"Chính sách & tin tức thương mại Hoa Kỳ",lead:"Nguồn chính thức Hoa Kỳ · Công báo Liên bang · CSMS của CBP · Tòa Thương mại Quốc tế · Quyết định CBP",
       statusFmt:(ok,f,n)=>`Kiểm tra tự động · FR mỗi 5–30 phút · nguồn khác mỗi 30 phút · thành công gần nhất ${ok} · ${n} nguồn${f?`, <span class="bad">${f} lỗi</span>`:" ổn định"}`,
-      latest:"Cập nhật mới nhất",allItems:"Tất cả",orig:"Bản gốc",origTitle:"Tiêu đề gốc",abstract:"Tóm tắt",mtNote:"",aiNote:"",zhPending:"",zhFailed:"",facts:"Thông tin chính",openOrig:"Đọc bản gốc",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"Bản đồ giám sát chính sách thương mại Hoa Kỳ",
+      latest:"Cập nhật mới nhất",allItems:"Tất cả",orig:"Bản gốc",origTitle:"Tiêu đề gốc",abstract:"Tóm tắt",mtNote:"",aiNote:"",zhPending:"",zhFailed:"",zhEditor:"",facts:"Thông tin chính",openOrig:"Đọc bản gốc",mapEyebrow:"US TRADE / GLOBAL IMPACT",mapTitle:"Bản đồ giám sát chính sách thương mại Hoa Kỳ",
       mapLead:"Quốc gia và khu vực được nhắc đến, 30 ngày qua",mapChip:"Hoa Kỳ → thị trường liên quan",markets:"Thị trường được nhắc đến",
       foot1:"Truy cập riêng · mật khẩu",foot2:"FR & nguồn chính thức · định kỳ",foot3:"Không phát sinh chi phí",
       seen:"Phát hiện",date:"Ngày",showLow:"Hiện mục thường lệ",count:"mục",none:"Chưa có dữ liệu",
@@ -216,7 +216,7 @@ async function get(path){ const r = await fetch(path,{credentials:"same-origin"}
 // in the detail panel; English/Vietnamese views show the original title.
 function pickTitle(orig, zh, method){
   if (lang !== "zh") return { title: orig, origTitle: null, pending: null };
-  return zh ? { title: zh, origTitle: orig, pending: null } : { title: orig, origTitle: null, pending: method==="failed" ? "zhFailed" : "zhPending" };
+  return zh ? { title: zh, origTitle: orig, pending: null } : { title: orig, origTitle: null, pending: method==="failed" ? "zhFailed" : method==="editor" ? "zhEditor" : "zhPending" };
 }
 function pickAbstract(en, zh, method){
   if (lang === "zh") return zh ? { text: zh, mt: /^mt:/.test(method||"") } : null;

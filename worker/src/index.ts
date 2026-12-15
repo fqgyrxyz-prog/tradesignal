@@ -223,7 +223,7 @@ async function apiZhUpdate(req: Request, env: Env): Promise<Response> {
   if (!env.INGEST_TOKEN || !safeEqual(bearer(req), env.INGEST_TOKEN)) return json({ error: "unauthorized" }, 401);
   const body = (await req.json()) as { fr?: any[]; items?: any[] };
   const str = (v: unknown, n: number) => (typeof v === "string" && v.trim() ? v.trim().slice(0, n) : null);
-  const method = (v: unknown) => (typeof v === "string" && /^(rule|failed|mt:[\w.\-]{1,40})$/.test(v) ? v : "failed");
+  const method = (v: unknown) => (typeof v === "string" && /^(rule|failed|editor|mt:[\w.\-]{1,40})$/.test(v) ? v : "failed");
   const ver = (v: unknown) => (Number.isInteger(v) ? (v as number) : 1);
   const stmts: D1PreparedStatement[] = [];
   for (const u of (body.fr || []).slice(0, 200)) {
@@ -275,7 +275,7 @@ async function apiEditorWork(req: Request, url: URL, env: Env): Promise<Response
        FROM items
       WHERE status = 'active' AND doc_kind = 'news' AND relevance >= 0.8 AND (zh_version IS NULL OR zh_version < ?1)
         AND COALESCE(published_at, first_seen_at) >= ?2
-      ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT 15`,
+      ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT 25`,
   ).bind(EDITOR_VERSION, new Date(Date.now() - 3 * 86400_000).toISOString()).all();
   return json({ generated_at: nowIso(), fr: fr.results, items: [...items.results, ...news.results] });
 }

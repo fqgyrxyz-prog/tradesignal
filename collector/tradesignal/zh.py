@@ -432,13 +432,10 @@ def for_item(row: dict) -> dict | None:
             lang = ""
         if lang == "Chinese":                      # already Chinese: shown as is
             return {"item_id": row["item_id"], "title_zh": title, "abstract_zh": None, "zh_method": "rule", "zh_version": ZH_VERSION}
-        if lang not in ("", "English") or not translate.available():
-            # the local model only translates English; other languages wait for the editor
-            return {"item_id": row["item_id"], "title_zh": None, "abstract_zh": None, "zh_method": "failed",
-                    "zh_version": ZH_VERSION} if lang not in ("", "English") else None
-        t = _mt(title, row["item_id"])
-        return {"item_id": row["item_id"], "title_zh": t, "abstract_zh": None,
-                "zh_method": translate.METHOD if t else "failed", "zh_version": ZH_VERSION}
+        # headlines are short, idiomatic and full of names: the local model renders them badly (seen 2026-12-15),
+        # so media titles are left for the Claude editor and shown in the original language until then
+        return {"item_id": row["item_id"], "title_zh": None, "abstract_zh": None, "zh_method": "editor",
+                "zh_version": ZH_VERSION}
     if kind == "customs_bulletin":
         _BULLETIN_MT_USED.clear()
         t = bulletin_title_zh(row)
