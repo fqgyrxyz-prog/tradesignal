@@ -1,37 +1,13 @@
 {
- "generated_at": "2026-12-15T02:43:16Z",
+ "generated_at": "2026-12-15T04:36:05Z",
  "fr": [],
  "items": [
-  {
-   "item_id": "da35968283415e9f4a3558c98370a63a0e79eb96",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "Customs Bulletin and Decisions Vol. 53, No. 1",
-   "body": "No CBP notices found",
-   "url": "https://www.cbp.gov/sites/default/files/assets/documents/2019-Jan/Vol_53_No_1_Index.pdf",
-   "seen": "2026-12-15T00:45:34Z",
-   "title_zh": "海关公报 第 53 卷第 1 期",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "12cbffe77ee7a737b2145d38bae2a6807d059225",
-   "doc_kind": "customs_bulletin",
-   "source_id": "US-CBP-BULLETIN",
-   "title": "Customs Bulletin and Decisions Vol. 52, No. 52",
-   "body": "No CBP notices found",
-   "url": "https://www.cbp.gov/sites/default/files/assets/documents/2019-Jan/Vol_52_No_52_Index_0.pdf",
-   "seen": "2026-12-15T00:45:34Z",
-   "title_zh": "海关公报 第 52 卷第 52 期",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
   {
    "item_id": "88a7587417bc720f27ee0d3e74a2926b23c9ebed",
    "doc_kind": "customs_bulletin",
    "source_id": "US-CBP-BULLETIN",
    "title": "Customs Bulletin and Decisions Vol. 60, No. 40 (2026-12-09)",
-   "body": "Notices: Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Greece; Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Egypt; Proposed Revocation of Three Ruling Letters and Proposed Revocation of Treatment Relating to the Tariff Classification of Acoustic Wall Panels; Accreditation and Approval of Intertek Usa, Inc. (texas City, Tx), as a Commercial Gauger and Laboratory",
+   "body": "Notices: Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Greece; Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Egypt; Proposed Revocation of Three Ruling Letters and Proposed Revocation of Treatment Relating to the Tariff Classification of Acoustic Wall Panels; Accreditation and Approval of Intertek USA, Inc. (Texas City, TX), as a Commercial Gauger and Laboratory",
    "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf",
    "seen": "2026-12-09",
    "title_zh": "海关公报 第 60 卷第 40 期（2026年12月9日）",
@@ -78,13 +54,25 @@
    "item_id": "45e8008dfaf91af21988e8b8aba26e43b4ddb6a4",
    "doc_kind": "customs_bulletin",
    "source_id": "US-CBP-BULLETIN",
-   "title": "CB 60-40: Accreditation and Approval of Intertek Usa, Inc. (texas City, Tx), as a Commercial Gauger and Laboratory",
+   "title": "CB 60-40: Accreditation and Approval of Intertek USA, Inc. (Texas City, TX), as a Commercial Gauger and Laboratory",
    "body": "ACTION: Notice of accreditation and approval of Intertek USA, Inc. (Texas City, TX), as a commercial gauger and laboratory. SUMMARY: Notice is hereby given, pursuant to CBP regulations, that Intertek USA, Inc. (Texas City, TX), has been approved to gauge petroleum and certain petroleum products and accredited to test petroleum and certain petroleum products for customs purposes for the next three years as of October 28, 2025.",
    "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf#page=28",
    "seen": "2026-12-09",
-   "title_zh": "海关公报 60-40：认证和批准Intertek Usa公司(Xas市、Tx)作为商业实验室",
+   "title_zh": "海关公报 60-40：美国Intertek公司(德克萨斯市,TX)作为商用高格公司和实验室的认证和核准",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "0f420185a13586781b7718711d1d4b33bf1c93b0",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "Customs Bulletin and Decisions Vol. 60, No. 39 (2026-12-02)",
+   "body": "No CBP notices found",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1202_bulletin_vol_60_no_39.pdf",
+   "seen": "2026-12-02",
+   "title_zh": "海关公报 第 60 卷第 39 期（2026年12月2日）",
+   "abstract_zh": null,
+   "zh_method": "rule"
   }
  ]
 }

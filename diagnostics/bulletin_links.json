@@ -1,10 +1,13 @@
 {
  "page": "https://www.cbp.gov/trade/rulings/bulletin-decisions",
- "followed": [
-  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-9-2026-no-40"
- ],
+ "followed": [],
  "issues_found": [
-  "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf"
+  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-9-2026-no-40",
+  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-2-2026-no-39",
+  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-november-25-2026-no-38",
+  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-november-18-2026-no-37",
+  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-november-11-2026-no-36",
+  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-november-4-2026-no-35"
  ],
  "links": [
   {
