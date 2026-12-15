@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:41:04Z",
+ "generated_at": "2026-12-15T12:11:50Z",
  "fr": [],
  "items": [
   {
@@ -481,6 +481,32 @@
    "title_zh": "USITC 收到 337 申诉 DN 3948（尚未立案）：Certain Handheld Three- Dimensional (\"3D\") Drawing Devices",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "74f6d76c8ff392eb618092834fb79c43839cfa85",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "India - US trade deal may boost exports , jobs in labour - intensive sectors : Experts",
+   "body": null,
+   "url": "https://ianslive.in/india-us-trade-deal-may-boost-exports-jobs-in-labour-intensive-sectors-experts--20261215154539",
+   "extra": "{\"domain\":\"ianslive.in\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-15T11:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "34d3ebd1080c5210f4043fc8d73a272fe3f6d6bd",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "India - US trade deal could open Rs 39 lakh crore market for MSMEs , Rs 20 lakh crore for farmers : Vaishnaw",
+   "body": null,
+   "url": "https://russiaherald.com/news/279504928/india-us-trade-deal-could-open-rs-39-lakh-crore-market-for-msmes-rs-20-lakh-crore-for-farmers-vaishnaw",
+   "extra": "{\"domain\":\"russiaherald.com\",\"sourcecountry\":\"Russia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-15T11:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "82281295d40b4777569abab4681899581df7a971",
