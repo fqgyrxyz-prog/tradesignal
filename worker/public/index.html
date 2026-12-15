@@ -38,6 +38,9 @@
   .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .crumb{color:var(--quiet);font-size:13px} .crumb span{margin:0 8px;opacity:.6} .crumb a{color:var(--quiet);cursor:pointer} .crumb a:hover{color:var(--teal)}
   .brand{background:none;border:0;cursor:pointer;color:inherit;padding:0} .brand b{font-size:22px}
+  .brandbox{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+  .lastupd{font-size:13px;color:var(--ink);white-space:nowrap;border:1px solid var(--teal2);background:var(--tealbg);border-radius:999px;padding:3px 12px}
+  .lastupd:empty{display:none} .lastupd b{color:var(--teal);font-weight:600;font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:.3px}
   .toplink{background:none;border:0;color:var(--quiet);font-size:13px;cursor:pointer} .toplink:hover{color:var(--teal)}
   .panel-h h2 .hlink{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0} .panel-h h2 .hlink:hover{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
   .langs{display:flex;border:1px solid var(--line2);border-radius:10px;padding:3px;background:var(--bg2)}
@@ -114,7 +117,10 @@
   <main>
     <div class="top">
       <div style="display:flex;align-items:center;gap:22px;flex-wrap:wrap">
-        <button class="brand" data-r="home" title="监测首页"><span class="logo"><i></i></span><b>贸观</b></button>
+        <div class="brandbox">
+          <button class="brand" data-r="home" title="监测首页"><span class="logo"><i></i></span><b>贸观</b></button>
+          <div class="lastupd" id="lastUpd"></div>
+        </div>
         <div class="crumb" id="crumb"></div>
       </div>
       <div style="display:flex;align-items:center;gap:14px">
@@ -317,6 +323,7 @@ function chrome(){
   document.getElementById("crumb").innerHTML = route==="home" ? `${t("crumbRoot")}<span>/</span>${t("home")}`
     : `<a data-r="home">${t("home")}</a><span>/</span>${t(route)}`;
   document.getElementById("healthLink").textContent = t("health");
+  showLastUpdate();
   document.getElementById("notice").textContent = t("notice");
   document.querySelectorAll("#langs button").forEach(b => b.classList.toggle("on", b.dataset.l===lang));
   document.documentElement.lang = lang==="zh"?"zh-CN":lang;
@@ -388,6 +395,23 @@ document.addEventListener("click", e => {
 document.addEventListener("change", e => { if(e.target.id==="lowbox"){ showLow = e.target.checked; render(); } });
 document.getElementById("langs").addEventListener("click", e => { const l = e.target.dataset.l; if(l){ lang = l; try{localStorage.setItem("ts_lang",l)}catch{} render(); } });
 window.addEventListener("hashchange", () => { route = location.hash.replace(/^#\/?/,"") || "home"; render(); });
+// last successful collection, shown top right in the reader's time zone: Beijing (zh), Washington DC (en), Hanoi (vi)
+const UPD_TZ = { zh: ["Asia/Shanghai", "最后更新", "北京时间"], en: ["America/New_York", "Last updated", "Washington, DC time"],
+                 vi: ["Asia/Ho_Chi_Minh", "Cập nhật lần cuối", "giờ Hà Nội"] };
+let lastUpdate = null;
+function showLastUpdate(){
+  const el = document.getElementById("lastUpd"); if(!el) return;
+  if(!lastUpdate){ el.textContent = ""; return; }
+  const [tz, label, zone] = UPD_TZ[lang] || UPD_TZ.en;
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date(lastUpdate)).map(x => [x.type, x.value]));
+  el.innerHTML = `${label}：<b>${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}</b> ${zone}`.replace("：", lang==="zh" ? "：" : ": ");
+}
+async function loadLastUpdate(){
+  try { const st = await get("/api/stats?days=1"); lastUpdate = (st && st.health && st.health.last_success) || null; } catch { }
+  showLastUpdate();
+}
+loadLastUpdate(); setInterval(loadLastUpdate, 5 * 60 * 1000);
 render();
 </script>
 </body>
