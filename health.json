@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:11:24Z",
+ "generated_at": "2026-12-15T11:41:05Z",
  "recent_items_72h": [
   {
    "item_id": "c14d8a9ec834e3b1de727f0992d8ad9a35f89282",
@@ -11,9 +11,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3960（尚未立案）：Certain 3D NAND Flash Memory Chips and Products Containing the Same",
+   "title_zh": "USITC 收到 337 申诉 DN 3960（尚未立案）：某些 3D NAND 闪存芯片及含有该芯片的产品",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "2f589fdb8607026a306182d51f8e1028e23f86b8",
@@ -1621,9 +1621,9 @@
    "first_seen_at": "2026-12-14T18:58:08Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70669566：资料:配额公告 27-108 2027 巴拿马贸易促进协定",
-   "abstract_zh": "《巴拿马贸易促进协定》第27-108号公告,2027年《巴拿马贸易促进协定》(《巴拿马贸易促进协定》)第配额公告号公告,2027年《巴拿马贸易促进协定》(《巴拿马贸易促进协定》)第美国海关与边境保护局（CBP）号公告,第美国海关与边境保护局（CBP）号《商品》:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70669566：配额公告 27-108：2027 年度巴拿马贸易促进协定（PATPA）",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-108（2027 年度 Panama Trade Promotion Agreement (PATPA)）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "4f961d47c85ad356e68ca65fe481b512a0ba91e6",
@@ -1635,9 +1635,9 @@
    "first_seen_at": "2026-12-14T18:58:08Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-112：2027 年度 USMCA Textile TPL Canada Quota Bulletin 27-112 2027 USMCA Textile TPL Canada。具体配额数量和适用条件见原文。",
-   "zh_method": "failed"
+   "title_zh": "CSMS #70669374：配额公告 27-112：2027 年度 USMCA 加拿大纺织品优惠关税水平（TPL）",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-112（2027 年度 USMCA Textile TPL Canada）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "28a03d4de0085b1b767d55d13a165c5df3f9f12b",
@@ -1649,9 +1649,9 @@
    "first_seen_at": "2026-12-14T18:58:08Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70669049：资料:配额公告 27-113 USMCA农业加拿大",
-   "abstract_zh": "配额公告 27-113 USMCA Agroduction 加拿大已在我们的网页上发表,网址如下。 配额公告 27-113 USMCA Agroduction 加拿大配额公告 27-113 2027 USMCA Agroduction 加拿大美国海关与边境保护局（CBP）商品:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70669049：配额公告 27-113：USMCA 加拿大农产品",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-113（2027 年度 USMCA Agriculture Canada）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "0335c8b8e12a78bfafbaa91b506b6f4712d71e0f",
@@ -2083,9 +2083,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-118：China Cornici Co. 诉 美国 Public version: 09/23/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-118：China Cornici Co. 诉 美国（公开版本：2026年9月23日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "2d4e140377dc6146a9f0e42c8921d2c45fb379bf",
@@ -2111,9 +2111,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 0.8,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-116：美国 诉 Koehler Oberkirch GmbH Public version: 09/18/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-116：美国 诉 Koehler Oberkirch GmbH（公开版本：2026年9月18日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "424d7ecec22c619ccfda6bc171416805a50eba67",
@@ -2321,9 +2321,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-101：U.S. Aluminum Extruders Coal. 诉 美国 Public version: 09/15/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-101：U.S. Aluminum Extruders Coal. 诉 美国（公开版本：2026年9月15日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "2b5d29a9713f9ef30483f14d58c2988a7ad8b97b",
@@ -2447,9 +2447,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-92：Archer Daniels Midland Co. 诉 美国 Public version: 08/12/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-92：Archer Daniels Midland Co. 诉 美国（公开版本：2026年8月12日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "1acbd02ca1f050078092f7bd7da55eb5c9b20289",
@@ -2475,9 +2475,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-90：Hyundai Steel, Co. 诉 美国 Public version: 09/01/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-90：Hyundai Steel, Co. 诉 美国（公开版本：2026年9月1日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "15b9265a0ba3327edc167512429fe3a0de755435",
@@ -2545,9 +2545,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-85：Nura USA, LLC 诉 美国 Public version: 08/31/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-85：Nura USA, LLC 诉 美国（公开版本：2026年8月31日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "dd8a4b836232a1d00fd694b1a0e667de4843af72",
@@ -2559,9 +2559,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-84：Ningxia Guanghua Cherishmet Activated Carbon Co. 诉 美国 Public version: 07/29/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-84：Ningxia Guanghua Cherishmet Activated Carbon Co. 诉 美国（公开版本：2026年7月29日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "0171b1d3762bd3ae5ce9d30cb302c4165fa209bb",
@@ -2601,9 +2601,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-81：Qatar Melamine Co. 诉 美国 Public version: 07/27/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-81：Qatar Melamine Co. 诉 美国（公开版本：2026年7月27日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "85dd52f1a0d6633aace79a53f98b5cd5e3dc3801",
@@ -2615,9 +2615,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-80：Galvasid S.A. de C.V. 诉 美国 Public version: 07/24/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-80：Galvasid S.A. de C.V. 诉 美国（公开版本：2026年7月24日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "28aebe14711271fb42199bcdf548a46c0ab67759",
@@ -2643,9 +2643,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-78：U.S. Glass Producers Coal. 诉 美国 Public version: 08/07/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-78：U.S. Glass Producers Coal. 诉 美国（公开版本：2026年8月7日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "13180041c19c62fc41a20ebe3d1e9d33328d2275",
@@ -2741,9 +2741,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-71：United Steel, Paper & Forestry, Rubber, Mfg., Energy, Allied Indust. & Serv. Workers Int'l Union, AFL-CIO, CLC 诉 美国 Public version: 07/14/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-71：United Steel, Paper & Forestry, Rubber, Mfg., Energy, Allied Indust. & Serv. Workers Int'l Union, AFL-CIO, CLC 诉 美国（公开版本：2026年7月14日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "c56cf57ea616a490808fa893371c4972bbbfb619",
@@ -2825,9 +2825,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-65：Assan Aluminyum Sanayi ve Ticaret A.S. 诉 美国 Public version: 06/17/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-65：Assan Aluminyum Sanayi ve Ticaret A.S. 诉 美国（公开版本：2026年6月17日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "0caa09b725ba2f8046a2079291f5c2fbb3086778",
@@ -2853,9 +2853,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-63：Jiangsu Dingsheng New Materials Joint-Stock Co. 诉 美国 Public version: 07/012026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-63：Jiangsu Dingsheng New Materials Joint-Stock Co. 诉 美国（公开版本：原文写作 07/012026）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "aa9b55b0abb4cfea4069eec88fb1c3a0141ef42a",
@@ -2937,9 +2937,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-57：Gov't of Israel, Ministry of Econ. & Indus. 诉 美国 Public version: 06/08/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-57：Gov't of Israel, Ministry of Econ. & Indus. 诉 美国（公开版本：2026年6月8日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "e19dc78234a822c11d57486cc9357bb9d2f640bb",
@@ -2951,9 +2951,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-56：Deacero S.A.P.I. de C.V. 诉 美国 Public version: 6/09/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-56：Deacero S.A.P.I. de C.V. 诉 美国（公开版本：2026年6月9日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "2204d903e46b360c78f3f545c714746e9c737457",
@@ -2965,9 +2965,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-55：ICON EV LLC 诉 美国 Public version: 05/26/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-55：ICON EV LLC 诉 美国（公开版本：2026年5月26日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "f64560e823233b48819de99df51cdc9ec5fe7bf1",
@@ -2979,9 +2979,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-54：Toyo Kohan Co., Ltd. 诉 美国 Public version: 05/22/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-54：Toyo Kohan Co., Ltd. 诉 美国（公开版本：2026年5月22日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "91142a940b3e740481e3b9a4c846917632f63c61",
@@ -3007,9 +3007,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-52：Hyundai Steel Co. 诉 美国 Public version: 06/02/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-52：Hyundai Steel Co. 诉 美国（公开版本：2026年6月2日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "50a01fdc098538fce04346498e9e962c1a9e649d",
@@ -3147,9 +3147,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-42：ICON EV LLC 诉 美国 Public version: 04/24/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-42：ICON EV LLC 诉 美国（公开版本：2026年4月24日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "497ff0d20b3500782480be0032cabf5f3bb22480",
@@ -3287,9 +3287,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-32：Baroque Timber Indus. (Zhongshan) Co. 诉 美国 Public version: 04/23/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-32：Baroque Timber Indus. (Zhongshan) Co. 诉 美国（公开版本：2026年4月23日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "d863806406553c9a146c9d4e6f149e61300fdeff",
@@ -3665,9 +3665,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-05：Shelter Forest Int'l Acquisition, Inc. 诉 美国 Public version: 02/13/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-05：Shelter Forest Int'l Acquisition, Inc. 诉 美国（公开版本：2026年2月13日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "3660b69048f1021f165af0b09225f99d4b8bc957",
@@ -3889,9 +3889,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70593634：资料:配额公告 27-209 2027 Ice Cream",
-   "abstract_zh": "配额公告 2 7 209 202 7 Ice Cream已在我们的网页上发表,网址如下。冰淇淋配额公告 2 7 209 202 7 冰淇淋配额公告 27-209 冰淇淋 2027 美国美国海关与边境保护局（CBP）商品:《美国附加说明》第21章第美国协调关税表（HTSUS）章(AUSN)5条规定了冰奶。1月1日,202 7,至12月31日,202 7 开幕日期:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70593634：配额公告 27-209：2027 年度冰淇淋",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-209（2027 年度 Ice Cream）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "cf19dae9a7871714a96d988e940de2ab54d82371",
@@ -3903,9 +3903,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70593587：资料:配额公告 27-204 2027 Dried Milk and Cream",
-   "abstract_zh": "7 Dried Milk and Cream 7 已在我们的网页上发表,网址如下: 配额公告 2 7-204 202 7 Dried Milk and Cream 配额公告 27-204 2027 Dried Milk and Cream  美国海关与边境保护局（CBP） Materals:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70593587：配额公告 27-204：2027 年度奶粉及奶油",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-204（2027 年度 Dried Milk and Cream）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "353b9fca23d031d120e17371695b056156e32095",
@@ -3931,9 +3931,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70593485：资料:配额公告 27-204 2027 Dried Milk and Cream",
-   "abstract_zh": "7 Dried Milk and Cream 7 已在我们的网页上发表,网址如下: 配额公告 2 7-204 202 7 Dried Milk and Cream 配额公告 27-204 2027 Dried Milk and Cream  美国海关与边境保护局（CBP） Materals:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70593485：配额公告 27-204：2027 年度奶粉及奶油",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-204（2027 年度 Dried Milk and Cream）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "9ffe092e5a8de3451dd85d0a7244d67d18f8a702",
@@ -3973,9 +3973,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70593404：资料:配额公告 27-202 2027 整杯牛奶",
-   "abstract_zh": "配额公告 2 7-202 202 7 完整牛奶已在我们的网页上发表,网址如下。 配额公告 2 7-202 202 7 7 完整牛奶配额公告 27-202 2027 完整牛奶美国海关与边境保护局（CBP）商品:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70593404：配额公告 27-202：2027 年度全脂牛奶",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-202（2027 年度 Whole Milk）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "b05dbb0469805bc8babd4999892ec9630ff003d3",
@@ -4197,9 +4197,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": "在2026年12月3日,美国。美国海关与边境保护局（CBP）将更新汽车零部件抵扣许可格式(汽车部中型和重型关税部车辆和发动机的部分),使之适应ACE 认证环境个环境。海关和边境保护局将在2026年12月17日年向生产环境提供最新资料。",
-   "zh_method": "failed"
+   "title_zh": "CSMS #70526129：ACE 报关单摘要创建/更新 CATAIR 更新：新的汽车零部件抵扣许可格式",
+   "abstract_zh": "CBP 更新 ACE 报关单摘要创建/更新 CATAIR，新增汽车零部件抵扣许可（Auto Part Offset License）格式。生效日期和技术细节见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "91e2f188c13a51c276e97c08d62e063833075339",
@@ -4561,9 +4561,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "CSMS #70265390：ACE 生产环境标准停机维护（美国东部时间2026年10月24日（星期六）22:00至2026年10月25日（星期日）4:00）",
    "abstract_zh": "ACE 生产环境标准停机维护,从2026年10月24日星期六下午10:00（美国东部时间）到2026年10月25日星期天上午4:00（美国东部时间）。",
-   "zh_method": "failed"
+   "zh_method": "claude"
   },
   {
    "item_id": "78d23686f1370807460346dba3d1904eb26a7ea0",
@@ -4771,9 +4771,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": "特此通知,ACE 认证环境,非例行 extenite i nvasenance w indow,2026年10月17日,上午8:00至下午9:00。",
-   "zh_method": "failed"
+   "title_zh": "CSMS #70187331：ACE 认证环境非例行延长停机维护（2026年10月17日，美国东部时间8:00至21:00）",
+   "abstract_zh": "CBP 通知：ACE 认证环境将于2026年10月17日美国东部时间8:00至21:00进行非例行的延长停机维护。",
+   "zh_method": "claude"
   },
   {
    "item_id": "c03869eab1c1ff7da8862e6f66538f586f128d6b",
@@ -4785,9 +4785,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": "最新的自动化商业环境（ACE）开发与部署计划号资料现载于第CBP.gov号,请注意,这是一个概念性的时间表,可能会有变化。",
-   "zh_method": "failed"
+   "title_zh": "CSMS #70165283：CBP.gov/ACE 发布更新的 ACE 开发与部署时间表",
+   "abstract_zh": "CBP 已在 CBP.gov/ACE 发布更新后的自动化商业环境（ACE）开发与部署时间表。该时间表为概念性安排，可能变动。",
+   "zh_method": "claude"
   },
   {
    "item_id": "328b40ef42eae34ff149f5d2cb08598e58268d55",
@@ -4799,9 +4799,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": "从2026年10月10日,美国海关与边境保护局（CBP）开始,将要求自动信息交换所(ACH)退款对自动化商业环境（ACE）安全数据门户(ACE 门户)的信息进行电子邮件或短信息服务(SMS)核查。",
-   "zh_method": "failed"
+   "title_zh": "CSMS #70162211：ACE 门户变更 ACH 退款信息将增加验证步骤（10月10日起）",
+   "abstract_zh": "自2026年10月10日起，在 ACE 安全数据门户中变更自动清算所（ACH）退款信息时，CBP 将要求通过电子邮件或短信进行验证。具体操作见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "fbf6bb72c5045d5cd60346825337588f1df187b4",
@@ -4883,9 +4883,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "CSMS #70134132：海事费用缴纳新增 ACH 借记方式（2026年10月15日生效）",
    "abstract_zh": null,
-   "zh_method": "failed"
+   "zh_method": "claude"
   },
   {
    "item_id": "0b33c8387bf28a31f5d1a37c3bcb7e9460bf082a",
@@ -4925,9 +4925,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "CSMS #70086122：ACE 报关单摘要创建/更新 CATAIR 更新：2027 财年海关 COBRA 用户费",
    "abstract_zh": null,
-   "zh_method": "failed"
+   "zh_method": "claude"
   },
   {
    "item_id": "201a9ae8006b56879d9ba202f67cf081c584c268",
@@ -4981,9 +4981,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": "美国海关与边境保护局（CBP）号签发了2份暂扣令（WRO）份,对棕榈油份,以及Mitra Aneka Rezeki(MAR)和Hardaya Inti种植园(HIP)生产的衍生产品,这两个种植园在印度尼西亚年有2份棕榈油份。",
-   "zh_method": "failed"
+   "title_zh": "CSMS #70061795：对 Mitra Aneka Rezeki 和 Hardaya Inti Plantation 在印度尼西亚生产的棕榈油及其衍生产品发布暂扣令（WRO）",
+   "abstract_zh": "CBP 发布 2 项暂扣令（WRO），针对 Mitra Aneka Rezeki（MAR）和 Hardaya Inti Plantation（HIP）在印度尼西亚生产的棕榈油及其衍生产品。具体执行要求见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "14b69100e135a37723157482e9dcc638c0bc3ef5",
@@ -5481,8 +5481,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T11:11:13Z",
-   "last_success_at": "2026-12-15T11:11:13Z",
+   "last_checked_at": "2026-12-15T11:40:54Z",
+   "last_success_at": "2026-12-15T11:40:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5490,8 +5490,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T11:06:55Z",
-   "last_success_at": "2026-12-15T11:06:55Z",
+   "last_checked_at": "2026-12-15T11:36:46Z",
+   "last_success_at": "2026-12-15T11:36:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5508,8 +5508,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T11:06:54Z",
-   "last_success_at": "2026-12-15T11:06:54Z",
+   "last_checked_at": "2026-12-15T11:36:45Z",
+   "last_success_at": "2026-12-15T11:36:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5517,17 +5517,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T11:06:54Z",
+   "last_checked_at": "2026-12-15T11:36:46Z",
    "last_success_at": "2026-12-15T10:42:34Z",
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T11:06:46Z",
-   "last_success_at": "2026-12-15T11:06:46Z",
+   "last_checked_at": "2026-12-15T11:36:37Z",
+   "last_success_at": "2026-12-15T11:36:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5535,8 +5535,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T11:00:55Z",
-   "last_success_at": "2026-12-15T11:00:55Z",
+   "last_checked_at": "2026-12-15T11:30:56Z",
+   "last_success_at": "2026-12-15T11:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5544,8 +5544,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T11:11:14Z",
-   "last_success_at": "2026-12-15T11:11:14Z",
+   "last_checked_at": "2026-12-15T11:40:55Z",
+   "last_success_at": "2026-12-15T11:40:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5562,8 +5562,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T11:11:16Z",
-   "last_success_at": "2026-12-15T11:11:16Z",
+   "last_checked_at": "2026-12-15T11:40:57Z",
+   "last_success_at": "2026-12-15T11:40:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5571,13 +5571,19 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-15T11:11:15Z",
-   "last_success_at": "2026-12-15T11:11:15Z",
+   "last_checked_at": "2026-12-15T11:40:56Z",
+   "last_success_at": "2026-12-15T11:40:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
  ],
  "errors_24h": [
+  {
+   "source_id": "US-CIT-SLIP",
+   "started_at": "2026-12-15T11:36:45Z",
+   "error_type": "RemoteDisconnected",
+   "error_detail": "Remote end closed connection without response"
+  },
   {
    "source_id": "US-CIT-SLIP",
    "started_at": "2026-12-15T11:06:54Z",
@@ -5648,31 +5654,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 17,
+   "runs": 18,
    "failed": 1,
    "new_items": 27
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 22,
+   "runs": 23,
    "failed": 0,
    "new_items": 32
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 32,
+   "runs": 31,
    "failed": 0,
    "new_items": 4
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 32,
-   "failed": 2,
+   "runs": 31,
+   "failed": 3,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 32,
+   "runs": 31,
    "failed": 0,
    "new_items": 0
   },
@@ -5684,7 +5690,7 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 6,
+   "runs": 7,
    "failed": 0,
    "new_items": 35
   },
@@ -5696,13 +5702,13 @@
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 6,
+   "runs": 7,
    "failed": 0,
    "new_items": 30
   },
   {
    "source_id": "US-WH",
-   "runs": 6,
+   "runs": 7,
    "failed": 0,
    "new_items": 11
   }

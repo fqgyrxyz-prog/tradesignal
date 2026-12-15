@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-15T11:11:24Z",
+ "generated_at": "2026-12-15T11:41:04Z",
  "fr": [],
  "items": [
-  {
-   "item_id": "c14d8a9ec834e3b1de727f0992d8ad9a35f89282",
-   "doc_kind": "itc_case",
-   "source_id": "US-ITC-FR",
-   "title": "USITC DN 3960 (Section 337 complaint): Certain 3D NAND Flash Memory Chips and Products Containing the Same",
-   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain 3D NAND Flash Memory Chips and Products Containing the Same, DN 3960; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
-   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25506/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
-   "seen": "2026-12-15",
-   "title_zh": "USITC 收到 337 申诉 DN 3960（尚未立案）：Certain 3D NAND Flash Memory Chips and Products Containing the Same",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
   {
    "item_id": "7fd134fb2120d594b97dfe79ea8694c19f7ede39",
    "doc_kind": "wh_action",
@@ -479,6 +467,18 @@
    "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23043/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
    "seen": "2026-11-12",
    "title_zh": "USITC 收到 337 申诉 DN 3949（尚未立案）：Certain Organ Preservation Systems and Components Thereof",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "8af4925bc2746240ea64ec21394ae0a8159abb32",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC DN 3948 (Section 337 complaint): Certain Handheld Three- Dimensional (\"3D\") Drawing Devices",
+   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Handheld Three- Dimensional (\"3D\") Drawing Devices, DN 3948; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+   "url": "https://www.federalregister.gov/documents/2026/11/12/2026-22967/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "seen": "2026-11-12",
+   "title_zh": "USITC 收到 337 申诉 DN 3948（尚未立案）：Certain Handheld Three- Dimensional (\"3D\") Drawing Devices",
    "abstract_zh": null,
    "zh_method": "rule"
   },
