@@ -145,7 +145,15 @@ def build_items(records: list[dict], today: datetime | None = None) -> list[Item
 
 
 def fetch(get_big, today: datetime | None = None, diag=None) -> list[Item]:
-    data = json.loads(get_big(URL).decode("utf-8", "replace"))
+    raw = b""
+    try:
+        raw = get_big(URL)
+        data = json.loads(raw.decode("utf-8", "replace"))
+    except Exception as e:                       # record what came back (status / first bytes), then fail loudly
+        if diag:
+            diag("itc_ids_schema.json", {"error": f"{type(e).__name__}: {e}"[:600], "bytes": len(raw),
+                                         "head": raw[:600].decode("utf-8", "replace")})
+        raise
     records = walk_records(data)
     if diag:
         dated = sorted((r for r in records if r.get("date")), key=lambda r: r["date"], reverse=True)

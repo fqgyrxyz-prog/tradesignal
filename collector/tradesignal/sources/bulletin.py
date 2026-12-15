@@ -219,7 +219,23 @@ def parse_issue_pages(pages: list[str]) -> dict:
         n["summary"] = _section(body, "SUMMARY", "DATES?|EFFECTIVE DATES?|ADDRESSES|FOR FURTHER INFORMATION CONTACT|SUPPLEMENTARY INFORMATION|BACKGROUND")
         n.pop("start"), n.pop("head_start")
     slip_ops = sorted(set(re.findall(r"Slip Op\.\s*(\d{2}-\d{1,3})", "\n".join(pages))))
-    return {"vol": vol, "no": no, "date": date, "notices": notices, "slip_ops": slip_ops}
+    return {"vol": vol, "no": no, "date": date, "notices": notices, "slip_ops": slip_ops, "cafc": cafc_cases(pages)}
+
+
+def cafc_cases(pages: list[str]) -> list[str]:
+    """Federal Circuit opinions reprinted in the issue: 'Appeal No. 2025-1559 (Kaptan Demir Celik ... v. United States)'.
+    Only the first named appellant/plaintiff is kept; the caption is read from the text, nothing is inferred."""
+    text = "\n".join(pages)
+    out: list[str] = []
+    for m in re.finditer(r"Court of Appeals for the\s+Federal Circuit\s+(.{0,900}?)Appeal No\.\s*(\d{4})\s*[\u2013\u2014-]\s*(\d{3,5})", text, re.S):
+        caption = re.sub(r"\s+", " ", m.group(1).replace("\u25c6", " ")).strip()
+        first = re.split(r",\s*(?:Plaintiffs?|Appellants?|Plaintiff-Appellants?|Petitioners?)\b", caption)[0].strip(" ,")
+        num = f"{m.group(2)}-{m.group(3)}"
+        label = f"Appeal No. {num}" + (f" ({first[:90]} v. United States)" if first and "UNITED STATES" in caption.upper() else
+                                         (f" ({first[:90]})" if first else ""))
+        if not any(num in o for o in out):
+            out.append(label)
+    return out
 
 
 def relevance(heading: str) -> tuple[float, list[str]]:
@@ -261,9 +277,10 @@ def build_items(issue_meta: dict, parsed: dict) -> list[Item]:
     issue = Item(source_id=SOURCE_ID, doc_kind="customs_bulletin", key=key, canonical_url=pdf, title=label,
                  published_at=date, credibility="A1", relevance=0.6, tags=["issue"],
                  extra={"vol": vol, "no": no, "issue": True, "notices": len(parsed["notices"]),
-                        "slip_ops": parsed["slip_ops"]},
-                 summary=(f"Notices: {contents}" if contents else "No CBP notices found") +
-                         (f". Court decisions reprinted: Slip Op. {', '.join(parsed['slip_ops'])}" if parsed["slip_ops"] else ""))
+                        "slip_ops": parsed["slip_ops"], "cafc": parsed.get("cafc", [])},
+                 summary=(f"Notices: {contents}" if contents else "No CBP notices in this issue") +
+                         (f". Court decisions reprinted: Slip Op. {', '.join(parsed['slip_ops'])}" if parsed["slip_ops"] else "") +
+                         (f". Federal Circuit decisions reprinted: {'; '.join(parsed['cafc'])}" if parsed.get("cafc") else ""))
     issue.summaries = bulletin_summary(vol, no, date or "", notices=len(parsed["notices"]), slip_ops=parsed["slip_ops"])
     return [issue] + items
 

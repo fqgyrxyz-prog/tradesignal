@@ -231,3 +231,9 @@ def test_smart_title_keeps_acronyms_in_parentheses():
 def test_ligatures_normalised():
     import unicodedata
     assert unicodedata.normalize("NFKC", "Interim \ufb01nal rule") == "Interim final rule"   # what pdf_pages applies
+
+
+def test_cafc_caption():
+    page = ("U.S. Court of Appeals for the\nFederal Circuit\n◆\nKAPTAN DEMIR CELIK ENDUSTRISI VE TICARET A.S., Plaintiff-Appellant\n"
+            "ICDAS CELIK, Plaintiff v.\nUNITED \nSTATES, REBAR \nTRADE ACTION \nCOALITION, Defendants-\nAppellees\nAppeal No. 2025–1559\n")
+    assert bulletin.cafc_cases([page]) == ["Appeal No. 2025-1559 (KAPTAN DEMIR CELIK ENDUSTRISI VE TICARET A.S. v. United States)"]

@@ -47,3 +47,11 @@ def test_fetch_writes_schema_diagnostics_and_fails_visibly():
     import pytest
     with pytest.raises(ValueError, match="no investigation records"):
         itc_ids.fetch(lambda u: b'{"something": []}', TODAY, diag=lambda n, d: None)
+
+
+def test_fetch_failure_writes_diag():
+    import pytest
+    seen = {}
+    with pytest.raises(Exception):
+        itc_ids.fetch(lambda url: b"<html>Access Denied</html>", diag=lambda n, d: seen.update({n: d}))
+    assert "Access Denied" in seen["itc_ids_schema.json"]["head"]
