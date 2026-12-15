@@ -134,3 +134,36 @@ def test_unreadable_pdf_is_recorded_not_retried():
     items = main_sources.fetch_bulletin(get, known=lambda ids: set(), get_pdf=get_pdf)
     assert [i.key for i in items] == ["60-49", "60-48"] and all("unread" in i.tags for i in items)
     assert items[0].item_id == bulletin.issue_item_id("60-49")
+
+
+def test_listing_skips_index_pdfs_and_old_volumes():
+    html = """<a href="/sites/default/files/assets/documents/2019-Feb/Vol_53_No_3_Index_0.pdf">Vol 53 No 3</a>
+              <a href="/sites/default/files/2026-12/vol_60_no_49_complete.pdf">Vol. 60, No. 49</a>
+              <a href="/sites/default/files/2025-12/vol_59_no_50_complete.pdf">Vol. 59, No. 50</a>
+              <a href="/sites/default/files/2024-12/vol_58_no_49_complete.pdf">Vol. 58, No. 49</a>"""
+    assert [i["key"] for i in bulletin.parse_listing(html, min_vol=59)] == ["60-49", "59-50"]
+
+
+def test_follows_current_volume_page_when_main_page_has_no_issue_pdfs(tmp_path, monkeypatch):
+    from datetime import datetime
+    monkeypatch.setattr(main_sources, "DIAG_DIR", str(tmp_path))
+    main = """<a href="/sites/default/files/assets/documents/2019-Feb/Vol_53_No_3_Index_0.pdf">Index</a>
+              <a href="https://www.cbp.gov/trade/rulings/bulletin-decisions/bulletin-decisions-2026">Customs Bulletin and Decisions 2026</a>
+              <a href="https://www.cbp.gov/trade/rulings/bulletin-decisions/bulletin-decisions-2025">Customs Bulletin and Decisions 2025</a>"""
+    pages = {bulletin.PAGE_URL: main,
+             "https://www.cbp.gov/trade/rulings/bulletin-decisions/bulletin-decisions-2026": LISTING}
+    get = lambda url: pages[url].encode()
+    items = main_sources.fetch_bulletin(get, known=lambda ids: set(bulletin.issue_item_id(k) for k in ("60-48", "60-47")),
+                                        get_pdf=lambda url: make_pdf(), today=datetime(2026, 12, 15))
+    assert {i.key for i in items} == {"60-49", "60-49-1", "60-49-2"}
+    diag = json.loads((tmp_path / "bulletin_links.json").read_text(encoding="utf-8"))
+    assert diag["followed"] == ["https://www.cbp.gov/trade/rulings/bulletin-decisions/bulletin-decisions-2026"]
+
+
+def test_no_current_issues_fails_visibly(tmp_path, monkeypatch):
+    import pytest
+    monkeypatch.setattr(main_sources, "DIAG_DIR", str(tmp_path))
+    get = lambda url: b'<a href="/x/Vol_53_No_3_Index_0.pdf">old</a>'
+    with pytest.raises(ValueError, match="no Vol"):
+        main_sources.fetch_bulletin(get, known=lambda ids: set())
+    assert (tmp_path / "bulletin_links.json").exists()

@@ -8,7 +8,10 @@ from __future__ import annotations
 
 import inspect
 import json
+import os
+import tempfile
 import traceback
+from datetime import datetime, timezone
 from dataclasses import asdict
 from typing import Callable
 
@@ -35,11 +38,40 @@ def fetch_cross(get) -> list[Item]:
     return list(seen.values())
 
 
-def fetch_bulletin(get, known=None, get_pdf=None) -> list[Item]:
-    """Lists the issues, then downloads only issues not seen before (newest first, bounded per run)."""
-    issues = bulletin.parse_listing(get(bulletin.PAGE_URL).decode("utf-8", "replace"))[:bulletin.CONSIDER_LATEST]
+DIAG_DIR = os.environ.get("TS_DIAG_DIR", os.path.join(tempfile.gettempdir(), "tradesignal-diag"))
+
+
+def _diag(name: str, data) -> None:
+    """Small diagnostics file; the editorial step copies it to the public `editorial` branch (diagnostics/)."""
+    try:
+        os.makedirs(DIAG_DIR, exist_ok=True)
+        with open(os.path.join(DIAG_DIR, name), "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=1)
+    except OSError:
+        pass
+
+
+def fetch_bulletin(get, known=None, get_pdf=None, today=None) -> list[Item]:
+    """Lists the current-volume issues (following the volume/year page if the main page does not link them),
+    then downloads only issues not seen before (newest first, bounded per run)."""
+    vol, year = bulletin.current_volume(today), (today.year if today else datetime.now(timezone.utc).year)
+    html_text = get(bulletin.PAGE_URL).decode("utf-8", "replace")
+    links = bulletin.page_links(html_text)
+    issues = bulletin.parse_listing(html_text, min_vol=vol - 1)
+    visited = []
     if not issues:
-        raise ValueError("Customs Bulletin page: no issue PDFs found (page layout changed?)")
+        for url in bulletin.subpage_candidates(links, vol, year):
+            visited.append(url)
+            sub = get(url).decode("utf-8", "replace")
+            issues = bulletin.parse_listing(sub, base_url=url, min_vol=vol - 1)
+            if issues:
+                break
+    issues = issues[:bulletin.CONSIDER_LATEST]
+    _diag("bulletin_links.json", {"page": bulletin.PAGE_URL, "followed": visited, "issues_found": [i["pdf"] for i in issues],
+                                  "links": [{"href": h, "text": t[:120]} for h, t in links
+                                            if any(k in (h + t).lower() for k in ("bulletin", "vol", ".pdf", str(year)))][:150]})
+    if not issues:
+        raise ValueError(f"Customs Bulletin: no Vol. {vol - 1}/{vol} issue PDFs found (see diagnostics/bulletin_links.json)")
     ids = {bulletin.issue_item_id(i["key"]): i for i in issues}
     seen = known(list(ids)) if known else set()
     todo = [i for iid, i in ids.items() if iid not in seen][:bulletin.NEW_ISSUES_PER_RUN]

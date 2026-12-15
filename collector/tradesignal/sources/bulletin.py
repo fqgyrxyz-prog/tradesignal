@@ -16,7 +16,7 @@ requests (HTTP 403), the adapter fails visibly and must be disabled, never worke
 from __future__ import annotations
 
 import re
-from datetime import datetime
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin
 
@@ -61,21 +61,50 @@ class _Links(HTMLParser):
             self._href = None
 
 
-def parse_listing(html_text: str, base_url: str = PAGE_URL) -> list[dict]:
-    """Issues linked from the listing page, newest first: [{vol, no, key, pdf, label}]."""
+def current_volume(today: datetime | None = None) -> int:
+    """Vol. 60 is 2026 (the bulletin started in 1967)."""
+    return (today or datetime.now(timezone.utc)).year - 1966
+
+
+def page_links(html_text: str, base_url: str = PAGE_URL) -> list[tuple[str, str]]:
+    p = _Links()
+    p.feed(html_text)
+    return [(urljoin(base_url, h), t) for h, t in p.links if h]
+
+
+def parse_listing(html_text: str, base_url: str = PAGE_URL, min_vol: int = 0) -> list[dict]:
+    """Issue PDFs linked from a page, newest first: [{vol, no, key, pdf, label}].
+    Index PDFs (yearly indexes such as Vol_53_No_3_Index_0.pdf) and volumes older than min_vol are skipped:
+    the first live run on 2026-12-15 picked up two 2019 index PDFs from the page."""
     p = _Links()
     p.feed(html_text)
     seen: dict[str, dict] = {}
     for href, text in p.links:
-        if not href or ".pdf" not in href.lower():
+        if not href or ".pdf" not in href.lower() or "index" in href.lower() or "index" in text.lower():
             continue
         m = _VOLNO.search(href) or _VOLNO.search(text)
         if not m:
             continue
         vol, no = int(m.group(1)), int(m.group(2))
+        if vol < min_vol:
+            continue
         key = f"{vol}-{no}"
         seen.setdefault(key, {"vol": vol, "no": no, "key": key, "pdf": urljoin(base_url, href), "label": text})
     return sorted(seen.values(), key=lambda d: (d["vol"], d["no"]), reverse=True)
+
+
+def subpage_candidates(links: list[tuple[str, str]], vol: int, year: int) -> list[str]:
+    """Non-PDF links that look like the page for the current volume or year (e.g. 'Volume 60, 2026')."""
+    out = []
+    for href, text in links:
+        h, t = href.lower(), text.lower()
+        if ".pdf" in h or "cbp.gov" not in h:
+            continue
+        if ("bulletin" in h or "bulletin" in t or "vol" in t) and (
+                str(year) in h or str(year) in t or re.search(rf"vol(?:ume)?[\s._-]*{vol}\b", h + " " + t)):
+            if href not in out:
+                out.append(href)
+    return out[:3]
 
 
 def smart_title(heading: str) -> str:

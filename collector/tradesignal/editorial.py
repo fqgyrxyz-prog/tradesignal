@@ -16,6 +16,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import tempfile
 from pathlib import Path
 
 from .main_fr import _request
@@ -81,6 +82,12 @@ def run(directory: str, api_base: str, token: str, outbox_dir: str | None = None
     applied_file.write_text(json.dumps(sorted(done), ensure_ascii=False, indent=0), encoding="utf-8")
     (d / "queue.json").write_text(json.dumps(work, ensure_ascii=False, indent=1), encoding="utf-8")
     (d / "README.md").write_text(README, encoding="utf-8")
+    diag_src = Path(os.environ.get("TS_DIAG_DIR", Path(tempfile.gettempdir()) / "tradesignal-diag"))
+    if diag_src.is_dir():                      # collector diagnostics (public page structure only), for the developer
+        (d / "diagnostics").mkdir(exist_ok=True)
+        for f in diag_src.glob("*.json"):
+            if f.stat().st_size < 200_000:
+                (d / "diagnostics" / f.name).write_bytes(f.read_bytes())
     return {"applied_files": applied, "rejected_files": rejected, "rows_written": written,
             "queue_fr": len(work.get("fr", [])), "queue_items": len(work.get("items", []))}
 
