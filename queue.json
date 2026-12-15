@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T00:45:43Z",
+ "generated_at": "2026-12-15T00:50:35Z",
  "fr": [],
  "items": [
   {
@@ -27,28 +27,64 @@
    "zh_method": "rule"
   },
   {
-   "item_id": "8f2167046e6277a0fc2f68e78e36cf81ed19a3c2",
+   "item_id": "88a7587417bc720f27ee0d3e74a2926b23c9ebed",
    "doc_kind": "customs_bulletin",
    "source_id": "US-CBP-BULLETIN",
-   "title": "Customs Bulletin and Decisions Vol. 53, No. 3",
-   "body": "No CBP notices found",
-   "url": "https://www.cbp.gov/sites/default/files/assets/documents/2019-Feb/Vol_53_No_3_Index_0.pdf",
-   "seen": "2026-12-15T00:42:18Z",
-   "title_zh": "海关公报 第 53 卷第 3 期",
+   "title": "Customs Bulletin and Decisions Vol. 60, No. 40 (2026-12-09)",
+   "body": "Notices: Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Greece; Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Egypt; Proposed Revocation of Three Ruling Letters and Proposed Revocation of Treatment Relating to the Tariff Classification of Acoustic Wall Panels; Accreditation and Approval of Intertek Usa, Inc. (texas City, Tx), as a Commercial Gauger and Laboratory",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf",
+   "seen": "2026-12-09",
+   "title_zh": "海关公报 第 60 卷第 40 期（2026年12月9日）",
    "abstract_zh": null,
    "zh_method": "rule"
   },
   {
-   "item_id": "72dec1246f936299c4b72a65c14211d154206857",
+   "item_id": "761c8e9fb055fa5de6be48456a557d4fb83615e2",
    "doc_kind": "customs_bulletin",
    "source_id": "US-CBP-BULLETIN",
-   "title": "Customs Bulletin and Decisions Vol. 53, No. 2",
-   "body": "No CBP notices found",
-   "url": "https://www.cbp.gov/sites/default/files/assets/documents/2019-Feb/Vol_53_No_2_Index_0.pdf",
-   "seen": "2026-12-15T00:42:18Z",
-   "title_zh": "海关公报 第 53 卷第 2 期",
+   "title": "CB 60-40: Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Greece",
+   "body": "ACTION: Final rule. SUMMARY: This document amends U.S. Customs and Border Protection (CBP) regulations to reﬂect the extension of import restrictions on certain categories of archaeological and ecclesiastical ethnological material from the Hellenic Republic (Greece), which were originally published in CBP Decision (Dec.) 11–25 on December 1, 2011, and subsequently extended in 2016, and amended and extended in 2021 in CBP Dec. 21–16. The CBP regulations are being amended to reﬂect this further extension through November 21, 2031.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf#page=1",
+   "seen": "2026-12-09",
+   "title_zh": "海关公报 60-40：扩大对考古和民族材料的进口限制(希腊)",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "eec3a38e83942d4f55dc5b8c9c4f62f29488be68",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-40: Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Egypt",
+   "body": "ACTION: Final rule. SUMMARY: This document amends U.S. Customs and Border Protection (CBP) regulations to reﬂect the extension of import restrictions on certain categories of archaeological and ethnological material from the Arab Republic of Egypt (Egypt), which were originally published in CBP Decision (CBP Dec.) 16–23, and subsequently extended and amended in CBP Dec. 21–17. The CBP regulations are being amended to reﬂect this further extension through November 30, 2031.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf#page=6",
+   "seen": "2026-12-09",
+   "title_zh": "海关公报 60-40：扩大对考古和民族材料的进口限制(埃及)",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "47d31ba6ce01ace75c20c2eb0904bb2f65cb9cf1",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-40: Proposed Revocation of Three Ruling Letters and Proposed Revocation of Treatment Relating to the Tariff Classification of Acoustic Wall Panels",
+   "body": "ACTION: Notice of proposed revocation of three ruling letters, and proposed revocation of treatment relating to the tariff classiﬁcation of acoustic wall panels. SUMMARY: Pursuant to section 625(c), Tariff Act of 1930 (19 U.S.C. § 1625(c)), as amended by section 623 of title VI (Customs Modernization) of the North American Free Trade Agreement Implementation Act (Pub. L. 103–182, 107 Stat. 2057), this notice advises interested parties that U.S. Customs and Border Protection (CBP) intends to revoke three ruling letters concerning tariff classiﬁcation of acoustic wall panels under the Harmonized Tariff Schedule of the United States (HTSUS). Similarly, CBP intends to revoke any treatment previously accorded by CBP to substantially identical transactions. Comments on the correctness of the proposed actions are invited.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf#page=11",
+   "seen": "2026-12-09",
+   "title_zh": "海关公报 60-40：拟撤销三份裁定函及拟撤销相关待遇（声墙面板（Acoustic Wall Panels）的税则归类）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "45e8008dfaf91af21988e8b8aba26e43b4ddb6a4",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-40: Accreditation and Approval of Intertek Usa, Inc. (texas City, Tx), as a Commercial Gauger and Laboratory",
+   "body": "ACTION: Notice of accreditation and approval of Intertek USA, Inc. (Texas City, TX), as a commercial gauger and laboratory. SUMMARY: Notice is hereby given, pursuant to CBP regulations, that Intertek USA, Inc. (Texas City, TX), has been approved to gauge petroleum and certain petroleum products and accredited to test petroleum and certain petroleum products for customs purposes for the next three years as of October 28, 2025.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf#page=28",
+   "seen": "2026-12-09",
+   "title_zh": "海关公报 60-40：认证和批准Intertek Usa公司(Xas市、Tx)作为商业实验室",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
   }
  ]
 }
