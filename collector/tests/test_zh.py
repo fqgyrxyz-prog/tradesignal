@@ -146,3 +146,14 @@ def test_bulletin_titles(monkeypatch):
                      "title": "CB 60-49: Modification of Two Ruling Letters and Revocation of Treatment Relating to the Tariff Classification of Hardwood Plywood"})
     assert u["title_zh"] == "海关公报 60-49：修改两份裁定函及撤销相关待遇（硬木胶合板的税则归类）" and u["zh_method"] == "rule"
     assert zh.for_item({"item_id": "k", "doc_kind": "customs_bulletin", "title": 'CB 60-49: Grant of "Lever-Rule" Protection'}) is None
+
+
+def test_news_titles(monkeypatch):
+    from tradesignal import translate
+    monkeypatch.setattr(translate, "available", lambda: False)
+    zh_row = {"item_id": "n1", "doc_kind": "news", "title": "美国对越南钢材加征关税", "extra": '{"language": "Chinese"}'}
+    assert zh.for_item(zh_row)["title_zh"] == "美国对越南钢材加征关税"
+    vi_row = {"item_id": "n2", "doc_kind": "news", "title": "Mỹ áp thuế", "extra": '{"language": "Vietnamese"}'}
+    assert zh.for_item(vi_row)["zh_method"] == "failed"
+    en_row = {"item_id": "n3", "doc_kind": "news", "title": "US raises tariffs", "extra": '{"language": "English"}'}
+    assert zh.for_item(en_row) is None                       # waits until machine translation is available

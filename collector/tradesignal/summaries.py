@@ -53,6 +53,8 @@ SOURCE_KIND = {
     "csms": ("CBP 执行通知（CSMS）", "CBP CSMS message", "Thông báo CSMS của CBP"),
     "court_opinion": ("美国国际贸易法院判决", "U.S. Court of International Trade opinion", "Phán quyết của Tòa Thương mại Quốc tế Hoa Kỳ"),
     "customs_ruling": ("CBP 海关裁定", "CBP customs ruling", "Quyết định hải quan của CBP"),
+    "news": ("媒体报道（经 GDELT 全球新闻库发现）", "Media report (found via the GDELT global news index)",
+             "Bài báo (phát hiện qua cơ sở dữ liệu tin tức GDELT)"),
     "customs_bulletin": ("CBP 海关公报（Customs Bulletin and Decisions）", "CBP Customs Bulletin and Decisions",
                          "Công báo Hải quan CBP (Customs Bulletin and Decisions)"),
 }
@@ -76,6 +78,9 @@ _LABEL = {
     "subject": ("标题", "Subject", "Tiêu đề"),
     "legal": ("涉及", "Concerns", "Liên quan"),
     "issue": ("期号", "Issue", "Số"),
+    "outlet": ("媒体", "Outlet", "Cơ quan báo chí"),
+    "outlet_country": ("媒体所在国", "Outlet country", "Quốc gia"),
+    "language": ("语言", "Language", "Ngôn ngữ"),
     "page": ("页码", "Page", "Trang"),
     "notices": ("通知数", "Notices", "Số thông báo"),
     "slip_ops": ("转载判决", "Court decisions reprinted", "Phán quyết đăng lại"),
@@ -202,4 +207,20 @@ def bulletin_summary(vol, no, date: str, page=None, notices=None, slip_ops=None)
             _kv("notices", str(notices) if notices is not None else "", lang),
             _kv("slip_ops", ", ".join(slip_ops or []), lang),
         ], lang)
+    return out
+
+
+_LANG_NAMES = {"English": ("英文", "English", "Tiếng Anh"), "Chinese": ("中文", "Chinese", "Tiếng Trung"),
+               "Vietnamese": ("越南文", "Vietnamese", "Tiếng Việt"), "Spanish": ("西班牙文", "Spanish", "Tiếng Tây Ban Nha"),
+               "Japanese": ("日文", "Japanese", "Tiếng Nhật"), "Korean": ("韩文", "Korean", "Tiếng Hàn")}
+
+
+def news_summary(domain: str, country: str, language: str) -> dict:
+    """Key facts for a third-party news item: only where it came from (no article text is stored)."""
+    out = {}
+    for lang in LANGS:
+        i = _i(lang)
+        lang_name = _LANG_NAMES.get(language, (language,) * 3)[i] if language else ""
+        out[f"summary_{lang}"] = _join([SOURCE_KIND["news"][i], _kv("outlet", domain, lang),
+                                        _kv("outlet_country", country, lang), _kv("language", lang_name, lang)], lang)
     return out

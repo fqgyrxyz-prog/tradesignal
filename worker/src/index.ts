@@ -211,8 +211,8 @@ async function apiZhWork(req: Request, url: URL, env: Env): Promise<Response> {
       ORDER BY pi_first_seen_at DESC LIMIT ?`,
   ).bind(version, limit).all();
   const items = await env.DB.prepare(
-    `SELECT item_id, doc_kind, title, summary FROM items
-      WHERE status = 'active' AND (zh_version IS NULL OR zh_version < ?)
+    `SELECT item_id, doc_kind, title, summary, extra FROM items
+      WHERE status = 'active' AND (zh_version IS NULL OR zh_version < ?) AND (doc_kind <> 'news' OR relevance >= 0.5)
       ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT ?`,
   ).bind(version, limit).all();
   return json({ generated_at: nowIso(), fr: fr.results, items: items.results });
@@ -259,15 +259,24 @@ async function apiEditorWork(req: Request, url: URL, env: Env): Promise<Response
         AND (zh_version IS NULL OR zh_version < ?1) AND pi_first_seen_at >= ?2
       ORDER BY pi_first_seen_at DESC LIMIT ?3`,
   ).bind(EDITOR_VERSION, since, limit).all();
+  // official items first; media reports are many, so only the most relevant few join the editing queue
   const items = await env.DB.prepare(
     `SELECT item_id, doc_kind, source_id, title, substr(summary, 1, 2500) AS body, canonical_url AS url,
             COALESCE(published_at, first_seen_at) AS seen, title_zh, abstract_zh, zh_method
        FROM items
-      WHERE status = 'active' AND relevance >= 0.5 AND (zh_version IS NULL OR zh_version < ?1)
+      WHERE status = 'active' AND relevance >= 0.5 AND doc_kind <> 'news' AND (zh_version IS NULL OR zh_version < ?1)
         AND COALESCE(published_at, first_seen_at) >= ?2
       ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT ?3`,
   ).bind(EDITOR_VERSION, since, limit).all();
-  return json({ generated_at: nowIso(), fr: fr.results, items: items.results });
+  const news = await env.DB.prepare(
+    `SELECT item_id, doc_kind, source_id, title, NULL AS body, canonical_url AS url, extra,
+            COALESCE(published_at, first_seen_at) AS seen, title_zh, abstract_zh, zh_method
+       FROM items
+      WHERE status = 'active' AND doc_kind = 'news' AND relevance >= 0.8 AND (zh_version IS NULL OR zh_version < ?1)
+        AND COALESCE(published_at, first_seen_at) >= ?2
+      ORDER BY COALESCE(published_at, first_seen_at) DESC LIMIT 15`,
+  ).bind(EDITOR_VERSION, new Date(Date.now() - 3 * 86400_000).toISOString()).all();
+  return json({ generated_at: nowIso(), fr: fr.results, items: [...items.results, ...news.results] });
 }
 
 async function apiEditorUpdate(req: Request, env: Env): Promise<Response> {
@@ -338,6 +347,7 @@ async function apiStats(url: URL, env: Env): Promise<Response> {
                     WHERE f.trade_relevant = 1 AND f.pi_first_seen_at >= ? AND f.countries IS NOT NULL GROUP BY j.value`).bind(since),
     env.DB.prepare(`SELECT e.value AS country, COUNT(DISTINCT e.item_id) AS n FROM item_entities e JOIN items i ON i.item_id = e.item_id
                     WHERE e.type = 'country' AND COALESCE(i.published_at, i.first_seen_at) >= ? AND i.relevance >= 0.5
+                      AND i.doc_kind <> 'news'
                     GROUP BY e.value`).bind(since),
     env.DB.prepare(`SELECT MAX(last_success_at) AS last_success, SUM(CASE WHEN consecutive_failures > 0 THEN 1 ELSE 0 END) AS failing,
                     COUNT(*) AS sources FROM sources WHERE enabled = 1`),

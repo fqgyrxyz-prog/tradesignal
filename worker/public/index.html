@@ -131,7 +131,7 @@
 const T = {
   zh:{ws:"私有工作空间",crumbRoot:"美国监测",home:"监测首页",news:"全球贸易快讯",pi:"FR 预公开",official:"官方动态",
       csms:"CBP 执行通知",court_opinion:"法院判决",customs_ruling:"海关裁定",customs_bulletin:"海关公报",health:"数据与核验",dates:"关键日期",watch:"我的关注",work:"分析工作区",
-      fr:"FR 预公开",all:"全部",soon:"建设中",
+      fr:"FR 预公开",all:"全部",soon:"建设中",newsNote:"媒体报道，经 GDELT 全球新闻库发现，仅存标题与链接；以官方文件为准",
       notice:"中文与越南语内容为非官方导读，法律效力和适用范围以英文原文为准。",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"美国贸易政策与新闻",lead:"美国官方来源 · 联邦公报预公开 · 海关执行通知 · 国际贸易法院 · 海关裁定",
       statusFmt:(ok,f,n)=>`自动检查 · FR 预公开每 5–30 分钟 · 其他来源每 30 分钟 · 上次成功 ${ok} · ${n} 个来源${f?`，<span class="bad">${f} 个异常</span>`:"运行正常"}`,
@@ -144,7 +144,7 @@ const T = {
       src:"来源",lastCheck:"上次检查",lastOk:"上次成功",fails:"连续失败",soonText:"该栏目将在后续阶段上线。",disabled:"已停用",days30:"近 30 天"},
   en:{ws:"Private workspace",crumbRoot:"US monitor",home:"Home",news:"Global Trade News",pi:"FR Public Inspection",official:"Official updates",
       csms:"CBP CSMS",court_opinion:"Court opinions",customs_ruling:"Customs rulings",customs_bulletin:"Customs Bulletin",health:"Data & checks",dates:"Key dates",watch:"My watchlist",work:"Analysis workspace",
-      fr:"FR public inspection",all:"All",soon:"Coming",
+      fr:"FR public inspection",all:"All",soon:"Coming",newsNote:"Media reports found via GDELT; titles and links only. Official documents prevail.",
       notice:"Chinese and Vietnamese text is an unofficial guide; the English original governs legal effect and scope.",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"US Trade Policy & News",lead:"US official sources · Federal Register public inspection · CBP CSMS · Court of International Trade · CBP rulings",
       statusFmt:(ok,f,n)=>`Automatic checks · FR public inspection every 5–30 min · other sources every 30 min · last success ${ok} · ${n} sources${f?`, <span class="bad">${f} failing</span>`:" healthy"}`,
@@ -157,7 +157,7 @@ const T = {
       src:"Source",lastCheck:"Last check",lastOk:"Last success",fails:"Failures",soonText:"This section arrives in a later phase.",disabled:"Disabled",days30:"Last 30 days"},
   vi:{ws:"Không gian riêng",crumbRoot:"Giám sát Hoa Kỳ",home:"Trang chủ",news:"Tin thương mại toàn cầu",pi:"FR công bố trước",official:"Cập nhật chính thức",
       csms:"Thông báo CSMS",court_opinion:"Phán quyết tòa án",customs_ruling:"Quyết định hải quan",customs_bulletin:"Công báo Hải quan",health:"Dữ liệu & kiểm tra",dates:"Ngày quan trọng",watch:"Theo dõi",work:"Phân tích",
-      fr:"FR công bố trước",all:"Tất cả",soon:"Sắp có",
+      fr:"FR công bố trước",all:"Tất cả",soon:"Sắp có",newsNote:"Tin báo chí qua GDELT; chỉ lưu tiêu đề và liên kết. Văn bản chính thức là căn cứ.",
       notice:"Nội dung tiếng Trung và tiếng Việt chỉ mang tính hướng dẫn không chính thức; bản gốc tiếng Anh có giá trị pháp lý.",
       eyebrow:"TRADE INTELLIGENCE / PRIVATE OBSERVATORY",title:"Chính sách & tin tức thương mại Hoa Kỳ",lead:"Nguồn chính thức Hoa Kỳ · Công báo Liên bang · CSMS của CBP · Tòa Thương mại Quốc tế · Quyết định CBP",
       statusFmt:(ok,f,n)=>`Kiểm tra tự động · FR mỗi 5–30 phút · nguồn khác mỗi 30 phút · thành công gần nhất ${ok} · ${n} nguồn${f?`, <span class="bad">${f} lỗi</span>`:" ổn định"}`,
@@ -233,10 +233,15 @@ function frRow(r){
     url: safeUrl(r.published_url) || safeUrl(r.pi_pdf_url), status: r.status,
     meta: [`FR ${r.document_number}`, ...pj(r.case_numbers,[])] };
 }
+// media reports: outlet and its country under the title (only title + link are stored for third-party news)
+function newsSource(r){
+  const x = pj(r.extra, {});
+  return [x.domain, x.sourcecountry].filter(Boolean).join(" · ");
+}
 function itemRow(r){
   return { kind: r.doc_kind || "news", tag: KIND_TAG[r.doc_kind] || "—", cred: r.credibility, low: r.relevance < 0.5,
     when: r.published_at || r.first_seen_at, ...pickTitle(r.title, r.title_zh, r.zh_method), mtTitle: /^mt:/.test(r.zh_method||""), ai: r.zh_method==="claude",
-    sub: "", abstract: pickAbstract(r.body_excerpt ? r.body_excerpt.slice(0, 420) + (r.body_excerpt.length > 420 ? "…" : "") : null, r.abstract_zh, r.zh_method),
+    sub: r.doc_kind==="news" ? newsSource(r) : "", abstract: pickAbstract(r.body_excerpt ? r.body_excerpt.slice(0, 420) + (r.body_excerpt.length > 420 ? "…" : "") : null, r.abstract_zh, r.zh_method),
     summary: r["summary_"+lang] || "", url: safeUrl(r.canonical_url), status: null, meta: pj(r.tags, []).slice(0,4) };
 }
 function rowHtml(x){
@@ -318,14 +323,17 @@ function chrome(){
 
 async function viewHome(v){
   const all = showLow ? "&all=1" : "";
-  const [pi, it, st] = await Promise.all([get("/api/pi?days=14"+all), get("/api/items?days=14"+all), get("/api/stats?days=30")]);
+  const [pi, it, st, nw] = await Promise.all([get("/api/pi?days=14"+all), get("/api/items?days=14"+all), get("/api/stats?days=30"),
+                                              get("/api/items?days=3&kind=news")]);
   if(!pi||!it||!st) return;
+  const official = (it.results||[]).filter(r => r.doc_kind !== "news");    // media reports get their own panel
+  const news = ((nw && nw.results) || []).map(itemRow).slice(0, 6);
   // balance: the FR list can be long on busy days; keep room for CSMS and court items
   const byDate = (a,b)=>String(b.when).localeCompare(String(a.when));
   const rows = [...(pi.results||[]).map(frRow).sort(byDate).slice(0, 6),
-                ...(it.results||[]).map(itemRow).sort(byDate).slice(0, 8)].sort(byDate);
+                ...official.map(itemRow).sort(byDate).slice(0, 8)].sort(byDate);
   const h = st.health || {};
-  const tiles = [["news",null],["pi",st.tiles.fr||0],["csms",st.tiles.csms||0],["court_opinion",st.tiles.court_opinion||0],["customs_bulletin",st.tiles.customs_bulletin||0]];
+  const tiles = [["news",st.tiles.news||0],["pi",st.tiles.fr||0],["csms",st.tiles.csms||0],["court_opinion",st.tiles.court_opinion||0],["customs_bulletin",st.tiles.customs_bulletin||0]];
   const markets = Object.entries(st.countries||{}).filter(([c])=>c!=="US").sort((a,b)=>b[1]-a[1]);
   v.innerHTML = `
     <div class="eyebrow">${t("eyebrow")}</div><h1>${t("title")}</h1><div class="lead">${t("lead")}</div>
@@ -333,6 +341,9 @@ async function viewHome(v){
     <section class="panel"><div class="panel-h"><h2>${t("latest")}</h2>
       <span style="display:flex;gap:12px;align-items:center;font-size:12px;color:var(--quiet)">${lowToggle()}<button class="pill" data-r="pi">${t("pi")} · ${st.tiles.fr||0}</button></span></div>
       ${rowsOrEmpty(rows)}</section>
+    ${news.length?`<section class="panel"><div class="panel-h"><h2>${t("news")}</h2>
+      <span style="font-size:12px;color:var(--quiet)">${t("newsNote")}</span><button class="pill" data-r="news">${t("allItems")} · ${st.tiles.news||0}</button></div>
+      ${rowsOrEmpty(news)}</section>`:""}
     <div class="tiles">${tiles.map(([k,n])=>`<button class="tile" data-r="${k}"><span>${t(k)}</span>${n===null?`<b class="na">${t("soon")}</b>`:`<b>${n}</b>`}</button>`).join("")}</div>
     <section class="panel"><div class="panel-h" style="border:0;padding-bottom:6px"><div><div class="eyebrow" style="margin:0 0 4px">${t("mapEyebrow")}</div>
       <h2>${t("mapTitle")}</h2><div class="lead" style="margin:4px 0 0">${t("mapLead")}</div></div><span class="pill">${t("days30")}</span></div>
@@ -366,7 +377,7 @@ async function render(){
   chrome();
   const v = document.getElementById("view");
   if(route==="home") return viewHome(v);
-  if(["pi","csms","court_opinion","customs_ruling","customs_bulletin"].includes(route)) return viewList(v, route);
+  if(["pi","news","csms","court_opinion","customs_ruling","customs_bulletin"].includes(route)) return viewList(v, route);
   if(route==="health") return viewHealth(v);
   v.innerHTML = `<div class="eyebrow">${t("eyebrow")}</div><h1>${t(route)}</h1><section class="panel"><div class="empty">${t("soonText")}</div></section>`;
 }

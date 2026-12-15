@@ -707,5 +707,9 @@
   "bulletin": {
     "enabled": true,
     "_note": "CBP Customs Bulletin adapter; set false if www.cbp.gov answers 403 to the GitHub runner (do not work around it)."
+  },
+  "gdelt": {
+    "enabled": true,
+    "_note": "GDELT DOC 2.0 global news (titles and links only). Topic queries live in collector/tradesignal/sources/gdelt.py."
   }
 }

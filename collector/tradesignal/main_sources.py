@@ -17,7 +17,7 @@ from typing import Callable
 
 from .main_fr import _request, now_iso
 from .normalize import content_hash
-from .sources import Item, bulletin, cit, cross, csms
+from .sources import Item, bulletin, cit, cross, csms, gdelt
 
 RECENT_REFRESH_DAYS = 14
 
@@ -100,6 +100,7 @@ ALL_ADAPTERS: list[tuple[str, Callable]] = [
     (cit.SOURCE_ID, fetch_cit),
     (cross.SOURCE_ID, fetch_cross),
     (bulletin.SOURCE_ID, fetch_bulletin),
+    (gdelt.SOURCE_ID, lambda get: gdelt.fetch(get)),
 ]
 
 
@@ -110,8 +111,10 @@ def enabled_adapters() -> list[tuple[str, Callable]]:
     raw = load_rules().raw
     cross_on = bool(raw.get("cross", {}).get("enabled", False))
     bulletin_on = bool(raw.get("bulletin", {}).get("enabled", True))
+    gdelt_on = bool(raw.get("gdelt", {}).get("enabled", True))
     return [(sid, f) for sid, f in ALL_ADAPTERS
-            if (sid != cross.SOURCE_ID or cross_on) and (sid != bulletin.SOURCE_ID or bulletin_on)]
+            if (sid != cross.SOURCE_ID or cross_on) and (sid != bulletin.SOURCE_ID or bulletin_on)
+            and (sid != gdelt.SOURCE_ID or gdelt_on)]
 
 
 def to_payload(it: Item, first_seen: str) -> tuple[dict, list[dict]]:
