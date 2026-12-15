@@ -1,7 +1,31 @@
 {
- "generated_at": "2026-12-15T00:42:25Z",
+ "generated_at": "2026-12-15T00:45:43Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "da35968283415e9f4a3558c98370a63a0e79eb96",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "Customs Bulletin and Decisions Vol. 53, No. 1",
+   "body": "No CBP notices found",
+   "url": "https://www.cbp.gov/sites/default/files/assets/documents/2019-Jan/Vol_53_No_1_Index.pdf",
+   "seen": "2026-12-15T00:45:34Z",
+   "title_zh": "海关公报 第 53 卷第 1 期",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "12cbffe77ee7a737b2145d38bae2a6807d059225",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "Customs Bulletin and Decisions Vol. 52, No. 52",
+   "body": "No CBP notices found",
+   "url": "https://www.cbp.gov/sites/default/files/assets/documents/2019-Jan/Vol_52_No_52_Index_0.pdf",
+   "seen": "2026-12-15T00:45:34Z",
+   "title_zh": "海关公报 第 52 卷第 52 期",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "8f2167046e6277a0fc2f68e78e36cf81ed19a3c2",
    "doc_kind": "customs_bulletin",
