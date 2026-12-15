@@ -228,7 +228,9 @@ function frRow(r){
   return { kind:"fr", tag: AGENCY_TAG[ag[0]] || "FR", cred: r.status==="published"?"A1":"A2", low: r.relevance==="low",
     when: r.pi_first_seen_at, ...pickTitle(orig, r.title_zh, r.zh_method), mtTitle: /^mt:/.test(r.zh_method||""), ai: r.zh_method==="claude",
     sub: stageText(r.stage_detail || r.stage), abstract: pickAbstract(r.abstract_en, r.abstract_zh, r.zh_method),
-    summary: r["summary_"+lang] || "", url: safeUrl(r.published_url) || safeUrl(r.pi_pdf_url), status: r.status,
+    // key facts: in the Chinese view put the Chinese title where the template quotes the English subject
+    summary: (lang==="zh" && r.title_zh && orig) ? (r.summary_zh || "").split(orig).join(r.title_zh) : (r["summary_"+lang] || ""),
+    url: safeUrl(r.published_url) || safeUrl(r.pi_pdf_url), status: r.status,
     meta: [`FR ${r.document_number}`, ...pj(r.case_numbers,[])] };
 }
 function itemRow(r){
