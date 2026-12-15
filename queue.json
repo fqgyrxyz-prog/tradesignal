@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:11:30Z",
+ "generated_at": "2026-12-15T19:42:18Z",
  "fr": [
   {
    "document_number": "2026-25558",
@@ -93,6 +93,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "afeef3d04c21442ad43e10a3e709cc5663b2bf2e",
+   "doc_kind": "wh_action",
+   "source_id": "US-WH",
+   "title": "Doral Declaration",
+   "body": "Presidential Actions Search Select Category All News Briefings & Statements All Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research All Briefings & Statements Presidential Actions All Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research We, Leaders of the G20 who assembled in Miami, Florida, for a historic summit hosted by President Donald J. Trump in the 250th year of the United States’ independence, discussed ways to promote prosperity and development through regulatory modernization, energy abundance, innovation, and trade. We welcome the back-to-basics approach of the U.S. G20 host year and applaud its positive contribution to making the G20 great again by facilitating meaningful dialogue and concrete action, while ensuring it remains fit-for-purpose and responsive. We reaffirm the G20’s role as the premier, leader-led, consensus-based forum for international economic cooperation. The G20 was founded to advance durable economic growth, financial stability, and prosperity for all. Promoting Global Economic Growth Advancing stronger and more durable economic growth is a key priority across our economies. Pro-growth economic policies raise living standards, enhance productivity, and create greater prosperity. We affirm the private sector’s critical role in driving broad-based economic growth, high-quality job creation, and innovation, as well as the importance of effective public-private collaboration. We will address impediments to robust growth, including by simplifying and reducing red tape and regulations that are overly burdensome, boosting labor force participation, reducing labor market frictions, enhancing human capital, encouraging quality investment and reducing high costs of capital, promoting tax systems that support growth, and embracing innovation to support stronger, more durable, and balanced growth. Our fiscal policies will safeguard fiscal sustainability and rebuild buffers, promote growth, and catalyze productivity-enhancing investment. We reaffirm the April 2021 exchange rate commitment made by our Finance Ministers and Central Bank Governors. The global economy has remained resilient in the face of multiple shocks, including ongoing wars and conflicts. Ensuring the efficient and smooth",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "seen": "2026-12-15T19:34:10Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "7fd134fb2120d594b97dfe79ea8694c19f7ede39",
    "doc_kind": "wh_action",
@@ -558,18 +570,6 @@
    "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23043/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
    "seen": "2026-11-12",
    "title_zh": "USITC 收到 337 申诉 DN 3949（尚未立案）：Certain Organ Preservation Systems and Components Thereof",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "8af4925bc2746240ea64ec21394ae0a8159abb32",
-   "doc_kind": "itc_case",
-   "source_id": "US-ITC-FR",
-   "title": "USITC DN 3948 (Section 337 complaint): Certain Handheld Three- Dimensional (\"3D\") Drawing Devices",
-   "body": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Handheld Three- Dimensional (\"3D\") Drawing Devices, DN 3948; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
-   "url": "https://www.federalregister.gov/documents/2026/11/12/2026-22967/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
-   "seen": "2026-11-12",
-   "title_zh": "USITC 收到 337 申诉 DN 3948（尚未立案）：Certain Handheld Three- Dimensional (\"3D\") Drawing Devices",
    "abstract_zh": null,
    "zh_method": "rule"
   },
