@@ -38,6 +38,8 @@
   .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .crumb{color:var(--quiet);font-size:13px} .crumb span{margin:0 8px;opacity:.6} .crumb a{color:var(--quiet);cursor:pointer} .crumb a:hover{color:var(--teal)}
   .brand{background:none;border:0;cursor:pointer;color:inherit;padding:0} .brand b{font-size:22px}
+  .panel-h h2{white-space:nowrap;flex-shrink:0} .panel-h .pill{white-space:nowrap;flex-shrink:0}
+  .panelnote{font-size:12px;color:var(--quiet);padding:8px 20px;border-bottom:1px solid var(--line);line-height:1.6} .panelnote a{color:var(--quiet)}
   .brandbox{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
   .lastupd{font-size:13px;color:var(--ink);white-space:nowrap;border:1px solid var(--teal2);background:var(--tealbg);border-radius:999px;padding:3px 12px}
   .lastupd:empty{display:none} .lastupd b{color:var(--teal);font-weight:600;font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:.3px}
@@ -353,8 +355,8 @@ async function viewHome(v){
     <div class="status" style="margin-top:22px">${T[lang].statusFmt(esc(bj(h.last_success)), Number(h.failing||0), Number(h.sources||0))}</div>
     <div class="tiles">${HOME_SECTIONS.map(k=>`<button class="tile" data-r="${k}"><span>${t(k)}</span><b>${count(k)}</b></button>`).join("")}</div>
     <div class="secgrid">${HOME_SECTIONS.map(k=>`<section class="panel"><div class="panel-h"><h2><button class="hlink" data-r="${k}">${t(k)}</button></h2>
-      <span style="display:flex;gap:10px;align-items:center">${k==="news"?`<span style="font-size:12px;color:var(--quiet)">${t("newsNote")} · <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener" style="color:var(--quiet)">GDELT Project ↗</a></span>`:""}
-      <button class="pill" data-r="${k}">${t("allItems")} · ${count(k)} ›</button></span></div>
+      <button class="pill" data-r="${k}">${t("allItems")} · ${count(k)} ›</button></div>
+      ${k==="news"?`<div class="panelnote">${t("newsNote")} · <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">GDELT Project ↗</a></div>`:""}
       ${rowsOrEmpty(rowsOf[k])}</section>`).join("")}</div>`;
 }
 
