@@ -33,25 +33,38 @@ def api_url(today: datetime | None = None, page: int = 1) -> str:
     since = (today - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%d")
     q = [("conditions[agencies][]", "international-trade-commission"), ("conditions[publication_date][gte]", since),
          ("order", "newest"), ("per_page", "100"), ("page", str(page))]
-    q += [("fields[]", f) for f in ("title", "document_number", "publication_date", "html_url", "pdf_url", "abstract", "type")]
+    q += [("fields[]", f) for f in ("title", "document_number", "publication_date", "html_url", "pdf_url", "abstract", "type", "docket_ids")]
     return API + "?" + urlencode(q)
 
 
-def classify(title: str, abstract: str = "") -> tuple[str, str] | None:
+_NTYPE_SPLIT = re.compile(r";\s*|,\s*(?=(?:Notice of )?Institution of\b)", re.I)
+
+
+def split_title(title: str) -> tuple[str, str]:
+    """'X From Y; Institution of ...' or 'X From Y, Institution of ...' -> (subject, notice type)."""
+    parts = _NTYPE_SPLIT.split(title, maxsplit=1)
+    return parts[0].strip(), (parts[1].strip() if len(parts) > 1 else "")
+
+
+def classify(title: str, abstract: str = "", dockets: str = "") -> tuple[str, str] | None:
     """-> (kind, phase label) for a notice that announces a new case, else None.
-    The notice type is the part of the title after the first ';'. When the title carries none, the abstract
-    must say the case was instituted."""
-    parts = re.split(r";\s*", title, maxsplit=1)
-    t, ntype = title.lower(), (parts[1] if len(parts) > 1 else "").lower()
-    a = (abstract or "").lower()
-    if "receipt of complaint" in ntype:
+    The notice type is the part of the title after the first ';' (or ', Institution of'). When the title carries
+    none, the abstract must say the case was instituted, or the docket must be a preliminary 701/731 phase
+    (USITC titles its preliminary determinations '...; Determinations', so a bare title is the institution)."""
+    subject, ntype = split_title(title)
+    t, ntype, a = title.lower(), ntype.lower(), (abstract or "").lower()
+    if "receipt of complaint" in t:
         return "section_337", "Section 337 complaint"
     if ntype:
         if "institution of" not in ntype:
             return None                                   # determinations, schedules, revocations, etc.
-    elif "institut" not in a[:600]:
+        probe = ntype
+    elif "institut" in a[:600]:
+        probe = a[:600]
+    elif re.search(r"\b(?:701|731)-TA-\d+.*\(Preliminary\)", dockets or "", re.I):
+        return "adcvd", "Preliminary"
+    else:
         return None
-    probe = ntype or a[:600]
     if "five-year review" in probe:
         return "sunset", "Five-year review"
     if re.search(r"anti-?dumping|countervailing|preliminary phase", probe):
@@ -63,6 +76,13 @@ def classify(title: str, abstract: str = "") -> tuple[str, str] | None:
     if "investigation" in probe:
         return "factfinding", "Factfinding"
     return None
+
+
+def complaint_subject(abstract: str) -> tuple[str, str]:
+    """'... received a complaint entitled Certain X, DN 3960; ...' -> ('Certain X', 'DN 3960')."""
+    m = re.search(r"complaint entitled\s+(.+?)(?:,\s*(DN\s*\d+)|;|\.\s)", abstract or "", re.I)
+    dn = re.search(r"\bDN\s*(\d{3,5})\b", abstract or "")
+    return ((m.group(1).strip().strip("\u201c\u201d\"") if m else ""), (f"DN {dn.group(1)}" if dn else ""))
 
 
 def numbers(text: str) -> list[str]:
@@ -78,12 +98,17 @@ def build_items(results: list[dict]) -> list[Item]:
     items: list[Item] = []
     for r in results:
         title, abstract = (r.get("title") or "").strip(), (r.get("abstract") or "").strip()
-        c = classify(title, abstract)
+        dockets = " ".join(d for d in (r.get("docket_ids") or []) if isinstance(d, str))
+        c = classify(title, abstract, dockets)
         if not c or not r.get("document_number"):
             continue
         kind, phase = c
-        subject = re.split(r";\s*", title)[0].strip()
-        nums = numbers(title + " " + abstract)
+        subject = split_title(title)[0]
+        nums = numbers(" ".join((title, dockets, abstract)))
+        if phase == "Section 337 complaint":
+            subj, dn = complaint_subject(abstract)
+            subject = subj or "complaint received (subject in the notice)"
+            nums = nums or ([dn] if dn else [])
         label = " and ".join(nums) if nums else "new case"
         it = Item(source_id=SOURCE_ID, doc_kind="itc_case", key=r["document_number"],
                   canonical_url=r.get("html_url") or f"https://www.federalregister.gov/d/{r['document_number']}",

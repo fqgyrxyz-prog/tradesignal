@@ -45,3 +45,32 @@ def test_zh_titles():
 def test_api_url():
     u = itc_fr.api_url(datetime(2099, 2, 15, tzinfo=timezone.utc))
     assert "international-trade-commission" in u and "2099-01-01" in u
+
+
+def test_real_title_shapes():
+    # shapes seen in the Federal Register in Nov-Dec 2026 (synthetic product names)
+    res = [
+        {"document_number": "2099-1", "publication_date": "2099-01-03",
+         "title": "Gas Powered Widgets From Thailand, Institution of Antidumping and Countervailing Duty Investigations and Scheduling of Preliminary Phase Investigations",
+         "abstract": "", "docket_ids": ["Investigation Nos. 701-TA-913 and 731-TA-1915 (Preliminary)"]},
+        {"document_number": "2099-2", "publication_date": "2099-01-03",
+         "title": "Seamless Widget Pipe From Georgia and India", "abstract": None,
+         "docket_ids": ["Investigation Nos. 701-TA-910 and 731-TA-1911-1912 (Preliminary)"]},
+        {"document_number": "2099-3", "publication_date": "2099-01-15",
+         "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+         "abstract": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain 3D Widget Chips and Products Containing the Same, DN 3960; the Commission is soliciting comments on any public interest issues raised by the complaint.",
+         "docket_ids": []},
+        {"document_number": "2099-4", "publication_date": "2099-01-11",
+         "title": "Certain Electronic Widgets; Notice of Institution of Investigation", "abstract": "",
+         "docket_ids": ["Investigation No. 337-TA-1475"]},
+        {"document_number": "2099-5", "publication_date": "2099-01-09",
+         "title": "Railway Widgets From Mexico; Determinations", "abstract": None,
+         "docket_ids": ["Investigation Nos. 701-TA-909 and 731-TA-1910 (Preliminary)"]},
+    ]
+    items = {i.key: i for i in itc_fr.build_items(res)}
+    assert set(items) == {"2099-1", "2099-2", "2099-3", "2099-4"}
+    assert items["2099-1"].title == "USITC 701-TA-913 and 731-TA-1915 (Preliminary): Gas Powered Widgets From Thailand"
+    assert items["2099-2"].title == "USITC 701-TA-910 and 731-TA-1911-1912 (Preliminary): Seamless Widget Pipe From Georgia and India"
+    assert items["2099-3"].title == "USITC DN 3960 (Section 337 complaint): Certain 3D Widget Chips and Products Containing the Same"
+    assert items["2099-4"].title == "USITC 337-TA-1475 (Section 337): Certain Electronic Widgets"
+    assert zh.itc_title_zh(items["2099-3"].title) == "USITC 收到 337 申诉 DN 3960（尚未立案）：Certain 3D Widget Chips and Products Containing the Same"

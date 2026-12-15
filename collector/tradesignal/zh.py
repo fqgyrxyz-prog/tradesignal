@@ -444,7 +444,7 @@ def itc_title_zh(title: str) -> str | None:
     else:
         subj_zh = ""
     if (m.group(2) or "").strip().lower() == "section 337 complaint":
-        head = "USITC 收到 337 申诉（尚未立案）" + (f" {numbers}" if numbers else "")
+        head = "USITC 收到 337 申诉" + (f" {numbers}" if numbers else "") + "（尚未立案）"
     else:
         head = ("USITC 新立案" + (f" {numbers}" if numbers else "")) + (f"（{phase}）" if phase else "")
     return f"{head}：{subj_zh}" if subj_zh else head
