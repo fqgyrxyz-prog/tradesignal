@@ -41,3 +41,21 @@ describe("FR public inspection (fast track) — must agree with the Python main 
     expect(shouldPoll(new Date("2026-07-14T12:45:00Z"))).toBe(true);
   });
 });
+
+
+describe("collect dispatch", () => {
+  it("fires on two ticks per hour and posts a workflow_dispatch", async () => {
+    const { shouldDispatchCollect, dispatchCollect } = await import("../src/index");
+    expect(shouldDispatchCollect(new Date("2026-12-15T04:05:00Z"))).toBe(true);
+    expect(shouldDispatchCollect(new Date("2026-12-15T04:35:00Z"))).toBe(true);
+    expect(shouldDispatchCollect(new Date("2026-12-15T04:10:00Z"))).toBe(false);
+    let seen: any = null;
+    const status = await dispatchCollect({ GH_DISPATCH_TOKEN: "t" } as any, (async (url: any, init: any) => {
+      seen = { url, init }; return new Response(null, { status: 204 });
+    }) as any);
+    expect(status).toBe(204);
+    expect(seen.url).toBe("https://api.github.com/repos/fqgyrxyz-prog/tradesignal/actions/workflows/collect.yml/dispatches");
+    expect(JSON.parse(seen.init.body)).toEqual({ ref: "main" });
+    expect(seen.init.headers.authorization).toBe("Bearer t");
+  });
+});

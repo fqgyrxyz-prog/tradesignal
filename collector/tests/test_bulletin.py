@@ -203,3 +203,19 @@ def test_smart_title_parentheses_and_states():
     assert bulletin.smart_title("ACCREDITATION AND APPROVAL OF INTERTEK USA, INC. (TEXAS CITY, TX), AS A COMMERCIAL "
                                 "GAUGER AND LABORATORY") == \
         "Accreditation and Approval of Intertek USA, Inc. (Texas City, TX), as a Commercial Gauger and Laboratory"
+
+
+def test_issue_without_notices_leaves_diagnostics(tmp_path, monkeypatch):
+    import pymupdf
+    from datetime import datetime
+    monkeypatch.setattr(main_sources, "DIAG_DIR", str(tmp_path))
+    doc = pymupdf.open(); doc.new_page().insert_text((40, 50), "U.S. Court of International Trade\nSlip Op. 26-150", fontsize=9)
+    pdf = doc.tobytes()
+    p40 = "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-9-2026-no-40"
+    pages = {bulletin.PAGE_URL: REAL_MAIN, p40: '<a href="/sites/default/files/2026-12/26_1209_bulletin_vol_60_no_40.pdf">PDF</a>'}
+    known = {bulletin.issue_item_id("60-39"), bulletin.issue_item_id("59-29")}
+    items = main_sources.fetch_bulletin(lambda u: pages[u].encode(), known=lambda ids: known, get_pdf=lambda u: pdf,
+                                        today=datetime(2026, 12, 15))
+    assert [i.key for i in items] == ["60-40"]
+    d = json.loads((tmp_path / "bulletin_issue_60-40.json").read_text(encoding="utf-8"))
+    assert d["agency_lines"] == 0 and d["slip_ops"] == ["26-150"] and "Slip Op. 26-150" in d["first_pages"][0]

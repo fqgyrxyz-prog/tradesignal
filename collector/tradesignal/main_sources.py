@@ -9,6 +9,7 @@ from __future__ import annotations
 import inspect
 import json
 import os
+import re
 import tempfile
 import traceback
 from datetime import datetime, timezone
@@ -91,7 +92,14 @@ def fetch_bulletin(get, known=None, get_pdf=None, today=None) -> list[Item]:
             # too large / unreadable PDF: store the issue record with the reason, so it is not retried every run
             out.append(bulletin.unreadable_issue(issue, f"{type(e).__name__}: {e}"[:200]))
             continue
-        out.extend(bulletin.build_items(issue, bulletin.parse_issue_pages(pages)))
+        parsed = bulletin.parse_issue_pages(pages)
+        if not parsed["notices"]:              # unexpected layout: keep a small public-text sample for the developer
+            text = "\n".join(pages)
+            _diag(f"bulletin_issue_{issue['key']}.json", {
+                "pdf": issue["pdf"], "pages": len(pages), "chars": len(text),
+                "agency_lines": len(re.findall(r"(?m)^\s*AGENCY:", text)), "slip_ops": parsed["slip_ops"],
+                "header_found": bool(parsed["date"]), "first_pages": [p[:1500] for p in pages[:3]]})
+        out.extend(bulletin.build_items(issue, parsed))
     return out
 
 

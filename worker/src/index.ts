@@ -10,6 +10,7 @@ export interface Env {
   SESSION_SECRET?: string;   // secret, password mode
   INGEST_TOKEN?: string;     // secret, main track
   EDITOR_TOKEN?: string;     // secret, editorial layer
+  GH_DISPATCH_TOKEN?: string; // secret, optional: fine-grained GitHub token (this repo, Actions: read & write)
   USER_AGENT?: string;
 }
 
@@ -438,6 +439,26 @@ export async function pollPublicInspection(env: Env, fetcher: typeof fetch = fet
 }
 
 // ---------------------------------------------------------------- entry points
+// GitHub runs scheduled workflows late or not at all at busy times (seen 2026-12-15: a "every 30 min" schedule
+// ran every 1.5-2 h). With GH_DISPATCH_TOKEN set, the Worker's own cron starts the Collect workflow twice an hour.
+export const COLLECT_REPO = "fqgyrxyz-prog/tradesignal";
+export function shouldDispatchCollect(at: Date): boolean {
+  const m = at.getUTCMinutes();
+  return m === 5 || m === 35;            // the cron fires every 5 minutes; dispatch on two of those ticks
+}
+
+export async function dispatchCollect(env: Env, fetcher: typeof fetch = fetch): Promise<number> {
+  const r = await fetcher(`https://api.github.com/repos/${COLLECT_REPO}/actions/workflows/collect.yml/dispatches`, {
+    method: "POST",
+    headers: { authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, accept: "application/vnd.github+json",
+               "x-github-api-version": "2022-11-28", "user-agent": env.USER_AGENT || "TradeSignal",
+               "content-type": "application/json" },
+    body: JSON.stringify({ ref: "main" }),
+  });
+  if (r.status !== 204) console.log(`collect dispatch failed: HTTP ${r.status}`);
+  return r.status;
+}
+
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
@@ -467,6 +488,8 @@ export default {
   },
 
   async scheduled(controller: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
-    if (shouldPoll(new Date(controller.scheduledTime))) ctx.waitUntil(pollPublicInspection(env));
+    const at = new Date(controller.scheduledTime);
+    if (shouldPoll(at)) ctx.waitUntil(pollPublicInspection(env));
+    if (shouldDispatchCollect(at) && env.GH_DISPATCH_TOKEN) ctx.waitUntil(dispatchCollect(env));
   },
 };
