@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-16T18:48:39Z",
+ "generated_at": "2026-12-16T19:10:21Z",
  "recent_items_72h": [
+  {
+   "item_id": "ea37e3342c2c6f466c6656646f975103e1b44427",
+   "source_id": "US-CBP-CSMS",
+   "doc_kind": "csms",
+   "title": "CSMS #70690542 - Information: Quota Bulletin 27-505 2027 Korea Free Trade Agreement (KORUS FTA) Tobacco",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436a6ee",
+   "published_at": "2026-12-16T18:48:15Z",
+   "first_seen_at": "2026-12-16T19:06:45Z",
+   "relevance": 0.2,
+   "status": "active",
+   "title_zh": "CSMS #70690542：资料:配额公告 27-505 2027 韩国自由贸易协定(韩国自由贸易协定)",
+   "abstract_zh": "配额公告 2 7-505 202 7 韩国烟草问题自由贸易协定(KORUS FTA)已在我们的网页上发表,网址如下: 配额公告 2 7-505 202 7 韩国自由贸易协定(KORUS FTA)烟草配额公告 27-505 2027 韩国自由贸易协定(KORUS FTA)烟草美国海关与边境保护局（CBP）商品:",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "8e4d1df0949bd69f037bbe57383b3163e683bb6e",
    "source_id": "US-CBP-CSMS",
@@ -6023,8 +6037,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T18:48:26Z",
-   "last_success_at": "2026-12-16T18:48:26Z",
+   "last_checked_at": "2026-12-16T19:10:03Z",
+   "last_success_at": "2026-12-16T19:10:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6032,8 +6046,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T18:43:44Z",
-   "last_success_at": "2026-12-16T18:43:44Z",
+   "last_checked_at": "2026-12-16T19:06:48Z",
+   "last_success_at": "2026-12-16T19:06:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6050,8 +6064,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T18:43:41Z",
-   "last_success_at": "2026-12-16T18:43:41Z",
+   "last_checked_at": "2026-12-16T19:06:46Z",
+   "last_success_at": "2026-12-16T19:06:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6059,8 +6073,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T18:43:43Z",
-   "last_success_at": "2026-12-16T18:43:43Z",
+   "last_checked_at": "2026-12-16T19:06:47Z",
+   "last_success_at": "2026-12-16T19:06:47Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6068,8 +6082,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T18:43:33Z",
-   "last_success_at": "2026-12-16T18:43:33Z",
+   "last_checked_at": "2026-12-16T19:06:37Z",
+   "last_success_at": "2026-12-16T19:06:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6077,8 +6091,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T18:30:56Z",
-   "last_success_at": "2026-12-16T18:30:56Z",
+   "last_checked_at": "2026-12-16T19:00:55Z",
+   "last_success_at": "2026-12-16T19:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6086,8 +6100,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T18:48:27Z",
-   "last_success_at": "2026-12-16T18:48:27Z",
+   "last_checked_at": "2026-12-16T19:10:05Z",
+   "last_success_at": "2026-12-16T19:10:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6104,8 +6118,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T18:48:30Z",
-   "last_success_at": "2026-12-16T18:48:30Z",
+   "last_checked_at": "2026-12-16T19:10:07Z",
+   "last_success_at": "2026-12-16T19:10:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6113,8 +6127,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T18:48:29Z",
-   "last_success_at": "2026-12-16T18:48:29Z",
+   "last_checked_at": "2026-12-16T19:10:06Z",
+   "last_success_at": "2026-12-16T19:10:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6186,7 +6200,7 @@
    "source_id": "US-CBP-CSMS",
    "runs": 71,
    "failed": 0,
-   "new_items": 4
+   "new_items": 5
   },
   {
    "source_id": "US-CIT-SLIP",
@@ -6232,7 +6246,7 @@
   },
   {
    "doc_kind": "csms",
-   "n": 4
+   "n": 5
   },
   {
    "doc_kind": "news",
