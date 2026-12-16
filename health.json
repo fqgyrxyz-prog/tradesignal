@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:12:45Z",
+ "generated_at": "2026-12-16T11:42:21Z",
  "recent_items_72h": [
   {
    "item_id": "761e5f23bcea77a58c88f55c7c26c7a5be60e50b",
@@ -235,9 +235,9 @@
    "first_seen_at": "2026-12-15T16:09:21Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易协定、外国证券投资（FPI）回流将在2027年支撑制造业和中小微企业：Kotak Neo 的 Shripal Shah",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "e4a6bfca20f16d5820bc3793ffbd6cf882e5634c",
@@ -249,9 +249,9 @@
    "first_seen_at": "2026-12-15T13:40:45Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印度与美国签署临时贸易协定；莫迪称其开启双边关系新篇章 – The Indian Awaaz",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "74f6d76c8ff392eb618092834fb79c43839cfa85",
@@ -263,9 +263,9 @@
    "first_seen_at": "2026-12-15T12:11:41Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "专家：印美贸易协定或将提振劳动密集型行业的出口和就业",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "34d3ebd1080c5210f4043fc8d73a272fe3f6d6bd",
@@ -277,9 +277,9 @@
    "first_seen_at": "2026-12-15T12:11:41Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "Vaishnaw：印美贸易协定或为中小微企业打开39万亿卢比市场、为农民打开20万亿卢比市场",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "c14d8a9ec834e3b1de727f0992d8ad9a35f89282",
@@ -459,9 +459,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3951（尚未立案）：Certain Mammography Systems with Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 收到 337 申诉 DN 3951（尚未立案）：某些采用焦点补偿技术的乳腺 X 射线摄影系统及其部件（包括 X 射线管）",
+   "abstract_zh": "美国国际贸易委员会（USITC）收到题为“Certain Mammography Systems with Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes”的申诉（DN 3951），并就该申诉或申诉方提交文件所涉公共利益问题征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "5483e862fedd811d32c73a34ab721ad55c409744",
@@ -473,9 +473,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 新立案 337-TA-1528（337 调查立案）：Certain Spectral Flow Cytometry Systems and Components Thereof",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 新立案 337-TA-1528（337 调查立案）：某些光谱流式细胞仪系统及其部件",
+   "abstract_zh": "美国国际贸易委员会（USITC）于2026年10月8日收到 Cytek Biosciences, Inc.（加利福尼亚州弗里蒙特）依据经修正的《1930年关税法》第 337 条提交的申诉，申诉方于2026年10月26日提交补充文件。申诉指控某些光谱流式细胞仪系统及其部件的进口和销售侵犯美国专利第 12,754,128 号、第 12,487,167 号和第 10,739,245 号的若干权利要求，并请求委员会立案调查，在调查后发布有限排除令和禁止令。",
+   "zh_method": "claude"
   },
   {
    "item_id": "fb2028db1ea634d9ac660457cf6309a99a07ddce",
@@ -487,9 +487,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3950（尚未立案）：Certain Streaming Devices and Components Thereof",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 收到 337 申诉 DN 3950（尚未立案）：某些流媒体设备及其部件",
+   "abstract_zh": "美国国际贸易委员会（USITC）收到题为“Certain Streaming Devices and Components Thereof”的申诉（DN 3950），并就该申诉或申诉方提交文件所涉公共利益问题征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "ba863b3b9ad51a787e1de478f9f4c96636c7c5d4",
@@ -501,9 +501,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3949（尚未立案）：Certain Organ Preservation Systems and Components Thereof",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 收到 337 申诉 DN 3949（尚未立案）：某些器官保存系统及其部件",
+   "abstract_zh": "美国国际贸易委员会（USITC）收到题为“Certain Organ Preservation Systems and Components Thereof”的申诉（DN 3949），并就该申诉或申诉方提交文件所涉公共利益问题征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "8af4925bc2746240ea64ec21394ae0a8159abb32",
@@ -515,9 +515,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3948（尚未立案）：Certain Handheld Three- Dimensional (\"3D\") Drawing Devices",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 收到 337 申诉 DN 3948（尚未立案）：某些手持式三维（“3D”）绘图设备",
+   "abstract_zh": "美国国际贸易委员会（USITC）收到题为“Certain Handheld Three- Dimensional (\"3D\") Drawing Devices”的申诉（DN 3948），并就该申诉或申诉方提交文件所涉公共利益问题征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "346867de915b1342fd1cd88d76efe0488798674c",
@@ -529,9 +529,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3947（尚未立案）：Certain Electronic Control Units and Products Containing the Same",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 收到 337 申诉 DN 3947（尚未立案）：某些电子控制单元及含有该单元的产品",
+   "abstract_zh": "美国国际贸易委员会（USITC）收到题为“Certain Electronic Control Units and Products Containing the Same”的申诉（DN 3947），并就该申诉或申诉方提交文件所涉公共利益问题征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "f95562f28fd6fae943ec819d5beffeeaf3c47625",
@@ -543,9 +543,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3946（尚未立案）：Certain Dynamic Random Access Memory (DRAM) Devices and NAND Flash Memory Devices, Products Containing the Same, And Components Thereof",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 收到 337 申诉 DN 3946（尚未立案）：某些动态随机存取存储器（DRAM）器件和 NAND 闪存器件、含有该等器件的产品及其部件",
+   "abstract_zh": "美国国际贸易委员会（USITC）收到题为“Certain Dynamic Random Access Memory (DRAM) Devices and NAND Flash Memory Devices, Products Containing the Same, And Components Thereof”的申诉（DN 3946），并就该申诉或申诉方提交文件所涉公共利益问题征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "2d5286fb6d998811a40f90e3ce222a468ffcf6bb",
@@ -557,9 +557,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3945（尚未立案）：Certain Shrimp and Products Containing Same",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 收到 337 申诉 DN 3945（尚未立案）：某些虾及含虾产品",
+   "abstract_zh": "美国国际贸易委员会（USITC）收到题为“Certain Shrimp and Products Containing Same”的申诉（DN 3945），并就该申诉或申诉方提交文件所涉公共利益问题征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "46239c564acc2a93f06e82ea0a9ee52d67af2888",
@@ -571,9 +571,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 新立案 337-TA-1527（337 调查立案）：Certain Extrusion-Coated Magnet Wire",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 新立案 337-TA-1527（337 调查立案）：某些挤出涂层电磁线",
+   "abstract_zh": "美国国际贸易委员会（USITC）于2026年9月29日收到 Essex Solutions Inc.（佐治亚州亚特兰大）和 Essex Solutions USA LLC（佐治亚州亚特兰大）依据经修正的《1930年关税法》第 337 条提交的申诉，申诉方于2026年10月13日提交补充文件。申诉指控某些挤出涂层电磁线的进口和销售侵犯美国专利第 8,847,075 号、第 9,224,523 号和第 10,210,966 号的若干权利要求，并请求委员会立案调查，在调查后发布有限排除令和禁止令。",
+   "zh_method": "claude"
   },
   {
    "item_id": "0e344c7809c26929543c230a01376abef6325fc2",
@@ -585,9 +585,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 新立案 731-TA-1550-1553（日落复审启动）：来自印度尼西亚、马来西亚、泰国、越南的 Polyester Textured Yarn",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 新立案 731-TA-1550-1553（日落复审启动）：来自印度尼西亚、马来西亚、泰国、越南的涤纶加弹丝",
+   "abstract_zh": "美国国际贸易委员会（USITC）依据经修正的《1930年关税法》，对来自印度尼西亚、马来西亚、泰国和越南的涤纶加弹丝反倾销税令启动五年期（日落）复审（731-TA-1550-1553），以确定撤销该等反倾销税令是否可能导致实质性损害继续或再度发生。委员会要求利害关系方按通知要求提交答复信息。",
+   "zh_method": "claude"
   },
   {
    "item_id": "705fc2ddb03e89365e3547a391b484a02ebca45e",
@@ -599,9 +599,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 新立案 701-TA-665、731-TA-1557（日落复审启动）：来自中国的 Mobile Access Equipment (MAE) and Subassemblies Thereof",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 新立案 701-TA-665、731-TA-1557（日落复审启动）：来自中国的某些移动式高空作业设备（MAE）及其子组件",
+   "abstract_zh": "美国国际贸易委员会（USITC）依据经修正的《1930年关税法》，对来自中国的某些移动式高空作业设备（MAE）及其子组件反倾销和反补贴税令启动五年期（日落）复审（701-TA-665、731-TA-1557），以确定撤销该等税令是否可能导致实质性损害继续或再度发生。委员会要求利害关系方按通知要求提交答复信息。",
+   "zh_method": "claude"
   },
   {
    "item_id": "7f43a2713e4531bd6a0aeabf8292efdd50b924bb",
@@ -613,9 +613,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 新立案 731-TA-125（日落复审启动）：来自中国的 Potassium Permanganate",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 新立案 731-TA-125（日落复审启动）：来自中国的高锰酸钾",
+   "abstract_zh": "美国国际贸易委员会（USITC）依据经修正的《1930年关税法》，对来自中国的高锰酸钾反倾销税令启动五年期（日落）复审（731-TA-125），以确定撤销该反倾销税令是否可能导致实质性损害继续或再度发生。委员会要求利害关系方按通知要求提交答复信息。",
+   "zh_method": "claude"
   },
   {
    "item_id": "c6d672b6d1b9af0eaabac16478775c01b84ada17",
@@ -627,9 +627,9 @@
    "first_seen_at": "2026-12-15T10:11:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 新立案 701-TA-811、731-TA-1813（初步调查阶段）：来自中国的 Shopping Carts and Parts Thereof",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 新立案 701-TA-811、731-TA-1813（初步调查阶段）：来自中国的购物车及其零件",
+   "abstract_zh": "美国国际贸易委员会（USITC）对来自中国的购物车及其零件（HTSUS 子目 8716.80.50）发起反补贴和反倾销初步阶段调查（701-TA-811、731-TA-1813），以确定美国产业是否因被指控以低于公平价值销售并接受中国政府补贴的该产品进口而受到实质性损害或实质性损害威胁，或美国产业的建立是否受到实质性阻碍。除非美国商务部延长立案时间，委员会须于2026年12月14日前作出初裁，并于2026年12月21日前将意见送交商务部。",
+   "zh_method": "claude"
   },
   {
    "item_id": "28587aad085548d35f991c62bea7afdeb7efa2a2",
@@ -865,9 +865,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易代表格里尔与中国国务院副总理何立峰通话情况通报",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "d9ff8a53a7bc2fe288d53add4bd483bea20fb0e5",
@@ -879,9 +879,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国要求墨西哥审查 Madobox 涉嫌剥夺工人权利问题",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "11b397d021373a71154e16975fcb9185302568ab",
@@ -893,9 +893,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国与墨西哥宣布在 Industrias Tecnos 工厂达成谅解备忘录",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "8fd32ce59b6c7fbf02a9238dce369ff64824614e",
@@ -907,9 +907,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易代表格里尔就特朗普总统拟将卢旺达和南非移出《非洲增长与机遇法》（AGOA）贸易优惠计划发表声明",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "dda89180aef0a4a93e1950afb7a3669540fe3834",
@@ -1230,8 +1230,8 @@
    "relevance": 0.6,
    "status": "active",
    "title_zh": "海关公报 第 60 卷第 35 期（2026年11月4日）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "abstract_zh": "本期刊登 6 项 CBP 通知：认可 SGS North America, Inc.（Reserve, LA）为商业实验室；认可并批准 SGS North America, Inc.（Carteret, NJ）、AmSpec, LLC（La Porte, TX）和 SGS North America, Inc.（St. Rose, LA）为商业计量机构和实验室；修改国际邮件新电子非正式报关程序测试；无限期暂停邮件货物小额豁免及新邮政非正式报关程序规则的合规日期延期。",
+   "zh_method": "claude"
   },
   {
    "item_id": "a39b564e69229149d7f377d5e6223a9b3f09fe6e",
@@ -1243,9 +1243,9 @@
    "first_seen_at": "2026-12-15T05:37:01Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": "海关公报 60-35：认可北美Sgs公司(保留地,洛杉矶)为商业实验室",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "海关公报 60-35：认可 SGS North America, Inc.（Reserve, LA）为商业实验室",
+   "abstract_zh": "美国海关与边境保护局（CBP）依据 CBP 法规发布通知，SGS North America, Inc.（Reserve, LA）获认可为海关目的检测石油及某些石油产品，认可期为自2025年5月28日起的三年。",
+   "zh_method": "claude"
   },
   {
    "item_id": "364a4d0934ba3da3260981dac27256936f0fea8a",
@@ -1257,9 +1257,9 @@
    "first_seen_at": "2026-12-15T05:37:01Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": "海关公报 60-35：北美Sgs公司(Carteret,NJ)作为商用高格公司和实验室的认证和核准",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "海关公报 60-35：认可并批准 SGS North America, Inc.（Carteret, NJ）为商业计量机构和实验室",
+   "abstract_zh": "美国海关与边境保护局（CBP）依据 CBP 法规发布通知，SGS North America, Inc.（Carteret, NJ）获批准为海关目的对石油及某些石油产品进行计量，并获认可进行检测，期限为自2025年9月5日起的三年。",
+   "zh_method": "claude"
   },
   {
    "item_id": "f0f2966bf43c0d1dec78b41afb0ebc9bb3746be7",
@@ -1271,9 +1271,9 @@
    "first_seen_at": "2026-12-15T05:37:01Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": "海关公报 60-35：认证和批准Ampec、LLC(La Porte、TX)作为商业实验室",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "海关公报 60-35：认可并批准 AmSpec, LLC（La Porte, TX）为商业计量机构和实验室",
+   "abstract_zh": "美国海关与边境保护局（CBP）依据 CBP 法规发布通知，AmSpec, LLC（La Porte, TX）获批准为海关目的对石油及某些石油产品进行计量，并获认可进行检测，期限为自2026年7月7日起的三年。",
+   "zh_method": "claude"
   },
   {
    "item_id": "18c1ee1c98c82f6632ff0ffdb05c3c594503dea0",
@@ -1285,9 +1285,9 @@
    "first_seen_at": "2026-12-15T05:37:01Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": "海关公报 60-35：北美Sgs股份有限公司(圣罗斯,洛杉矶)作为商用高格公司和实验室的认证和核准",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "海关公报 60-35：认可并批准 SGS North America, Inc.（St. Rose, LA）为商业计量机构和实验室",
+   "abstract_zh": "美国海关与边境保护局（CBP）依据 CBP 法规发布通知，SGS North America, Inc.（St. Rose, LA）获批准为海关目的对石油及某些石油产品进行计量，并获认可进行检测，期限为自2025年5月29日起的三年。",
+   "zh_method": "claude"
   },
   {
    "item_id": "bbf07516b4a586721c6980244806f0fa7cb6d0dd",
@@ -1299,9 +1299,9 @@
    "first_seen_at": "2026-12-15T05:37:01Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "海关公报 60-35：修改邮件新的非正式电子输入程序测试",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "海关公报 60-35：修改国际邮件新电子非正式报关程序测试",
+   "abstract_zh": "美国海关与边境保护局（CBP）发布一般通知，修改针对经国际邮件程序进入美国的货物的新电子非正式报关类型测试，允许在附带或不附带合作政府机构（PGA）电子数据的情况下传输报关信息。",
+   "zh_method": "claude"
   },
   {
    "item_id": "b9826dd8e2a31aaaaf70e43d16eb681ea38fab42",
@@ -1313,9 +1313,9 @@
    "first_seen_at": "2026-12-15T05:37:01Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": "海关公报 60-35：无限期暂停对小额豁免号邮件的豁免和新的邮政非正式入境程序;推迟履约延期",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "海关公报 60-35：无限期暂停邮件货物小额豁免及新邮政非正式报关程序；合规日期延期",
+   "abstract_zh": "美国海关与边境保护局（CBP）发布最终规则，延长相关法规条款的合规日期。这些条款已于2026年6月24日在联邦公报上发布，要求经国际邮政网络入境、且须符合合作政府机构要求、须按美国协调关税表（HTSUS）第 98 章或第 99 章缴纳关税，或依据 HTSUS 第 98 章或自由贸易协定申请免税待遇的货物办理正式报关。CBP 表示，延期可使公众有更多时间为遵守上述变更做准备。",
+   "zh_method": "claude"
   },
   {
    "item_id": "82281295d40b4777569abab4681899581df7a971",
@@ -1327,9 +1327,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印美贸易协定：5000亿美元的目标将如何改变近50只股票的命运",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "3ed85d7b9179a28224024b9f83ee010768ea26e1",
@@ -1341,9 +1341,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印美临时贸易协定：达成协定的关键里程碑",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "d16dcc50d70de0b0bf70b5d2f8ce957b8ee9878a",
@@ -1355,9 +1355,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印度与美国临时贸易协定谈判实质性完成",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "bed49911574531243dd4625057c2d6e49f83b8f1",
@@ -1369,9 +1369,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "CTI：印美贸易协定可创造100万个就业岗位、惠及300亿美元出口",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "80cdd7cc84804f1c5e3219a9eafebe24e5fa5110",
@@ -1383,9 +1383,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印美达成贸易协定后卢比兑美元开盘上涨19派士",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "ce5c79634123a14269e199179fb75e7add60c5da",
@@ -1397,9 +1397,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国与越南签署包括采购波音飞机在内的贸易协定",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "b92cac1f034ab3410eb35fd29acbc849aa53c1c1",
@@ -1411,9 +1411,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普与越南苏林签署贸易协定，削减关税并锁定26亿美元美国农产品采购和20架波音飞机 – One America News Network",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "e35d5e27817f47706b8e09ce298060592c089416",
@@ -1425,9 +1425,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "戈亚尔：印美协定减轻主要出口行业关税负担，保护敏感农产品",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "f4603405cc5c6139bc808294b0198662ce6a1ceb",
@@ -1622,8 +1622,8 @@
    "relevance": 0.6,
    "status": "active",
    "title_zh": "海关公报 第 60 卷第 36 期（2026年11月11日）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "abstract_zh": "本期刊登 1 项 CBP 通知：马耳他游艇可获发巡航许可证。",
+   "zh_method": "claude"
   },
   {
    "item_id": "c87e2446b74f5e4f70c393f8b83f0f56ab53af49",
@@ -1635,9 +1635,9 @@
    "first_seen_at": "2026-12-15T05:07:12Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": "海关公报 60-36：享有许可证的马耳他快艇",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "海关公报 60-36：马耳他游艇可获发巡航许可证",
+   "abstract_zh": "美国海关与边境保护局（CBP）发布最终规则，修订 CBP 法规，将马耳他共和国列入其游艇可获发美国巡航许可证的国家名单。美国国务院已通知 CBP，美国居民所有、专门用作游艇的船只可进出马耳他港口并在马耳他水域巡航，无需履行正式入境和结关手续；CBP 因此对悬挂马耳他国旗的游艇给予对等巡航待遇。",
+   "zh_method": "claude"
   },
   {
    "item_id": "28f6cd59fcd76714c11107a33b7ab1bf6f99e7b7",
@@ -1790,8 +1790,8 @@
    "relevance": 0.6,
    "status": "active",
    "title_zh": "海关公报 第 60 卷第 37 期（2026年11月18日）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "abstract_zh": "本期刊登 1 项 CBP 通知：宣布开展客户代表技术援助门户（CRTAP）测试。",
+   "zh_method": "claude"
   },
   {
    "item_id": "9f6a9b7e9804fc25f19e41c3faf5564dcccb8f6d",
@@ -1803,9 +1803,9 @@
    "first_seen_at": "2026-12-15T04:45:14Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": "海关公报 60-37：公布客户代表技术援助门户(Crtap)测试",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "海关公报 60-37：宣布开展客户代表技术援助门户（CRTAP）测试",
+   "abstract_zh": "美国海关与边境保护局（CBP）发布一般通知，宣布将就客户代表技术援助门户（CRTAP）开展测试。CRTAP 是一套新的案件管理系统，旨在为信息采集提供安全的集中位置和标准化方式，可能取代以电话或电子邮件提交技术援助请求的做法。该测试为自愿参加，CBP 将借此检验 CRTAP 是否满足预期用途和功能；通知说明了测试内容，邀请贸易界参与并规定了参与条件。",
+   "zh_method": "claude"
   },
   {
    "item_id": "88a7587417bc720f27ee0d3e74a2926b23c9ebed",
@@ -2139,9 +2139,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-134：Citribel N.V. 诉 美国 Opinion unsealed: 11/12/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-134：Citribel N.V. 诉 美国（判决书于2026年11月12日解封）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "e5192564f085e33fef28e26b70a702f041a3283c",
@@ -2965,9 +2965,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-75：OCP S.A. 诉 美国 Opinion unsealed: 08/06/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-75：OCP S.A. 诉 美国（判决书于2026年8月6日解封）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "7ec1ea9492a4adfc98ccd441432b60df9ec78e7a",
@@ -3357,9 +3357,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-47：Oregon 诉 美国 Burlap & Barrel, Inc. 诉 美国 Errata: 06/05/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-47：Oregon 诉 美国；Burlap & Barrel, Inc. 诉 美国（勘误：2026年6月5日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "39f71ae6a3f874db6097df403dae70591047da2f",
@@ -3441,9 +3441,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-41：Cyber Power Sys. (USA) Inc. 诉 美国 Errata: 04/23/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-41：Cyber Power Sys. (USA) Inc. 诉 美国（勘误：2026年4月23日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "5228abb0d602aad23e59417143633f66d1f8f499",
@@ -3763,9 +3763,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-18：United Steel, Paper & Forestry, Rubber, Mfg., Energy, Allied Indust. & Serv. Workers Int'l Union, AFL-CIO, CLC 诉 美国 Errata: 05/13/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-18：United Steel, Paper & Forestry, Rubber, Mfg., Energy, Allied Indust. & Serv. Workers Int'l Union, AFL-CIO, CLC 诉 美国（勘误：2026年5月13日）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "8169949eadf00e09f805353b4a71fbd9afe7104a",
@@ -3833,9 +3833,9 @@
    "first_seen_at": "2026-12-14T05:34:37Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-13：Assan Aluminyum Sanayi ve Ticaret A.S. 诉 美国 Opinion unsealed: 02/23/2026.",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-13：Assan Aluminyum Sanayi ve Ticaret A.S. 诉 美国（判决书于2026年2月23日解封）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "ea6db1b1a79672a853bcbe06a3f629ca20d99ec2",
@@ -4883,9 +4883,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70251118：《维吾尔强迫劳动预防法》（UFLPA）执法统计数据库网络研讨会",
-   "abstract_zh": "美国海关与边境保护局（CBP）(CBP)贸易关系办公室将于2026年10月28日（星期三）年4月下午1:00日主办一个UFLPA执法统计数据库网页研讨会。在这次网络研讨会上,贸易局强迫劳动司将展示更新的《UFLPA执法统计手册》,并展示利益攸关方如何在应用过程中对UFLPA执法统计数据进行研究。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70251118：《维吾尔强迫劳动预防法》（UFLPA）执法统计数据看板网络研讨会",
+   "abstract_zh": "CBP 将于2026年10月28日举办《维吾尔强迫劳动预防法》（UFLPA）执法统计数据看板网络研讨会。具体时间、内容及参加方式见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "ebe3b618a9ca5cd806e38e4e741849b2b86c3fa9",
@@ -4897,9 +4897,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70245314：ACE 认证（测试）环境延长停机维护：2026年10月21日 下午5:00 至 下午9:00（美国东部时间）.",
+   "title_zh": "CSMS #70245314：ACE 认证（测试）环境延长停机维护：美国东部时间2026年10月21日17:00至21:00",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "16221a10701485f7221273a12c48f26a1a6aaf9d",
@@ -4911,9 +4911,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70241036：资料:配额公告 26-601 2027 石英表面制品",
-   "abstract_zh": "CBP 已在其网站发布配额公告 26-601：2027 年度 Quartz Surface Products Second Quarter。具体配额数量和适用条件见原文。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70241036：配额公告 26-601：2027 年度石英表面制品第二季度",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-601（2027 年度石英表面制品第二季度）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "5c15e00911b1db9db13dd71bfc007d17caac95da",
@@ -4925,9 +4925,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70240656：资料:配额公告 26-232 2026 进一步确保可负担牛肉第3档",
-   "abstract_zh": "配额公告 26-232 2026. 进一步确保可负担的牛肉第3区已在我们的网页上发表,网址如下:配额公告 26-232 2026 进一步确保美国消费者第3  美国海关与边境保护局（CBP）类商品的可负担牛肉:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70240656：配额公告 26-232：2026 年度“进一步确保牛肉可负担”第 3 批",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-232（2026 年度“进一步确保牛肉可负担”第 3 批）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "32d67392b930c4ee4bb01a9b19ed4f345efaf665",
@@ -4939,9 +4939,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70231481：决议:延迟发出空中、海洋和铁路宣言以及保税转运号出境通知",
-   "abstract_zh": "美国海关与边境保护局（CBP）号已经解决了空运申报单、海洋申报单、铁路申报单和保税转运号出境通知的延误问题。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70231481：已解决：空运、海运和铁路舱单及保税转运出境通知延迟",
+   "abstract_zh": "CBP 通知，空运、海运和铁路舱单及保税转运的出境通知延迟问题已经解决。",
+   "zh_method": "claude"
   },
   {
    "item_id": "6f4f58091336b120d9fdc3c413e2fd465fb52e9d",
@@ -4954,8 +4954,8 @@
    "relevance": 0.6,
    "status": "active",
    "title_zh": "CSMS #70220191：协调制度更新（HSU）2625",
-   "abstract_zh": "在2026年9月29日年创建,包含57个统一的关税个记录和304个ABI记录。 HSU 2625个记录包括232 条款个药品更新。详情请见.此外,根据《猪肉促进、研究和消费者信息法令》,该《标准手册》还包括对活猪肉和猪肉产品评估减少率的修改。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "abstract_zh": "CBP 发布协调制度更新（HSU）2625。所含记录数量和具体更新内容见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "658469d207660435213774bdf4045b057fcf1d7f",
@@ -4967,9 +4967,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70208464：空中、海洋和铁路宣言以及保税转运号出境通知的延误",
-   "abstract_zh": "海关和边境保护局意识到,航空、海洋和铁路宣言的出境通知可能出现延误,保税转运. 海关和边境保护局正在调查此事,一旦解决,将发出后续信息。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70208464：空运、海运和铁路舱单及保税转运出境通知延迟",
+   "abstract_zh": "CBP 通知，空运、海运和铁路舱单及保税转运的出境通知可能出现延迟。具体情况及后续通知见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "203d226cbadb5414c670e632673eb5ef123d3c00",
@@ -4981,9 +4981,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70196302：ACE 生产环境例行停机维护：下午10:00（美国东部时间） 2026年10月17日 至 上午4:00（美国东部时间） 2026年10月18日",
+   "title_zh": "CSMS #70196302：ACE 生产环境例行停机维护：美国东部时间2026年10月17日22:00至2026年10月18日4:00",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "7e1d7cf6e655aeb461a5e32acda73605576eb185",
@@ -4995,9 +4995,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70200422：更新至电子出口舱单 - 卡车舱单实施指南 309 海关宣言 - VEH22",
-   "abstract_zh": "美国海关与边境保护局（CBP）号已更新了ACE出口电子出口舱单号卡车X12-309号海关标志实施指南。在数据要素总表中增加VEH22“参考识别特性”一节:技术查询应向您指定的CBP客户代表进行。政策调查可向cbpexportmanifest@cbp.dhs.gov提出。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70200422：电子出口舱单（EEM）卡车舱单实施指南（IG）309 海关舱单更新：VEH22",
+   "abstract_zh": "CBP 更新电子出口舱单（EEM）卡车舱单实施指南（IG）309，涉及 VEH22。具体修改内容见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "c4963077f67b874a8f0d96c580ef53737b5f4aa3",
@@ -5010,8 +5010,8 @@
    "relevance": 0.6,
    "status": "active",
    "title_zh": "CSMS #70197855：协调制度更新（HSU）2626",
-   "abstract_zh": "在2026年10月9日上创建,载有4个统一的关税记录和14个ABI记录。 HSU 2626包含232 条款项更新。详情请见https://thefederalregister.org/documents/2026-07987/procedures-for-sublications-by-cure-钢铁-and-铝-producers-committing-to-new-u-s-钢铁-or-铝-production-to-to。此外,该特别股还包括PGA HTS的示意更新。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "abstract_zh": "CBP 发布协调制度更新（HSU）2626。所含记录数量和具体更新内容见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "33f670e82adcfdac7beb5b32c88d8c64da19f350",
@@ -5023,9 +5023,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70190285：ACE 认证（测试）环境例行停机维护：2026年10月14日 下午5:00 至 下午8:00（美国东部时间）",
+   "title_zh": "CSMS #70190285：ACE 认证（测试）环境例行停机维护：美国东部时间2026年10月14日17:00至20:00",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "17eba95a1ccb535a687d273805055ff88d4a8062",
@@ -5037,9 +5037,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70188060：更新的货物放行状态代码份文件已张贴到CBP.gov份",
-   "abstract_zh": "货物放行状态代码号文件已张贴到CBP.gov号文件,作了以下修改:需为ET13美元开具发票/MERCH DESC 这一审定规则涉及SE40记录中的《商业发票说明》。将在2026年10月15日年的货物放行自动化商业环境（ACE）年生产环境中安装该设备。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70188060：更新后的货物放行条件代码文件已发布于 CBP.gov",
+   "abstract_zh": "CBP 已在 CBP.gov 发布更新后的货物放行条件代码文件。具体修改内容见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "5b87e21c3e5f28be953e094778b44baed7596165",
@@ -5093,9 +5093,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70145514：ACE 生产环境例行停机维护：上午5:00（美国东部时间） 至 上午7:00（美国东部时间） 2026年10月8日（星期四）",
+   "title_zh": "CSMS #70145514：ACE 生产环境例行停机维护：美国东部时间2026年10月8日（星期四）5:00至7:00",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "8f103854feeda4bb69b1fe503309069e8feb680f",
@@ -5107,9 +5107,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70143921：ACE 生产环境例行停机维护：下午10:00（美国东部时间） 2026年10月10日（星期六） 至 上午4:00（美国东部时间） 2026年10月11日（星期日）",
+   "title_zh": "CSMS #70143921：ACE 生产环境例行停机维护：美国东部时间2026年10月10日（星期六）22:00至2026年10月11日（星期日）4:00",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "4701c0bc5e9e1c6e405802dff443bad6ae48e4b1",
@@ -5121,9 +5121,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "CSMS #70137892：提醒：为美国邮政次处理(INT-057)和报关类型次邮件测试(CBP-290)安排2026年10月7日个在ACE进行报关类型 13次测试的部署后支助呼叫",
-   "abstract_zh": "作为提醒号,今天,美国海关与边境保护局（CBP）号将举行部署后支助呼叫,包括加强执行新的报关类型 13(ET 13)号国际邮件装运处理测试的自动化商业环境（ACE）号(在ACE进行美国邮政次处理的报关类型 13次测试,INT-057次测试和CBP-290次邮件报关类型 13次测试)。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70137892：提醒：ACE 中美国邮件处理报关类型 13 测试（INT-057）及邮件报关类型 13 测试（CBP-290）部署后支持电话会议定于今天（2026年10月7日）举行",
+   "abstract_zh": "CBP 提醒，ACE 中美国邮件处理报关类型 13 测试（INT-057）及邮件报关类型 13 测试（CBP-290）的部署后支持电话会议定于2026年10月7日举行。会议时间和参加方式见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "fa447d738b1a81e43102d4ac23e8457d277a1567",
@@ -5135,9 +5135,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70137850：资料:2026年10月1日,开幕时刻配额公告 26-310 2027 特殊糖类结果",
-   "abstract_zh": "配额公告 26-310 2027 特别糖结果在CBP.gov 网页上发表,网址如下:配额公告 26-310 2027 特别糖结果https://www.CBP.gov/trade/quota/bulletins/qb-26-310-2027 商品:《美国附加说明》(AUSN)5,第17章第美国协调关税表（HTSUS）章和第21章小标题中规定的特殊糖。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70137850：2026年10月1日开放时刻配额公告 26-310：2027 年度特种糖结果",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-310（2027 年度特种糖2026年10月1日开放时刻结果）。具体结果见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "2465f673fb428408db468f6536a029674972b273",
@@ -5149,9 +5149,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70137929：资料:2026年10月1日,开场定额结果:配额公告 26-319 2027",
-   "abstract_zh": "配额公告 26-319 2027 改良糖结果在CBP.gov 网页上发表,网址如下。 配额公告 26-319 2027 改良糖结果https://www.CBP.gov/trade/quota/bulletins/qb-26-319-2027商品:炼制糖,见美国协调关税表（HTSUS）,第17章和21小标题,美国附加说明5。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70137929：2026年10月1日开放时刻配额结果：配额公告 26-319：2027 年度精炼糖结果",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-319（2027 年度精炼糖2026年10月1日开放时刻结果）。具体结果见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "c35968904cbb03fc929da1ff328263a1181e6e98",
@@ -5177,9 +5177,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70134067：ACE 认证（测试）环境例行停机维护：2026年10月7日 下午5:00 至 下午8:00（美国东部时间）",
+   "title_zh": "CSMS #70134067：ACE 认证（测试）环境例行停机维护：美国东部时间2026年10月7日17:00至20:00",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "7a41f47ab4d4ffa326d65ce436a0a29e5ac66e48",
@@ -5191,9 +5191,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70087229：ACE 生产环境例行停机维护：下午10:00（美国东部时间） 2026年10月3日（星期六） 至 上午4:00（美国东部时间） 2026年10月4日（星期日）",
+   "title_zh": "CSMS #70087229：ACE 生产环境例行停机维护：美国东部时间2026年10月3日（星期六）22:00至2026年10月4日（星期日）4:00",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "93e9b39aa8bddc7178cc8b73a03ddfb29953a0f6",
@@ -5219,9 +5219,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "CSMS #70076746：美国在ACE进行报关类型 13次测试的实施指南次。邮件处理 (INT-057) 和邮件报关类型 13 测试(CBP-290) 从草稿移到当前章节",
+   "title_zh": "CSMS #70076746：ACE 中美国邮件处理报关类型 13 测试（INT-057）及邮件报关类型 13 测试（CBP-290）实施指南由草案章节移至现行章节",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "be0c9bf75101fa60a208604f08e9491c2bfc69dd",
@@ -5233,9 +5233,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70064688：资料:配额公告 26-303 2027 原甘蔗分配",
-   "abstract_zh": "CBP 已在其网站发布配额公告 26-303：2027 年度 Raw Sugar Cane Allocations。具体配额数量和适用条件见原文。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70064688：配额公告 26-303：2027 年度原蔗糖分配",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-303（2027 年度原蔗糖分配）。具体分配数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "ad63b0810076f65421b2eb25920328ab16914c0a",
@@ -5247,9 +5247,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70064651：资料:配额公告 26-407 2027 非洲增长和机会法(AGOA)",
-   "abstract_zh": "CBP 已在其网站发布配额公告 26-407：2027 年度 African Growth and Opportunity Act (AGOA) Limits。具体配额数量和适用条件见原文。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70064651：配额公告 26-407：2027 年度《非洲增长与机遇法》（AGOA）限额",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-407（2027 年度《非洲增长与机遇法》（AGOA）限额）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "996089a7c36c1ca48108130bfa0fbb19c814b4fa",
@@ -5275,9 +5275,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70060922：9月30日设定为ACE 认证环境维护时段",
+   "title_zh": "CSMS #70060922：ACE 认证环境维护时段定于9月30日",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "c184db36629e64a9b46c887b894c321a19645f4b",
@@ -5289,9 +5289,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "CSMS #70054007：更新指引：药品及原料的 232 条款关税",
+   "title_zh": "CSMS #70054007：更新指引：药品及原料进口的 232 条款关税",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "7b2972ce07a9b31b760bb2d92a0b7786fa15ccb3",
@@ -5303,9 +5303,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70050970：某些加拿大产品禁止进口进入美国;总统公告 11061、11062和11063",
-   "abstract_zh": "这一信息的目的是就总统公告 11061、11062和11063号合同提供指引份合同:“在酒精饮料方面继续歧视美国商业时,不包括某些加拿大酒精饮料进口美国,“在汽车方面继续歧视美国商业时,不包括某些加拿大产品进口美国,”以及“在继续D方面,不包括某些加拿大产品进口美国。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70050970：某些加拿大产品被排除进口至美国；总统公告 11061、11062 和 11063",
+   "abstract_zh": "CBP 就总统公告 11061、11062 和 11063 发布指引，涉及排除某些加拿大产品进口至美国。具体产品范围和执行要求见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "bbae2f98ecbf4f67a6c30098041e00bf64ada3d8",
@@ -5317,9 +5317,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70050117：加拿大限制性产品新产品对外贸易区（FTZ）和货物放行错误代码",
+   "title_zh": "CSMS #70050117：受限加拿大产品的新对外贸易区（FTZ）及货物放行错误代码",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "0da7ee62f7c7d0c9bfee053acba29228f16833a0",
@@ -5331,9 +5331,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70024711：指引：配额公告 26-222：2027 年度 Mixes & Doughs",
-   "abstract_zh": "配额公告 26-222 2027 Mixes & Doughs已公布在CBP.gov网页上:配额公告 26-222 2027 Mixes & Doughs Gamilical: Mixes and Doughs,如第美国协调关税表（HTSUS）章第19章,《美国附加说明》(AUSN)1和3,2026年10月1日至2027年9月30日号开幕日期:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70024711：指引：配额公告 26-222：2027 年度混合料及面团",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-222（2027 年度混合料及面团）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "49e0409aa4fab35faf8d9a5cc8e979cc19ca60ec",
@@ -5345,9 +5345,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70023995：资料:配额公告 26-134 2027 海地经济提升方案法(HELP)",
-   "abstract_zh": "CBP 已在其网站发布配额公告 26-134：2027 年度 Haiti Economic Lift Program Act (HELP)。具体配额数量和适用条件见原文。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70023995：配额公告 26-134：2027 年度《海地经济提升计划法》（HELP）",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-134（2027 年度《海地经济提升计划法》（HELP））。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "e5467b6ddbaf016c49afcf28b42eb08b718af833",
@@ -5359,9 +5359,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70023967：资料:配额公告 26-215 2027 可可粉",
-   "abstract_zh": "配额公告 26-215 2027 可可粉在CBP.gov 网页上发表:配额公告 26-215 2027 可可粉商品:可可粉,见美国协调关税表（HTSUS）第18章,附加的美国2026年10月1日 - 2027年9月30日开幕日期:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70023967：配额公告 26-215：2027 年度可可粉",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-215（2027 年度可可粉）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "00c7c9b6c3fbeb8db0f7026cd7900d231067136e",
@@ -5373,9 +5373,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70023947：指引：配额公告 26-221：2027 年度 Condiments and Mixed Seasonings",
-   "abstract_zh": "在CBP.gov网页上公布了配额公告 26-221 2027年混合季节:配额公告 26-221 2027 杂货和混合季节性商品:第美国协调关税表（HTSUS）章第21章《美国附加说明》(AUSN)4规定的调料和混合季节。2026年10月1日至2027年9月30日开幕日期:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70023947：指引：配额公告 26-221：2027 年度调味品及混合调味料",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-221（2027 年度调味品及混合调味料）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "a0825a3cac98422cf66a8267f5ef92f8c0c1f7b9",
@@ -5387,9 +5387,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70023787：资料:配额公告 26-226 2026 阿根廷 Beef 4",
-   "abstract_zh": "CBP 已在其网站发布配额公告 26-226：2026 年度 Argentina Beef Tranche 4。具体配额数量和适用条件见原文。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70023787：配额公告 26-226：2026 年度阿根廷牛肉第 4 批",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-226（2026 年度阿根廷牛肉第 4 批）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "d80fc64c46c5fd5c7eea736397d5ec9a5bd55384",
@@ -5401,9 +5401,9 @@
    "first_seen_at": "2026-12-14T05:34:35Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70023767：资料:配额公告 26-510 2026 英国汽车区 4 关税配额",
-   "abstract_zh": "CBP 已在其网站发布配额公告 26-510：2026 年度 United Kingdom Automobile Quarter 4 Tariff Rate Quota。具体配额数量和适用条件见原文。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70023767：配额公告 26-510：2026 年度英国汽车第 4 季度关税配额",
+   "abstract_zh": "CBP 已在其网站发布配额公告 26-510（2026 年度英国汽车第 4 季度关税配额）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -5833,8 +5833,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T11:12:33Z",
-   "last_success_at": "2026-12-16T11:12:33Z",
+   "last_checked_at": "2026-12-16T11:42:09Z",
+   "last_success_at": "2026-12-16T11:42:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5842,8 +5842,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T11:06:54Z",
-   "last_success_at": "2026-12-16T11:06:54Z",
+   "last_checked_at": "2026-12-16T11:37:06Z",
+   "last_success_at": "2026-12-16T11:37:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5860,8 +5860,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T11:06:52Z",
-   "last_success_at": "2026-12-16T11:06:52Z",
+   "last_checked_at": "2026-12-16T11:37:03Z",
+   "last_success_at": "2026-12-16T11:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5869,17 +5869,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T11:06:53Z",
-   "last_success_at": "2026-12-16T10:47:37Z",
-   "consecutive_failures": 1,
+   "last_checked_at": "2026-12-16T11:37:05Z",
+   "last_success_at": "2026-12-16T11:37:05Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T11:06:44Z",
-   "last_success_at": "2026-12-16T11:06:44Z",
+   "last_checked_at": "2026-12-16T11:36:55Z",
+   "last_success_at": "2026-12-16T11:36:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5887,8 +5887,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T11:00:56Z",
-   "last_success_at": "2026-12-16T11:00:56Z",
+   "last_checked_at": "2026-12-16T11:30:55Z",
+   "last_success_at": "2026-12-16T11:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5896,8 +5896,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T11:12:34Z",
-   "last_success_at": "2026-12-16T11:12:34Z",
+   "last_checked_at": "2026-12-16T11:42:10Z",
+   "last_success_at": "2026-12-16T11:42:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5914,8 +5914,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T11:12:36Z",
-   "last_success_at": "2026-12-16T11:12:36Z",
+   "last_checked_at": "2026-12-16T11:42:12Z",
+   "last_success_at": "2026-12-16T11:42:12Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5923,8 +5923,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T11:12:36Z",
-   "last_success_at": "2026-12-16T11:12:36Z",
+   "last_checked_at": "2026-12-16T11:42:11Z",
+   "last_success_at": "2026-12-16T11:42:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6001,12 +6001,6 @@
    "started_at": "2026-12-15T12:28:13Z",
    "error_type": "ValueError",
    "error_detail": "CIT page: slip-opinion table header not found"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-15T11:36:45Z",
-   "error_type": "RemoteDisconnected",
-   "error_detail": "Remote end closed connection without response"
   }
  ],
  "runs_24h": [
@@ -6031,7 +6025,7 @@
   {
    "source_id": "US-CIT-SLIP",
    "runs": 67,
-   "failed": 5,
+   "failed": 4,
    "new_items": 0
   },
   {
@@ -6084,7 +6078,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 33
+   "n": 21
   }
  ],
  "zh_fr_7d_by_method": [
