@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:41:52Z",
+ "generated_at": "2026-12-16T06:54:54Z",
  "fr": [],
  "items": [
   {
@@ -339,6 +339,45 @@
    "zh_method": "editor"
   },
   {
+   "item_id": "02d0b8f140f802fcab529087cd0438d61bbe219d",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Doanh nghiệp xuất khẩu kỳ vọng lớn vào Hiệp định thương mại Việt - Mỹ",
+   "body": null,
+   "url": "https://baomoi.com/doanh-nghiep-xuat-khau-ky-vong-lon-vao-hiep-dinh-thuong-mai-viet-my-c56769186.epi",
+   "extra": "{\"domain\":\"baomoi.com\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-16T05:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "0dcb1b540a35dab72e8785a6f6843407ef56db5f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump ko surrender , kar diya Narendra : Congress slams PM on India - U . S . trade deal talks",
+   "body": null,
+   "url": "https://thehindu.com/news/national/trump-ko-surrender-kar-diya-narendra-congress-slams-pm-on-india-us-trade-deal-talks/article71821000.ece",
+   "extra": "{\"domain\":\"thehindu.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-16T05:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "f7e72bbc7346273c5e5b35b8499e1081552d000a",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Govt trading India future : Opp over trade deal with US",
+   "body": null,
+   "url": "https://theshillongtimes.com/2026/12/16/govt-trading-indias-future-opp-over-trade-deal-with-us",
+   "extra": "{\"domain\":\"theshillongtimes.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-16T05:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "b528a304fa1c522a68e30667525504cf294987b3",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -619,19 +658,6 @@
    "body": null,
    "url": "https://article.wn.com/view/2026/12/15/Trump_Vietnams_To_Lam_sign_trade_deal_Boeing_purchases_inclu",
    "extra": "{\"domain\":\"article.wn.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2026-12-15T04:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "07482f4a7126a261aa69d0c995ac3809ae99efc6",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "PM Modi joins Trump - hosted G20 dinner after landmark India - US trade deal breakthrough",
-   "body": null,
-   "url": "https://indiagazette.com/news/279504194/pm-modi-joins-trump-hosted-g20-dinner-after-landmark-india-us-trade-deal-breakthrough",
-   "extra": "{\"domain\":\"indiagazette.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
    "seen": "2026-12-15T04:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
