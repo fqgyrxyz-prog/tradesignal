@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-16T19:10:21Z",
+ "generated_at": "2026-12-16T19:40:50Z",
  "recent_items_72h": [
+  {
+   "item_id": "fd8dba65d36ce97f2012a002819c406acea35fac",
+   "source_id": "US-CBP-CSMS",
+   "doc_kind": "csms",
+   "title": "CSMS #70690873 - ACE Production Standard Invasive Maintenance Window on Saturday, December 19, 2026, from 10:00 p.m. ET to Sunday, December 20, 2026, at 4:00 a.m. ET",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436a839",
+   "published_at": "2026-12-16T19:24:54Z",
+   "first_seen_at": "2026-12-16T19:35:45Z",
+   "relevance": 0.2,
+   "status": "active",
+   "title_zh": "CSMS #70690873：ACE 生产环境例行停机维护：2026年12月19日（星期六） 下午10:00（美国东部时间） 至 2026年12月20日（星期日） 上午4:00（美国东部时间）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "5d2dab1c3a661135d69e27a4b01b889d8c5ccdec",
+   "source_id": "US-CBP-CSMS",
+   "doc_kind": "csms",
+   "title": "CSMS #70690758 - GIANT MANUFACTURING CO. LTD. WITHHOLD RELEASE ORDER (WRO) MODIFICATION ROLLOUT",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436a7c6",
+   "published_at": "2026-12-16T19:11:36Z",
+   "first_seen_at": "2026-12-16T19:35:45Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "CSMS #70690758：GIANT制造公司 LTD. 暂扣令（WRO）",
+   "abstract_zh": "美国海关与边境保护局（CBP）对2025年9月24日发布的第暂扣令（WRO）号单车、自行车零部件和中国台湾年由巨型制造公司制造的配件进行了修改。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "ea37e3342c2c6f466c6656646f975103e1b44427",
    "source_id": "US-CBP-CSMS",
@@ -6037,8 +6065,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T19:10:03Z",
-   "last_success_at": "2026-12-16T19:10:03Z",
+   "last_checked_at": "2026-12-16T19:40:37Z",
+   "last_success_at": "2026-12-16T19:40:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6046,8 +6074,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T19:06:48Z",
-   "last_success_at": "2026-12-16T19:06:48Z",
+   "last_checked_at": "2026-12-16T19:35:48Z",
+   "last_success_at": "2026-12-16T19:35:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6064,8 +6092,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T19:06:46Z",
-   "last_success_at": "2026-12-16T19:06:46Z",
+   "last_checked_at": "2026-12-16T19:35:45Z",
+   "last_success_at": "2026-12-16T19:35:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6073,8 +6101,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T19:06:47Z",
-   "last_success_at": "2026-12-16T19:06:47Z",
+   "last_checked_at": "2026-12-16T19:35:47Z",
+   "last_success_at": "2026-12-16T19:35:47Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6082,8 +6110,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T19:06:37Z",
-   "last_success_at": "2026-12-16T19:06:37Z",
+   "last_checked_at": "2026-12-16T19:35:34Z",
+   "last_success_at": "2026-12-16T19:35:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6091,8 +6119,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T19:00:55Z",
-   "last_success_at": "2026-12-16T19:00:55Z",
+   "last_checked_at": "2026-12-16T19:30:55Z",
+   "last_success_at": "2026-12-16T19:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6100,8 +6128,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T19:10:05Z",
-   "last_success_at": "2026-12-16T19:10:05Z",
+   "last_checked_at": "2026-12-16T19:40:38Z",
+   "last_success_at": "2026-12-16T19:40:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6118,8 +6146,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T19:10:07Z",
-   "last_success_at": "2026-12-16T19:10:07Z",
+   "last_checked_at": "2026-12-16T19:40:40Z",
+   "last_success_at": "2026-12-16T19:40:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6127,8 +6155,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T19:10:06Z",
-   "last_success_at": "2026-12-16T19:10:06Z",
+   "last_checked_at": "2026-12-16T19:40:39Z",
+   "last_success_at": "2026-12-16T19:40:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6200,7 +6228,7 @@
    "source_id": "US-CBP-CSMS",
    "runs": 71,
    "failed": 0,
-   "new_items": 5
+   "new_items": 7
   },
   {
    "source_id": "US-CIT-SLIP",
@@ -6246,7 +6274,7 @@
   },
   {
    "doc_kind": "csms",
-   "n": 5
+   "n": 7
   },
   {
    "doc_kind": "news",

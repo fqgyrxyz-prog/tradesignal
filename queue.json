@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:10:20Z",
+ "generated_at": "2026-12-16T19:40:50Z",
  "fr": [
   {
    "document_number": "2026-25666",
@@ -138,6 +138,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "5d2dab1c3a661135d69e27a4b01b889d8c5ccdec",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70690758 - GIANT MANUFACTURING CO. LTD. WITHHOLD RELEASE ORDER (WRO) MODIFICATION ROLLOUT",
+   "body": "Cargo Systems Messaging Service CSMS # 70690758 - GIANT MANUFACTURING CO. LTD. WITHHOLD RELEASE ORDER (WRO) MODIFICATION ROLLOUT U.S. Customs and Border Protection (CBP) modified the Withhold Release Order (WRO) issued on Sept ember 24, 2025, against bicycles , bicycle parts, and accessories manufactured in Taiwan by Giant Manufacturing Co. Ltd. (“Giant”) . Effective Dec ember 16, 2026, CBP will allow bicycles, bicycle parts, and accessories manufactured by Giant to enter the U.S. “ Giant showed a proactive commitment to addressing all forced labor concerns and engaging collaboratively with CBP,” said Susan S. Thomas, Executive Assistant Commissioner of CBP’s Office of Trade. “Their actions demonstrate how constructive partnership can lead to timely action and meaningful changes .” CBP’s forced labor enforcement efforts have improved living and working conditions for tens of thousands of workers, including repayments of withheld wages and recruitment fees in excess of $112 million to workers previously trapped in debt bondage. These changes have led to a more competitive trade environment for American businesses and workers. This WRO has also prompted broader reform in the Taiwan manufacturing sector. Reforms include adoption of zero - fee recruitment and reimbursement programs, increased oversight , improved migrant worker housing, and stronger grievance channels. Taiwan’s Ministry of Labor issued labor compliance guidance and increased enforcement against brokers who unlawf",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436a7c6",
+   "seen": "2026-12-16T19:11:36Z",
+   "title_zh": "CSMS #70690758：GIANT制造公司 LTD. 暂扣令（WRO）",
+   "abstract_zh": "美国海关与边境保护局（CBP）对2025年9月24日发布的第暂扣令（WRO）号单车、自行车零部件和中国台湾年由巨型制造公司制造的配件进行了修改。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "19a25196cc373309211a3fdad402fc6806750a89",
    "doc_kind": "ustr_press",
