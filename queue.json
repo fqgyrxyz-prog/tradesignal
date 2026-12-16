@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:12:19Z",
+ "generated_at": "2026-12-16T15:41:40Z",
  "fr": [
   {
    "document_number": "2026-25666",
@@ -138,6 +138,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "73226e06745278e69f318ebc20e930c3675c90c1",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-149: Canfor Corp. v. United States",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-149.pdf",
+   "seen": "2026-12-16",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-149：Canfor Corp. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "e5192564f085e33fef28e26b70a702f041a3283c",
    "doc_kind": "court_opinion",
