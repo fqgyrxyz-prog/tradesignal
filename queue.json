@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:47:13Z",
+ "generated_at": "2026-12-16T17:10:02Z",
  "fr": [
   {
    "document_number": "2026-25666",
@@ -138,6 +138,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "19a25196cc373309211a3fdad402fc6806750a89",
+   "doc_kind": "ustr_press",
+   "source_id": "US-USTR-PRESS",
+   "title": "The United States Calls for a More Member-Driven World Trade Organization to Achieve Meaningful Reform and Secure Lasting Benefits for American Workers",
+   "body": null,
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure",
+   "seen": "2026-12-16",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "73226e06745278e69f318ebc20e930c3675c90c1",
    "doc_kind": "court_opinion",
