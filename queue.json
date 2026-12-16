@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:12:08Z",
+ "generated_at": "2026-12-16T22:19:07Z",
  "fr": [
   {
    "document_number": "2026-25666",
@@ -161,6 +161,54 @@
    "title_zh": "CSMS #70690758：GIANT制造公司 LTD. 暂扣令（WRO）",
    "abstract_zh": "美国海关与边境保护局（CBP）对2025年9月24日发布的第暂扣令（WRO）号单车、自行车零部件和中国台湾年由巨型制造公司制造的配件进行了修改。",
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "fe11a9af6a3fcc149abf6c01a7623aeced039f90",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-153: Go-Pak Paper Prods. Vietnam Co. v. United States (confidential; public version pending)",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/content/slip-opinions#26-153",
+   "seen": "2026-12-16",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-153：Go-Pak Paper Prods. Vietnam Co. 诉 美国（判决书暂为保密版本，公开版本待发布）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "9896fc2c1ff2d4bfed69c76476f7b54027d63450",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-152: Shanghai Tainai Bearing Co. v. United States (confidential; public version pending)",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/content/slip-opinions#26-152",
+   "seen": "2026-12-16",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-152：Shanghai Tainai Bearing Co. 诉 美国（判决书暂为保密版本，公开版本待发布）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "52c4b23f40da7f21d669f19770f9e0296c49454d",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-151: La Molisana, S.p.A. v. United States",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-151.pdf",
+   "seen": "2026-12-16",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-151：La Molisana, S.p.A. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "ba354b0ab7c09996de52e7ce6ad9b59a2162d2f6",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-150: Hyundai Steel Co. v. United States",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-150.pdf",
+   "seen": "2026-12-16",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-150：Hyundai Steel Co. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
   },
   {
    "item_id": "19a25196cc373309211a3fdad402fc6806750a89",
@@ -567,18 +615,6 @@
    "url": "https://www.cit.uscourts.gov/sites/cit/files/26-119.pdf",
    "seen": "2026-09-23",
    "title_zh": "国际贸易法院判决 Slip Op. 26-119：Coalition of Am. Mfrs. of Mobile Access Equip. 诉 美国 Zhejiang Dingli Mach. Co. 诉 美国",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "2d4e140377dc6146a9f0e42c8921d2c45fb379bf",
-   "doc_kind": "court_opinion",
-   "source_id": "US-CIT-SLIP",
-   "title": "CIT Slip Op. 26-117: IPG Photonics Corp. v. United States",
-   "body": null,
-   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-117.pdf",
-   "seen": "2026-09-23",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-117：IPG Photonics Corp. 诉 美国",
    "abstract_zh": null,
    "zh_method": "rule"
   },

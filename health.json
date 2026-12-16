@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-16T22:12:08Z",
+ "generated_at": "2026-12-16T22:19:07Z",
  "recent_items_72h": [
+  {
+   "item_id": "fe11a9af6a3fcc149abf6c01a7623aeced039f90",
+   "source_id": "US-CIT-SLIP",
+   "doc_kind": "court_opinion",
+   "title": "CIT Slip Op. 26-153: Go-Pak Paper Prods. Vietnam Co. v. United States (confidential; public version pending)",
+   "url": "https://www.cit.uscourts.gov/content/slip-opinions#26-153",
+   "published_at": "2026-12-16",
+   "first_seen_at": "2026-12-16T22:14:27Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-153：Go-Pak Paper Prods. Vietnam Co. 诉 美国（判决书暂为保密版本，公开版本待发布）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "9896fc2c1ff2d4bfed69c76476f7b54027d63450",
+   "source_id": "US-CIT-SLIP",
+   "doc_kind": "court_opinion",
+   "title": "CIT Slip Op. 26-152: Shanghai Tainai Bearing Co. v. United States (confidential; public version pending)",
+   "url": "https://www.cit.uscourts.gov/content/slip-opinions#26-152",
+   "published_at": "2026-12-16",
+   "first_seen_at": "2026-12-16T22:14:27Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-152：Shanghai Tainai Bearing Co. 诉 美国（判决书暂为保密版本，公开版本待发布）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "52c4b23f40da7f21d669f19770f9e0296c49454d",
+   "source_id": "US-CIT-SLIP",
+   "doc_kind": "court_opinion",
+   "title": "CIT Slip Op. 26-151: La Molisana, S.p.A. v. United States",
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-151.pdf",
+   "published_at": "2026-12-16",
+   "first_seen_at": "2026-12-16T22:14:27Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-151：La Molisana, S.p.A. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "ba354b0ab7c09996de52e7ce6ad9b59a2162d2f6",
+   "source_id": "US-CIT-SLIP",
+   "doc_kind": "court_opinion",
+   "title": "CIT Slip Op. 26-150: Hyundai Steel Co. v. United States",
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-150.pdf",
+   "published_at": "2026-12-16",
+   "first_seen_at": "2026-12-16T22:14:27Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-150：Hyundai Steel Co. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "d033a32b13f7345c40eae4bf8f7277c48990528b",
    "source_id": "GL-GDELT",
@@ -5544,48 +5600,6 @@
    "title_zh": "CSMS #70023967：配额公告 26-215：2027 年度可可粉",
    "abstract_zh": "CBP 已在其网站发布配额公告 26-215（2027 年度可可粉）。具体配额数量和适用条件见原文。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "00c7c9b6c3fbeb8db0f7026cd7900d231067136e",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70023947 - Guidance: Quota Bulletin 26-221 2027 Condiments and Mixed Seasonings",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42c7b0b",
-   "published_at": "2026-09-25T13:44:49Z",
-   "first_seen_at": "2026-12-14T05:34:35Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70023947：指引：配额公告 26-221：2027 年度调味品及混合调味料",
-   "abstract_zh": "CBP 已在其网站发布配额公告 26-221（2027 年度调味品及混合调味料）。具体配额数量和适用条件见原文。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "a0825a3cac98422cf66a8267f5ef92f8c0c1f7b9",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70023787 - Information: Quota Bulletin 26-226 2026 Argentina Beef Tranche 4",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42c7a6b",
-   "published_at": "2026-09-25T13:34:48Z",
-   "first_seen_at": "2026-12-14T05:34:35Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70023787：配额公告 26-226：2026 年度阿根廷牛肉第 4 批",
-   "abstract_zh": "CBP 已在其网站发布配额公告 26-226（2026 年度阿根廷牛肉第 4 批）。具体配额数量和适用条件见原文。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "d80fc64c46c5fd5c7eea736397d5ec9a5bd55384",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70023767 - Information: Quota Bulletin 26-510 2026 United Kingdom Automobile Quarter 4 Tariff Rate Quota",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42c7a57",
-   "published_at": "2026-09-25T13:29:28Z",
-   "first_seen_at": "2026-12-14T05:34:35Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70023767：配额公告 26-510：2026 年度英国汽车第 4 季度关税配额",
-   "abstract_zh": "CBP 已在其网站发布配额公告 26-510（2026 年度英国汽车第 4 季度关税配额）。具体配额数量和适用条件见原文。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -6135,8 +6149,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:11:57Z",
-   "last_success_at": "2026-12-16T22:11:57Z",
+   "last_checked_at": "2026-12-16T22:18:56Z",
+   "last_success_at": "2026-12-16T22:18:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6144,8 +6158,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:07:04Z",
-   "last_success_at": "2026-12-16T22:07:04Z",
+   "last_checked_at": "2026-12-16T22:14:28Z",
+   "last_success_at": "2026-12-16T22:14:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6162,8 +6176,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:07:01Z",
-   "last_success_at": "2026-12-16T22:07:01Z",
+   "last_checked_at": "2026-12-16T22:14:25Z",
+   "last_success_at": "2026-12-16T22:14:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6171,8 +6185,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:07:03Z",
-   "last_success_at": "2026-12-16T22:07:03Z",
+   "last_checked_at": "2026-12-16T22:14:27Z",
+   "last_success_at": "2026-12-16T22:14:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6180,8 +6194,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:06:53Z",
-   "last_success_at": "2026-12-16T22:06:53Z",
+   "last_checked_at": "2026-12-16T22:14:16Z",
+   "last_success_at": "2026-12-16T22:14:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6198,8 +6212,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:11:58Z",
-   "last_success_at": "2026-12-16T22:11:58Z",
+   "last_checked_at": "2026-12-16T22:18:57Z",
+   "last_success_at": "2026-12-16T22:18:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6216,8 +6230,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:12:00Z",
-   "last_success_at": "2026-12-16T22:12:00Z",
+   "last_checked_at": "2026-12-16T22:18:59Z",
+   "last_success_at": "2026-12-16T22:18:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6225,8 +6239,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:11:59Z",
-   "last_success_at": "2026-12-16T22:11:59Z",
+   "last_checked_at": "2026-12-16T22:18:58Z",
+   "last_success_at": "2026-12-16T22:18:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6296,31 +6310,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 73,
+   "runs": 74,
    "failed": 6,
    "new_items": 17
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 7
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 73,
+   "runs": 74,
    "failed": 4,
-   "new_items": 1
+   "new_items": 5
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
@@ -6352,7 +6366,7 @@
  "new_items_24h": [
   {
    "doc_kind": "court_opinion",
-   "n": 1
+   "n": 5
   },
   {
    "doc_kind": "csms",
