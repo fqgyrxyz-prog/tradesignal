@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:11:20Z",
+ "generated_at": "2026-12-16T21:41:18Z",
  "fr": [
   {
    "document_number": "2026-25666",
@@ -581,6 +581,19 @@
    "title_zh": "国际贸易法院判决 Slip Op. 26-117：IPG Photonics Corp. 诉 美国",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "4896a757a936e9c675f0f72d53d59373f80163e3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "I will kill you !: Newly - released dash cam footage shows disturbing threats made by educator fatally shot by off - duty CBP officer",
+   "body": null,
+   "url": "https://oann.com/newsroom/i-will-kill-you-newly-released-dash-cam-footage-shows-disturbing-threats-made-by-educator-fatally-shot-by-off-duty-cbp-officer",
+   "extra": "{\"domain\":\"oann.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"customs_origin\"}",
+   "seen": "2026-12-16T21:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "68315453c00153285ad0c08e9e569dc12f3a5ed9",
