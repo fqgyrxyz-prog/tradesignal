@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:17:44Z",
+ "generated_at": "2026-12-16T20:42:16Z",
  "fr": [
   {
    "document_number": "2026-25666",
@@ -138,6 +138,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "098e5c4e244baaf1ed2868cc0118f7fad276faa4",
+   "doc_kind": "wh_action",
+   "source_id": "US-WH",
+   "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
+   "body": "Fact Sheets Search Select Category All News Briefings & Statements All Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research All Briefings & Statements Presidential Actions All Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research DELIVERING EXTRAORDINARY DEALS TO STRENGTHEN AMERICAN JOBS AND U.S. LEADERSHIP: President Donald J. Trump concluded G20 Miami, where he completed historic trade deals to increase American exports and remove barriers to market access; secured nearly $700 billion in new commercial deals—including more than $620 billion ahead of the summit and nearly $78 billion in new opportunities—for U.S. companies and workers across aviation, energy, critical minerals, manufacturing, Super Intelligence (SI), and the defense industrial base that support hundreds of thousands of American jobs, and bolster U.S. economic and national security. EXPANDING U.S. MARKET ACCESS AND EXPORTS: President Trump is leveling the playing field for America’s exporters and prioritizing American farmers, workers, and manufacturers to drive further economic growth, opportunity, competition, and strength. President Trump announced the substantial conclusion of a trade deal with Vietnam that will give American workers, manufacturers, farmers, ranchers, and businesses unprecedented access to Vietnam’s market. The two leaders also announced landmark commercial and defense deals totaling over $20 billion that will strengthen the U.S.-Vietnam Comprehensive Strategic Partnership, bolster the U.S. defense industrial base, help a strategic Indo-Pacific partner defend its sovereignty, and support American companies and over 77,600 American jobs. President Trump announced the substantial conclusion of an interim trade deal with India that will give American workers, manufacturers, farmers, ranchers, and businesses unprecedented access to India’s market. Pursuant to this historic bilateral trade deal, once signed, India will: Eliminate or reduce tariffs on all U.S. industrial goods and a wide range of U.S. food and agricultural products. Address non-tariff barriers that have restricted U.S. exports in priority areas, increasing market access for a full range of U.S. industrial and agricultural exports. Facilitate legitimate trade an",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
+   "seen": "2026-12-16T20:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "5d2dab1c3a661135d69e27a4b01b889d8c5ccdec",
    "doc_kind": "csms",
