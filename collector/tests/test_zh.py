@@ -145,7 +145,7 @@ def test_bulletin_titles(monkeypatch):
     u = zh.for_item({"item_id": "j", "doc_kind": "customs_bulletin",
                      "title": "CB 60-49: Modification of Two Ruling Letters and Revocation of Treatment Relating to the Tariff Classification of Hardwood Plywood"})
     assert u["title_zh"] == "海关公报 60-49：修改两份裁定函及撤销相关待遇（硬木胶合板的税则归类）" and u["zh_method"] == "rule"
-    assert zh.for_item({"item_id": "k", "doc_kind": "customs_bulletin", "title": 'CB 60-49: Grant of "Lever-Rule" Protection'}) is None
+    assert zh.for_item({"item_id": "k", "doc_kind": "customs_bulletin", "title": 'CB 60-49: Grant of "Lever-Rule" Protection'})["zh_method"] == "editor"
 
 
 def test_news_titles(monkeypatch):
@@ -166,3 +166,13 @@ def test_itc_titles():
         "USITC 新立案 731-TA-1900（初步调查阶段）：来自越南的硬木胶合板"
     assert zh.itc_title_zh("USITC 337-TA-1520: Certain Vehicle Space Guards") == \
         "USITC 新立案 337-TA-1520：Certain Vehicle Space Guards"
+
+
+def test_court_confidential_marker():
+    assert zh.court_title_zh("CIT Slip Op. 26-148: Coal. for Fair Trade in Ceramic Tile v. United States (confidential; public version pending)") == \
+        "国际贸易法院判决 Slip Op. 26-148：Coal. for Fair Trade in Ceramic Tile 诉 美国（判决书暂为保密版本，公开版本待发布）"
+
+
+def test_bulletin_never_machine_translated():
+    r = zh.for_item({"item_id": "b1", "doc_kind": "customs_bulletin", "title": "CB 60-35: Accreditation of Widget Labs, Inc. (Reserve, LA), as a Commercial Laboratory", "summary": None})
+    assert r["zh_method"] in ("rule", "editor") and "保留地" not in (r["title_zh"] or "")

@@ -184,7 +184,7 @@ def court_title_zh(title: str) -> str | None:
     if not m:
         return None
     caption, note = m.group(2), ""
-    conf = re.search(r"\s*This opinion is confidential\..*$", caption, re.I)
+    conf = re.search(r"\s*(?:This opinion is confidential\..*|\(confidential; public version pending\))$", caption, re.I)
     if conf:                                          # the court's placeholder text, not part of the caption
         caption, note = caption[:conf.start()], "（判决书暂为保密版本，公开版本待发布）"
     return f"国际贸易法院判决 Slip Op. {m.group(1)}：{caption_zh(caption)}{note}"
@@ -365,11 +365,7 @@ def _bulletin_product(x: str) -> str:
     hit = _lookup(core)
     if hit:
         return ("某些" if certain else "") + hit
-    mt = _mt(core.lower(), "bulletin-product") if translate.available() else None
-    if mt:
-        _BULLETIN_MT_USED.append(True)
-        return f"{'某些' if certain else ''}{mt}（{smart_title_en(core)}）"
-    return smart_title_en(x)                       # product kept in English, e.g. "Certain LED Lamps"
+    return smart_title_en(x)                       # no machine translation here (see bulletin_title_zh)                       # product kept in English, e.g. "Certain LED Lamps"
 
 
 def smart_title_en(text: str) -> str:
@@ -415,10 +411,8 @@ def bulletin_title_zh(row: dict) -> str | None:
         return None
     heading = m.group(3)
     zh_ = bulletin_heading_zh(heading)
-    if not zh_ and translate.available():
-        zh_ = _mt(heading, row.get("item_id", ""))
-        if zh_:
-            _BULLETIN_MT_USED.append(True)
+    # no machine translation: the local model mangles place and firm names here ("Reserve, LA" -> 保留地,洛杉矶,
+    # "Commercial Gauger" -> 商用高格公司; monitor 2026-12-16). Headings the rules do not cover go to the Claude editor.
     return f"海关公报 {m.group(1)}-{m.group(2)}：{zh_}" if zh_ else None
 
 
@@ -472,12 +466,9 @@ def for_item(row: dict) -> dict | None:
         return {"item_id": row["item_id"], "title_zh": None, "abstract_zh": None, "zh_method": "editor",
                 "zh_version": ZH_VERSION}
     if kind == "customs_bulletin":
-        _BULLETIN_MT_USED.clear()
         t = bulletin_title_zh(row)
-        if t is None and not translate.available():
-            return None
-        method = (translate.METHOD if _BULLETIN_MT_USED else "rule") if t else "failed"
-        return {"item_id": row["item_id"], "title_zh": t, "abstract_zh": None, "zh_method": method, "zh_version": ZH_VERSION}
+        return {"item_id": row["item_id"], "title_zh": t, "abstract_zh": None, "zh_method": "rule" if t else "editor",
+                "zh_version": ZH_VERSION}
     if kind == "court_opinion":
         t = court_title_zh(title)
         return {"item_id": row["item_id"], "title_zh": t, "abstract_zh": None,

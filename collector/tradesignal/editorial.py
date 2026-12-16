@@ -21,7 +21,7 @@ from pathlib import Path
 
 from .main_fr import _request
 
-QUEUE_LIMIT, QUEUE_DAYS = 40, 45
+QUEUE_LIMIT, QUEUE_DAYS = 40, 90   # the site lists 90 days; older first-run backlog must reach the editor too
 MAX_OUTBOX_BYTES = 400_000
 
 README = """# 贸观 editorial exchange (generated, do not edit by hand)

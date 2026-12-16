@@ -49,6 +49,9 @@ class _TableParser(HTMLParser):
             self._cell.append(data)
 
 
+_CONF_NOTE = re.compile(r"\s*This opinion is confidential\.?(?:\s*The public version will be posted as soon as it is available\.?)?", re.I)
+
+
 def _iso(us_date: str) -> str | None:
     try:
         return datetime.strptime(us_date.strip(), "%m/%d/%Y").strftime("%Y-%m-%d")
@@ -75,6 +78,9 @@ def parse_page(html_text: str, base_url: str = PAGE_URL) -> list[Item]:
         if not _SLIP.match(number):
             continue
         caption = get("caption")[0]
+        # the court appends a status note to the caption cell; keep it out of the title (monitor 2026-12-16)
+        confidential = bool(_CONF_NOTE.search(caption))
+        caption = _CONF_NOTE.sub("", caption).strip()
         date = _iso(get("date")[0])
         judge = get("judge")[0]
         jurisdiction = get("jurisdiction")[0].replace(" ", "")
@@ -84,11 +90,12 @@ def parse_page(html_text: str, base_url: str = PAGE_URL) -> list[Item]:
         it = Item(
             source_id=SOURCE_ID, doc_kind="court_opinion", key=number,
             canonical_url=pdf or f"{base_url}#{number}",
-            title=f"CIT Slip Op. {number}: {caption}", published_at=date, credibility="A1",
+            title=f"CIT Slip Op. {number}: {caption}" + (" (confidential; public version pending)" if confidential else ""),
+            published_at=date, credibility="A1",
             relevance=1.0 if jurisdiction.startswith(("1581(c)", "1581(i)", "1581(a)")) else 0.8,
             tags=[jurisdiction] if jurisdiction else [],
             extra={"slip_op": number, "court_no": court_no, "judge": judge, "jurisdiction": jurisdiction,
-                   "pdf": pdf, "public_version_pending": pdf is None},
+                   "pdf": pdf, "public_version_pending": pdf is None or confidential, "confidential": confidential},
             entities=ents,
         )
         it.summaries = court_summary(number, date or "", caption, judge, jurisdiction, court_no)
