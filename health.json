@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:41:45Z",
+ "generated_at": "2026-12-16T13:59:08Z",
  "recent_items_72h": [
   {
    "item_id": "761e5f23bcea77a58c88f55c7c26c7a5be60e50b",
@@ -5408,76 +5408,196 @@
  ],
  "recent_fr_72h": [
   {
+   "document_number": "2026-25666",
+   "title": "Export Trade Certificate of Review",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-16T13:45:55Z",
+   "published_at": null,
+   "title_zh": "出口贸易审查证书",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25666.pdf"
+  },
+  {
+   "document_number": "2026-25667",
+   "title": "Sanctions Action",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-16T13:45:55Z",
+   "published_at": null,
+   "title_zh": "制裁行动",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25667.pdf"
+  },
+  {
+   "document_number": "2026-25714",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Steel Nails from the Socialist Republic of Vietnam",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-16T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自越南的钢钉",
+   "abstract_zh": null,
+   "zh_method": "rule",
+   "url": "https://public-inspection.federalregister.gov/2026-25714.pdf"
+  },
+  {
+   "document_number": "2026-25715",
+   "title": "Sales at Less Than Fair Value; Determinations, Investigations, etc.: Tin Mill Products from the Republic of Turkiye",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-16T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自图尔基耶共和国的镀锡板产品人",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25715.pdf"
+  },
+  {
+   "document_number": "2026-25716",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Welded Line Pipe from the Republic of Korea",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-16T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自韩国的焊接线管（Welded Line Pipe）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25716.pdf"
+  },
+  {
+   "document_number": "2026-25718",
+   "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Specified Commodities Imported into the United States, Exempt from Import Regulations",
+   "trade_relevant": 0,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-16T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-25718.pdf"
+  },
+  {
+   "document_number": "2026-25726",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Mobile Access Equipment and Subassemblies Thereof from the People's Republic of China",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-16T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自中国的移动式高空作业设备及其子组（Mobile Access Equipment and Subassemblies Thereof）",
+   "abstract_zh": "美国商务部初步认定，涉案产品（Mobile Access Equipment and Subassemblies Thereof from the People's Republic of China）的生产商和出口商获得了可抵消补贴，复审期为2024年1月1日至2024年12月31日。欢迎利害关系方就上述结果提交评论。",
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25726.pdf"
+  },
+  {
+   "document_number": "2026-25727",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Welded Stainless Line and Pressure Pipe from India",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-16T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自印度的焊接无衬线和压力管（Welded Stainless Line and Pressure Pipe）",
+   "abstract_zh": "美国商务部初步认定，涉案产品（Welded Stainless Line and Pressure Pipe from India）的生产商和出口商获得了可抵消补贴，调查期为2025年1月1日至2025年12月31日。欢迎利害关系方就上述结果提交评论。",
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25727.pdf"
+  },
+  {
+   "document_number": "2026-25728",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Welded Stainless Line and Pressure Pipe from the Republic of Turkiye",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-16T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自图尔基耶共和国的焊接无衬线和压力管道",
+   "abstract_zh": "美国商务部初步认定，来自图尔基耶共和国的焊接无衬线和压力管道的生产商和出口商获得了可抵消补贴，调查期为2025年1月1日至2025年12月31日。欢迎利害关系方就上述结果提交评论。",
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25728.pdf"
+  },
+  {
+   "document_number": "2026-25735",
+   "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Liquid Transfer Devices with an Integral Vial Adapter",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-16T13:45:55Z",
+   "published_at": null,
+   "title_zh": "带有集成电动适配器的某些液体传输设备",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25735.pdf"
+  },
+  {
    "document_number": "2026-25558",
    "title": "Determination: Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-16",
    "title_zh": "关于墨西哥制造业部门结构性产能过剩及生产相关行为、政策和做法的 301 条款调查裁定",
    "abstract_zh": "美国贸易代表办公室认定，墨西哥与制造业部门结构性产能过剩及生产相关的行为、政策和做法不合理，对美国商业造成负担或限制，因此可根据经修正的《1974年贸易法》第 301 条款采取行动。本文件为 301 条款调查的裁定，原文未列案号。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25558.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-of-determination-in-the-section-301-investigation-of-acts-policies-and-practices-of-mexico"
   },
   {
    "document_number": "2026-25584",
    "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Bicycle Trainers and Components Thereof",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-16",
    "title_zh": "某些自行车骑行训练台及其部件（337-TA-1475，终止调查）",
    "abstract_zh": "美国国际贸易委员会（USITC）决定不复审主审行政法官作出的初步裁定（第 8 号令）；该裁定批准申诉方 Wahoo Fitness L.L.C. 以撤回申诉为由终止调查的动议。该 337 调查（337-TA-1475）就此终止。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25584.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25584/certain-bicycle-trainers-and-components-thereof-notice-of-a-commission-determination-not-to-review"
   },
   {
    "document_number": "2026-25621",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Aluminum Foil from the Sultanate of Oman",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-16",
    "title_zh": "来自阿曼的某些铝箔（反补贴 C-523-816）",
    "abstract_zh": "美国商务部在反补贴税行政复审初步结果中初步认定，来自阿曼的某些铝箔的生产商和出口商 Oman Aluminium Rolling Company SPC（OARC）获得了可抵消补贴（案号 C-523-816）。复审期为2024年1月1日至2024年12月31日。商务部邀请利害关系方就初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25621.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25621/certain-aluminum-foil-from-the-sultanate-of-oman-preliminary-results-of-countervailing-duty"
   },
   {
    "document_number": "2026-25622",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Passenger Vehicle and Light Truck Tires from the Socialist Republic of Vietnam",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-16",
    "title_zh": "来自越南的乘用车及轻型卡车轮胎（反补贴 C-552-829）",
    "abstract_zh": "美国商务部公布反补贴税行政复审最终结果，认定来自越南的乘用车及轻型卡车轮胎（PVLT）的生产商和出口商在复审期内获得了可抵消补贴（案号 C-552-829）。复审期为2024年1月1日至2024年12月31日。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25622.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25622/passenger-vehicle-and-light-truck-tires-from-the-socialist-republic-of-vietnam-final-results-of-the"
   },
   {
    "document_number": "2026-25623",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Softwood Lumber Products from Canada",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-16",
    "title_zh": "来自加拿大的某些软木木材产品（反倾销 A-122-857）",
    "abstract_zh": "NAFTA 秘书处于2026年11月17日发布最终专家组行动通知，涉及专家组2026年11月6日就来自加拿大的某些软木木材产品案（NAFTA File No. USA-CDA-2017-1904-03）作出的最终决定，该决定完全维持美国商务部在该反倾销调查中的第二次发回重审重新裁定，调查期为2015年10月1日至2016年9月30日。美国商务部公告该专家组最终判决与其在该调查中的终裁不一致，并就 Canfor Corporation/Canadian Forest Products Ltd./Canfor Wood Products Marketing Ltd.（Canfor）、West Fraser Mills Ltd./Blue Ridge Lumber Inc./Manning Forest Products Ltd./Sundre Forest Products Inc. 等的倾销幅度修正终裁及相应反倾销税令（案号 A-122-857）。修正后的倾销幅度及完整企业名单见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25623.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25623/certain-softwood-lumber-products-from-canada-notice-of-panel-decision-not-in-harmony-with-final"
   },
   {
    "document_number": "2026-25624",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Strontium Chromate from Austria",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-16",
    "title_zh": "来自奥地利的铬酸锶（反倾销 A-433-813）",
    "abstract_zh": "美国商务部在反倾销税行政复审初步结果中初步认定，Habich GmbH（Habich）在复审期内以低于正常价值的价格在美国销售来自奥地利的铬酸锶（案号 A-433-813）。复审期为2024年11月1日至2025年10月31日。商务部邀请利害关系方就初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25624.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25624/strontium-chromate-from-austria-preliminary-results-of-antidumping-duty-administrative-review"
   },
   {
    "document_number": "2026-25429",
@@ -5819,13 +5939,13 @@
    "document_number": "2026-25552",
    "title": "Section 232 National Security Investigation of Imports of Batteries and their Derivatives",
    "trade_relevant": 1,
-   "status": "pi_special",
+   "status": "published",
    "pi_first_seen_at": "2026-12-14T03:30:55Z",
-   "published_at": null,
+   "published_at": "2026-12-16",
    "title_zh": "对电池及其衍生物进口的232条款国家安全调查",
    "abstract_zh": "2026年11月3日，美国商务部长依据经修订的《1962年贸易扩展法》第232条启动调查，以确定电池及其衍生物进口对国家安全的影响。调查范围包括电池及其零部件、电池储能系统，以及用于将电池和电池储能系统连接至终端用电系统或电网的物项，如逆变器或其他电力转换系统、电容器和电池管理系统。邀请利害关系方向美国商务部工业与安全局（BIS）提交与调查相关的书面意见、数据、分析或其他信息。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25552.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
   }
  ],
  "sources": [
@@ -5833,8 +5953,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T13:41:36Z",
-   "last_success_at": "2026-12-16T13:41:36Z",
+   "last_checked_at": "2026-12-16T13:58:49Z",
+   "last_success_at": "2026-12-16T13:58:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5842,8 +5962,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T13:37:03Z",
-   "last_success_at": "2026-12-16T13:37:03Z",
+   "last_checked_at": "2026-12-16T13:53:58Z",
+   "last_success_at": "2026-12-16T13:53:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5860,8 +5980,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T13:37:00Z",
-   "last_success_at": "2026-12-16T13:37:00Z",
+   "last_checked_at": "2026-12-16T13:53:55Z",
+   "last_success_at": "2026-12-16T13:53:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5869,8 +5989,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T13:37:02Z",
-   "last_success_at": "2026-12-16T13:37:02Z",
+   "last_checked_at": "2026-12-16T13:53:57Z",
+   "last_success_at": "2026-12-16T13:53:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5878,8 +5998,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T13:36:52Z",
-   "last_success_at": "2026-12-16T13:36:52Z",
+   "last_checked_at": "2026-12-16T13:53:41Z",
+   "last_success_at": "2026-12-16T13:53:41Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5887,8 +6007,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T13:40:56Z",
-   "last_success_at": "2026-12-16T13:40:56Z",
+   "last_checked_at": "2026-12-16T13:55:55Z",
+   "last_success_at": "2026-12-16T13:55:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5896,8 +6016,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T13:41:37Z",
-   "last_success_at": "2026-12-16T13:41:37Z",
+   "last_checked_at": "2026-12-16T13:58:50Z",
+   "last_success_at": "2026-12-16T13:58:50Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5914,8 +6034,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T13:41:38Z",
-   "last_success_at": "2026-12-16T13:41:38Z",
+   "last_checked_at": "2026-12-16T13:58:53Z",
+   "last_success_at": "2026-12-16T13:58:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5923,8 +6043,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T13:41:37Z",
-   "last_success_at": "2026-12-16T13:41:37Z",
+   "last_checked_at": "2026-12-16T13:58:53Z",
+   "last_success_at": "2026-12-16T13:58:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6000,31 +6120,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 68,
+   "runs": 69,
    "failed": 8,
    "new_items": 15
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 68,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 68,
+   "runs": 69,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 68,
+   "runs": 69,
    "failed": 3,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 68,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
@@ -6032,23 +6152,23 @@
    "source_id": "US-FR-PI",
    "runs": 56,
    "failed": 0,
-   "new_items": 6
+   "new_items": 10
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 68,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 68,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 68,
+   "runs": 69,
    "failed": 0,
    "new_items": 1
   }
@@ -6067,7 +6187,7 @@
    "n": 1
   }
  ],
- "new_fr_24h": 6,
+ "new_fr_24h": 9,
  "zh_items_7d_untranslated": [
   {
    "doc_kind": "news",
@@ -6079,6 +6199,14 @@
   {
    "zh_method": "claude",
    "n": 30
+  },
+  {
+   "zh_method": "mt:opus-mt-en-zh",
+   "n": 8
+  },
+  {
+   "zh_method": "rule",
+   "n": 1
   }
  ]
 }
