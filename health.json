@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:19:07Z",
+ "generated_at": "2026-12-16T22:42:17Z",
  "recent_items_72h": [
   {
    "item_id": "fe11a9af6a3fcc149abf6c01a7623aeced039f90",
@@ -6149,8 +6149,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:18:56Z",
-   "last_success_at": "2026-12-16T22:18:56Z",
+   "last_checked_at": "2026-12-16T22:42:07Z",
+   "last_success_at": "2026-12-16T22:42:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6158,8 +6158,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:14:28Z",
-   "last_success_at": "2026-12-16T22:14:28Z",
+   "last_checked_at": "2026-12-16T22:37:04Z",
+   "last_success_at": "2026-12-16T22:37:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6176,8 +6176,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:14:25Z",
-   "last_success_at": "2026-12-16T22:14:25Z",
+   "last_checked_at": "2026-12-16T22:37:01Z",
+   "last_success_at": "2026-12-16T22:37:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6185,17 +6185,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:14:27Z",
+   "last_checked_at": "2026-12-16T22:37:02Z",
    "last_success_at": "2026-12-16T22:14:27Z",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:14:16Z",
-   "last_success_at": "2026-12-16T22:14:16Z",
+   "last_checked_at": "2026-12-16T22:36:53Z",
+   "last_success_at": "2026-12-16T22:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6203,8 +6203,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:00:56Z",
-   "last_success_at": "2026-12-16T22:00:56Z",
+   "last_checked_at": "2026-12-16T22:30:56Z",
+   "last_success_at": "2026-12-16T22:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6212,9 +6212,9 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:18:57Z",
+   "last_checked_at": "2026-12-16T22:42:08Z",
    "last_success_at": "2026-12-16T22:18:57Z",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "disabled_reason": null
   },
   {
@@ -6230,22 +6230,40 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:18:59Z",
+   "last_checked_at": "2026-12-16T22:42:09Z",
    "last_success_at": "2026-12-16T22:18:59Z",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "disabled_reason": null
   },
   {
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-16T22:18:58Z",
-   "last_success_at": "2026-12-16T22:18:58Z",
+   "last_checked_at": "2026-12-16T22:42:09Z",
+   "last_success_at": "2026-12-16T22:42:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
  ],
  "errors_24h": [
+  {
+   "source_id": "US-USTR-PRESS",
+   "started_at": "2026-12-16T22:42:09Z",
+   "error_type": "RuntimeError",
+   "error_detail": "request failed: https://ustr.gov/about-us/policy-offices/press-office/press-releases: HTTP Error 403: Forbidden"
+  },
+  {
+   "source_id": "US-ITC-FR",
+   "started_at": "2026-12-16T22:42:07Z",
+   "error_type": "RuntimeError",
+   "error_detail": "request failed: https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=international-trade-commission&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-01&order=newest&per_page=100&page=1&fields%5B%5D=title&fields%5B%5D=document_number&fields%5B%5D=publication_date&fiel"
+  },
+  {
+   "source_id": "US-CIT-SLIP",
+   "started_at": "2026-12-16T22:37:01Z",
+   "error_type": "ValueError",
+   "error_detail": "CIT page: slip-opinion table header not found"
+  },
   {
    "source_id": "US-CIT-SLIP",
    "started_at": "2026-12-16T21:42:20Z",
@@ -6329,7 +6347,7 @@
   {
    "source_id": "US-CIT-SLIP",
    "runs": 74,
-   "failed": 4,
+   "failed": 5,
    "new_items": 5
   },
   {
@@ -6347,13 +6365,13 @@
   {
    "source_id": "US-ITC-FR",
    "runs": 74,
-   "failed": 0,
+   "failed": 1,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
    "runs": 74,
-   "failed": 0,
+   "failed": 1,
    "new_items": 1
   },
   {
