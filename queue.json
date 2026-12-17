@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:13:09Z",
+ "generated_at": "2026-12-17T19:40:42Z",
  "fr": [
   {
    "document_number": "2026-25746",
@@ -378,6 +378,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "eeb128649ba27b4b9e64e9052ab09862785874f5",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70698098 - Updated ACE Development and Deployment Schedule Posted to CBP.gov/ACE",
+   "body": "Cargo Systems Messaging Service CSMS # 70698098 - Updated ACE Development and Deployment Schedule Posted to CBP.gov/ACE An updated Automated Commercial Environment (ACE) Development and Deployment Schedule is now available on CBP.gov. Please note that this is a notional schedule and subject to change. Visit CBP.gov/ACE for the most up-to-date information on ACE Deployments.",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436c472",
+   "seen": "2026-12-17T19:23:58Z",
+   "title_zh": null,
+   "abstract_zh": "最新的自动化商业环境（ACE）开发与部署计划号资料现载于第CBP.gov号,请注意,这是一个概念性的时间表,可能会有变化。",
+   "zh_method": "failed"
+  },
   {
    "item_id": "6e385c5adb704d47a547cff9cbe464d41bfcc440",
    "doc_kind": "customs_bulletin",
