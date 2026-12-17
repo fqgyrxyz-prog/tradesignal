@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-17T20:39:30Z",
+ "generated_at": "2026-12-17T20:44:25Z",
  "recent_items_72h": [
+  {
+   "item_id": "d2c862a03da65c00e88ce1e45c37502b25024a02",
+   "source_id": "US-CBP-CSMS",
+   "doc_kind": "csms",
+   "title": "CSMS #70701108 - Information: Quota Bulletin 27-104 2027 CAFTA-DR Agricultural Quotas",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436d034",
+   "published_at": "2026-12-17T20:38:34Z",
+   "first_seen_at": "2026-12-17T20:40:24Z",
+   "relevance": 0.2,
+   "status": "active",
+   "title_zh": "CSMS #70701108：资料:配额公告 27-104 2027 CAFTA-DR 农业配额",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-104：2027 年度 CAFTA-DR Agricultural Quotas。具体配额数量和适用条件见原文。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "1d7147068918d9c49a1b1c3fc97f7a2ff4b28062",
    "source_id": "US-CBP-CSMS",
@@ -2727,8 +2741,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T20:39:15Z",
-   "last_success_at": "2026-12-17T20:39:15Z",
+   "last_checked_at": "2026-12-17T20:44:13Z",
+   "last_success_at": "2026-12-17T20:44:13Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2736,8 +2750,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T20:34:53Z",
-   "last_success_at": "2026-12-17T20:34:53Z",
+   "last_checked_at": "2026-12-17T20:40:27Z",
+   "last_success_at": "2026-12-17T20:40:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2754,8 +2768,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T20:34:51Z",
-   "last_success_at": "2026-12-17T20:34:51Z",
+   "last_checked_at": "2026-12-17T20:40:24Z",
+   "last_success_at": "2026-12-17T20:40:24Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2763,8 +2777,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T20:34:52Z",
-   "last_success_at": "2026-12-17T20:34:52Z",
+   "last_checked_at": "2026-12-17T20:40:26Z",
+   "last_success_at": "2026-12-17T20:40:26Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2772,8 +2786,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T20:34:42Z",
-   "last_success_at": "2026-12-17T20:34:42Z",
+   "last_checked_at": "2026-12-17T20:40:16Z",
+   "last_success_at": "2026-12-17T20:40:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2790,8 +2804,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T20:39:16Z",
-   "last_success_at": "2026-12-17T20:39:16Z",
+   "last_checked_at": "2026-12-17T20:44:14Z",
+   "last_success_at": "2026-12-17T20:44:14Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2808,8 +2822,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T20:39:18Z",
-   "last_success_at": "2026-12-17T20:39:18Z",
+   "last_checked_at": "2026-12-17T20:44:16Z",
+   "last_success_at": "2026-12-17T20:44:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2817,8 +2831,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T20:39:18Z",
-   "last_success_at": "2026-12-17T20:39:18Z",
+   "last_checked_at": "2026-12-17T20:44:15Z",
+   "last_success_at": "2026-12-17T20:44:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2877,12 +2891,6 @@
    "started_at": "2026-12-16T21:42:20Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-16T20:43:38Z",
-   "error_type": "RemoteDisconnected",
-   "error_detail": "Remote end closed connection without response"
   }
  ],
  "runs_24h": [
@@ -2902,12 +2910,12 @@
    "source_id": "US-CBP-CSMS",
    "runs": 75,
    "failed": 0,
-   "new_items": 3
+   "new_items": 4
   },
   {
    "source_id": "US-CIT-SLIP",
    "runs": 75,
-   "failed": 8,
+   "failed": 7,
    "new_items": 4
   },
   {
@@ -2938,7 +2946,7 @@
    "source_id": "US-WH",
    "runs": 76,
    "failed": 0,
-   "new_items": 1
+   "new_items": 0
   }
  ],
  "new_items_24h": [
@@ -2948,7 +2956,7 @@
   },
   {
    "doc_kind": "csms",
-   "n": 3
+   "n": 4
   },
   {
    "doc_kind": "customs_bulletin",
@@ -2961,10 +2969,6 @@
   {
    "doc_kind": "ustr_press",
    "n": 2
-  },
-  {
-   "doc_kind": "wh_action",
-   "n": 1
   }
  ],
  "new_fr_24h": 25,
