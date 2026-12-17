@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:11:36Z",
+ "generated_at": "2026-12-17T22:17:18Z",
  "fr": [
   {
    "document_number": "2026-25746",
@@ -389,6 +389,18 @@
    "title_zh": null,
    "abstract_zh": "最新的自动化商业环境（ACE）开发与部署计划号资料现载于第CBP.gov号,请注意,这是一个概念性的时间表,可能会有变化。",
    "zh_method": "failed"
+  },
+  {
+   "item_id": "a20db70f2c02b25786ba2c7cf8db2261ac33864e",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-154: Mosaic Co. v. United States",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-154.pdf",
+   "seen": "2026-12-17",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-154：Mosaic Co. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
   },
   {
    "item_id": "6e385c5adb704d47a547cff9cbe464d41bfcc440",
