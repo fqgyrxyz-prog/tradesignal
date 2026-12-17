@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:57:32Z",
+ "generated_at": "2026-12-17T01:11:59Z",
  "fr": [
   {
    "document_number": "2026-25666",
@@ -161,6 +161,30 @@
    "title_zh": "CSMS #70690758：GIANT制造公司 LTD. 暂扣令（WRO）",
    "abstract_zh": "美国海关与边境保护局（CBP）对2025年9月24日发布的第暂扣令（WRO）号单车、自行车零部件和中国台湾年由巨型制造公司制造的配件进行了修改。",
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "b90c778f5e6db95f24c05168be42230576afcf15",
+   "doc_kind": "ustr_press",
+   "source_id": "US-USTR-PRESS",
+   "title": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit",
+   "body": null,
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit",
+   "seen": "2026-12-16",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "520418f9932ad52dacd90575ef7f9d667c1686b7",
+   "doc_kind": "ustr_press",
+   "source_id": "US-USTR-PRESS",
+   "title": "Ambassador Greer Issues a Statement on Framework for Agreement on Reciprocal Trade with Colombia",
+   "body": null,
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia",
+   "seen": "2026-12-16",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "fe11a9af6a3fcc149abf6c01a7623aeced039f90",
@@ -591,30 +615,6 @@
    "url": "https://www.cit.uscourts.gov/sites/cit/files/26-120.pdf",
    "seen": "2026-10-05",
    "title_zh": "国际贸易法院判决 Slip Op. 26-120：Linyi Chengen Imp. & Exp. Co. 诉 美国",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "1fa14a46b02b10f658d0c7a1985967b2d0c86090",
-   "doc_kind": "wh_action",
-   "source_id": "US-WH",
-   "title": "Fact Sheet: President Donald J. Trump Advances a Fair and Reciprocal Relationship with China While Hosting Historic State Visit",
-   "body": "Fact Sheets Search Select Category All News Briefings & Statements All Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research All Briefings & Statements Presidential Actions All Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research DELIVERING FOR AMERICANS: This week, President Donald J. Trump and First Lady Melania Trump hosted President Xi Jinping and Madame Peng Liyuan of the People’s Republic of China for a reciprocal State Visit. During the visit, President Trump advanced the U.S.-China relationship and put the American people first. The United States welcomed China’s scheduling of orphines, a class of deadly drugs. The United States also noted China’s new export controls on two fentanyl precursor chemicals, while strongly encouraging the permanent scheduling of these and other substances and chemicals to help stem the flow of illicit precursors to dangerous narcoterrorists in North America. In August 2026, acting on information from U.S. law enforcement, China arrested 21 Chinese citizens for the manufacture and distribution of precursor chemicals to illicit drug producers in North America. The United States strongly encouraged maximum sentences, including the death penalty where applicable. President Trump urged President Xi to increase production of refined petroleum products to stabilize global supply. The United States welcomes the arrival of two giant pandas, leased by China to the Atlanta Zoo. OPERATIONALIZING THE BOARDS OF TRADE AND INVESTMENT : This week, the two leaders operationalized the cornerstone government-to-government mechanisms of the U.S.-China Board of Trade and the U.S.-China Board of Investment, which were chartered during the May 2026 Summit in Beijing. Under the Board of Trade, the two countries reached consensus on recommendations for more favorable tariff treatment for $30 billion of non-sensitive goods in each direction. The Board of Trade also launched a working group focused on addressing market access barriers in the agricultural sector. For U.S. exports, the goods include agricultural goods, fish and seafood, logs and wood products, cosmetics and medical devices. For U.S. imports, the goods include consumer products such as small appliances, toys, holiday decorations, and ch",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
-   "seen": "2026-09-26T03:29:32Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "c60a44a7f5fe8b6b7b17528a97720c3257752294",
-   "doc_kind": "court_opinion",
-   "source_id": "US-CIT-SLIP",
-   "title": "CIT Slip Op. 26-119: Coalition of Am. Mfrs. of Mobile Access Equip. v. United States Zhejiang Dingli Mach. Co. v. United States",
-   "body": null,
-   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-119.pdf",
-   "seen": "2026-09-23",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-119：Coalition of Am. Mfrs. of Mobile Access Equip. 诉 美国 Zhejiang Dingli Mach. Co. 诉 美国",
    "abstract_zh": null,
    "zh_method": "rule"
   },
