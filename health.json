@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:18:39Z",
+ "generated_at": "2026-12-17T06:41:40Z",
  "recent_items_72h": [
   {
    "item_id": "b90c778f5e6db95f24c05168be42230576afcf15",
@@ -11,9 +11,9 @@
    "first_seen_at": "2026-12-17T01:11:51Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普总统在二十国集团（G20）领导人峰会上为美国农民、工人和企业取得持久成果",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "520418f9932ad52dacd90575ef7f9d667c1686b7",
@@ -25,9 +25,9 @@
    "first_seen_at": "2026-12-17T01:11:51Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易代表格里尔就美国与哥伦比亚对等贸易协定框架发表声明",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "fe11a9af6a3fcc149abf6c01a7623aeced039f90",
@@ -41,7 +41,7 @@
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-153：Go-Pak Paper Prods. Vietnam Co. 诉 美国（判决书暂为保密版本，公开版本待发布）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "9896fc2c1ff2d4bfed69c76476f7b54027d63450",
@@ -55,7 +55,7 @@
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-152：Shanghai Tainai Bearing Co. 诉 美国（判决书暂为保密版本，公开版本待发布）",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "52c4b23f40da7f21d669f19770f9e0296c49454d",
@@ -69,7 +69,7 @@
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-151：La Molisana, S.p.A. 诉 美国",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "ba354b0ab7c09996de52e7ce6ad9b59a2162d2f6",
@@ -83,7 +83,7 @@
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-150：Hyundai Steel Co. 诉 美国",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "d033a32b13f7345c40eae4bf8f7277c48990528b",
@@ -123,9 +123,9 @@
    "first_seen_at": "2026-12-16T21:41:04Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "“我要杀了你！”：新公开的行车记录仪画面显示，遭一名休班 CBP 官员开枪打死的教育工作者曾发出令人不安的威胁",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "29bcea196d3fdaaa3ef52c30d1d1d596bf60c33a",
@@ -137,9 +137,9 @@
    "first_seen_at": "2026-12-16T21:36:16Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "CSMS #70692100：ACE 认证环境非例行周期延长侵入式维护窗口（2026年12月17日）",
    "abstract_zh": null,
-   "zh_method": "failed"
+   "zh_method": "claude"
   },
   {
    "item_id": "098e5c4e244baaf1ed2868cc0118f7fad276faa4",
@@ -151,9 +151,9 @@
    "first_seen_at": "2026-12-16T20:42:07Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "特朗普总统的强有力领导在G20迈阿密峰会上为美国人带来数十亿美元协议",
+   "abstract_zh": "白宫情况说明。特朗普总统在G20迈阿密峰会期间为美国企业获得近7000亿美元新商业协议（包括峰会前逾6200亿美元及近780亿美元新机会）。特朗普总统宣布与越南的贸易协议实质性完成，双方并宣布总额逾200亿美元的商业和国防协议；还宣布与印度的临时贸易协议实质性完成，协议签署后，印度将取消或降低所有美国工业品及大量美国食品和农产品的关税，并处理非关税壁垒。",
+   "zh_method": "claude"
   },
   {
    "item_id": "fd8dba65d36ce97f2012a002819c406acea35fac",
@@ -165,9 +165,9 @@
    "first_seen_at": "2026-12-16T19:35:45Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70690873：ACE 生产环境例行停机维护：2026年12月19日（星期六） 下午10:00（美国东部时间） 至 2026年12月20日（星期日） 上午4:00（美国东部时间）",
+   "title_zh": "CSMS #70690873：ACE 生产环境标准侵入式维护窗口：2026年12月19日（星期六）美国东部时间22:00至2026年12月20日（星期日）美国东部时间4:00",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "5d2dab1c3a661135d69e27a4b01b889d8c5ccdec",
@@ -179,9 +179,9 @@
    "first_seen_at": "2026-12-16T19:35:45Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "CSMS #70690758：GIANT制造公司 LTD. 暂扣令（WRO）",
-   "abstract_zh": "美国海关与边境保护局（CBP）对2025年9月24日发布的第暂扣令（WRO）号单车、自行车零部件和中国台湾年由巨型制造公司制造的配件进行了修改。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70690758：Giant Manufacturing Co. Ltd. 暂扣令（WRO）修改措施实施",
+   "abstract_zh": "美国海关与边境保护局（CBP）修改了2025年9月24日针对 Giant Manufacturing Co. Ltd.（Giant）在中国台湾制造的自行车、自行车零部件及配件发布的暂扣令（WRO）。自2026年12月16日起，CBP 将允许 Giant 制造的自行车、自行车零部件及配件进入美国。",
+   "zh_method": "claude"
   },
   {
    "item_id": "ea37e3342c2c6f466c6656646f975103e1b44427",
@@ -193,9 +193,9 @@
    "first_seen_at": "2026-12-16T19:06:45Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70690542：资料:配额公告 27-505 2027 韩国自由贸易协定(韩国自由贸易协定)",
-   "abstract_zh": "配额公告 2 7-505 202 7 韩国烟草问题自由贸易协定(KORUS FTA)已在我们的网页上发表,网址如下: 配额公告 2 7-505 202 7 韩国自由贸易协定(KORUS FTA)烟草配额公告 27-505 2027 韩国自由贸易协定(KORUS FTA)烟草美国海关与边境保护局（CBP）商品:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70690542：配额公告 27-505：韩国自由贸易协定（KORUS FTA）烟草",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-505（2027 Korea Free Trade Agreement (KORUS FTA) Tobacco）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "8e4d1df0949bd69f037bbe57383b3163e683bb6e",
@@ -207,9 +207,9 @@
    "first_seen_at": "2026-12-16T18:36:51Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70690343：资料:配额公告 27-109 2027 智利",
+   "title_zh": "CSMS #70690343：配额公告 27-109：智利自由贸易协定（Chile FTA）",
    "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "zh_method": "claude"
   },
   {
    "item_id": "47b58eab05fa166cb4cb1ea1cdc0153b407c8c80",
@@ -221,9 +221,9 @@
    "first_seen_at": "2026-12-16T18:36:51Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-111：2027 年度 USMCA Textiles TPL Mexico Quota Bulletin 27-111 2027 USMCA Textiles TPL Mexico。具体配额数量和适用条件见原文。",
-   "zh_method": "failed"
+   "title_zh": "CSMS #70690087：配额公告 27-111：USMCA 纺织品 TPL 墨西哥",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-111（2027 USMCA Textiles TPL Mexico）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "da854795c0b01306a1314461b451059bed696ae7",
@@ -235,9 +235,9 @@
    "first_seen_at": "2026-12-16T18:36:51Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70689963：资料:配额公告 27-106 2027 秘鲁贸易促进协定",
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-106：2027 年度 Peru Trade Promotion Agreement (TPA) Quota Bulletin 27-106 2027 Peru Trade Promotion Agreement (TPA)。具体配额数量和适用条件见原文。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70689963：配额公告 27-106：秘鲁贸易促进协定（TPA）",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-106（2027 Peru Trade Promotion Agreement (TPA)）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "19a25196cc373309211a3fdad402fc6806750a89",
@@ -249,9 +249,9 @@
    "first_seen_at": "2026-12-16T17:09:54Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国呼吁建立更加由成员驱动的世界贸易组织，以实现有意义的改革并为美国工人确保持久利益",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "73226e06745278e69f318ebc20e930c3675c90c1",
@@ -265,7 +265,7 @@
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-149：Canfor Corp. 诉 美国",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "761e5f23bcea77a58c88f55c7c26c7a5be60e50b",
@@ -291,9 +291,9 @@
    "first_seen_at": "2026-12-16T08:41:00Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美中贸易紧张：特朗普与习近平多次峰会后，关税和稀土争端仍未解决",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "19f08e0fb82d35ab8d580aa265906852f90bbfa4",
@@ -305,9 +305,9 @@
    "first_seen_at": "2026-12-16T07:59:05Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "国大党 Surendra Rajput 要求公开印美贸易协议条款",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "2e5543a53cb80677dd1fc23af8851b6753aac1da",
@@ -319,9 +319,9 @@
    "first_seen_at": "2026-12-16T07:59:05Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "报告：美印贸易协议后，印度纺织品出口商订单和产能利用率或将提高",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "68c52cd066e0204c71eab908257d9c29feeca938",
@@ -333,9 +333,9 @@
    "first_seen_at": "2026-12-16T07:59:05Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "“贸易协议之父”：CTI 感谢莫迪总理促成印美贸易协定，预计新增 10 lakh（100万）个就业岗位",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "447b35e5bb8301e587f0e1f7e331d0b2ad369060",
@@ -347,9 +347,9 @@
    "first_seen_at": "2026-12-16T07:59:05Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称印度同意降低、取消对所有美国工业品的关税",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "05d8229f394d2174bb71bad189522b6509d2b6c2",
@@ -375,9 +375,9 @@
    "first_seen_at": "2026-12-16T07:59:05Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "SBI Research：17 % 的美国关税将助印度在电气机械和医药领域扩大市场份额",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "b7395ce602df002fd069723d1534c5bc643e0146",
@@ -389,9 +389,9 @@
    "first_seen_at": "2026-12-16T07:59:05Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "“莫迪总理又一次投降了”：Pawan Khera 就对美贸易协议抨击中央政府",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "81a8c0a4d48d05ab71f897ffd7dce5a08bfca16c",
@@ -417,9 +417,9 @@
    "first_seen_at": "2026-12-16T06:54:44Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "出口企业对越美贸易协定寄予厚望",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "0dcb1b540a35dab72e8785a6f6843407ef56db5f",
@@ -431,9 +431,9 @@
    "first_seen_at": "2026-12-16T06:54:44Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "“纳伦德拉向特朗普投降了”：国大党就印美贸易协议谈判抨击莫迪总理",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "f7e72bbc7346273c5e5b35b8499e1081552d000a",
@@ -445,9 +445,9 @@
    "first_seen_at": "2026-12-16T06:54:44Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "“政府在拿印度的未来做交易”：反对党就对美贸易协议发声",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "a843c778220313ef19dbcc0d076f7413a0b9b889",
@@ -1187,9 +1187,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "“美国优先”海产品战略为恢复美国海产品主导地位规划路径",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "60c258924efcb2ec2c8933c0009d72a0f694daaa",
@@ -1201,9 +1201,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易代表格里尔就欧洲投资银行向空客提供创纪录贷款后美欧缓和关系现状发表声明",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "7fe8dfa58f888304ff25e7c8cd6f5536f2ce1e98",
@@ -1215,9 +1215,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国宣布 Amphenol Optimize 快速反应劳工机制案件成功解决",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "cd158e63c177b11f06e5ce41c25aa956566c8c8a",
@@ -1229,9 +1229,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国与墨西哥宣布 Minera Peñasquito 补救方案",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "0ce8e49315bedfe9fdc3caf936cc13a7a6e8a790",
@@ -1243,9 +1243,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易代表办公室公布2026年度获奖者",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "32e90767232e896f6cf2853aab6158cd0d16d806",
@@ -1257,9 +1257,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易代表格里尔参观犹他州工厂时强调特朗普总统贸易计划推动美国工业复兴的成效",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "e34ad6a8310ff734236c62ffc3ec3c276a22a22d",
@@ -1271,9 +1271,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国宣布 Alimentos Grole 工厂快速反应劳工机制案件成功解决",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "68ffb4a8a25b771af468060437abc8d4f5a6cf53",
@@ -1285,9 +1285,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国请求墨西哥审查 Carolina Performance Fabrics 涉嫌剥夺工人权利问题",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "b5a28e8e2744930e8ecd07a4c7c7b2c0eec0aff8",
@@ -1299,9 +1299,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易代表格里尔将参观犹他州先进制造工厂",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "c5d255189f88ee91e5ebd6d429d441ca1a58b3a1",
@@ -1313,9 +1313,9 @@
    "first_seen_at": "2026-12-15T09:12:59Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国请求墨西哥审查 GLM Components Mexico 涉嫌剥夺工人权利问题",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "c1c218675ff8c2c66c4e17c4cae7c9637aee4fbe",
@@ -1341,9 +1341,9 @@
    "first_seen_at": "2026-12-15T09:12:58Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "调整机器人、工业机械及其零部件进口美国",
+   "abstract_zh": "总统公告。依据1962年《贸易扩展法》第232条（19 U.S.C. 1862），商务部长在调查后认定，机器人、工业机械及其零部件的进口数量和情况威胁损害美国国家安全。具体措施见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "1a2b8d0c634381e992d7ad00e5bdfceeb17845fe",
@@ -1355,9 +1355,9 @@
    "first_seen_at": "2026-12-15T09:12:58Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "进一步修改为抵消加拿大在机动车方面歧视美国商业而加征额外关税的加拿大产品范围",
+   "abstract_zh": "总统公告。依据1930年《关税法》第338条（19 U.S.C. 1338），本公告进一步修改2026年7月20日第11048号公告项下加征额外从价税的加拿大产品范围。公告回顾：该关税原定于2026年8月19日生效，第11056号公告将其暂停3天；因加拿大未消除相关歧视，关税于2026年8月22日美国东部时间0:01生效；2026年9月8日第11065号公告曾修改产品范围。",
+   "zh_method": "claude"
   },
   {
    "item_id": "04f01fc3ac2d0b94eac68fffd0550e410441e3ac",
@@ -1369,9 +1369,9 @@
    "first_seen_at": "2026-12-15T09:12:58Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "调整风力涡轮机及其零部件进口美国",
+   "abstract_zh": "总统公告。依据1962年《贸易扩展法》第232条（19 U.S.C. 1862），商务部长在调查后认定，风力涡轮机及其部件和子部件的进口情况威胁损害美国国家安全，并向总统提出调整进口的建议。具体措施见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "7fd134fb2120d594b97dfe79ea8694c19f7ede39",
@@ -1411,9 +1411,9 @@
    "first_seen_at": "2026-12-15T09:12:58Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "情况说明：特朗普总统调整机器人、工业机械及其零部件的进口",
+   "abstract_zh": "特朗普总统依据1962年《贸易扩展法》第232条签署总统公告，应对机器人、工业机械及其零部件进口对美国国家安全构成的威胁。公告指示商务部长和美国贸易代表共同与贸易伙伴谈判达成协议以应对该威胁；商务部长将向总统报告可能需要依据第232条采取进一步行动的情况。",
+   "zh_method": "claude"
   },
   {
    "item_id": "1eb42c65c787613753c0de174d3b3c3a683eed49",
@@ -1425,9 +1425,9 @@
    "first_seen_at": "2026-12-15T09:12:58Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "情况说明：特朗普总统宣布“美国优先”海产品战略并上线 Seafood.gov",
+   "abstract_zh": "特朗普政府公布“美国优先”海产品战略（America First Seafood Strategy）并上线 Seafood.gov 网站，措施包括加强进口认证与合规、监管改革以及寻求扩大美国海产品海外市场准入。美国食品药品监督管理局（FDA）提议设立自愿性“U.S. Caught Seafood”标签；总统还通过美国农业部（USDA）提供逾50亿美元担保贷款，用于肉类和海产品加工现代化。",
+   "zh_method": "claude"
   },
   {
    "item_id": "27779cb7ec768b134a475102d1d5691db8b095a5",
@@ -1439,9 +1439,9 @@
    "first_seen_at": "2026-12-15T09:12:58Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "情况说明：特朗普总统进一步调整依据第338条加征关税的加拿大产品范围",
+   "abstract_zh": "特朗普总统依据1930年《关税法》第338条签署总统公告，进一步修改第11048号公告（经修订）项下加征关税的加拿大产品范围：移出胶合板、部分纸制品、某些机械和制冷设备以及某些包装箱等产品，改为加入某些阀门、地毯、废料等产品。该关税适用于所有涵盖商品，无论其是否符合USMCA原产地规则，并叠加于1962年《贸易扩展法》第232条关税之上。产品增减自2026年10月30日起生效。",
+   "zh_method": "claude"
   },
   {
    "item_id": "1fa14a46b02b10f658d0c7a1985967b2d0c86090",
@@ -1453,9 +1453,9 @@
    "first_seen_at": "2026-12-15T09:12:58Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "情况说明：特朗普总统在主持历史性国事访问期间推进与中国的公平互惠关系",
+   "abstract_zh": "白宫情况说明。特朗普总统与第一夫人接待中国国家主席习近平及夫人彭丽媛进行互惠国事访问；两国领导人启动了2026年5月北京峰会期间设立的美中贸易委员会（Board of Trade）和美中投资委员会（Board of Investment）机制。在贸易委员会框架下，双方就对各自方向300亿美元非敏感商品给予更优惠关税待遇的建议达成共识，并成立农业市场准入工作组。情况说明还提及中国对两种芬太尼前体化学品实施新的出口管制。",
+   "zh_method": "claude"
   },
   {
    "item_id": "ebffd3b892cd0547666e681a78bcd34ea4cd5425",
@@ -1705,9 +1705,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "戈亚尔：医药、纺织、皮革和珠宝业将从印美贸易协议中显著受益",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "7750040f1670ae2a3cf91e8fb26e54887eaef787",
@@ -1747,9 +1747,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "值得铭记的时刻：印美贸易协议达成后，皮尤什·戈亚尔呼应莫迪总理“我们有梦想，我们能兑现”",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "a45c0047cfab089683abe6ef85166a98cb385750",
@@ -1761,9 +1761,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印美贸易协议：国大党指称协议偏向美国，质疑所作让步",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "4bb4cfaaef25374597a2ccdd70b81ef01a89e80b",
@@ -1775,9 +1775,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印美贸易协议将提振印度纺织品出口，提升相对越南、孟加拉国的竞争力",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "d136bd3fafdf58397df95ddd1c53e9eb78af850f",
@@ -1789,9 +1789,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "越美贸易谈判完成，为企业开辟新前景",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "84a6b8491ff01e45a993a6968d45f9edc2906fe2",
@@ -1803,9 +1803,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "中国汽车面临壁垒：美国和欧洲提高关税 45 %",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "91e346cf0be8a0345a1747e29adae89049c34ae3",
@@ -1817,9 +1817,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "G20：美印签署贸易协议之际，特朗普表示将在2029年支持莫迪",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "c3cde1a9319dd50175a2d02cbc036061e3ab8b2e",
@@ -1831,9 +1831,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "受美印贸易协议提振，卢比升至两周高点",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "9fbe5c1e356ddd326b8175fc5f0b6ca21e8e4ecd",
@@ -1845,9 +1845,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "“这下毁了”：贸易协议签署前特朗普与莫迪总理的地毯插曲",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "0c049d5e4b0e3abf62b14419e471bae0ee8757e8",
@@ -1859,9 +1859,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普与越南苏林签署贸易协议，其中包括波音飞机采购",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "07482f4a7126a261aa69d0c995ac3809ae99efc6",
@@ -1873,9 +1873,9 @@
    "first_seen_at": "2026-12-15T05:10:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印美贸易协议取得里程碑式突破后，莫迪总理出席特朗普主办的G20晚宴",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "744a7ab5e9681983e8097e23f1fc70476470ecd0",
@@ -2209,8 +2209,8 @@
    "pi_first_seen_at": "2026-12-16T13:45:55Z",
    "published_at": null,
    "title_zh": "出口贸易审查证书",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "abstract_zh": "美国商务部国际贸易管理局经济与贸易分析处（ETA）收到一份修改出口贸易审查证书的申请。本通知概述拟议的修改内容，并就是否应颁发该证书征求公众意见。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25666.pdf"
   },
   {
@@ -2221,8 +2221,8 @@
    "pi_first_seen_at": "2026-12-16T13:45:55Z",
    "published_at": null,
    "title_zh": "制裁行动",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "abstract_zh": "美国财政部外国资产控制办公室（OFAC）公布一名或多名已被列入特别指定国民和被封锁人员名单（SDN 名单）的人员名称，依据为 OFAC 认定其符合一项或多项适用的法律标准。上述人员在美国管辖范围内的全部财产和财产权益均被封锁，美国人一般被禁止与其进行交易。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25667.pdf"
   },
   {
@@ -2232,9 +2232,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-16T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自越南的钢钉",
-   "abstract_zh": null,
-   "zh_method": "rule",
+   "title_zh": "来自越南的某些钢钉（反补贴 C-552-819）",
+   "abstract_zh": "由于美国商务部和美国国际贸易委员会（ITC）均裁定，撤销对来自越南的某些钢钉的反补贴税令可能导致可抵消补贴以及对美国国内产业的实质性损害继续或再度发生，美国商务部发布继续执行该反补贴税令的通知（程序阶段：继续执行税令；案号 C-552-819）。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25714.pdf"
   },
   {
@@ -2244,9 +2244,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-16T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自图尔基耶共和国的镀锡板产品人",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自土耳其的镀锡板产品（反倾销 A-489-857）",
+   "abstract_zh": "美国商务部将来自土耳其的镀锡板产品反倾销（低于公平价值）调查的终裁发布期限推迟至2027年3月25日，并将临时措施的期限由四个月延长至不超过六个月（案号 A-489-857）。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25715.pdf"
   },
   {
@@ -2256,9 +2256,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-16T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自韩国的焊接线管（Welded Line Pipe）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自韩国的焊接管线管（反倾销 A-580-876）",
+   "abstract_zh": "美国商务部发布反倾销行政复审最终结果，认定受本次复审的生产商／出口商在复审期（2023年12月1日至2024年11月30日）内以低于正常价值的价格销售涉案产品（案号 A-580-876）。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25716.pdf"
   },
   {
@@ -2280,9 +2280,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-16T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自中国的移动式高空作业设备及其子组（Mobile Access Equipment and Subassemblies Thereof）",
-   "abstract_zh": "美国商务部初步认定，涉案产品（Mobile Access Equipment and Subassemblies Thereof from the People's Republic of China）的生产商和出口商获得了可抵消补贴，复审期为2024年1月1日至2024年12月31日。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自中国的移动式高空作业设备及其子组件（反补贴 C-570-140）",
+   "abstract_zh": "美国商务部发布反补贴行政复审初步结果，初步认定来自中国的移动式高空作业设备及其子组件（MAE）的生产商和出口商 Zhejiang Dingli Machinery Co., Ltd.（Dingli）和 Hunan Sinoboom Intelligent Equipment Co., Ltd.（Sinoboom）获得了可抵消补贴（案号 C-570-140）。复审期为2024年1月1日至2024年12月31日。商务部同时就30家公司部分撤销本次复审。欢迎利害关系方就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25726.pdf"
   },
   {
@@ -2292,9 +2292,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-16T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自印度的焊接无衬线和压力管（Welded Stainless Line and Pressure Pipe）",
-   "abstract_zh": "美国商务部初步认定，涉案产品（Welded Stainless Line and Pressure Pipe from India）的生产商和出口商获得了可抵消补贴，调查期为2025年1月1日至2025年12月31日。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自印度的焊接不锈钢管线管和压力管（反补贴 C-533-951）",
+   "abstract_zh": "美国商务部在反补贴调查中作出初裁，初步认定来自印度的焊接不锈钢管线管和压力管的生产商和出口商正在获得可抵消补贴（案号 C-533-951）。调查期为2025年1月1日至2025年12月31日。欢迎利害关系方就初裁提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25727.pdf"
   },
   {
@@ -2304,9 +2304,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-16T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自图尔基耶共和国的焊接无衬线和压力管道",
-   "abstract_zh": "美国商务部初步认定，来自图尔基耶共和国的焊接无衬线和压力管道的生产商和出口商获得了可抵消补贴，调查期为2025年1月1日至2025年12月31日。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自土耳其的焊接不锈钢管线管和压力管（反补贴 C-489-859）",
+   "abstract_zh": "美国商务部在反补贴调查中作出初裁，初步认定来自土耳其的焊接不锈钢管线管和压力管的生产商和出口商正在获得可抵消补贴（案号 C-489-859）。调查期为2025年1月1日至2025年12月31日。欢迎利害关系方就初裁提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25728.pdf"
   },
   {
@@ -2316,9 +2316,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-16T13:45:55Z",
    "published_at": null,
-   "title_zh": "带有集成电动适配器的某些液体传输设备",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "某些带一体式药瓶适配器的液体转移装置（337-TA-1362，修改程序）",
+   "abstract_zh": "美国国际贸易委员会（USITC）决定在337调查（案号 337-TA-1362）中启动修改程序，以裁定某些产品的进口是否违反本调查中发布的有限排除令和停止令（cease and desist order）。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25735.pdf"
   },
   {
@@ -2507,8 +2507,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T06:18:26Z",
-   "last_success_at": "2026-12-17T06:18:26Z",
+   "last_checked_at": "2026-12-17T06:41:29Z",
+   "last_success_at": "2026-12-17T06:41:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2516,8 +2516,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T06:14:02Z",
-   "last_success_at": "2026-12-17T06:14:02Z",
+   "last_checked_at": "2026-12-17T06:36:54Z",
+   "last_success_at": "2026-12-17T06:36:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2534,8 +2534,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T06:13:59Z",
-   "last_success_at": "2026-12-17T06:13:59Z",
+   "last_checked_at": "2026-12-17T06:36:52Z",
+   "last_success_at": "2026-12-17T06:36:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2543,8 +2543,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T06:14:01Z",
-   "last_success_at": "2026-12-17T06:14:01Z",
+   "last_checked_at": "2026-12-17T06:36:53Z",
+   "last_success_at": "2026-12-17T06:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2552,8 +2552,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T06:13:50Z",
-   "last_success_at": "2026-12-17T06:13:50Z",
+   "last_checked_at": "2026-12-17T06:36:44Z",
+   "last_success_at": "2026-12-17T06:36:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2561,8 +2561,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T06:00:55Z",
-   "last_success_at": "2026-12-17T06:00:55Z",
+   "last_checked_at": "2026-12-17T06:30:56Z",
+   "last_success_at": "2026-12-17T06:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2570,8 +2570,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T06:18:27Z",
-   "last_success_at": "2026-12-17T06:18:27Z",
+   "last_checked_at": "2026-12-17T06:41:30Z",
+   "last_success_at": "2026-12-17T06:41:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2588,8 +2588,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T06:18:29Z",
-   "last_success_at": "2026-12-17T06:18:29Z",
+   "last_checked_at": "2026-12-17T06:41:32Z",
+   "last_success_at": "2026-12-17T06:41:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2597,8 +2597,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T06:18:28Z",
-   "last_success_at": "2026-12-17T06:18:28Z",
+   "last_checked_at": "2026-12-17T06:41:31Z",
+   "last_success_at": "2026-12-17T06:41:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2664,7 +2664,7 @@
    "source_id": "GL-GDELT",
    "runs": 77,
    "failed": 1,
-   "new_items": 17
+   "new_items": 16
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -2698,19 +2698,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 77,
+   "runs": 78,
    "failed": 1,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 77,
+   "runs": 78,
    "failed": 1,
    "new_items": 3
   },
   {
    "source_id": "US-WH",
-   "runs": 77,
+   "runs": 78,
    "failed": 0,
    "new_items": 1
   }
@@ -2738,35 +2738,11 @@
   }
  ],
  "new_fr_24h": 9,
- "zh_items_7d_untranslated": [
-  {
-   "doc_kind": "news",
-   "zh_method": "editor",
-   "n": 22
-  },
-  {
-   "doc_kind": "ustr_press",
-   "zh_method": "editor",
-   "n": 3
-  },
-  {
-   "doc_kind": "wh_action",
-   "zh_method": "editor",
-   "n": 1
-  }
- ],
+ "zh_items_7d_untranslated": [],
  "zh_fr_7d_by_method": [
   {
    "zh_method": "claude",
-   "n": 30
-  },
-  {
-   "zh_method": "mt:opus-mt-en-zh",
-   "n": 8
-  },
-  {
-   "zh_method": "rule",
-   "n": 1
+   "n": 39
   }
  ]
 }
