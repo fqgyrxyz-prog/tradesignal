@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:41:43Z",
+ "generated_at": "2026-12-17T16:12:40Z",
  "fr": [
   {
    "document_number": "2026-25746",
@@ -378,6 +378,54 @@
   }
  ],
  "items": [
+  {
+   "item_id": "6e385c5adb704d47a547cff9cbe464d41bfcc440",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "Customs Bulletin and Decisions Vol. 60, No. 41 (2026-12-16)",
+   "body": "Notices: Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia; Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period; Revocation of Three Ruling Letters and Revocation of Treatment Relating to the Tariff Classification of Glass Cold Brew Coffee Maker and Teapots with Stainless Steel Filters or Infusers",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1216_bulletin_vol_60_no_41.pdf",
+   "seen": "2026-12-16",
+   "title_zh": "海关公报 第 60 卷第 41 期（2026年12月16日）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "7918e3c1864f06653f59f798d869191be02a9034",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-41: Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia",
+   "body": "ACTION: Final rule. SUMMARY: This document amends U.S. Customs and Border Protection (CBP) regulations to reflect the extension of import restrictions on certain categories of archaeological and ethnological material from the Plurinational State of Bolivia (Bolivia), which were originally imposed by Treasury Decision (T.D.) 01–86, and last extended by CBP Decision 21–18. The CBP regulations are being amended to reflect further extension of the import restrictions through December 4, 2031.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1216_bulletin_vol_60_no_41.pdf#page=1",
+   "seen": "2026-12-16",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "824356959b46e98f6e11a1c934d3d65bd320dd30",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-41: Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
+   "body": "ACTION: Advance notice of proposed rulemaking; extension of comment period. SUMMARY: This document announces that U.S. Customs and Border Protection (CBP) will extend the comment period for an additional 45 days for interested parties to submit comments on the advance notice of proposed rulemaking (ANPRM) regarding supply chain visibility. The ANPRM was published in the Federal Register on September 2, 2026, with comments due on or before December 1, 2026. To allow for as much public participation as possible in the formulation of a Notice of Proposed Rulemaking, CBP is extending the comment period to January 15, 2027.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1216_bulletin_vol_60_no_41.pdf#page=7",
+   "seen": "2026-12-16",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "5fade5f5831e6a80ee6ba88db3803820bdafb6d5",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-41: Revocation of Three Ruling Letters and Revocation of Treatment Relating to the Tariff Classification of Glass Cold Brew Coffee Maker and Teapots with Stainless Steel Filters or Infusers",
+   "body": "ACTION: Notice of revocation of three ruling letters, and of revocation of treatment relating to the tariff classification of a glass cold brew coffee maker and teapots with stainless steel filters or infusers. SUMMARY: Pursuant to section 625(c), Tariff Act of 1930 (19 U.S.C. § 1625(c)), as amended by section 623 of title VI (Customs Modernization) of the North American Free Trade Agreement Implementation Act (Pub. L. 103–182, 107 Stat. 2057), this notice advises interested parties that U.S. Customs and Border Protection (CBP) is revoking three ruling letters concerning tariff classification of a glass cold brew coffee maker and teapots with stainless steel filters or infusers under the Harmonized Tariff Schedule of the United States (HTSUS). Similarly, CBP is revoking any treatment previously accorded by CBP to substantially identical transactions. Notice of the proposed action was published in the Customs Bulletin, Vol. 59, No. 47, on December 17, 2025. One comment was received in response to that notice.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1216_bulletin_vol_60_no_41.pdf#page=10",
+   "seen": "2026-12-16",
+   "title_zh": "海关公报 60-41：撤销三份裁定函及撤销相关待遇（Glass Cold Brew Coffee Maker and Teapots with Stainless Steel Filters or Infusers的税则归类）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "c60a44a7f5fe8b6b7b17528a97720c3257752294",
    "doc_kind": "court_opinion",
