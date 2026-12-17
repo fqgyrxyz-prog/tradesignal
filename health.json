@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:47:24Z",
+ "generated_at": "2026-12-17T19:13:10Z",
  "recent_items_72h": [
   {
    "item_id": "6e385c5adb704d47a547cff9cbe464d41bfcc440",
@@ -2198,62 +2198,6 @@
    "title_zh": "海关公报 60-40：认可并批准 Intertek USA, Inc.（得克萨斯州得克萨斯城）为商业计量机构和实验室",
    "abstract_zh": "CBP 根据其法规发布通知：Intertek USA, Inc.（得克萨斯州得克萨斯城）获批准为海关目的对石油及某些石油产品进行计量，并获认可对石油及某些石油产品进行检测，有效期为自2025年10月28日起三年。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "4d7d60e676437dbe0bb1110faf9f75999d42a313",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70669465 - Information: Quota Bulletin 27-107 2027 Colombia Trade Promotion Agreement (TPA)",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4365499",
-   "published_at": "2026-12-14T18:23:12Z",
-   "first_seen_at": "2026-12-14T18:58:08Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70669465：配额公告 27-107：2027 年度《美国－哥伦比亚贸易促进协定》（TPA）",
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-107：2027 年度 Colombia Trade Promotion Agreement (TPA)。具体配额数量和适用条件见原文。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "e560decc04cc6f09f786e70a8b7b9fbd80e89053",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70669566 - Information: Quota Bulletin 27-108 2027 Panama Trade Promotion Agreement (PATPA)",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43654fe",
-   "published_at": "2026-12-14T18:18:29Z",
-   "first_seen_at": "2026-12-14T18:58:08Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70669566：配额公告 27-108：2027 年度巴拿马贸易促进协定（PATPA）",
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-108（2027 年度 Panama Trade Promotion Agreement (PATPA)）。具体配额数量和适用条件见原文。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "4f961d47c85ad356e68ca65fe481b512a0ba91e6",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70669374 - Information:  Quota Bulletin 27-112 2027 USMCA Textile TPL Canada",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436543e",
-   "published_at": "2026-12-14T18:05:52Z",
-   "first_seen_at": "2026-12-14T18:58:08Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70669374：配额公告 27-112：2027 年度 USMCA 加拿大纺织品优惠关税水平（TPL）",
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-112（2027 年度 USMCA Textile TPL Canada）。具体配额数量和适用条件见原文。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "28a03d4de0085b1b767d55d13a165c5df3f9f12b",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70669049 - Information: Quota Bulletin 27-113 USMCA Agriculture Canada",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43652f9",
-   "published_at": "2026-12-14T17:54:32Z",
-   "first_seen_at": "2026-12-14T18:58:08Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70669049：配额公告 27-113：USMCA 加拿大农产品",
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-113（2027 年度 USMCA Agriculture Canada）。具体配额数量和适用条件见原文。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -2755,8 +2699,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T18:47:12Z",
-   "last_success_at": "2026-12-17T18:47:12Z",
+   "last_checked_at": "2026-12-17T19:12:57Z",
+   "last_success_at": "2026-12-17T19:12:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2764,8 +2708,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T18:42:29Z",
-   "last_success_at": "2026-12-17T18:42:29Z",
+   "last_checked_at": "2026-12-17T19:07:01Z",
+   "last_success_at": "2026-12-17T19:07:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2782,8 +2726,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T18:42:27Z",
-   "last_success_at": "2026-12-17T18:42:27Z",
+   "last_checked_at": "2026-12-17T19:06:59Z",
+   "last_success_at": "2026-12-17T19:06:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2791,8 +2735,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T18:42:28Z",
-   "last_success_at": "2026-12-17T18:42:28Z",
+   "last_checked_at": "2026-12-17T19:07:01Z",
+   "last_success_at": "2026-12-17T19:07:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2800,8 +2744,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T18:42:19Z",
-   "last_success_at": "2026-12-17T18:42:19Z",
+   "last_checked_at": "2026-12-17T19:06:50Z",
+   "last_success_at": "2026-12-17T19:06:50Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2809,8 +2753,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T18:30:56Z",
-   "last_success_at": "2026-12-17T18:30:56Z",
+   "last_checked_at": "2026-12-17T19:00:56Z",
+   "last_success_at": "2026-12-17T19:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2818,8 +2762,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T18:47:13Z",
-   "last_success_at": "2026-12-17T18:47:13Z",
+   "last_checked_at": "2026-12-17T19:12:58Z",
+   "last_success_at": "2026-12-17T19:12:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2836,8 +2780,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T18:47:15Z",
-   "last_success_at": "2026-12-17T18:47:15Z",
+   "last_checked_at": "2026-12-17T19:13:00Z",
+   "last_success_at": "2026-12-17T19:13:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2845,8 +2789,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-17T18:47:14Z",
-   "last_success_at": "2026-12-17T18:47:14Z",
+   "last_checked_at": "2026-12-17T19:12:59Z",
+   "last_success_at": "2026-12-17T19:12:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2930,7 +2874,7 @@
    "source_id": "US-CBP-CSMS",
    "runs": 76,
    "failed": 0,
-   "new_items": 4
+   "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
@@ -2952,19 +2896,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 77,
+   "runs": 76,
    "failed": 1,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 77,
+   "runs": 76,
    "failed": 1,
    "new_items": 2
   },
   {
    "source_id": "US-WH",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 1
   }
@@ -2976,7 +2920,7 @@
   },
   {
    "doc_kind": "csms",
-   "n": 4
+   "n": 3
   },
   {
    "doc_kind": "customs_bulletin",
