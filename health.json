@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T04:12:31Z",
+ "generated_at": "2026-12-18T04:42:10Z",
  "recent_items_72h": [
   {
    "item_id": "a20db70f2c02b25786ba2c7cf8db2261ac33864e",
@@ -2184,76 +2184,6 @@
    "title_zh": "海关公报 60-37：宣布开展客户代表技术援助门户（CRTAP）测试",
    "abstract_zh": "美国海关与边境保护局（CBP）发布一般通知，宣布将就客户代表技术援助门户（CRTAP）开展测试。CRTAP 是一套新的案件管理系统，旨在为信息采集提供安全的集中位置和标准化方式，可能取代以电话或电子邮件提交技术援助请求的做法。该测试为自愿参加，CBP 将借此检验 CRTAP 是否满足预期用途和功能；通知说明了测试内容，邀请贸易界参与并规定了参与条件。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "88a7587417bc720f27ee0d3e74a2926b23c9ebed",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "Customs Bulletin and Decisions Vol. 60, No. 40 (2026-12-09)",
-   "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf",
-   "published_at": "2026-12-09",
-   "first_seen_at": "2026-12-15T04:35:55Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "海关公报 第 60 卷第 40 期（2026年12月9日）",
-   "abstract_zh": "本期刊登 4 项 CBP 通知：延长对希腊考古及民族学材料的进口限制；延长对埃及考古及民族学材料的进口限制；拟撤销 3 份关于声学墙板税则归类的裁定函及相关待遇；认可并批准 Intertek USA, Inc.（得克萨斯州得克萨斯城）为商业计量机构和实验室。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "761c8e9fb055fa5de6be48456a557d4fb83615e2",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "CB 60-40: Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Greece",
-   "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf#page=1",
-   "published_at": "2026-12-09",
-   "first_seen_at": "2026-12-15T04:35:55Z",
-   "relevance": 0.7,
-   "status": "active",
-   "title_zh": "海关公报 60-40：延长对希腊考古及民族学材料的进口限制",
-   "abstract_zh": "CBP 发布最终规则，修订 CBP 法规，以反映对来自希腊共和国的某些类别考古材料和宗教民族学材料的进口限制再次延期。该等限制最初于2011年12月1日在 CBP Decision (Dec.) 11–25 中公布，2016年延期，2021年经 CBP Dec. 21–16 修订并延期。本次延期至2031年11月21日。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "eec3a38e83942d4f55dc5b8c9c4f62f29488be68",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "CB 60-40: Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Egypt",
-   "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf#page=6",
-   "published_at": "2026-12-09",
-   "first_seen_at": "2026-12-15T04:35:55Z",
-   "relevance": 0.7,
-   "status": "active",
-   "title_zh": "海关公报 60-40：延长对埃及考古及民族学材料的进口限制",
-   "abstract_zh": "CBP 发布最终规则，修订 CBP 法规，以反映对来自阿拉伯埃及共和国的某些类别考古及民族学材料的进口限制再次延期。该等限制最初在 CBP Decision (CBP Dec.) 16–23 中公布，其后经 CBP Dec. 21–17 延期并修订。本次延期至2031年11月30日。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "47d31ba6ce01ace75c20c2eb0904bb2f65cb9cf1",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "CB 60-40: Proposed Revocation of Three Ruling Letters and Proposed Revocation of Treatment Relating to the Tariff Classification of Acoustic Wall Panels",
-   "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf#page=11",
-   "published_at": "2026-12-09",
-   "first_seen_at": "2026-12-15T04:35:55Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "海关公报 60-40：拟撤销三份裁定函及相关待遇（声学墙板的税则归类）",
-   "abstract_zh": "CBP 依据经《北美自由贸易协定实施法》第六编（海关现代化）第623条（Pub. L. 103–182, 107 Stat. 2057）修订的1930年《关税法》第625(c)条（19 U.S.C. § 1625(c)），拟撤销三份关于声学墙板在美国协调关税表（HTSUS）下税则归类的裁定函，并拟撤销此前对实质相同交易给予的任何相关待遇。CBP 就拟议行动的正确性征求意见。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "45e8008dfaf91af21988e8b8aba26e43b4ddb6a4",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "CB 60-40: Accreditation and Approval of Intertek USA, Inc. (Texas City, TX), as a Commercial Gauger and Laboratory",
-   "url": "https://www.cbp.gov/sites/default/files/2026-12/vol_60_no_40_complete.pdf#page=28",
-   "published_at": "2026-12-09",
-   "first_seen_at": "2026-12-15T04:35:55Z",
-   "relevance": 0.7,
-   "status": "active",
-   "title_zh": "海关公报 60-40：认可并批准 Intertek USA, Inc.（得克萨斯州得克萨斯城）为商业计量机构和实验室",
-   "abstract_zh": "CBP 根据其法规发布通知：Intertek USA, Inc.（得克萨斯州得克萨斯城）获批准为海关目的对石油及某些石油产品进行计量，并获认可对石油及某些石油产品进行检测，有效期为自2025年10月28日起三年。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -2755,8 +2685,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:12:19Z",
-   "last_success_at": "2026-12-18T04:12:19Z",
+   "last_checked_at": "2026-12-18T04:41:59Z",
+   "last_success_at": "2026-12-18T04:41:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2764,8 +2694,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:07:07Z",
-   "last_success_at": "2026-12-18T04:07:07Z",
+   "last_checked_at": "2026-12-18T04:37:03Z",
+   "last_success_at": "2026-12-18T04:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2782,8 +2712,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:07:04Z",
-   "last_success_at": "2026-12-18T04:07:04Z",
+   "last_checked_at": "2026-12-18T04:37:00Z",
+   "last_success_at": "2026-12-18T04:37:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2791,8 +2721,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:07:06Z",
-   "last_success_at": "2026-12-18T04:07:06Z",
+   "last_checked_at": "2026-12-18T04:37:02Z",
+   "last_success_at": "2026-12-18T04:37:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2800,8 +2730,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:06:55Z",
-   "last_success_at": "2026-12-18T04:06:55Z",
+   "last_checked_at": "2026-12-18T04:36:52Z",
+   "last_success_at": "2026-12-18T04:36:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2809,8 +2739,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:00:55Z",
-   "last_success_at": "2026-12-18T04:00:55Z",
+   "last_checked_at": "2026-12-18T04:30:55Z",
+   "last_success_at": "2026-12-18T04:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2818,8 +2748,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:12:20Z",
-   "last_success_at": "2026-12-18T04:12:20Z",
+   "last_checked_at": "2026-12-18T04:41:59Z",
+   "last_success_at": "2026-12-18T04:41:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2836,8 +2766,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:12:22Z",
-   "last_success_at": "2026-12-18T04:12:22Z",
+   "last_checked_at": "2026-12-18T04:42:01Z",
+   "last_success_at": "2026-12-18T04:42:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2845,8 +2775,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:12:22Z",
-   "last_success_at": "2026-12-18T04:12:22Z",
+   "last_checked_at": "2026-12-18T04:42:01Z",
+   "last_success_at": "2026-12-18T04:42:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2887,42 +2817,36 @@
    "started_at": "2026-12-17T10:17:03Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-17T04:21:06Z",
-   "error_type": "ValueError",
-   "error_detail": "CIT page: slip-opinion table header not found"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 4
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 76,
-   "failed": 7,
+   "runs": 75,
+   "failed": 6,
    "new_items": 1
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
@@ -2934,19 +2858,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 77,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 77,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 77,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   }
