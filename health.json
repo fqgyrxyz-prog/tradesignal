@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T04:42:10Z",
+ "generated_at": "2026-12-18T04:49:37Z",
  "recent_items_72h": [
   {
    "item_id": "a20db70f2c02b25786ba2c7cf8db2261ac33864e",
@@ -2016,174 +2016,6 @@
    "title_zh": "海关公报 60-36：马耳他游艇可获发巡航许可证",
    "abstract_zh": "美国海关与边境保护局（CBP）发布最终规则，修订 CBP 法规，将马耳他共和国列入其游艇可获发美国巡航许可证的国家名单。美国国务院已通知 CBP，美国居民所有、专门用作游艇的船只可进出马耳他港口并在马耳他水域巡航，无需履行正式入境和结关手续；CBP 因此对悬挂马耳他国旗的游艇给予对等巡航待遇。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "28f6cd59fcd76714c11107a33b7ab1bf6f99e7b7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "India - US trade deal provides safeguards against future tariffs : Trade Minister Piyush Goyal",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-provides-safeguards-against-future-tariffs-trade-minister-piyush-goyal-says/articleshow/136745108.cms",
-   "published_at": "2026-12-15T03:30:00Z",
-   "first_seen_at": "2026-12-15T04:48:17Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "印度贸易部长皮尤什·戈亚尔：印美贸易协议为应对未来关税提供保障",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "608aa003cd5cef6c21ee920006cbd355b9cee8c9",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US , India sign trade deal worth $500bn on G20 summit sidelines",
-   "url": "https://geo.tv/latest/695113-us-india-sign-trade-deal-worth-500bn-on-g20-summit-sidelines",
-   "published_at": "2026-12-15T03:30:00Z",
-   "first_seen_at": "2026-12-15T04:48:17Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美国与印度在二十国集团峰会期间签署价值5000亿美元的贸易协议",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "a55502230c1e30314bb9581d5442ea6ab20e8514",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Sheinbaum rules out US - Mexico trade deal during G20",
-   "url": "https://jamaicaobserver.com/2026/12/14/sheinbaum-rules-us-mexico-trade-deal-g20",
-   "published_at": "2026-12-15T03:30:00Z",
-   "first_seen_at": "2026-12-15T04:48:17Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "辛鲍姆排除在二十国集团峰会期间达成美墨贸易协议",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "f427593b935b1aad8603ad65177003c5c9a355dd",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump and To Lam sign gold standard US - Vietnam trade deal , vowing tariff cuts and major purchases",
-   "url": "https://news.webindia123.com/news/Articles/World/20261215/4532832.html",
-   "published_at": "2026-12-15T03:30:00Z",
-   "first_seen_at": "2026-12-15T04:48:17Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普与苏林签署“黄金标准”美越贸易协议，承诺削减关税并进行大宗采购",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "2e504f71ce6d4efbb1334a393bf6a7f5f5e443b3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "17 % US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
-   "url": "https://bangladeshsun.com/news/279504005/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal",
-   "published_at": "2026-12-15T03:30:00Z",
-   "first_seen_at": "2026-12-15T04:48:17Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "临时贸易协议下美国对印度征收17%关税，印度出口将较亚洲竞争对手更具优势",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "9fa58e51b6fe0839ed756be220e49317d67d0f8e",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "India - US trade pact to open wider Indian market for American companies : USISPF",
-   "url": "https://news.webindia123.com/news/Articles/Business/20261215/4532838.html",
-   "published_at": "2026-12-15T03:30:00Z",
-   "first_seen_at": "2026-12-15T04:48:17Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美印战略伙伴论坛（USISPF）：印美贸易协定将向美国企业进一步开放印度市场",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "5a86e55d8c714a15e8226f2e6be25eb892b411d5",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "Customs Bulletin and Decisions Vol. 60, No. 38 (2026-11-25)",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1125_bulletin_vol_60_no_38.pdf",
-   "published_at": "2026-11-25",
-   "first_seen_at": "2026-12-15T04:45:14Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "海关公报 第 60 卷第 38 期（2026年11月25日）",
-   "abstract_zh": "本期刊登 3 项 CBP 通知：境外登记进口商强化要求；撤销 1 份关于室外分体式空调机组原产国的裁定函并撤销相关待遇；二手自走式车辆出口单证提交的文件影像系统（DIS）试点测试延期。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "8ee385068195ae9dece3f347efb1ae38a2a5cd06",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "CB 60-38: Heightened Requirements for Foreign Importers of Record",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1125_bulletin_vol_60_no_38.pdf#page=1",
-   "published_at": "2026-11-25",
-   "first_seen_at": "2026-12-15T04:45:14Z",
-   "relevance": 0.7,
-   "status": "active",
-   "title_zh": "海关公报 60-38：境外登记进口商强化要求",
-   "abstract_zh": "美国海关与边境保护局（CBP）发布临时最终规则并征求意见，依据第 14411 号行政令《加强海关执法》第 2 条修订 CBP 法规，对境外登记进口商（IOR）办理入境设立新要求，并规定持牌报关行对其客户的相应责任。新规同时规定了境外登记进口商和报关行未遵守新要求的后果。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "c47cde2025b46e6633a92b7f88aee6458ce89088",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "CB 60-38: Revocation of One Ruling Letter and Revocation of Treatment Relating to the Country of Origin of Outdoor Split Air Conditioning Units",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1125_bulletin_vol_60_no_38.pdf#page=71",
-   "published_at": "2026-11-25",
-   "first_seen_at": "2026-12-15T04:45:14Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "海关公报 60-38：撤销一份裁定函及相关待遇（室外分体式空调机组的原产国）",
-   "abstract_zh": "美国海关与边境保护局（CBP）依据经修正的《1930年关税法》第 625(c) 条（19 U.S.C. § 1625(c)），通知撤销一份关于室外分体式空调机组原产国的裁定函，并撤销此前对实质相同交易给予的任何待遇。拟议撤销曾刊登于2026年9月9日《海关公报》第 60 卷第 27 期，未收到评论。裁定函编号及生效日期见原文。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "9c1a2f830a8411452a1e3d8971093276ce60104c",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "CB 60-38: Document Image System (Dis) Pilot for Used Self-propelled Vehicles Export Document Submission: Renewal of Test",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1125_bulletin_vol_60_no_38.pdf#page=78",
-   "published_at": "2026-11-25",
-   "first_seen_at": "2026-12-15T04:45:14Z",
-   "relevance": 0.7,
-   "status": "active",
-   "title_zh": "海关公报 60-38：二手自走式车辆出口单证提交的文件影像系统（DIS）试点：测试延期",
-   "abstract_zh": "美国海关与边境保护局（CBP）发布一般通知，将二手自走式车辆（USPV）出口单证提交的文件影像系统（DIS）试点（DIS USPV Test）再延长两年。该自愿试点评估参与者通过 DIS 向 CBP 提交 USPV 所需车辆所有权文件的可行性；通知说明了试点内容和参与资格，并就试点各方面征求公众意见。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "efa59ef2061a1937fcbb322b814ffafd27d47bc5",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "Customs Bulletin and Decisions Vol. 60, No. 37 (2026-11-18)",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1118_bulletin_vol_60_no_37.pdf",
-   "published_at": "2026-11-18",
-   "first_seen_at": "2026-12-15T04:45:14Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "海关公报 第 60 卷第 37 期（2026年11月18日）",
-   "abstract_zh": "本期刊登 1 项 CBP 通知：宣布开展客户代表技术援助门户（CRTAP）测试。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "9f6a9b7e9804fc25f19e41c3faf5564dcccb8f6d",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "CB 60-37: Announcement of the Client Representative Technical Assistance Portal (Crtap) Test",
-   "url": "https://www.cbp.gov/sites/default/files/2026-11/26_1118_bulletin_vol_60_no_37.pdf#page=1",
-   "published_at": "2026-11-18",
-   "first_seen_at": "2026-12-15T04:45:14Z",
-   "relevance": 0.7,
-   "status": "active",
-   "title_zh": "海关公报 60-37：宣布开展客户代表技术援助门户（CRTAP）测试",
-   "abstract_zh": "美国海关与边境保护局（CBP）发布一般通知，宣布将就客户代表技术援助门户（CRTAP）开展测试。CRTAP 是一套新的案件管理系统，旨在为信息采集提供安全的集中位置和标准化方式，可能取代以电话或电子邮件提交技术援助请求的做法。该测试为自愿参加，CBP 将借此检验 CRTAP 是否满足预期用途和功能；通知说明了测试内容，邀请贸易界参与并规定了参与条件。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -2685,8 +2517,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:41:59Z",
-   "last_success_at": "2026-12-18T04:41:59Z",
+   "last_checked_at": "2026-12-18T04:49:26Z",
+   "last_success_at": "2026-12-18T04:49:26Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2694,8 +2526,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:37:03Z",
-   "last_success_at": "2026-12-18T04:37:03Z",
+   "last_checked_at": "2026-12-18T04:44:58Z",
+   "last_success_at": "2026-12-18T04:44:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2712,8 +2544,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:37:00Z",
-   "last_success_at": "2026-12-18T04:37:00Z",
+   "last_checked_at": "2026-12-18T04:44:53Z",
+   "last_success_at": "2026-12-18T04:44:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2721,8 +2553,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:37:02Z",
-   "last_success_at": "2026-12-18T04:37:02Z",
+   "last_checked_at": "2026-12-18T04:44:57Z",
+   "last_success_at": "2026-12-18T04:44:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2730,8 +2562,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:36:52Z",
-   "last_success_at": "2026-12-18T04:36:52Z",
+   "last_checked_at": "2026-12-18T04:44:44Z",
+   "last_success_at": "2026-12-18T04:44:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2748,8 +2580,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:41:59Z",
-   "last_success_at": "2026-12-18T04:41:59Z",
+   "last_checked_at": "2026-12-18T04:49:27Z",
+   "last_success_at": "2026-12-18T04:49:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2766,8 +2598,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:42:01Z",
-   "last_success_at": "2026-12-18T04:42:01Z",
+   "last_checked_at": "2026-12-18T04:49:28Z",
+   "last_success_at": "2026-12-18T04:49:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2775,8 +2607,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T04:42:01Z",
-   "last_success_at": "2026-12-18T04:42:01Z",
+   "last_checked_at": "2026-12-18T04:49:28Z",
+   "last_success_at": "2026-12-18T04:49:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2822,31 +2654,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 4
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 75,
+   "runs": 76,
    "failed": 6,
    "new_items": 1
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
@@ -2858,19 +2690,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   }
