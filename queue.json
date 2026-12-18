@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:05:17Z",
+ "generated_at": "2026-12-18T18:11:25Z",
  "fr": [
   {
    "document_number": "2026-26009",
@@ -288,6 +288,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "e04beacbdbe5eb76ad663371b21480b8b831e9c6",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70709133 - December 24, 2026 CBP Holiday for Payments",
+   "body": "Cargo Systems Messaging Service CSMS # 70709133 - December 24, 2026 CBP Holiday for Payments The President has signed an Executive Order designating Thursday, December 24, 2026, as a Federal Holiday. Any entries previously transmitted with a statement print date of 12/24/26 will still print on that day, but payment will not be due until 12/28/26. Filers who wish to change the payment print date from 12/24/26 for previously transmitted summaries may do so at their discretion. If you have any questions, please contact your assigned Client Representative.",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436ef8d",
+   "seen": "2026-12-18T18:03:02Z",
+   "title_zh": "CSMS #70709133：2026年12月24日 CBP 付款假日",
+   "abstract_zh": "总统已经签署了行政令号协议指定2026年12月24日（星期四）号为联邦假日以前以12/24/26对帐单打印日期传送的任何条目仍会在当天打印,但直到12/28/26才到期付款。希望将先前发送摘要的付款打印日期从12/24/26改为12/24/26的申报人可自行决定。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "27fa0472c6f20aa99d60644a39e1e9f9aa068a87",
    "doc_kind": "itc_case",
