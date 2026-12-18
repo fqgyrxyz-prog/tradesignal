@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:16:24Z",
+ "generated_at": "2026-12-18T21:42:48Z",
  "recent_items_72h": [
   {
    "item_id": "e1d7b504a4282786caada11a5c875fde153d5448",
@@ -662,6 +662,18 @@
  ],
  "recent_fr_72h": [
   {
+   "document_number": "2026-26073",
+   "title": "Defense Priorities and Allocations System Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+   "trade_relevant": 1,
+   "status": "pi_special",
+   "pi_first_seen_at": "2026-12-18T21:30:56Z",
+   "published_at": null,
+   "title_zh": "国防优先事项和分配制度指令、可回收关键矿物和材料分配命令和附加要求;校正",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-26073.pdf"
+  },
+  {
    "document_number": "2026-26009",
    "title": "Additions and Revisions to the Entity List",
    "trade_relevant": 1,
@@ -1315,8 +1327,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T21:16:15Z",
-   "last_success_at": "2026-12-18T21:16:15Z",
+   "last_checked_at": "2026-12-18T21:42:38Z",
+   "last_success_at": "2026-12-18T21:42:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1324,8 +1336,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T21:12:14Z",
-   "last_success_at": "2026-12-18T21:12:14Z",
+   "last_checked_at": "2026-12-18T21:36:51Z",
+   "last_success_at": "2026-12-18T21:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1342,8 +1354,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T21:12:10Z",
-   "last_success_at": "2026-12-18T21:12:10Z",
+   "last_checked_at": "2026-12-18T21:36:48Z",
+   "last_success_at": "2026-12-18T21:36:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1351,8 +1363,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T21:12:13Z",
-   "last_success_at": "2026-12-18T21:12:13Z",
+   "last_checked_at": "2026-12-18T21:36:49Z",
+   "last_success_at": "2026-12-18T21:36:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1360,8 +1372,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T21:12:02Z",
-   "last_success_at": "2026-12-18T21:12:02Z",
+   "last_checked_at": "2026-12-18T21:36:40Z",
+   "last_success_at": "2026-12-18T21:36:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1369,8 +1381,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T21:00:56Z",
-   "last_success_at": "2026-12-18T21:00:56Z",
+   "last_checked_at": "2026-12-18T21:30:56Z",
+   "last_success_at": "2026-12-18T21:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1378,8 +1390,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T21:16:16Z",
-   "last_success_at": "2026-12-18T21:16:16Z",
+   "last_checked_at": "2026-12-18T21:42:39Z",
+   "last_success_at": "2026-12-18T21:42:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1396,8 +1408,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T21:16:17Z",
-   "last_success_at": "2026-12-18T21:16:17Z",
+   "last_checked_at": "2026-12-18T21:42:40Z",
+   "last_success_at": "2026-12-18T21:42:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1405,8 +1417,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T21:16:17Z",
-   "last_success_at": "2026-12-18T21:16:17Z",
+   "last_checked_at": "2026-12-18T21:42:40Z",
+   "last_success_at": "2026-12-18T21:42:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1484,23 +1496,23 @@
    "source_id": "US-FR-PI",
    "runs": 56,
    "failed": 0,
-   "new_items": 19
+   "new_items": 20
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   }
@@ -1519,7 +1531,7 @@
    "n": 2
   }
  ],
- "new_fr_24h": 19,
+ "new_fr_24h": 20,
  "zh_items_7d_untranslated": [],
  "zh_fr_7d_by_method": [
   {
@@ -1528,7 +1540,7 @@
   },
   {
    "zh_method": "mt:opus-mt-en-zh",
-   "n": 17
+   "n": 18
   },
   {
    "zh_method": "rule",
