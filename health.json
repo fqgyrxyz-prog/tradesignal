@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-18T07:41:44Z",
+ "generated_at": "2026-12-18T08:03:56Z",
  "recent_items_72h": [
+  {
+   "item_id": "27fa0472c6f20aa99d60644a39e1e9f9aa068a87",
+   "source_id": "US-ITC-FR",
+   "doc_kind": "itc_case",
+   "title": "USITC 337-TA-1531 (Section 337): Certain Handheld Three Dimensional (“3D”) Drawing Devices",
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25779/certain-handheld-three-dimensional-3d-drawing-devices-notice-of-institution-of-investigation",
+   "published_at": "2026-12-18",
+   "first_seen_at": "2026-12-18T08:03:43Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "USITC 新立案 337-TA-1531（337 调查立案）：Certain Handheld Three Dimensional (“3D”) Drawing Devices",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "c9bd2c75791c2154f8fd06e0a8a34a4163b776d9",
+   "source_id": "US-ITC-FR",
+   "doc_kind": "itc_case",
+   "title": "USITC 337-TA-1532 (Section 337): Certain Organ Preservation Systems and Components Thereof",
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25776/certain-organ-preservation-systems-and-components-thereof-notice-of-institution-of-investigation",
+   "published_at": "2026-12-18",
+   "first_seen_at": "2026-12-18T08:03:43Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "USITC 新立案 337-TA-1532（337 调查立案）：Certain Organ Preservation Systems and Components Thereof",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "a20db70f2c02b25786ba2c7cf8db2261ac33864e",
    "source_id": "US-CIT-SLIP",
@@ -2097,8 +2125,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T07:41:34Z",
-   "last_success_at": "2026-12-18T07:41:34Z",
+   "last_checked_at": "2026-12-18T08:03:42Z",
+   "last_success_at": "2026-12-18T08:03:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2106,8 +2134,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T07:36:57Z",
-   "last_success_at": "2026-12-18T07:36:57Z",
+   "last_checked_at": "2026-12-18T07:58:42Z",
+   "last_success_at": "2026-12-18T07:58:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2124,8 +2152,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T07:36:54Z",
-   "last_success_at": "2026-12-18T07:36:54Z",
+   "last_checked_at": "2026-12-18T07:58:40Z",
+   "last_success_at": "2026-12-18T07:58:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2133,8 +2161,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T07:36:56Z",
-   "last_success_at": "2026-12-18T07:36:56Z",
+   "last_checked_at": "2026-12-18T07:58:42Z",
+   "last_success_at": "2026-12-18T07:58:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2142,8 +2170,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T07:36:47Z",
-   "last_success_at": "2026-12-18T07:36:47Z",
+   "last_checked_at": "2026-12-18T07:58:32Z",
+   "last_success_at": "2026-12-18T07:58:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2151,8 +2179,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T07:30:56Z",
-   "last_success_at": "2026-12-18T07:30:56Z",
+   "last_checked_at": "2026-12-18T08:00:56Z",
+   "last_success_at": "2026-12-18T08:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2160,8 +2188,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T07:41:35Z",
-   "last_success_at": "2026-12-18T07:41:35Z",
+   "last_checked_at": "2026-12-18T08:03:43Z",
+   "last_success_at": "2026-12-18T08:03:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2178,8 +2206,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T07:41:36Z",
-   "last_success_at": "2026-12-18T07:41:36Z",
+   "last_checked_at": "2026-12-18T08:03:45Z",
+   "last_success_at": "2026-12-18T08:03:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2187,8 +2215,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T07:41:35Z",
-   "last_success_at": "2026-12-18T07:41:35Z",
+   "last_checked_at": "2026-12-18T08:03:44Z",
+   "last_success_at": "2026-12-18T08:03:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2278,7 +2306,7 @@
    "source_id": "US-ITC-FR",
    "runs": 76,
    "failed": 0,
-   "new_items": 0
+   "new_items": 2
   },
   {
    "source_id": "US-USTR-PRESS",
@@ -2305,6 +2333,10 @@
   {
    "doc_kind": "customs_bulletin",
    "n": 4
+  },
+  {
+   "doc_kind": "itc_case",
+   "n": 2
   }
  ],
  "new_fr_24h": 25,

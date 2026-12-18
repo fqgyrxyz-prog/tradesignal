@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T07:41:43Z",
+ "generated_at": "2026-12-18T08:03:56Z",
  "fr": [
   {
    "document_number": "2026-25746",
@@ -378,6 +378,30 @@
   }
  ],
  "items": [
+  {
+   "item_id": "27fa0472c6f20aa99d60644a39e1e9f9aa068a87",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC 337-TA-1531 (Section 337): Certain Handheld Three Dimensional (“3D”) Drawing Devices",
+   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 6, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of WobbleWorks, Inc. of New York, New York. Supplements to the complaint were filed on November 20, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain handheld three dimensional (\"3D\") drawing devices by reason of the infringement of certain claims of U.S. Patent No. 9,731,444 (\"the '444 patent\"); U.S. Patent No. 10,792,850 (\"the '850 patent\"); U.S. Patent No. 11,446,852 (\"the '852 patent\"); U.S. Patent No. 11,766,819 (\"the '819 patent\"); and U.S. Patent No. 12,280,529 (\"the '529 patent\"). The complaint further alleges that an industry in the United States exists as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and a cease and desist order.",
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25779/certain-handheld-three-dimensional-3d-drawing-devices-notice-of-institution-of-investigation",
+   "seen": "2026-12-18",
+   "title_zh": "USITC 新立案 337-TA-1531（337 调查立案）：Certain Handheld Three Dimensional (“3D”) Drawing Devices",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "c9bd2c75791c2154f8fd06e0a8a34a4163b776d9",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC 337-TA-1532 (Section 337): Certain Organ Preservation Systems and Components Thereof",
+   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 6, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Paragonix Technologies, Inc. of Waltham, Massachusetts. A letter supplementing the complaint was filed on November 27, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain organ preservation systems and components thereof by reason of the infringement of certain claims of U.S. Patent No. 12,543,729 (\"the '729 patent\"); U.S. Patent No. 12,557,806 (\"the '806 patent\"); U.S. Patent No. 12,564,187 (\"the '187 patent\"); U.S. Patent No. 12,610,943 (\"the '943 patent\"); U.S. Patent No. 12,660,813 (\"the '813 patent\"); and U.S. Patent No. 12,740,557 (\"the '557 patent\"). The complaint, as supplemented, further alleges that an industry in the United States exists or is in the process of being established as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and a cease and desist order.",
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25776/certain-organ-preservation-systems-and-components-thereof-notice-of-institution-of-investigation",
+   "seen": "2026-12-18",
+   "title_zh": "USITC 新立案 337-TA-1532（337 调查立案）：Certain Organ Preservation Systems and Components Thereof",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "eeb128649ba27b4b9e64e9052ab09862785874f5",
    "doc_kind": "csms",
