@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:11:49Z",
+ "generated_at": "2026-12-18T11:40:39Z",
  "recent_items_72h": [
   {
    "item_id": "27fa0472c6f20aa99d60644a39e1e9f9aa068a87",
@@ -41,7 +41,7 @@
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-154：Mosaic Co. 诉 美国",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "d2c862a03da65c00e88ce1e45c37502b25024a02",
@@ -53,9 +53,9 @@
    "first_seen_at": "2026-12-17T20:40:24Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70701108：资料:配额公告 27-104 2027 CAFTA-DR 农业配额",
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-104：2027 年度 CAFTA-DR Agricultural Quotas。具体配额数量和适用条件见原文。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70701108：配额公告 27-104：2027 年度 CAFTA-DR 农产品配额",
+   "abstract_zh": "CBP 已发布配额公告 27-104（2027 年度 CAFTA-DR 农产品配额）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "1d7147068918d9c49a1b1c3fc97f7a2ff4b28062",
@@ -67,9 +67,9 @@
    "first_seen_at": "2026-12-17T20:34:51Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70701053：资料:配额公告 27-508 2027 英国汽车1和2 关税配额",
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-508：2027 年度 United Kingdom Automobile Quarter 1 and Quarter 2 Tariff Rate Quota。具体配额数量和适用条件见原文。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70701053：配额公告 27-508：2027 年度英国汽车第一季度和第二季度关税配额",
+   "abstract_zh": "CBP 已发布配额公告 27-508（2027 年度英国汽车第一季度和第二季度关税配额）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "eeb128649ba27b4b9e64e9052ab09862785874f5",
@@ -81,9 +81,9 @@
    "first_seen_at": "2026-12-17T19:37:03Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": "最新的自动化商业环境（ACE）开发与部署计划号资料现载于第CBP.gov号,请注意,这是一个概念性的时间表,可能会有变化。",
-   "zh_method": "failed"
+   "title_zh": "CSMS #70698098：更新版 ACE 开发与部署时间表已发布于 CBP.gov/ACE",
+   "abstract_zh": "更新后的自动化商业环境（ACE）开发与部署时间表已在 CBP.gov 发布。该时间表为示意性时间表，可能变更；ACE 部署的最新信息见 CBP.gov/ACE。",
+   "zh_method": "claude"
   },
   {
    "item_id": "6e385c5adb704d47a547cff9cbe464d41bfcc440",
@@ -96,8 +96,8 @@
    "relevance": 0.6,
    "status": "active",
    "title_zh": "海关公报 第 60 卷第 41 期（2026年12月16日）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "abstract_zh": "本期刊登 3 项 CBP 通知：延长对玻利维亚考古和民族学材料实施的进口限制（最终规则）；延长关于供应链可见性的强化进口披露事项的评论期；撤销三份关于玻璃冷萃咖啡壶及带不锈钢滤网或滤芯的茶壶税则归类的裁定函并撤销相关待遇。",
+   "zh_method": "claude"
   },
   {
    "item_id": "7918e3c1864f06653f59f798d869191be02a9034",
@@ -109,9 +109,9 @@
    "first_seen_at": "2026-12-17T16:06:55Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "海关公报 60-41：延长对玻利维亚考古和民族学材料实施的进口限制",
+   "abstract_zh": "最终规则。CBP 修订其法规，将对多民族玻利维亚国（Bolivia）某些类别考古和民族学材料的进口限制延长至2031年12月4日。该限制最初由财政部决定（T.D.）01–86 实施，最近一次由 CBP Decision 21–18 延长。",
+   "zh_method": "claude"
   },
   {
    "item_id": "824356959b46e98f6e11a1c934d3d65bd320dd30",
@@ -123,9 +123,9 @@
    "first_seen_at": "2026-12-17T16:06:55Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "海关公报 60-41：供应链可见性强化进口披露；延长评论期",
+   "abstract_zh": "拟议规则制定预先通知（ANPRM）；延长评论期。CBP 将关于供应链可见性的 ANPRM 评论期再延长 45 天：该 ANPRM 于2026年9月2日在联邦公报发布，原评论截止日期为2026年12月1日，现延长至2027年1月15日。",
+   "zh_method": "claude"
   },
   {
    "item_id": "5fade5f5831e6a80ee6ba88db3803820bdafb6d5",
@@ -137,9 +137,9 @@
    "first_seen_at": "2026-12-17T16:06:55Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "海关公报 60-41：撤销三份裁定函及撤销相关待遇（Glass Cold Brew Coffee Maker and Teapots with Stainless Steel Filters or Infusers的税则归类）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "海关公报 60-41：撤销三份裁定函及相关待遇（玻璃冷萃咖啡壶及带不锈钢滤网或滤芯的茶壶的税则归类）",
+   "abstract_zh": "根据经修订的《1930年关税法》第 625(c) 条（19 U.S.C. § 1625(c)），CBP 撤销三份关于玻璃冷萃咖啡壶及带不锈钢滤网或滤芯的茶壶在《美国协调关税表》（HTSUS）下税则归类的裁定函，并撤销此前对实质相同交易给予的任何相关待遇。拟议撤销通知刊登于2025年12月17日海关公报第 59 卷第 47 期，共收到一份评论。裁定函编号和税号见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "b90c778f5e6db95f24c05168be42230576afcf15",
@@ -696,9 +696,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自韩国的耐腐蚀钢材",
-   "abstract_zh": "欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "rule",
+   "title_zh": "来自韩国的耐腐蚀钢材（反倾销 A-580-878／反补贴 C-580-879）",
+   "abstract_zh": "美国商务部在反规避调查中初步认定：在泰国使用韩国生产的冷轧钢材完成加工的某些耐腐蚀钢材进口产品，规避了对来自韩国的耐腐蚀钢材的反倾销税令和反补贴税令（案号 A-580-878、C-580-879）。商务部欢迎利害关系方就该初步裁定提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25746.pdf"
   },
   {
@@ -708,9 +708,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自墨西哥的床垫",
-   "abstract_zh": "商务部同时撤销对 2 家公司的复审。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "rule",
+   "title_zh": "来自墨西哥的床垫（反倾销 A-201-859）",
+   "abstract_zh": "美国商务部公布对来自墨西哥的床垫反倾销税令行政复审初步结果（案号 A-201-859）：初步认定 Ureblock S.A. de C.V. 与 Espumas de Oriente S.A. de C.V.（合称 Ureblock）在复审期（2024年3月1日至2025年8月30日）内以低于正常价值的价格销售涉案产品；初步认定 Kuka Sleep, S.A. de C.V.（Kuka）在复审期内未进行真实（bona fide）销售。商务部同时撤销对 2 家公司的复审，欢迎利害关系方就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25747.pdf"
   },
   {
@@ -720,9 +720,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自日本的非定向电气钢铁（Non-Oriented Electrical Steel）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自日本的无取向电工钢（反倾销 A-588-872）",
+   "abstract_zh": "美国商务部撤销对来自日本的无取向电工钢的反倾销行政复审（案号 A-588-872），理由是唯一受复审应诉方 Nippon Steel Corporation（NSC）在复审期（2023年12月1日至2024年11月30日）内未进行真实（bona fide）销售。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25748.pdf"
   },
   {
@@ -732,9 +732,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自中国的钢制货架及其零部件（Steel Racks and Parts Thereof）",
-   "abstract_zh": "商务部同时撤销对 6 家公司的复审。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自中国的某些钢制货架及其零部件（反倾销 A-570-088）",
+   "abstract_zh": "美国商务部公布对来自中国的某些钢制货架及其零部件的反倾销行政复审初步结果（案号 A-570-088）：初步认定 Jiangsu JISE Intelligent Storage Equipment Co., Ltd.（JISE）及被合并认定的实体 Jiangsu Nova Intelligent Logistics Equipment Co., Ltd./Nanjing Jinshidai Storage Equipment Co., Ltd./Hebei Nova Intelligent Logistics Equipment Co., Ltd.（合称 Nova）在复审期（2024年9月1日至2025年8月31日）内以低于正常价值的价格销售涉案产品。商务部同时撤销对 6 家公司的复审，欢迎利害关系方就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25749.pdf"
   },
   {
@@ -744,9 +744,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自西班牙的甲基硫磷（Methionine）",
-   "abstract_zh": "欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自西班牙的蛋氨酸（反倾销 A-469-822）",
+   "abstract_zh": "美国商务部公布对来自西班牙的蛋氨酸的反倾销行政复审初步结果（案号 A-469-822）：初步认定唯一强制应诉方 Adisseo España S.A.（Adisseo España）在复审期（2024年9月1日至2025年8月31日）内以低于正常价值的价格销售涉案产品。商务部欢迎利害关系方就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25750.pdf"
   },
   {
@@ -756,9 +756,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "某些器官保护系统及其部件",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "某些器官保存系统及其部件（337-TA-1532，立案）",
+   "abstract_zh": "USITC 发布 337 调查通知（案号 337-TA-1532）：马萨诸塞州 Waltham 的 Paragonix Technologies, Inc. 于2026年11月6日依据经修订的《1930年关税法》第 337 条向 USITC 提交申诉，并于2026年11月27日提交补充函。申诉指控某些器官保存系统及其部件的进口、为进口而销售及进口后在美国境内销售侵犯美国专利 12,543,729 号、12,557,806 号、12,564,187 号、12,610,943 号、12,660,813 号和 12,740,557 号的若干权利要求，并称相关美国国内产业已经存在或正在建立。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25776.pdf"
   },
   {
@@ -768,9 +768,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "某些手持设备三维绘图设备",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "某些手持式三维绘图设备（337-TA-1531，立案）",
+   "abstract_zh": "USITC 发布 337 调查通知（案号 337-TA-1531）：纽约州纽约市的 WobbleWorks, Inc. 于2026年11月6日依据经修订的《1930年关税法》第 337 条提交申诉，并于2026年11月20日提交补充材料，指控某些手持式三维（3D）绘图设备的进口、为进口而销售及进口后在美国境内销售侵犯美国专利 9,731,444 号、10,792,850 号、11,446,852 号、11,766,819 号和 12,280,529 号的若干权利要求，并称相关美国国内产业已经存在。申诉方请求 USITC 立案调查，并在调查后发布有限排除令和禁止令（cease and desist order）。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25779.pdf"
   },
   {
@@ -780,9 +780,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国海岸贸易使用外国建造的小客轮:S/V Kitabu",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "外国建造小型客船用于美国沿海贸易：S/V Kitabu",
+   "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 S/V Kitabu 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25802.pdf"
   },
   {
@@ -792,9 +792,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国海岸贸易中外国建造的小客轮的使用:M/V Tranquilo",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "外国建造小型客船用于美国沿海贸易：M/V Tranquilo",
+   "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V Tranquilo 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25803.pdf"
   },
   {
@@ -804,9 +804,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国海岸贸易使用外国建造的小客轮:S/V撤离计划",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "外国建造小型客船用于美国沿海贸易：S/V Exit Plan",
+   "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 S/V Exit Plan 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25804.pdf"
   },
   {
@@ -816,9 +816,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国海岸贸易中外国建造的小客轮的使用:M/V My Nordlys",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "外国建造小型客船用于美国沿海贸易：M/V My Nordlys",
+   "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V My Nordlys 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25806.pdf"
   },
   {
@@ -828,9 +828,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国海岸贸易使用外国建造的小客轮:M/V采集器",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "外国建造小型客船用于美国沿海贸易：M/V Harvester",
+   "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V Harvester 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25808.pdf"
   },
   {
@@ -840,9 +840,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国海岸贸易使用外国建造的小客轮:M/V Dralion",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "外国建造小型客船用于美国沿海贸易：M/V Dralion",
+   "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V Dralion 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25809.pdf"
   },
   {
@@ -853,8 +853,8 @@
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
    "title_zh": "制裁行动",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "abstract_zh": "美国财政部海外资产控制办公室（OFAC）公布已被列入特别指定国民和被封锁人员清单（SDN 清单）的一名或多名人员的名称，依据是 OFAC 认定其满足一项或多项适用的法律标准。上述人员受美国管辖的全部财产及财产权益均被封锁，美国人一般被禁止与其进行交易。具体名单见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25813.pdf"
   },
   {
@@ -864,9 +864,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "failed",
+   "title_zh": "用于计算海关关税逾期欠款及退款利息的季度 IRS 利率",
+   "abstract_zh": "美国海关与边境保护局（CBP）通知，用于计算海关关税逾期欠款（少缴）和退款（多缴）利息的季度美国国税局（IRS）利率将较上一季度上调。自2027年1月1日起的日历季度，少缴利率对公司和非公司均为 8%；多缴利率对非公司为 8%，对公司为 7%。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25815.pdf"
   },
   {
@@ -876,9 +876,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国海岸贸易使用外国建造的小客轮:M/V 南方",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "外国建造小型客船用于美国沿海贸易：M/V The South",
+   "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V The South 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25819.pdf"
   },
   {
@@ -888,9 +888,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国海岸贸易使用外国建造的小客轮:S/V Kairos",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "外国建造小型客船用于美国沿海贸易：S/V Kairos",
+   "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 S/V Kairos 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25820.pdf"
   },
   {
@@ -900,9 +900,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国海岸贸易使用外国建造的小客轮:M/VExcalibur",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "外国建造小型客船用于美国沿海贸易：M/V Excalibur",
+   "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V Excalibur 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25821.pdf"
   },
   {
@@ -912,9 +912,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国海岸贸易使用外国建造的小客轮:M/V R和R",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "外国建造小型客船用于美国沿海贸易：M/V R and R",
+   "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V R and R 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25824.pdf"
   },
   {
@@ -924,9 +924,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自日本的铝制平版印刷版",
-   "abstract_zh": "欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "rule",
+   "title_zh": "来自日本的铝制平版印刷版（反倾销 A-588-881）",
+   "abstract_zh": "美国商务部公布对来自日本的铝制平版印刷版的反倾销行政复审初步结果（案号 A-588-881）：初步认定 Fujifilm Corporation 在复审期（2024年5月1日至2025年10月31日）内以低于正常价值的价格销售涉案产品。商务部欢迎利害关系方就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25833.pdf"
   },
   {
@@ -936,9 +936,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自奥地利的铬（Strontium Chromate）",
-   "abstract_zh": "美国商务部正在修正涉案产品（Strontium Chromate from Austria）相关复审的最终结果，以更正计算或文书性错误（ministerial errors）；复审期为2023年11月1日至2024年10月31日。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自奥地利的铬酸锶（反倾销 A-433-813）",
+   "abstract_zh": "美国商务部修正对来自奥地利的铬酸锶反倾销税令行政复审的最终结果（案号 A-433-813），以更正一项计算或文书性错误（ministerial error）。复审期为2023年11月1日至2024年10月31日。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25834.pdf"
   },
   {
@@ -948,9 +948,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "特基耶共和国的铝箔人",
-   "abstract_zh": "美国商务部正在修正特基耶共和国的铝箔人相关复审的最终结果，以更正计算或文书性错误（ministerial errors）；复审期为2023年11月1日至2024年10月31日。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自土耳其的某些铝箔（反倾销 A-489-844）",
+   "abstract_zh": "美国商务部修正对来自土耳其的某些铝箔反倾销税令行政复审的最终结果（案号 A-489-844），以更正一项计算或文书性错误（ministerial error）。复审期为2023年11月1日至2024年10月31日。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25835.pdf"
   },
   {
@@ -960,9 +960,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自韩国的Superabsorbent 聚合器（Superabsorbent Polymers）",
-   "abstract_zh": "欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自韩国的某些高吸水性聚合物（反倾销 A-580-914）",
+   "abstract_zh": "美国商务部公布对来自韩国的某些高吸水性聚合物（SAP）反倾销税令行政复审初步结果（案号 A-580-914）：复审期为2024年12月1日至2025年11月30日，初步认定 LG Chem, Ltd.（LGC）在复审期内未以低于正常价值的价格销售涉案产品。商务部欢迎利害关系方就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25837.pdf"
   },
   {
@@ -972,9 +972,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "生产活动授权:双盘唱片公司、外贸区297、Lufkin、TX",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "生产活动授权：Twin Disc, Inc.，第 297 号对外贸易区，得克萨斯州 Lufkin",
+   "abstract_zh": "对外贸易区委员会（Foreign-Trade Zones Board）发布通知，涉及 Twin Disc, Inc. 在得克萨斯州 Lufkin 第 297 号对外贸易区的生产活动授权。授权范围和条件见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25838.pdf"
   },
   {
@@ -984,9 +984,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自印度的不可再充填的钢铁个气瓶（Non-Refillable Steel Cylinders）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自印度的某些不可再充装钢瓶（反倾销 A-533-912）",
+   "abstract_zh": "美国商务部公布对来自印度的某些不可再充装钢瓶的反倾销行政复审最终结果（案号 A-533-912），认定受复审的生产商／出口商在复审期（2023年12月1日至2025年5月31日）内以低于正常价值的价格销售涉案产品。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-25839.pdf"
   },
   {
@@ -1187,8 +1187,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T11:11:39Z",
-   "last_success_at": "2026-12-18T11:11:39Z",
+   "last_checked_at": "2026-12-18T11:40:28Z",
+   "last_success_at": "2026-12-18T11:40:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1196,8 +1196,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T11:07:00Z",
-   "last_success_at": "2026-12-18T11:07:00Z",
+   "last_checked_at": "2026-12-18T11:36:51Z",
+   "last_success_at": "2026-12-18T11:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1214,8 +1214,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T11:06:58Z",
-   "last_success_at": "2026-12-18T11:06:58Z",
+   "last_checked_at": "2026-12-18T11:36:48Z",
+   "last_success_at": "2026-12-18T11:36:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1223,17 +1223,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T11:06:59Z",
-   "last_success_at": "2026-12-18T10:41:55Z",
-   "consecutive_failures": 1,
+   "last_checked_at": "2026-12-18T11:36:50Z",
+   "last_success_at": "2026-12-18T11:36:50Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T11:06:50Z",
-   "last_success_at": "2026-12-18T11:06:50Z",
+   "last_checked_at": "2026-12-18T11:36:41Z",
+   "last_success_at": "2026-12-18T11:36:41Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1241,8 +1241,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T11:00:56Z",
-   "last_success_at": "2026-12-18T11:00:56Z",
+   "last_checked_at": "2026-12-18T11:30:55Z",
+   "last_success_at": "2026-12-18T11:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1250,8 +1250,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T11:11:39Z",
-   "last_success_at": "2026-12-18T11:11:39Z",
+   "last_checked_at": "2026-12-18T11:40:29Z",
+   "last_success_at": "2026-12-18T11:40:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1268,8 +1268,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T11:11:41Z",
-   "last_success_at": "2026-12-18T11:11:41Z",
+   "last_checked_at": "2026-12-18T11:40:31Z",
+   "last_success_at": "2026-12-18T11:40:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1277,8 +1277,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T11:11:41Z",
-   "last_success_at": "2026-12-18T11:11:41Z",
+   "last_checked_at": "2026-12-18T11:40:30Z",
+   "last_success_at": "2026-12-18T11:40:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1331,42 +1331,36 @@
    "started_at": "2026-12-17T17:07:03Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-17T11:14:21Z",
-   "error_type": "ValueError",
-   "error_detail": "CIT page: slip-opinion table header not found"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 76,
+   "runs": 75,
    "failed": 1,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 4
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 76,
-   "failed": 8,
+   "runs": 75,
+   "failed": 7,
    "new_items": 1
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
@@ -1378,19 +1372,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   }
@@ -1414,34 +1408,11 @@
   }
  ],
  "new_fr_24h": 25,
- "zh_items_7d_untranslated": [
-  {
-   "doc_kind": "csms",
-   "zh_method": "failed",
-   "n": 1
-  },
-  {
-   "doc_kind": "customs_bulletin",
-   "zh_method": "editor",
-   "n": 2
-  }
- ],
+ "zh_items_7d_untranslated": [],
  "zh_fr_7d_by_method": [
   {
    "zh_method": "claude",
-   "n": 39
-  },
-  {
-   "zh_method": "failed",
-   "n": 1
-  },
-  {
-   "zh_method": "mt:opus-mt-en-zh",
-   "n": 21
-  },
-  {
-   "zh_method": "rule",
-   "n": 3
+   "n": 64
   }
  ]
 }
