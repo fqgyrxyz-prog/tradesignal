@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:42:22Z",
+ "generated_at": "2026-12-18T14:13:09Z",
  "recent_items_72h": [
   {
    "item_id": "27fa0472c6f20aa99d60644a39e1e9f9aa068a87",
@@ -648,274 +648,490 @@
  ],
  "recent_fr_72h": [
   {
+   "document_number": "2026-25859",
+   "title": "Sanctions Action",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "制裁行动",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25859.pdf"
+  },
+  {
+   "document_number": "2026-25897",
+   "title": "Imports: Fresh Mamey Sapote Fruit From Mexico into the Continental United States",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "进口:墨西哥年到美国大陆的新鲜马梅萨波特水果",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25897.pdf"
+  },
+  {
+   "document_number": "2026-25898",
+   "title": "Imports: Fresh Mombin Fruit from Mexico into the Continental United States",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "进口:墨西哥年到美国大陆的新鲜Mombin水果",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25898.pdf"
+  },
+  {
+   "document_number": "2026-25903",
+   "title": "Export Administration Regulations: Combined Space Reform",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "出口管理条例:联合空间改革",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25903.pdf"
+  },
+  {
+   "document_number": "2026-25916",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Wood Mouldings and Millwork Products from the People's Republic of China; Correction",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "中国起中的木线条及木制品起;更正",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25916.pdf"
+  },
+  {
+   "document_number": "2026-25917",
+   "title": "Sales at Less Than Fair Value; Determinations, Investigations, etc.: Perfluoroalkoxy Alkane from India",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自印度的全氟烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基烷基苯（Perfluoroalkoxy Alkane）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25917.pdf"
+  },
+  {
+   "document_number": "2026-25918",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Activated Carbon from the People's Republic of China",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自中国的活性碳（Activated Carbon）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25918.pdf"
+  },
+  {
+   "document_number": "2026-25919",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Citric Acid and Certain Citrate Salts from Belgium",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自比利时的柠檬酸及某些柠檬酸盐",
+   "abstract_zh": null,
+   "zh_method": "rule",
+   "url": "https://public-inspection.federalregister.gov/2026-25919.pdf"
+  },
+  {
+   "document_number": "2026-25920",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Brass Rod from Brazil",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自巴西的黄铜棒",
+   "abstract_zh": null,
+   "zh_method": "rule",
+   "url": "https://public-inspection.federalregister.gov/2026-25920.pdf"
+  },
+  {
+   "document_number": "2026-25933",
+   "title": "Complaint",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "申诉",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25933.pdf"
+  },
+  {
+   "document_number": "2026-25934",
+   "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Mammography Systems with Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "某些乳房造影系统,包括X射线管,具有焦点补偿技术和其中的部件",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25934.pdf"
+  },
+  {
+   "document_number": "2026-25951",
+   "title": "Proposed Production Activity: Unimacts Co., Foreign-Trade Zone 265, Conroe, TX",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "拟议生产活动:Unimacts Co.,外贸区265,Conroe,TX",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25951.pdf"
+  },
+  {
+   "document_number": "2026-25954",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Paper File Folders from the People's Republic of China",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自中国的纸张文件文件夹（Paper File Folders）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25954.pdf"
+  },
+  {
+   "document_number": "2026-25956",
+   "title": "Proposed Production Activity: Traxys North America, Foreign-Trade Zone 31, Granite City, IL",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "拟议生产活动:北美Traxys,外贸区31,格拉尼特市,IL",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25956.pdf"
+  },
+  {
+   "document_number": "2026-25957",
+   "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Wireless Communication Devices and Components Thereof",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "某些无线通信设备和部件",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25957.pdf"
+  },
+  {
+   "document_number": "2026-25958",
+   "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Potassium Phosphate Salts from China",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自中国的磷酸钾盐（Potassium Phosphate Salts）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25958.pdf"
+  },
+  {
+   "document_number": "2026-25960",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Freight Rail Couplers and Parts Thereof from Mexico",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自墨西哥的铁路加工厂及其零部件（Freight Rail Couplers and Parts Thereof）",
+   "abstract_zh": "商务部同时撤销对 22 家公司的复审。欢迎利害关系方就上述结果提交评论。",
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25960.pdf"
+  },
+  {
+   "document_number": "2026-25962",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes from Mexico",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-18T13:45:55Z",
+   "published_at": null,
+   "title_zh": "来自墨西哥的重圆矩形焊接碳钢铁管和管（Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-25962.pdf"
+  },
+  {
    "document_number": "2026-25746",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Corrosion-Resistant Steel Products from the Republic of Korea",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "来自韩国的耐腐蚀钢材（反倾销 A-580-878／反补贴 C-580-879）",
    "abstract_zh": "美国商务部在反规避调查中初步认定：在泰国使用韩国生产的冷轧钢材完成加工的某些耐腐蚀钢材进口产品，规避了对来自韩国的耐腐蚀钢材的反倾销税令和反补贴税令（案号 A-580-878、C-580-879）。商务部欢迎利害关系方就该初步裁定提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25746.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25746/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-preliminary-affirmative"
   },
   {
    "document_number": "2026-25747",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Mattresses from Mexico",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "来自墨西哥的床垫（反倾销 A-201-859）",
    "abstract_zh": "美国商务部公布对来自墨西哥的床垫反倾销税令行政复审初步结果（案号 A-201-859）：初步认定 Ureblock S.A. de C.V. 与 Espumas de Oriente S.A. de C.V.（合称 Ureblock）在复审期（2024年3月1日至2025年8月30日）内以低于正常价值的价格销售涉案产品；初步认定 Kuka Sleep, S.A. de C.V.（Kuka）在复审期内未进行真实（bona fide）销售。商务部同时撤销对 2 家公司的复审，欢迎利害关系方就初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25747.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25747/mattresses-from-mexico-preliminary-results-and-rescission-in-part-of-antidumping-duty-administrative"
   },
   {
    "document_number": "2026-25748",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Non-Oriented Electrical Steel from Japan",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "来自日本的无取向电工钢（反倾销 A-588-872）",
    "abstract_zh": "美国商务部撤销对来自日本的无取向电工钢的反倾销行政复审（案号 A-588-872），理由是唯一受复审应诉方 Nippon Steel Corporation（NSC）在复审期（2023年12月1日至2024年11月30日）内未进行真实（bona fide）销售。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25748.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25748/non-oriented-electrical-steel-from-japan-final-results-and-rescission-of-antidumping-duty"
   },
   {
    "document_number": "2026-25749",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Steel Racks and Parts Thereof from the People's Republic of China",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "来自中国的某些钢制货架及其零部件（反倾销 A-570-088）",
    "abstract_zh": "美国商务部公布对来自中国的某些钢制货架及其零部件的反倾销行政复审初步结果（案号 A-570-088）：初步认定 Jiangsu JISE Intelligent Storage Equipment Co., Ltd.（JISE）及被合并认定的实体 Jiangsu Nova Intelligent Logistics Equipment Co., Ltd./Nanjing Jinshidai Storage Equipment Co., Ltd./Hebei Nova Intelligent Logistics Equipment Co., Ltd.（合称 Nova）在复审期（2024年9月1日至2025年8月31日）内以低于正常价值的价格销售涉案产品。商务部同时撤销对 6 家公司的复审，欢迎利害关系方就初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25749.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25749/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-preliminary-results-and"
   },
   {
    "document_number": "2026-25750",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Methionine from Spain",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "来自西班牙的蛋氨酸（反倾销 A-469-822）",
    "abstract_zh": "美国商务部公布对来自西班牙的蛋氨酸的反倾销行政复审初步结果（案号 A-469-822）：初步认定唯一强制应诉方 Adisseo España S.A.（Adisseo España）在复审期（2024年9月1日至2025年8月31日）内以低于正常价值的价格销售涉案产品。商务部欢迎利害关系方就初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25750.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25750/methionine-from-spain-preliminary-results-of-antidumping-duty-administrative-review-2024-2025"
   },
   {
    "document_number": "2026-25776",
    "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Organ Preservation Systems and Components Thereof",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "某些器官保存系统及其部件（337-TA-1532，立案）",
    "abstract_zh": "USITC 发布 337 调查通知（案号 337-TA-1532）：马萨诸塞州 Waltham 的 Paragonix Technologies, Inc. 于2026年11月6日依据经修订的《1930年关税法》第 337 条向 USITC 提交申诉，并于2026年11月27日提交补充函。申诉指控某些器官保存系统及其部件的进口、为进口而销售及进口后在美国境内销售侵犯美国专利 12,543,729 号、12,557,806 号、12,564,187 号、12,610,943 号、12,660,813 号和 12,740,557 号的若干权利要求，并称相关美国国内产业已经存在或正在建立。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25776.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25776/certain-organ-preservation-systems-and-components-thereof-notice-of-institution-of-investigation"
   },
   {
    "document_number": "2026-25779",
    "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Handheld Three Dimensional Drawing Devices",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "某些手持式三维绘图设备（337-TA-1531，立案）",
    "abstract_zh": "USITC 发布 337 调查通知（案号 337-TA-1531）：纽约州纽约市的 WobbleWorks, Inc. 于2026年11月6日依据经修订的《1930年关税法》第 337 条提交申诉，并于2026年11月20日提交补充材料，指控某些手持式三维（3D）绘图设备的进口、为进口而销售及进口后在美国境内销售侵犯美国专利 9,731,444 号、10,792,850 号、11,446,852 号、11,766,819 号和 12,280,529 号的若干权利要求，并称相关美国国内产业已经存在。申诉方请求 USITC 立案调查，并在调查后发布有限排除令和禁止令（cease and desist order）。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25779.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25779/certain-handheld-three-dimensional-3d-drawing-devices-notice-of-institution-of-investigation"
   },
   {
    "document_number": "2026-25802",
    "title": "Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade: S/V Kitabu",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "外国建造小型客船用于美国沿海贸易：S/V Kitabu",
    "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 S/V Kitabu 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25802.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25802/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-sv"
   },
   {
    "document_number": "2026-25803",
    "title": "Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade: M/V Tranquilo",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "外国建造小型客船用于美国沿海贸易：M/V Tranquilo",
    "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V Tranquilo 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25803.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25803/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv"
   },
   {
    "document_number": "2026-25804",
    "title": "Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade: S/V Exit Plan",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "外国建造小型客船用于美国沿海贸易：S/V Exit Plan",
    "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 S/V Exit Plan 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25804.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25804/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-sv-exit"
   },
   {
    "document_number": "2026-25806",
    "title": "Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade: M/V My Nordlys",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "外国建造小型客船用于美国沿海贸易：M/V My Nordlys",
    "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V My Nordlys 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25806.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25806/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv-my"
   },
   {
    "document_number": "2026-25808",
    "title": "Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade: M/V Harvester",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "外国建造小型客船用于美国沿海贸易：M/V Harvester",
    "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V Harvester 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25808.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25808/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv"
   },
   {
    "document_number": "2026-25809",
    "title": "Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade: M/V Dralion",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "外国建造小型客船用于美国沿海贸易：M/V Dralion",
    "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V Dralion 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25809.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25809/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv"
   },
   {
    "document_number": "2026-25813",
    "title": "Sanctions Action",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "制裁行动",
    "abstract_zh": "美国财政部海外资产控制办公室（OFAC）公布已被列入特别指定国民和被封锁人员清单（SDN 清单）的一名或多名人员的名称，依据是 OFAC 认定其满足一项或多项适用的法律标准。上述人员受美国管辖的全部财产及财产权益均被封锁，美国人一般被禁止与其进行交易。具体名单见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25813.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25813/notice-of-ofac-sanctions-action"
   },
   {
    "document_number": "2026-25815",
    "title": "Quarterly IRS Interest Rates Used in Calculating Interest on Overdue Accounts and Refunds of Customs Duties",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "用于计算海关关税逾期欠款及退款利息的季度 IRS 利率",
    "abstract_zh": "美国海关与边境保护局（CBP）通知，用于计算海关关税逾期欠款（少缴）和退款（多缴）利息的季度美国国税局（IRS）利率将较上一季度上调。自2027年1月1日起的日历季度，少缴利率对公司和非公司均为 8%；多缴利率对非公司为 8%，对公司为 7%。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25815.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25815/quarterly-irs-interest-rates-used-in-calculating-interest-on-overdue-accounts-and-refunds-of-customs"
   },
   {
    "document_number": "2026-25819",
    "title": "Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade: M/V The South",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "外国建造小型客船用于美国沿海贸易：M/V The South",
    "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V The South 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25819.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25819/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv-the"
   },
   {
    "document_number": "2026-25820",
    "title": "Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade: S/V Kairos",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "外国建造小型客船用于美国沿海贸易：S/V Kairos",
    "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 S/V Kairos 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25820.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25820/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-sv"
   },
   {
    "document_number": "2026-25821",
    "title": "Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade: M/V Excalibur",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "外国建造小型客船用于美国沿海贸易：M/V Excalibur",
    "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V Excalibur 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25821.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25821/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv"
   },
   {
    "document_number": "2026-25824",
    "title": "Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade: M/V R and R",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "外国建造小型客船用于美国沿海贸易：M/V R and R",
    "abstract_zh": "美国海事管理局（MARAD）收到一项认定申请，涉及外国建造小型客船 M/V R and R 用于美国沿海贸易，现发布通知征求评论，以协助判断该船的拟议用途是否会对美国造船商或使用美国建造船舶的美国沿海贸易企业产生不利影响。运输部长（由 MARAD 代表）有权就仅载运不超过十二名付费乘客的相关船舶的沿海贸易使用作出认定；船舶及拟议服务的说明见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25824.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25824/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv-randr"
   },
   {
    "document_number": "2026-25833",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Aluminum Lithographic Printing Plates from Japan",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "来自日本的铝制平版印刷版（反倾销 A-588-881）",
    "abstract_zh": "美国商务部公布对来自日本的铝制平版印刷版的反倾销行政复审初步结果（案号 A-588-881）：初步认定 Fujifilm Corporation 在复审期（2024年5月1日至2025年10月31日）内以低于正常价值的价格销售涉案产品。商务部欢迎利害关系方就初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25833.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25833/aluminum-lithographic-printing-plates-from-japan-preliminary-results-of-antidumping-duty"
   },
   {
    "document_number": "2026-25834",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Strontium Chromate from Austria",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "来自奥地利的铬酸锶（反倾销 A-433-813）",
    "abstract_zh": "美国商务部修正对来自奥地利的铬酸锶反倾销税令行政复审的最终结果（案号 A-433-813），以更正一项计算或文书性错误（ministerial error）。复审期为2023年11月1日至2024年10月31日。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25834.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25834/strontium-chromate-from-austria-amended-final-results-of-antidumping-duty-administrative-review"
   },
   {
    "document_number": "2026-25835",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Aluminum Foil from the Republic of Turkiye",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "published",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-18",
    "title_zh": "来自土耳其的某些铝箔（反倾销 A-489-844）",
    "abstract_zh": "美国商务部修正对来自土耳其的某些铝箔反倾销税令行政复审的最终结果（案号 A-489-844），以更正一项计算或文书性错误（ministerial error）。复审期为2023年11月1日至2024年10月31日。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-25835.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25835/certain-aluminum-foil-from-the-republic-of-trkiye-amended-final-results-of-antidumping-duty"
   },
   {
    "document_number": "2026-25837",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Superabsorbent Polymers from the Republic of Korea",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
    "title_zh": "来自韩国的某些高吸水性聚合物（反倾销 A-580-914）",
@@ -927,7 +1143,7 @@
    "document_number": "2026-25838",
    "title": "Authorization of Production Activity: Twin Disc, Inc., Foreign-Trade Zone 297, Lufkin, TX",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
    "title_zh": "生产活动授权：Twin Disc, Inc.，第 297 号对外贸易区，得克萨斯州 Lufkin",
@@ -939,7 +1155,7 @@
    "document_number": "2026-25839",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Non-Refillable Steel Cylinders from India",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-17T13:45:55Z",
    "published_at": null,
    "title_zh": "来自印度的某些不可再充装钢瓶（反倾销 A-533-912）",
@@ -1066,78 +1282,6 @@
    "abstract_zh": "美国国际贸易委员会（USITC）决定在337调查（案号 337-TA-1362）中启动修改程序，以裁定某些产品的进口是否违反本调查中发布的有限排除令和停止令（cease and desist order）。",
    "zh_method": "claude",
    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25735/certain-liquid-transfer-devices-with-an-integral-vial-adapter-notice-of-a-commission-determination"
-  },
-  {
-   "document_number": "2026-25558",
-   "title": "Determination: Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": "2026-12-16",
-   "title_zh": "关于墨西哥制造业部门结构性产能过剩及生产相关行为、政策和做法的 301 条款调查裁定",
-   "abstract_zh": "美国贸易代表办公室认定，墨西哥与制造业部门结构性产能过剩及生产相关的行为、政策和做法不合理，对美国商业造成负担或限制，因此可根据经修正的《1974年贸易法》第 301 条款采取行动。本文件为 301 条款调查的裁定，原文未列案号。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-of-determination-in-the-section-301-investigation-of-acts-policies-and-practices-of-mexico"
-  },
-  {
-   "document_number": "2026-25584",
-   "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Bicycle Trainers and Components Thereof",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": "2026-12-16",
-   "title_zh": "某些自行车骑行训练台及其部件（337-TA-1475，终止调查）",
-   "abstract_zh": "美国国际贸易委员会（USITC）决定不复审主审行政法官作出的初步裁定（第 8 号令）；该裁定批准申诉方 Wahoo Fitness L.L.C. 以撤回申诉为由终止调查的动议。该 337 调查（337-TA-1475）就此终止。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25584/certain-bicycle-trainers-and-components-thereof-notice-of-a-commission-determination-not-to-review"
-  },
-  {
-   "document_number": "2026-25621",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Aluminum Foil from the Sultanate of Oman",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": "2026-12-16",
-   "title_zh": "来自阿曼的某些铝箔（反补贴 C-523-816）",
-   "abstract_zh": "美国商务部在反补贴税行政复审初步结果中初步认定，来自阿曼的某些铝箔的生产商和出口商 Oman Aluminium Rolling Company SPC（OARC）获得了可抵消补贴（案号 C-523-816）。复审期为2024年1月1日至2024年12月31日。商务部邀请利害关系方就初步结果提交评论。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25621/certain-aluminum-foil-from-the-sultanate-of-oman-preliminary-results-of-countervailing-duty"
-  },
-  {
-   "document_number": "2026-25622",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Passenger Vehicle and Light Truck Tires from the Socialist Republic of Vietnam",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": "2026-12-16",
-   "title_zh": "来自越南的乘用车及轻型卡车轮胎（反补贴 C-552-829）",
-   "abstract_zh": "美国商务部公布反补贴税行政复审最终结果，认定来自越南的乘用车及轻型卡车轮胎（PVLT）的生产商和出口商在复审期内获得了可抵消补贴（案号 C-552-829）。复审期为2024年1月1日至2024年12月31日。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25622/passenger-vehicle-and-light-truck-tires-from-the-socialist-republic-of-vietnam-final-results-of-the"
-  },
-  {
-   "document_number": "2026-25623",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Softwood Lumber Products from Canada",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": "2026-12-16",
-   "title_zh": "来自加拿大的某些软木木材产品（反倾销 A-122-857）",
-   "abstract_zh": "NAFTA 秘书处于2026年11月17日发布最终专家组行动通知，涉及专家组2026年11月6日就来自加拿大的某些软木木材产品案（NAFTA File No. USA-CDA-2017-1904-03）作出的最终决定，该决定完全维持美国商务部在该反倾销调查中的第二次发回重审重新裁定，调查期为2015年10月1日至2016年9月30日。美国商务部公告该专家组最终判决与其在该调查中的终裁不一致，并就 Canfor Corporation/Canadian Forest Products Ltd./Canfor Wood Products Marketing Ltd.（Canfor）、West Fraser Mills Ltd./Blue Ridge Lumber Inc./Manning Forest Products Ltd./Sundre Forest Products Inc. 等的倾销幅度修正终裁及相应反倾销税令（案号 A-122-857）。修正后的倾销幅度及完整企业名单见原文。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25623/certain-softwood-lumber-products-from-canada-notice-of-panel-decision-not-in-harmony-with-final"
-  },
-  {
-   "document_number": "2026-25624",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Strontium Chromate from Austria",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-15T13:45:55Z",
-   "published_at": "2026-12-16",
-   "title_zh": "来自奥地利的铬酸锶（反倾销 A-433-813）",
-   "abstract_zh": "美国商务部在反倾销税行政复审初步结果中初步认定，Habich GmbH（Habich）在复审期内以低于正常价值的价格在美国销售来自奥地利的铬酸锶（案号 A-433-813）。复审期为2024年11月1日至2025年10月31日。商务部邀请利害关系方就初步结果提交评论。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25624/strontium-chromate-from-austria-preliminary-results-of-antidumping-duty-administrative-review"
   }
  ],
  "sources": [
@@ -1145,8 +1289,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:42:11Z",
-   "last_success_at": "2026-12-18T13:42:11Z",
+   "last_checked_at": "2026-12-18T14:12:37Z",
+   "last_success_at": "2026-12-18T14:12:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1154,8 +1298,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:37:05Z",
-   "last_success_at": "2026-12-18T13:37:05Z",
+   "last_checked_at": "2026-12-18T14:07:55Z",
+   "last_success_at": "2026-12-18T14:07:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1172,8 +1316,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:37:02Z",
-   "last_success_at": "2026-12-18T13:37:02Z",
+   "last_checked_at": "2026-12-18T14:07:49Z",
+   "last_success_at": "2026-12-18T14:07:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1181,8 +1325,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:37:04Z",
-   "last_success_at": "2026-12-18T13:37:04Z",
+   "last_checked_at": "2026-12-18T14:07:54Z",
+   "last_success_at": "2026-12-18T14:07:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1190,8 +1334,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:36:53Z",
-   "last_success_at": "2026-12-18T13:36:53Z",
+   "last_checked_at": "2026-12-18T14:07:38Z",
+   "last_success_at": "2026-12-18T14:07:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1199,8 +1343,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:40:55Z",
-   "last_success_at": "2026-12-18T13:40:55Z",
+   "last_checked_at": "2026-12-18T14:10:56Z",
+   "last_success_at": "2026-12-18T14:10:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1208,8 +1352,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:42:11Z",
-   "last_success_at": "2026-12-18T13:42:11Z",
+   "last_checked_at": "2026-12-18T14:12:38Z",
+   "last_success_at": "2026-12-18T14:12:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1226,8 +1370,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:42:13Z",
-   "last_success_at": "2026-12-18T13:42:13Z",
+   "last_checked_at": "2026-12-18T14:12:40Z",
+   "last_success_at": "2026-12-18T14:12:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1235,8 +1379,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:42:12Z",
-   "last_success_at": "2026-12-18T13:42:12Z",
+   "last_checked_at": "2026-12-18T14:12:39Z",
+   "last_success_at": "2026-12-18T14:12:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1326,23 +1470,23 @@
    "source_id": "US-FR-PI",
    "runs": 56,
    "failed": 0,
-   "new_items": 25
+   "new_items": 18
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   }
@@ -1365,12 +1509,20 @@
    "n": 2
   }
  ],
- "new_fr_24h": 25,
+ "new_fr_24h": 18,
  "zh_items_7d_untranslated": [],
  "zh_fr_7d_by_method": [
   {
    "zh_method": "claude",
    "n": 64
+  },
+  {
+   "zh_method": "mt:opus-mt-en-zh",
+   "n": 16
+  },
+  {
+   "zh_method": "rule",
+   "n": 2
   }
  ]
 }
