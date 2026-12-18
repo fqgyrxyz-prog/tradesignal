@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:35:21Z",
+ "generated_at": "2026-12-18T13:42:22Z",
  "recent_items_72h": [
   {
    "item_id": "27fa0472c6f20aa99d60644a39e1e9f9aa068a87",
@@ -644,20 +644,6 @@
    "title_zh": "美国贸易协定、外国证券投资（FPI）回流将在2027年支撑制造业和中小微企业：Kotak Neo 的 Shripal Shah",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "e4a6bfca20f16d5820bc3793ffbd6cf882e5634c",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "India , US Seal Interim Trade Pact ; Modi Calls It a New Chapter in Bilateral Ties – The Indian Awaaz",
-   "url": "https://theindianawaaz.com/india-us-seal-interim-trade-pact-modi-calls-it-a-new-chapter-in-bilateral-ties",
-   "published_at": "2026-12-15T11:45:00Z",
-   "first_seen_at": "2026-12-15T13:40:45Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "印度与美国签署临时贸易协定；莫迪称其开启双边关系新篇章 – The Indian Awaaz",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -1159,8 +1145,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:35:09Z",
-   "last_success_at": "2026-12-18T13:35:09Z",
+   "last_checked_at": "2026-12-18T13:42:11Z",
+   "last_success_at": "2026-12-18T13:42:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1168,8 +1154,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:30:46Z",
-   "last_success_at": "2026-12-18T13:30:46Z",
+   "last_checked_at": "2026-12-18T13:37:05Z",
+   "last_success_at": "2026-12-18T13:37:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1186,8 +1172,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:30:44Z",
-   "last_success_at": "2026-12-18T13:30:44Z",
+   "last_checked_at": "2026-12-18T13:37:02Z",
+   "last_success_at": "2026-12-18T13:37:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1195,8 +1181,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:30:46Z",
-   "last_success_at": "2026-12-18T13:30:46Z",
+   "last_checked_at": "2026-12-18T13:37:04Z",
+   "last_success_at": "2026-12-18T13:37:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1204,8 +1190,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:30:36Z",
-   "last_success_at": "2026-12-18T13:30:36Z",
+   "last_checked_at": "2026-12-18T13:36:53Z",
+   "last_success_at": "2026-12-18T13:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1213,8 +1199,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:30:56Z",
-   "last_success_at": "2026-12-18T13:30:56Z",
+   "last_checked_at": "2026-12-18T13:40:55Z",
+   "last_success_at": "2026-12-18T13:40:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1222,8 +1208,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:35:10Z",
-   "last_success_at": "2026-12-18T13:35:10Z",
+   "last_checked_at": "2026-12-18T13:42:11Z",
+   "last_success_at": "2026-12-18T13:42:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1240,8 +1226,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:35:12Z",
-   "last_success_at": "2026-12-18T13:35:12Z",
+   "last_checked_at": "2026-12-18T13:42:13Z",
+   "last_success_at": "2026-12-18T13:42:13Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1249,8 +1235,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T13:35:11Z",
-   "last_success_at": "2026-12-18T13:35:11Z",
+   "last_checked_at": "2026-12-18T13:42:12Z",
+   "last_success_at": "2026-12-18T13:42:12Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1308,31 +1294,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 77,
+   "runs": 76,
    "failed": 1,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 4
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 77,
+   "runs": 76,
    "failed": 7,
    "new_items": 1
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
