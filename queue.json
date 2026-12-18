@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:43:54Z",
+ "generated_at": "2026-12-18T21:11:14Z",
  "fr": [
   {
    "document_number": "2026-26009",
@@ -299,6 +299,18 @@
    "title_zh": "CSMS #70709133：2026年12月24日 CBP 付款假日",
    "abstract_zh": "总统已经签署了行政令号协议指定2026年12月24日（星期四）号为联邦假日以前以12/24/26对帐单打印日期传送的任何条目仍会在当天打印,但直到12/28/26才到期付款。希望将先前发送摘要的付款打印日期从12/24/26改为12/24/26的申报人可自行决定。",
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "e1d7b504a4282786caada11a5c875fde153d5448",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-156: Freestyle World, Inc. v. United States",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-156.pdf",
+   "seen": "2026-12-18",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-156：Freestyle World, Inc. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
   },
   {
    "item_id": "a55336fe0102fa6aee7fdef2cfb547732a310427",
