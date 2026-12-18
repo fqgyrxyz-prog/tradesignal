@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:41:35Z",
+ "generated_at": "2026-12-18T19:47:37Z",
  "recent_items_72h": [
   {
    "item_id": "a55336fe0102fa6aee7fdef2cfb547732a310427",
@@ -658,20 +658,6 @@
    "title_zh": "CSMS #70680895：ACE 认证环境标准侵入式维护窗口（2026年12月16日，星期三）",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "afeef3d04c21442ad43e10a3e709cc5663b2bf2e",
-   "source_id": "US-WH",
-   "doc_kind": "wh_action",
-   "title": "Doral Declaration",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
-   "published_at": "2026-12-15T19:34:10Z",
-   "first_seen_at": "2026-12-15T19:42:11Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "《多拉尔宣言》",
-   "abstract_zh": "二十国集团（G20）领导人在美国佛罗里达州迈阿密出席由特朗普总统主办的峰会后发表本宣言，称各方讨论了通过监管现代化、能源充足、创新和贸易促进繁荣与发展。宣言重申 G20 作为国际经济合作首要论坛的地位，并重申财长和央行行长于2021年4月作出的汇率承诺。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -1329,8 +1315,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T19:41:24Z",
-   "last_success_at": "2026-12-18T19:41:24Z",
+   "last_checked_at": "2026-12-18T19:47:27Z",
+   "last_success_at": "2026-12-18T19:47:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1338,8 +1324,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T19:37:06Z",
-   "last_success_at": "2026-12-18T19:37:06Z",
+   "last_checked_at": "2026-12-18T19:42:44Z",
+   "last_success_at": "2026-12-18T19:42:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1356,8 +1342,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T19:37:03Z",
-   "last_success_at": "2026-12-18T19:37:03Z",
+   "last_checked_at": "2026-12-18T19:42:42Z",
+   "last_success_at": "2026-12-18T19:42:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1365,8 +1351,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T19:37:05Z",
-   "last_success_at": "2026-12-18T19:37:05Z",
+   "last_checked_at": "2026-12-18T19:42:43Z",
+   "last_success_at": "2026-12-18T19:42:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1374,8 +1360,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T19:36:56Z",
-   "last_success_at": "2026-12-18T19:36:56Z",
+   "last_checked_at": "2026-12-18T19:42:35Z",
+   "last_success_at": "2026-12-18T19:42:35Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1392,8 +1378,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T19:41:25Z",
-   "last_success_at": "2026-12-18T19:41:25Z",
+   "last_checked_at": "2026-12-18T19:47:27Z",
+   "last_success_at": "2026-12-18T19:47:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1410,8 +1396,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T19:41:27Z",
-   "last_success_at": "2026-12-18T19:41:27Z",
+   "last_checked_at": "2026-12-18T19:47:29Z",
+   "last_success_at": "2026-12-18T19:47:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1419,8 +1405,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-18T19:41:26Z",
-   "last_success_at": "2026-12-18T19:41:26Z",
+   "last_checked_at": "2026-12-18T19:47:28Z",
+   "last_success_at": "2026-12-18T19:47:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1496,7 +1482,7 @@
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
