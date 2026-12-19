@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:32:38Z",
+ "generated_at": "2026-12-19T21:41:29Z",
  "recent_items_72h": [
   {
    "item_id": "54711e5eff6ac109b64a1c593de908724b538f1e",
@@ -362,62 +362,6 @@
    "relevance": 1,
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-150：Hyundai Steel Co. 诉 美国",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "d033a32b13f7345c40eae4bf8f7277c48990528b",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Prof Opoku - Agyemang calls for sanctions against health facilities over unauthorised NHIS charges – Ghanamma . com",
-   "url": "https://ghanamma.com/2026/12/16/prof-opoku-agyemang-calls-for-sanctions-against-health-facilities-over-unauthorised-nhis-charges-4",
-   "published_at": "2026-12-16T21:15:00Z",
-   "first_seen_at": "2026-12-16T21:41:04Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "7c179a35f010d5619a65634de069f67a14de29c7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "India - EU FTA to eliminate engineering export duties , boost MSME competitiveness : Industry",
-   "url": "https://bignewsnetwork.com/news/279508336/india-eu-fta-to-eliminate-engineering-export-duties-boost-msme-competitiveness-industry",
-   "published_at": "2026-12-16T21:15:00Z",
-   "first_seen_at": "2026-12-16T21:41:04Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "4896a757a936e9c675f0f72d53d59373f80163e3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "I will kill you !: Newly - released dash cam footage shows disturbing threats made by educator fatally shot by off - duty CBP officer",
-   "url": "https://oann.com/newsroom/i-will-kill-you-newly-released-dash-cam-footage-shows-disturbing-threats-made-by-educator-fatally-shot-by-off-duty-cbp-officer",
-   "published_at": "2026-12-16T21:15:00Z",
-   "first_seen_at": "2026-12-16T21:41:04Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "“我要杀了你！”：新公开的行车记录仪画面显示，遭一名休班 CBP 官员开枪打死的教育工作者曾发出令人不安的威胁",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "29bcea196d3fdaaa3ef52c30d1d1d596bf60c33a",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70692100 - ACE Certification Out of Cycle Extended Invasive Maintenance Window on December 17, 2026",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436ad04",
-   "published_at": "2026-12-16T21:14:22Z",
-   "first_seen_at": "2026-12-16T21:36:16Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70692100：ACE 认证环境非例行周期延长侵入式维护窗口（2026年12月17日）",
    "abstract_zh": null,
    "zh_method": "claude"
   }
@@ -969,8 +913,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T21:32:27Z",
-   "last_success_at": "2026-12-19T21:32:27Z",
+   "last_checked_at": "2026-12-19T21:41:20Z",
+   "last_success_at": "2026-12-19T21:41:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -978,8 +922,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T21:28:00Z",
-   "last_success_at": "2026-12-19T21:28:00Z",
+   "last_checked_at": "2026-12-19T21:36:52Z",
+   "last_success_at": "2026-12-19T21:36:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -996,8 +940,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T21:27:57Z",
-   "last_success_at": "2026-12-19T21:27:57Z",
+   "last_checked_at": "2026-12-19T21:36:49Z",
+   "last_success_at": "2026-12-19T21:36:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1005,8 +949,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T21:27:59Z",
-   "last_success_at": "2026-12-19T21:27:59Z",
+   "last_checked_at": "2026-12-19T21:36:51Z",
+   "last_success_at": "2026-12-19T21:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1014,8 +958,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T21:27:49Z",
-   "last_success_at": "2026-12-19T21:27:49Z",
+   "last_checked_at": "2026-12-19T21:36:42Z",
+   "last_success_at": "2026-12-19T21:36:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1032,8 +976,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T21:32:28Z",
-   "last_success_at": "2026-12-19T21:32:28Z",
+   "last_checked_at": "2026-12-19T21:41:21Z",
+   "last_success_at": "2026-12-19T21:41:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1050,8 +994,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T21:32:30Z",
-   "last_success_at": "2026-12-19T21:32:30Z",
+   "last_checked_at": "2026-12-19T21:41:22Z",
+   "last_success_at": "2026-12-19T21:41:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1059,8 +1003,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T21:32:29Z",
-   "last_success_at": "2026-12-19T21:32:29Z",
+   "last_checked_at": "2026-12-19T21:41:22Z",
+   "last_success_at": "2026-12-19T21:41:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1154,19 +1098,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 86,
+   "runs": 87,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 86,
+   "runs": 87,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 86,
+   "runs": 87,
    "failed": 0,
    "new_items": 0
   }
