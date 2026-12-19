@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:49:19Z",
+ "generated_at": "2026-12-19T08:12:38Z",
  "recent_items_72h": [
   {
    "item_id": "fc046b59eb0c6811c4bfd327b91d3a3195c506ce",
@@ -544,104 +544,6 @@
    "relevance": 1,
    "status": "active",
    "title_zh": "美中贸易紧张：特朗普与习近平多次峰会后，关税和稀土争端仍未解决",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "19f08e0fb82d35ab8d580aa265906852f90bbfa4",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Congres Surendra Rajput demands terms of India - US trade deal be made public",
-   "url": "https://texasguardian.com/news/279506757/congress-surendra-rajput-demands-terms-of-india-us-trade-deal-be-made-public",
-   "published_at": "2026-12-16T07:30:00Z",
-   "first_seen_at": "2026-12-16T07:59:05Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "国大党 Surendra Rajput 要求公开印美贸易协议条款",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "2e5543a53cb80677dd1fc23af8851b6753aac1da",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Indian textile exporters may see higher orders , capacity utilisation after US trade deal : Report",
-   "url": "https://shanghaisun.com/news/279506604/indian-textile-exporters-may-see-higher-orders-capacity-utilisation-after-us-trade-deal-report",
-   "published_at": "2026-12-16T07:30:00Z",
-   "first_seen_at": "2026-12-16T07:59:05Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "报告：美印贸易协议后，印度纺织品出口商订单和产能利用率或将提高",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "68c52cd066e0204c71eab908257d9c29feeca938",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Father of trade deal : CTI thanks PM Modi for India - US trade agreement , projects 10 lakh new jobs",
-   "url": "https://indiagazette.com/news/279506606/father-of-trade-deal-cti-thanks-pm-modi-for-india-us-trade-agreement-projects-10-lakh-new-jobs",
-   "published_at": "2026-12-16T07:30:00Z",
-   "first_seen_at": "2026-12-16T07:59:05Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "“贸易协议之父”：CTI 感谢莫迪总理促成印美贸易协定，预计新增 10 lakh（100万）个就业岗位",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "447b35e5bb8301e587f0e1f7e331d0b2ad369060",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump claims India agreed to reduce , eliminate tariffs on all US industrial goods",
-   "url": "https://scroll.in/latest/1097780/trump-claims-india-agreed-to-reduce-eliminate-tariffs-on-all-us-industrial-goods",
-   "published_at": "2026-12-16T07:30:00Z",
-   "first_seen_at": "2026-12-16T07:59:05Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普称印度同意降低、取消对所有美国工业品的关税",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "05d8229f394d2174bb71bad189522b6509d2b6c2",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Prime Minister Albanese to sign EU trade deal after G20 agreement",
-   "url": "https://afr.com/policy/foreign-affairs/albanese-to-fly-to-brussels-to-ink-eu-trade-deal-20261216-p61ms8",
-   "published_at": "2026-12-16T07:30:00Z",
-   "first_seen_at": "2026-12-16T07:59:05Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "5a1d75fd42a991afc607fdbe0cc746404c763dad",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "17 % US tariff to help India gain market share in electrical machinery , pharma : SBI Research",
-   "url": "https://asiabulletin.com/news/279506650/17-us-tariff-to-help-india-gain-market-share-in-electrical-machinery-pharma-sbi-research",
-   "published_at": "2026-12-16T07:30:00Z",
-   "first_seen_at": "2026-12-16T07:59:05Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "SBI Research：17 % 的美国关税将助印度在电气机械和医药领域扩大市场份额",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "b7395ce602df002fd069723d1534c5bc643e0146",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "PM Modi has once again surrendered : Pawan Khera targets Centre over US trade deal",
-   "url": "https://indiagazette.com/news/279506580/pm-modi-has-once-again-surrendered-pawan-khera-targets-centre-over-us-trade-deal",
-   "published_at": "2026-12-16T07:30:00Z",
-   "first_seen_at": "2026-12-16T07:59:05Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "“莫迪总理又一次投降了”：Pawan Khera 就对美贸易协议抨击中央政府",
    "abstract_zh": null,
    "zh_method": "claude"
   }
@@ -1313,8 +1215,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T07:49:10Z",
-   "last_success_at": "2026-12-19T07:49:10Z",
+   "last_checked_at": "2026-12-19T08:12:27Z",
+   "last_success_at": "2026-12-19T08:12:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1322,8 +1224,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T07:44:49Z",
-   "last_success_at": "2026-12-19T07:44:49Z",
+   "last_checked_at": "2026-12-19T08:07:19Z",
+   "last_success_at": "2026-12-19T08:07:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1340,8 +1242,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T07:44:46Z",
-   "last_success_at": "2026-12-19T07:44:46Z",
+   "last_checked_at": "2026-12-19T08:07:17Z",
+   "last_success_at": "2026-12-19T08:07:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1349,8 +1251,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T07:44:48Z",
-   "last_success_at": "2026-12-19T07:44:48Z",
+   "last_checked_at": "2026-12-19T08:07:18Z",
+   "last_success_at": "2026-12-19T08:07:18Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1358,8 +1260,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T07:44:39Z",
-   "last_success_at": "2026-12-19T07:44:39Z",
+   "last_checked_at": "2026-12-19T08:07:08Z",
+   "last_success_at": "2026-12-19T08:07:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1367,8 +1269,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T07:30:55Z",
-   "last_success_at": "2026-12-19T07:30:55Z",
+   "last_checked_at": "2026-12-19T08:00:56Z",
+   "last_success_at": "2026-12-19T08:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1376,8 +1278,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T07:49:10Z",
-   "last_success_at": "2026-12-19T07:49:10Z",
+   "last_checked_at": "2026-12-19T08:12:29Z",
+   "last_success_at": "2026-12-19T08:12:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1394,8 +1296,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T07:49:12Z",
-   "last_success_at": "2026-12-19T07:49:12Z",
+   "last_checked_at": "2026-12-19T08:12:30Z",
+   "last_success_at": "2026-12-19T08:12:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1403,8 +1305,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T07:49:12Z",
-   "last_success_at": "2026-12-19T07:49:12Z",
+   "last_checked_at": "2026-12-19T08:12:29Z",
+   "last_success_at": "2026-12-19T08:12:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1450,31 +1352,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 78,
+   "runs": 77,
    "failed": 1,
    "new_items": 4
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 78,
+   "runs": 77,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 78,
+   "runs": 77,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 78,
+   "runs": 77,
    "failed": 5,
    "new_items": 2
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 78,
+   "runs": 77,
    "failed": 0,
    "new_items": 0
   },
@@ -1486,19 +1388,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 78,
+   "runs": 77,
    "failed": 0,
-   "new_items": 2
+   "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 78,
+   "runs": 77,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 78,
+   "runs": 77,
    "failed": 0,
    "new_items": 0
   }
@@ -1510,10 +1412,6 @@
   },
   {
    "doc_kind": "csms",
-   "n": 2
-  },
-  {
-   "doc_kind": "itc_case",
    "n": 2
   },
   {
