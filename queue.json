@@ -1,5 +1,19 @@
 {
- "generated_at": "2026-12-19T01:42:20Z",
+ "generated_at": "2026-12-19T01:54:42Z",
  "fr": [],
- "items": []
+ "items": [
+  {
+   "item_id": "b9bc10a2e35024d066b57bc45d5ca5a4c08951a9",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US agrees to extend Trump tariff refunds for smaller importers",
+   "body": null,
+   "url": "https://taylorvilledailynews.com/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers",
+   "extra": "{\"domain\":\"taylorvilledailynews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-19T01:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  }
+ ]
 }
