@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:12:38Z",
+ "generated_at": "2026-12-19T08:41:02Z",
  "recent_items_72h": [
   {
    "item_id": "fc046b59eb0c6811c4bfd327b91d3a3195c506ce",
@@ -516,34 +516,6 @@
    "relevance": 1,
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-149：Canfor Corp. 诉 美国",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "761e5f23bcea77a58c88f55c7c26c7a5be60e50b",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "芯片之外 ， 中国正用机器人等出口管制争夺下一个技术咽喉",
-   "url": "https://original.ifeng.com/c/8yu0zEurxK5",
-   "published_at": "2026-12-16T07:30:00Z",
-   "first_seen_at": "2026-12-16T08:41:00Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "68315453c00153285ad0c08e9e569dc12f3a5ed9",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US - China trade tensions : Trump - Xi summits leave tariffs , rare earth disputes unresolved",
-   "url": "https://thehindubusinessline.com/news/world/china-gains-upper-hand-in-trade-war-as-trump-xi-diplomacy-yields-few-results/article71821366.ece",
-   "published_at": "2026-12-16T07:30:00Z",
-   "first_seen_at": "2026-12-16T08:41:00Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美中贸易紧张：特朗普与习近平多次峰会后，关税和稀土争端仍未解决",
    "abstract_zh": null,
    "zh_method": "claude"
   }
@@ -1215,8 +1187,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T08:12:27Z",
-   "last_success_at": "2026-12-19T08:12:27Z",
+   "last_checked_at": "2026-12-19T08:40:52Z",
+   "last_success_at": "2026-12-19T08:40:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1224,8 +1196,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T08:07:19Z",
-   "last_success_at": "2026-12-19T08:07:19Z",
+   "last_checked_at": "2026-12-19T08:36:48Z",
+   "last_success_at": "2026-12-19T08:36:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1242,8 +1214,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T08:07:17Z",
-   "last_success_at": "2026-12-19T08:07:17Z",
+   "last_checked_at": "2026-12-19T08:36:46Z",
+   "last_success_at": "2026-12-19T08:36:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1251,8 +1223,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T08:07:18Z",
-   "last_success_at": "2026-12-19T08:07:18Z",
+   "last_checked_at": "2026-12-19T08:36:47Z",
+   "last_success_at": "2026-12-19T08:36:47Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1260,8 +1232,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T08:07:08Z",
-   "last_success_at": "2026-12-19T08:07:08Z",
+   "last_checked_at": "2026-12-19T08:36:37Z",
+   "last_success_at": "2026-12-19T08:36:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1269,8 +1241,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T08:00:56Z",
-   "last_success_at": "2026-12-19T08:00:56Z",
+   "last_checked_at": "2026-12-19T08:30:55Z",
+   "last_success_at": "2026-12-19T08:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1278,8 +1250,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T08:12:29Z",
-   "last_success_at": "2026-12-19T08:12:29Z",
+   "last_checked_at": "2026-12-19T08:40:53Z",
+   "last_success_at": "2026-12-19T08:40:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1296,8 +1268,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T08:12:30Z",
-   "last_success_at": "2026-12-19T08:12:30Z",
+   "last_checked_at": "2026-12-19T08:40:55Z",
+   "last_success_at": "2026-12-19T08:40:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1305,8 +1277,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T08:12:29Z",
-   "last_success_at": "2026-12-19T08:12:29Z",
+   "last_checked_at": "2026-12-19T08:40:54Z",
+   "last_success_at": "2026-12-19T08:40:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1388,19 +1360,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 77,
+   "runs": 78,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 77,
+   "runs": 78,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 77,
+   "runs": 78,
    "failed": 0,
    "new_items": 0
   }
