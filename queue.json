@@ -1,31 +1,5 @@
 {
- "generated_at": "2026-12-19T12:10:21Z",
+ "generated_at": "2026-12-19T12:42:02Z",
  "fr": [],
- "items": [
-  {
-   "item_id": "3174cd22632997d3de033e959921da0e1936010b",
-   "doc_kind": "itc_case",
-   "source_id": "US-ITC-FR",
-   "title": "USITC 337-TA-1533 (Section 337): Certain Mammography Systems With Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes",
-   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 16, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Hologic, Inc. of Marlborough, Massachusetts. A supplement was filed on November 19, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain mammography systems with focal spot compensation technology and components thereof, including x-ray tubes by reason of infringement of certain claims of U.S. Patent No. 8,457,282 (\"the '282 patent\"), U.S. Patent No. 8,515,005 (\"the '005 patent\"), U.S. Patent No. 8,767,911 (\"the '911 patent\"), U.S. Patent No. 9,502,148 (\"the '148 patent\"), and U.S. Patent No. 9,895,115 (\"the '115 patent\"). The complaint further alleges that an industry in the United States exists as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
-   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25934/certain-mammography-systems-with-focal-spot-compensation-technology-and-components-thereof-including",
-   "seen": "2026-12-21",
-   "title_zh": "USITC 新立案 337-TA-1533（337 调查立案）：Certain Mammography Systems With Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "b9bc10a2e35024d066b57bc45d5ca5a4c08951a9",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US agrees to extend Trump tariff refunds for smaller importers",
-   "body": null,
-   "url": "https://taylorvilledailynews.com/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers",
-   "extra": "{\"domain\":\"taylorvilledailynews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-19T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  }
- ]
+ "items": []
 }
