@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:39:54Z",
+ "generated_at": "2026-12-19T21:05:27Z",
  "recent_items_72h": [
   {
    "item_id": "54711e5eff6ac109b64a1c593de908724b538f1e",
@@ -419,20 +419,6 @@
    "status": "active",
    "title_zh": "CSMS #70692100：ACE 认证环境非例行周期延长侵入式维护窗口（2026年12月17日）",
    "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "098e5c4e244baaf1ed2868cc0118f7fad276faa4",
-   "source_id": "US-WH",
-   "doc_kind": "wh_action",
-   "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
-   "published_at": "2026-12-16T20:30:00Z",
-   "first_seen_at": "2026-12-16T20:42:07Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "特朗普总统的强有力领导在G20迈阿密峰会上为美国人带来数十亿美元协议",
-   "abstract_zh": "白宫情况说明。特朗普总统在G20迈阿密峰会期间为美国企业获得近7000亿美元新商业协议（包括峰会前逾6200亿美元及近780亿美元新机会）。特朗普总统宣布与越南的贸易协议实质性完成，双方并宣布总额逾200亿美元的商业和国防协议；还宣布与印度的临时贸易协议实质性完成，协议签署后，印度将取消或降低所有美国工业品及大量美国食品和农产品的关税，并处理非关税壁垒。",
    "zh_method": "claude"
   }
  ],
@@ -983,8 +969,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T20:39:43Z",
-   "last_success_at": "2026-12-19T20:39:43Z",
+   "last_checked_at": "2026-12-19T21:05:17Z",
+   "last_success_at": "2026-12-19T21:05:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -992,8 +978,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T20:37:07Z",
-   "last_success_at": "2026-12-19T20:37:07Z",
+   "last_checked_at": "2026-12-19T21:00:03Z",
+   "last_success_at": "2026-12-19T21:00:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1010,8 +996,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T20:37:04Z",
-   "last_success_at": "2026-12-19T20:37:04Z",
+   "last_checked_at": "2026-12-19T21:00:00Z",
+   "last_success_at": "2026-12-19T21:00:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1019,8 +1005,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T20:37:06Z",
-   "last_success_at": "2026-12-19T20:37:06Z",
+   "last_checked_at": "2026-12-19T21:00:02Z",
+   "last_success_at": "2026-12-19T21:00:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1028,8 +1014,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T20:36:57Z",
-   "last_success_at": "2026-12-19T20:36:57Z",
+   "last_checked_at": "2026-12-19T20:59:50Z",
+   "last_success_at": "2026-12-19T20:59:50Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1037,8 +1023,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T20:30:56Z",
-   "last_success_at": "2026-12-19T20:30:56Z",
+   "last_checked_at": "2026-12-19T21:00:56Z",
+   "last_success_at": "2026-12-19T21:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1046,8 +1032,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T20:39:44Z",
-   "last_success_at": "2026-12-19T20:39:44Z",
+   "last_checked_at": "2026-12-19T21:05:18Z",
+   "last_success_at": "2026-12-19T21:05:18Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1064,8 +1050,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T20:39:46Z",
-   "last_success_at": "2026-12-19T20:39:46Z",
+   "last_checked_at": "2026-12-19T21:05:19Z",
+   "last_success_at": "2026-12-19T21:05:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1073,8 +1059,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T20:39:45Z",
-   "last_success_at": "2026-12-19T20:39:45Z",
+   "last_checked_at": "2026-12-19T21:05:19Z",
+   "last_success_at": "2026-12-19T21:05:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1126,31 +1112,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 85,
+   "runs": 86,
    "failed": 2,
    "new_items": 5
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 85,
+   "runs": 86,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 85,
+   "runs": 86,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 85,
+   "runs": 86,
    "failed": 5,
    "new_items": 1
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 85,
+   "runs": 86,
    "failed": 0,
    "new_items": 0
   },
