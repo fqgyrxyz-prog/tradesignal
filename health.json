@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:11:23Z",
+ "generated_at": "2026-12-19T22:33:18Z",
  "recent_items_72h": [
   {
    "item_id": "54711e5eff6ac109b64a1c593de908724b538f1e",
@@ -306,62 +306,6 @@
    "relevance": 1,
    "status": "active",
    "title_zh": "美国贸易代表格里尔就美国与哥伦比亚对等贸易协定框架发表声明",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "fe11a9af6a3fcc149abf6c01a7623aeced039f90",
-   "source_id": "US-CIT-SLIP",
-   "doc_kind": "court_opinion",
-   "title": "CIT Slip Op. 26-153: Go-Pak Paper Prods. Vietnam Co. v. United States (confidential; public version pending)",
-   "url": "https://www.cit.uscourts.gov/content/slip-opinions#26-153",
-   "published_at": "2026-12-16",
-   "first_seen_at": "2026-12-16T22:14:27Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-153：Go-Pak Paper Prods. Vietnam Co. 诉 美国（判决书暂为保密版本，公开版本待发布）",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "9896fc2c1ff2d4bfed69c76476f7b54027d63450",
-   "source_id": "US-CIT-SLIP",
-   "doc_kind": "court_opinion",
-   "title": "CIT Slip Op. 26-152: Shanghai Tainai Bearing Co. v. United States (confidential; public version pending)",
-   "url": "https://www.cit.uscourts.gov/content/slip-opinions#26-152",
-   "published_at": "2026-12-16",
-   "first_seen_at": "2026-12-16T22:14:27Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-152：Shanghai Tainai Bearing Co. 诉 美国（判决书暂为保密版本，公开版本待发布）",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "52c4b23f40da7f21d669f19770f9e0296c49454d",
-   "source_id": "US-CIT-SLIP",
-   "doc_kind": "court_opinion",
-   "title": "CIT Slip Op. 26-151: La Molisana, S.p.A. v. United States",
-   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-151.pdf",
-   "published_at": "2026-12-16",
-   "first_seen_at": "2026-12-16T22:14:27Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-151：La Molisana, S.p.A. 诉 美国",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "ba354b0ab7c09996de52e7ce6ad9b59a2162d2f6",
-   "source_id": "US-CIT-SLIP",
-   "doc_kind": "court_opinion",
-   "title": "CIT Slip Op. 26-150: Hyundai Steel Co. v. United States",
-   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-150.pdf",
-   "published_at": "2026-12-16",
-   "first_seen_at": "2026-12-16T22:14:27Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-150：Hyundai Steel Co. 诉 美国",
    "abstract_zh": null,
    "zh_method": "claude"
   }
@@ -913,8 +857,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T22:11:11Z",
-   "last_success_at": "2026-12-19T22:11:11Z",
+   "last_checked_at": "2026-12-19T22:33:07Z",
+   "last_success_at": "2026-12-19T22:33:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -922,8 +866,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T22:07:06Z",
-   "last_success_at": "2026-12-19T22:07:06Z",
+   "last_checked_at": "2026-12-19T22:28:18Z",
+   "last_success_at": "2026-12-19T22:28:18Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -940,8 +884,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T22:07:03Z",
-   "last_success_at": "2026-12-19T22:07:03Z",
+   "last_checked_at": "2026-12-19T22:28:15Z",
+   "last_success_at": "2026-12-19T22:28:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -949,8 +893,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T22:07:05Z",
-   "last_success_at": "2026-12-19T22:07:05Z",
+   "last_checked_at": "2026-12-19T22:28:17Z",
+   "last_success_at": "2026-12-19T22:28:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -958,8 +902,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T22:06:49Z",
-   "last_success_at": "2026-12-19T22:06:49Z",
+   "last_checked_at": "2026-12-19T22:28:07Z",
+   "last_success_at": "2026-12-19T22:28:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -967,8 +911,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T22:00:56Z",
-   "last_success_at": "2026-12-19T22:00:56Z",
+   "last_checked_at": "2026-12-19T22:30:55Z",
+   "last_success_at": "2026-12-19T22:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -976,8 +920,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T22:11:12Z",
-   "last_success_at": "2026-12-19T22:11:12Z",
+   "last_checked_at": "2026-12-19T22:33:08Z",
+   "last_success_at": "2026-12-19T22:33:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -994,8 +938,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T22:11:14Z",
-   "last_success_at": "2026-12-19T22:11:14Z",
+   "last_checked_at": "2026-12-19T22:33:10Z",
+   "last_success_at": "2026-12-19T22:33:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1003,8 +947,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-19T22:11:13Z",
-   "last_success_at": "2026-12-19T22:11:13Z",
+   "last_checked_at": "2026-12-19T22:33:09Z",
+   "last_success_at": "2026-12-19T22:33:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
