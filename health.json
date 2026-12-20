@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:13:11Z",
+ "generated_at": "2026-12-20T20:42:25Z",
  "recent_items_72h": [
   {
    "item_id": "200f3dd6a7ea07387096bc1de6ede82ae136713d",
@@ -223,34 +223,6 @@
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-154：Mosaic Co. 诉 美国",
    "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "d2c862a03da65c00e88ce1e45c37502b25024a02",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70701108 - Information: Quota Bulletin 27-104 2027 CAFTA-DR Agricultural Quotas",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436d034",
-   "published_at": "2026-12-17T20:38:34Z",
-   "first_seen_at": "2026-12-17T20:40:24Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70701108：配额公告 27-104：2027 年度 CAFTA-DR 农产品配额",
-   "abstract_zh": "CBP 已发布配额公告 27-104（2027 年度 CAFTA-DR 农产品配额）。具体配额数量和适用条件见原文。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "1d7147068918d9c49a1b1c3fc97f7a2ff4b28062",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70701053 - Information: Quota Bulletin 27-508 2027 United Kingdom Automobile Quarter 1 and Quarter 2 Tariff Rate Quota",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436cffd",
-   "published_at": "2026-12-17T20:28:48Z",
-   "first_seen_at": "2026-12-17T20:34:51Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70701053：配额公告 27-508：2027 年度英国汽车第一季度和第二季度关税配额",
-   "abstract_zh": "CBP 已发布配额公告 27-508（2027 年度英国汽车第一季度和第二季度关税配额）。具体配额数量和适用条件见原文。",
    "zh_method": "claude"
   }
  ],
@@ -501,8 +473,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-20T20:12:59Z",
-   "last_success_at": "2026-12-20T20:12:59Z",
+   "last_checked_at": "2026-12-20T20:42:15Z",
+   "last_success_at": "2026-12-20T20:42:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -510,8 +482,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-20T20:07:49Z",
-   "last_success_at": "2026-12-20T20:07:49Z",
+   "last_checked_at": "2026-12-20T20:37:03Z",
+   "last_success_at": "2026-12-20T20:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -528,8 +500,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-20T20:07:46Z",
-   "last_success_at": "2026-12-20T20:07:46Z",
+   "last_checked_at": "2026-12-20T20:37:01Z",
+   "last_success_at": "2026-12-20T20:37:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -537,8 +509,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-20T20:07:48Z",
-   "last_success_at": "2026-12-20T20:07:48Z",
+   "last_checked_at": "2026-12-20T20:37:02Z",
+   "last_success_at": "2026-12-20T20:37:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -546,8 +518,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-20T20:07:36Z",
-   "last_success_at": "2026-12-20T20:07:36Z",
+   "last_checked_at": "2026-12-20T20:36:53Z",
+   "last_success_at": "2026-12-20T20:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -555,8 +527,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-20T20:00:55Z",
-   "last_success_at": "2026-12-20T20:00:55Z",
+   "last_checked_at": "2026-12-20T20:30:55Z",
+   "last_success_at": "2026-12-20T20:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -564,8 +536,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-20T20:13:00Z",
-   "last_success_at": "2026-12-20T20:13:00Z",
+   "last_checked_at": "2026-12-20T20:42:15Z",
+   "last_success_at": "2026-12-20T20:42:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -582,8 +554,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-20T20:13:02Z",
-   "last_success_at": "2026-12-20T20:13:02Z",
+   "last_checked_at": "2026-12-20T20:42:17Z",
+   "last_success_at": "2026-12-20T20:42:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -591,8 +563,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-20T20:13:02Z",
-   "last_success_at": "2026-12-20T20:13:02Z",
+   "last_checked_at": "2026-12-20T20:42:17Z",
+   "last_success_at": "2026-12-20T20:42:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -656,31 +628,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 81,
+   "runs": 80,
    "failed": 3,
    "new_items": 3
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 81,
+   "runs": 80,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 81,
+   "runs": 80,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 81,
+   "runs": 80,
    "failed": 6,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 81,
+   "runs": 80,
    "failed": 0,
    "new_items": 0
   },
@@ -692,19 +664,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 81,
+   "runs": 80,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 81,
+   "runs": 80,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 81,
+   "runs": 80,
    "failed": 0,
    "new_items": 0
   }
