@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:10:02Z",
+ "generated_at": "2026-12-21T18:42:30Z",
  "fr": [
   {
    "document_number": "2026-26060",
@@ -63,6 +63,30 @@
   }
  ],
  "items": [
+  {
+   "item_id": "7b227d0b9c6694d0980fdbd5950fcb72d2764f78",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-158: Bio-Lab, Inc. v. United States",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-158.pdf",
+   "seen": "2026-12-21",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-158：Bio-Lab, Inc. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "2fa360ddb5cc02c5a0c1332dc49d1fe9168b3bb0",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-157: FUJIFILM N. Am. Corp. v. United States",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-157.pdf",
+   "seen": "2026-12-21",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-157：FUJIFILM N. Am. Corp. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "9093e00a8f61cbdb2e45b74ba8761d42768bb90c",
    "doc_kind": "news",
