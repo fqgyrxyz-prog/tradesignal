@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-21T19:10:48Z",
+ "generated_at": "2026-12-21T19:42:01Z",
  "recent_items_72h": [
+  {
+   "item_id": "19e23821acadc705c28129081dd0a19ce9675e35",
+   "source_id": "US-CBP-CSMS",
+   "doc_kind": "csms",
+   "title": "CSMS #70728380 - Information: Quota Bulletin 27-201 2027 Beef",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4373abc",
+   "published_at": "2026-12-21T19:25:58Z",
+   "first_seen_at": "2026-12-21T19:36:57Z",
+   "relevance": 0.2,
+   "status": "active",
+   "title_zh": "CSMS #70728380：资料:配额公告 27-201 2027 Beef",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-201：2027 年度 Beef。具体配额数量和适用条件见原文。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "cf76ef7684a6997c48aff7179ef35902a08fc8a1",
+   "source_id": "US-CBP-CSMS",
+   "doc_kind": "csms",
+   "title": "CSMS #70728327 - Quota Bulletin 27-212 2027 Tuna Opening Moment",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4373a87",
+   "published_at": "2026-12-21T19:18:01Z",
+   "first_seen_at": "2026-12-21T19:36:57Z",
+   "relevance": 0.2,
+   "status": "active",
+   "title_zh": "CSMS #70728327：配额公告 27-212：2027 年度 Tuna Opening Moment",
+   "abstract_zh": "并在我们的网页上发表在以下的链接。美国海关与边境保护局（CBP）配额期:2027年1月1日 - 2027年12月31日开幕日期:2027年1月4日（星期一）号东部时间下午12:00号的开场程序将生效。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "7b227d0b9c6694d0980fdbd5950fcb72d2764f78",
    "source_id": "US-CIT-SLIP",
@@ -238,20 +266,6 @@
    "title_zh": "国际贸易法院判决 Slip Op. 26-156：Freestyle World, Inc. 诉 美国",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "a55336fe0102fa6aee7fdef2cfb547732a310427",
-   "source_id": "US-CIT-SLIP",
-   "doc_kind": "court_opinion",
-   "title": "CIT Slip Op. 26-155: Tanghenam Elec. Wire & Cable Co. v. United States",
-   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-155.pdf",
-   "published_at": "2026-12-18",
-   "first_seen_at": "2026-12-18T19:37:05Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-155：Tanghenam Elec. Wire & Cable Co. 诉 美国",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -321,8 +335,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T19:10:35Z",
-   "last_success_at": "2026-12-21T19:10:35Z",
+   "last_checked_at": "2026-12-21T19:41:44Z",
+   "last_success_at": "2026-12-21T19:41:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -330,8 +344,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T19:07:02Z",
-   "last_success_at": "2026-12-21T19:07:02Z",
+   "last_checked_at": "2026-12-21T19:37:00Z",
+   "last_success_at": "2026-12-21T19:37:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -348,8 +362,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T19:06:59Z",
-   "last_success_at": "2026-12-21T19:06:59Z",
+   "last_checked_at": "2026-12-21T19:36:57Z",
+   "last_success_at": "2026-12-21T19:36:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -357,8 +371,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T19:07:01Z",
-   "last_success_at": "2026-12-21T19:07:01Z",
+   "last_checked_at": "2026-12-21T19:36:58Z",
+   "last_success_at": "2026-12-21T19:36:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -366,8 +380,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T19:06:51Z",
-   "last_success_at": "2026-12-21T19:06:51Z",
+   "last_checked_at": "2026-12-21T19:36:49Z",
+   "last_success_at": "2026-12-21T19:36:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -375,8 +389,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T19:00:56Z",
-   "last_success_at": "2026-12-21T19:00:56Z",
+   "last_checked_at": "2026-12-21T19:30:56Z",
+   "last_success_at": "2026-12-21T19:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -384,8 +398,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T19:10:37Z",
-   "last_success_at": "2026-12-21T19:10:37Z",
+   "last_checked_at": "2026-12-21T19:41:44Z",
+   "last_success_at": "2026-12-21T19:41:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -402,8 +416,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T19:10:39Z",
-   "last_success_at": "2026-12-21T19:10:39Z",
+   "last_checked_at": "2026-12-21T19:41:46Z",
+   "last_success_at": "2026-12-21T19:41:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -411,8 +425,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T19:10:38Z",
-   "last_success_at": "2026-12-21T19:10:38Z",
+   "last_checked_at": "2026-12-21T19:41:45Z",
+   "last_success_at": "2026-12-21T19:41:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -459,42 +473,36 @@
    "started_at": "2026-12-21T00:21:18Z",
    "error_type": "ValueError",
    "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-20T19:37:17Z",
-   "error_type": "ValueError",
-   "error_detail": "CIT page: slip-opinion table header not found"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 72,
+   "runs": 71,
    "failed": 4,
    "new_items": 5
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 72,
+   "runs": 71,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 72,
+   "runs": 71,
    "failed": 0,
-   "new_items": 0
+   "new_items": 2
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 72,
-   "failed": 4,
+   "runs": 71,
+   "failed": 3,
    "new_items": 2
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 72,
+   "runs": 71,
    "failed": 0,
    "new_items": 0
   },
@@ -512,7 +520,7 @@
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 0
   },
@@ -526,6 +534,10 @@
  "new_items_24h": [
   {
    "doc_kind": "court_opinion",
+   "n": 2
+  },
+  {
+   "doc_kind": "csms",
    "n": 2
   },
   {
