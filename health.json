@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-21T23:15:55Z",
+ "generated_at": "2026-12-21T23:42:36Z",
  "recent_items_72h": [
+  {
+   "item_id": "65e0c557512efd618581e239c5eae35f6437c390",
+   "source_id": "US-USTR-PRESS",
+   "doc_kind": "ustr_press",
+   "title": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers",
+   "published_at": "2026-12-21",
+   "first_seen_at": "2026-12-21T23:42:29Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "421a3c9a722968794696fb89e2dc4f4796839d7e",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "House passes bill to tighten AI chip export controls in aftermath of Nvidia hearings",
+   "url": "https://adn.com/nation-world/2026/12/21/house-passes-bill-to-tighten-ai-chip-export-controls-in-aftermath-of-nvidia-hearings",
+   "published_at": "2026-12-21T23:15:00Z",
+   "first_seen_at": "2026-12-21T23:42:26Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "4ae840c665a755af0d99b846f7d8957f01951223",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "House passes AI export control bill in aftermath of Nvidia hearings",
+   "url": "https://mynbc5.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
+   "published_at": "2026-12-21T23:15:00Z",
+   "first_seen_at": "2026-12-21T23:42:26Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "8106c78dacc35025b104018f99bd42524811b2da",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "IMF Urges Nigeria , Other Resource - Rich Nations To Strengthen Customs Oversight To Prevent Revenue Losses",
+   "url": "https://naija247news.com/imf-urges-nigeria-other-resource-rich-nations-to-strengthen-customs-oversight-to-prevent-revenue-losses",
+   "published_at": "2026-12-21T23:15:00Z",
+   "first_seen_at": "2026-12-21T23:42:26Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "1e522b628d9865fc73a044c50e48e3264f1c8a8c",
    "source_id": "US-WH",
@@ -337,8 +393,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T23:15:44Z",
-   "last_success_at": "2026-12-21T23:15:44Z",
+   "last_checked_at": "2026-12-21T23:42:26Z",
+   "last_success_at": "2026-12-21T23:42:26Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -346,8 +402,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T23:11:03Z",
-   "last_success_at": "2026-12-21T23:11:03Z",
+   "last_checked_at": "2026-12-21T23:37:03Z",
+   "last_success_at": "2026-12-21T23:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -364,8 +420,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T23:11:00Z",
-   "last_success_at": "2026-12-21T23:11:00Z",
+   "last_checked_at": "2026-12-21T23:37:01Z",
+   "last_success_at": "2026-12-21T23:37:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -373,8 +429,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T23:11:02Z",
-   "last_success_at": "2026-12-21T23:11:02Z",
+   "last_checked_at": "2026-12-21T23:37:02Z",
+   "last_success_at": "2026-12-21T23:37:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -382,8 +438,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T23:10:52Z",
-   "last_success_at": "2026-12-21T23:10:52Z",
+   "last_checked_at": "2026-12-21T23:36:53Z",
+   "last_success_at": "2026-12-21T23:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -391,8 +447,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T23:00:56Z",
-   "last_success_at": "2026-12-21T23:00:56Z",
+   "last_checked_at": "2026-12-21T23:30:55Z",
+   "last_success_at": "2026-12-21T23:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -400,8 +456,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T23:15:45Z",
-   "last_success_at": "2026-12-21T23:15:45Z",
+   "last_checked_at": "2026-12-21T23:42:27Z",
+   "last_success_at": "2026-12-21T23:42:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -418,8 +474,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T23:15:47Z",
-   "last_success_at": "2026-12-21T23:15:47Z",
+   "last_checked_at": "2026-12-21T23:42:29Z",
+   "last_success_at": "2026-12-21T23:42:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -427,8 +483,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T23:15:46Z",
-   "last_success_at": "2026-12-21T23:15:46Z",
+   "last_checked_at": "2026-12-21T23:42:28Z",
+   "last_success_at": "2026-12-21T23:42:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -482,7 +538,7 @@
    "source_id": "GL-GDELT",
    "runs": 72,
    "failed": 4,
-   "new_items": 5
+   "new_items": 8
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -524,7 +580,7 @@
    "source_id": "US-USTR-PRESS",
    "runs": 72,
    "failed": 0,
-   "new_items": 0
+   "new_items": 1
   },
   {
    "source_id": "US-WH",
@@ -544,7 +600,11 @@
   },
   {
    "doc_kind": "news",
-   "n": 5
+   "n": 8
+  },
+  {
+   "doc_kind": "ustr_press",
+   "n": 1
   },
   {
    "doc_kind": "wh_action",
@@ -557,6 +617,11 @@
    "doc_kind": "news",
    "zh_method": "editor",
    "n": 3
+  },
+  {
+   "doc_kind": "ustr_press",
+   "zh_method": "editor",
+   "n": 1
   },
   {
    "doc_kind": "wh_action",
