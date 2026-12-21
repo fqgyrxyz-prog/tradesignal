@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:20:07Z",
+ "generated_at": "2026-12-21T21:42:29Z",
  "fr": [
   {
    "document_number": "2026-26060",
@@ -63,6 +63,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "1e522b628d9865fc73a044c50e48e3264f1c8a8c",
+   "doc_kind": "wh_action",
+   "source_id": "US-WH",
+   "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+   "body": "Presidential Actions Search Select Category All News Briefings & Statements All Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research All Briefings & Statements Presidential Actions All Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Anthracite coal is an integral component used in electric arc furnace steelmaking, which is the most common form of steel production in the United States. American steel builds our Navy ships, Army vehicle armor plating, and critical infrastructure. The United States has an abundant supply of high-grade anthracite coal, yet unfairly lower priced foreign imports — whose price advantage stems from low labor costs, foreign government subsidies, and a lax regulatory environment — have markedly increased in the last few years and continue to penetrate the United States market. Today, I am taking action to prevent the destabilization of a bedrock American industry and protect the United States anthracite coal sector from the economic and national security threats posed by imported anthracite coal. 2. These actions are based on advice and information I received from the Secretary of Commerce (Secretary) in a report transmitted to me within the past 90 days detailing the findings of his investigation under section 232 of the Trade Expansion Act of 1962, as amended (19 U.S.C. 1862) (section 232), into the effects of imports of anthracite coal and metallurgical coal on the national security of the United States. Based on the facts considered in that investigation, and taking into account the close relation of the economic welfare of the Nation to our national security, the Secretary found and advised me of his opinion that anthracite coal is being imported into the United States in such quantities and under such circumstances as to threaten to impair the national security of the United States and provided me recommendations for action under section 232 to adjust the imports of anthracite coal so that such imports will not threaten to impair the national security of the United States. 3. Among other things, the Secretary found that anthracite coal plays a critical role in the United States’ national security, chiefly th",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+   "seen": "2026-12-21T21:29:20Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "9dfa10dead660fc35b3a17d21db981e64f13df94",
    "doc_kind": "csms",
