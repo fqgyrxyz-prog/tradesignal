@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:47:54Z",
+ "generated_at": "2026-12-21T21:12:55Z",
  "fr": [
   {
    "document_number": "2026-26060",
@@ -63,6 +63,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "9dfa10dead660fc35b3a17d21db981e64f13df94",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70729566 - Additional Update to Entry-Level Validations for CAPE Declarations",
+   "body": "Cargo Systems Messaging Service CSMS # 70729566 - Additional Update to Entry-Level Validations for CAPE Declarations U.S. Customs and Border Protection (CBP) has updated the validation s performed on entries included on Consolidated Administration and Processing of Entries (CAPE) d eclarations filed in the Automated Commercial Environment (ACE). Below is an overview of the validation changes: New validation and associated error message: PSC PAYMENT PROCESSING NOT COMPLETE – Th is error message will occur when a post-summary correction ( PSC ) has been submitted for an entry summary and the payment for that PSC has not yet been applied to the entry summary. Once the payment has been applied, a new CAPE declaration can be resubmitted successfully . Removed validation and associated error message : UNABLE TO CALCULATE DUTY-'X' DUTY COMP CODE – The validation resulting in this error message has been removed. Entries that previously triggered this error will now be accepted. IMPORTANT : Entries that previously triggered this error message should be resubmitted on a new CAPE declaration. For technical questions about filing CAPE declarations in ACE, contact ACE.Support@cbp.dhs.gov . For all other IEEPA refund-related questions, contact IEEPARefunds@cbp.dhs.gov . Related Message Number(s): 68396594, 68315804, 68340863 , 69056483 , 69127837",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4373f5e",
+   "seen": "2026-12-21T21:06:54Z",
+   "title_zh": "CSMS #70729566：CAPE 声明入门级别校验的补充更新",
+   "abstract_zh": "美国海关与边境保护局（CBP）更新了在自动化商业环境（ACE）中存档的合并管理和处理条目d的条目上进行的验证:新的验证和相关错误信息:",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "7b227d0b9c6694d0980fdbd5950fcb72d2764f78",
    "doc_kind": "court_opinion",
