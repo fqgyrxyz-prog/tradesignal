@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:41:27Z",
+ "generated_at": "2026-12-21T08:11:28Z",
  "recent_items_72h": [
   {
    "item_id": "7396072409146db2b610600950e9b29fb0fe0ac5",
@@ -223,34 +223,6 @@
    "status": "active",
    "title_zh": "CSMS #70706565：配额公告 26-409：2027 年海地 Hemispheric Opportunity Through Partnership (HOPE)",
    "abstract_zh": "CBP 已在其网站发布配额公告 26-409（2027 年海地 Hemispheric Opportunity Through Partnership (HOPE)）。具体配额数量和适用条件见原文。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "27fa0472c6f20aa99d60644a39e1e9f9aa068a87",
-   "source_id": "US-ITC-FR",
-   "doc_kind": "itc_case",
-   "title": "USITC 337-TA-1531 (Section 337): Certain Handheld Three Dimensional (“3D”) Drawing Devices",
-   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25779/certain-handheld-three-dimensional-3d-drawing-devices-notice-of-institution-of-investigation",
-   "published_at": "2026-12-18",
-   "first_seen_at": "2026-12-18T08:03:43Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "USITC 新立案 337-TA-1531（337 调查立案）：某些手持式三维（“3D”）绘图设备",
-   "abstract_zh": "美国国际贸易委员会（USITC）就纽约州纽约市 WobbleWorks, Inc. 于2026年11月6日提交、并于2026年11月20日补充的申诉立案 337 调查。申诉指控某些手持式三维（“3D”）绘图设备的进口及进口后销售侵犯美国专利第 9,731,444、10,792,850、11,446,852、11,766,819 和 12,280,529 号的部分权利要求，并请求发布有限排除令和禁止令。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "c9bd2c75791c2154f8fd06e0a8a34a4163b776d9",
-   "source_id": "US-ITC-FR",
-   "doc_kind": "itc_case",
-   "title": "USITC 337-TA-1532 (Section 337): Certain Organ Preservation Systems and Components Thereof",
-   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25776/certain-organ-preservation-systems-and-components-thereof-notice-of-institution-of-investigation",
-   "published_at": "2026-12-18",
-   "first_seen_at": "2026-12-18T08:03:43Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "USITC 新立案 337-TA-1532（337 调查立案）：某些器官保存系统及其组件",
-   "abstract_zh": "美国国际贸易委员会（USITC）就马萨诸塞州 Waltham 的 Paragonix Technologies, Inc. 于2026年11月6日提交、并于2026年11月27日以补充函补充的申诉立案 337 调查。申诉指控某些器官保存系统及其组件的进口及进口后销售侵犯美国专利第 12,543,729、12,557,806、12,564,187、12,610,943、12,660,813 和 12,740,557 号的部分权利要求，并请求发布有限排除令和禁止令。",
    "zh_method": "claude"
   }
  ],
@@ -501,8 +473,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T07:41:17Z",
-   "last_success_at": "2026-12-21T07:41:17Z",
+   "last_checked_at": "2026-12-21T08:11:18Z",
+   "last_success_at": "2026-12-21T08:11:18Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -510,8 +482,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T07:37:00Z",
-   "last_success_at": "2026-12-21T07:37:00Z",
+   "last_checked_at": "2026-12-21T08:07:03Z",
+   "last_success_at": "2026-12-21T08:07:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -528,8 +500,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T07:36:58Z",
-   "last_success_at": "2026-12-21T07:36:58Z",
+   "last_checked_at": "2026-12-21T08:06:59Z",
+   "last_success_at": "2026-12-21T08:06:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -537,17 +509,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T07:36:58Z",
-   "last_success_at": "2026-12-21T07:16:30Z",
-   "consecutive_failures": 1,
+   "last_checked_at": "2026-12-21T08:07:02Z",
+   "last_success_at": "2026-12-21T08:07:02Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T07:36:51Z",
-   "last_success_at": "2026-12-21T07:36:51Z",
+   "last_checked_at": "2026-12-21T08:06:51Z",
+   "last_success_at": "2026-12-21T08:06:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -555,8 +527,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T07:30:56Z",
-   "last_success_at": "2026-12-21T07:30:56Z",
+   "last_checked_at": "2026-12-21T08:00:56Z",
+   "last_success_at": "2026-12-21T08:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -564,8 +536,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T07:41:18Z",
-   "last_success_at": "2026-12-21T07:41:18Z",
+   "last_checked_at": "2026-12-21T08:11:18Z",
+   "last_success_at": "2026-12-21T08:11:18Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -582,8 +554,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T07:41:20Z",
-   "last_success_at": "2026-12-21T07:41:20Z",
+   "last_checked_at": "2026-12-21T08:11:20Z",
+   "last_success_at": "2026-12-21T08:11:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -591,8 +563,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-21T07:41:19Z",
-   "last_success_at": "2026-12-21T07:41:19Z",
+   "last_checked_at": "2026-12-21T08:11:19Z",
+   "last_success_at": "2026-12-21T08:11:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -650,31 +622,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 76,
+   "runs": 75,
    "failed": 3,
    "new_items": 6
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 76,
+   "runs": 75,
    "failed": 5,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
@@ -686,19 +658,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 77,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   }
