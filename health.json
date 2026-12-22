@@ -1,6 +1,90 @@
 {
- "generated_at": "2026-12-22T01:41:54Z",
+ "generated_at": "2026-12-22T02:03:13Z",
  "recent_items_72h": [
+  {
+   "item_id": "406d158e77a1dad2aff293ef4af01c1796d7bf50",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Điều chỉnh khung thuế xuất khẩu đối với 6 nhóm hàng",
+   "url": "https://daidoanket.vn/dieu-chinh-khung-thue-xuat-khau-doi-voi-6-nhom-hang.html",
+   "published_at": "2026-12-22T01:15:00Z",
+   "first_seen_at": "2026-12-22T02:03:02Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "b8349387dbf30dd435edbeff7c574b761dfbd957",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Sony to receive $500 million in tariff refunds but judge says it wont have to give any to customers",
+   "url": "https://fortune.com/2026/12/21/sony-500-million-tariff-refunds-lawsuit-none-to-playstation-ps5-customers",
+   "published_at": "2026-12-22T01:15:00Z",
+   "first_seen_at": "2026-12-22T02:03:02Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "50b1afdede6df25f0848e44bb6f608dbe83b1aec",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "50 % 关税大限临近 ， 加拿大等待 靴子落地 - 新浪汽车",
+   "url": "https://k.sina.com.cn/article_1686546714_6486a91a019056n0k.html",
+   "published_at": "2026-12-22T01:15:00Z",
+   "first_seen_at": "2026-12-22T02:03:02Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "0b2ff317da4a3e5ef400cb1f7582fe00ed52dd17",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Thỏa thuận thuế quan Việt - Mỹ : Cơ hội và thách thức cho doanh nghiệp",
+   "url": "https://vneconomy.vn/thoa-thuan-thue-quan-voi-hoa-ky-minh-bach-nguon-goc-tu-chu-san-xuat.htm",
+   "published_at": "2026-12-22T01:15:00Z",
+   "first_seen_at": "2026-12-22T02:03:02Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "33e1d4e65d1219ac59dc9f5686e21b4e2ec21437",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Venezuela trở lại Hệ thống ưu đãi thuế quan phổ cập của EU",
+   "url": "https://baomoi.com/venezuela-tro-lai-he-thong-uu-dai-thue-quan-pho-cap-cua-eu-c56815978.epi",
+   "published_at": "2026-12-22T01:15:00Z",
+   "first_seen_at": "2026-12-22T02:03:02Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "0f64123f3cc0ee7f9fa4bc0d8c83528fe5e30c38",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump Accounts Attract Billions in Contributions ; House Passes AI Chips Export Controls",
+   "url": "https://theepochtimes.com/epochtv/trump-accounts-attract-billions-in-contributions-house-passes-ai-chips-export-controls-6139667",
+   "published_at": "2026-12-22T01:15:00Z",
+   "first_seen_at": "2026-12-22T02:03:02Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "d6ca850e288090e1a13ed4aa5eec53189befac2b",
    "source_id": "GL-GDELT",
@@ -378,62 +462,6 @@
    "title_zh": "USITC 新立案 337-TA-1533（337 调查立案）：某些具有焦点补偿技术的乳腺X射线摄影系统及其组件（包括X射线管）",
    "abstract_zh": "Hologic, Inc.（马萨诸塞州 Marlborough）于2026年11月16日依据经修订的《1930年关税法》第337条向美国国际贸易委员会提交申诉，并于2026年11月19日提交补充材料。申诉称，某些具有焦点补偿技术的乳腺X射线摄影系统及其组件（包括X射线管）的进口、为进口而销售及进口后在美国境内销售，侵犯了美国专利第 8,457,282 号、第 8,515,005 号、第 8,767,911 号、第 9,502,148 号和第 9,895,115 号的部分权利要求，并称美国存在相关国内产业。申诉人请求委员会立案调查，并在调查后发布有限排除令和禁止令（cease and desist orders）。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "fc046b59eb0c6811c4bfd327b91d3a3195c506ce",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Những nụ cười tại Miami : Nhưng thỏa thuận thuế quan của Việt Nam đâu rồi ?",
-   "url": "https://viettan.org/nhung-nu-cuoi-tai-miami-nhung-thoa-thuan-thue-quan-cua-viet-nam-dau-roi",
-   "published_at": "2026-12-19T01:00:00Z",
-   "first_seen_at": "2026-12-19T01:54:33Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "b9bc10a2e35024d066b57bc45d5ca5a4c08951a9",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US agrees to extend Trump tariff refunds for smaller importers",
-   "url": "https://taylorvilledailynews.com/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers",
-   "published_at": "2026-12-19T01:00:00Z",
-   "first_seen_at": "2026-12-19T01:54:33Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美国同意为较小进口商延长特朗普关税退款",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "dfc643a602bf60150fcb1ac5b31b1b1c96eba63e",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Competitive industry central to unlocking trade deal potential",
-   "url": "https://hindustantimes.com/opinion/competitive-industry-central-to-unlocking-trade-deals-potential-101797623187753.html",
-   "published_at": "2026-12-19T01:00:00Z",
-   "first_seen_at": "2026-12-19T01:42:09Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "6126f6a5e0e7db1a25e34d430d2d6ea0df413741",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Kashmir growers seek 100 % duty on imported apples",
-   "url": "https://kashmirreader.com/2026/12/19/kashmir-growers-seek-100-duty-on-imported-apples",
-   "published_at": "2026-12-19T01:00:00Z",
-   "first_seen_at": "2026-12-19T01:42:09Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -491,8 +519,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T01:41:44Z",
-   "last_success_at": "2026-12-22T01:41:44Z",
+   "last_checked_at": "2026-12-22T02:03:02Z",
+   "last_success_at": "2026-12-22T02:03:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -500,8 +528,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T01:37:07Z",
-   "last_success_at": "2026-12-22T01:37:07Z",
+   "last_checked_at": "2026-12-22T01:58:18Z",
+   "last_success_at": "2026-12-22T01:58:18Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -518,8 +546,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T01:37:05Z",
-   "last_success_at": "2026-12-22T01:37:05Z",
+   "last_checked_at": "2026-12-22T01:58:15Z",
+   "last_success_at": "2026-12-22T01:58:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -527,8 +555,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T01:37:07Z",
-   "last_success_at": "2026-12-22T01:37:07Z",
+   "last_checked_at": "2026-12-22T01:58:17Z",
+   "last_success_at": "2026-12-22T01:58:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -536,8 +564,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T01:36:56Z",
-   "last_success_at": "2026-12-22T01:36:56Z",
+   "last_checked_at": "2026-12-22T01:58:08Z",
+   "last_success_at": "2026-12-22T01:58:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -545,8 +573,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T01:30:55Z",
-   "last_success_at": "2026-12-22T01:30:55Z",
+   "last_checked_at": "2026-12-22T02:00:55Z",
+   "last_success_at": "2026-12-22T02:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -554,8 +582,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T01:41:44Z",
-   "last_success_at": "2026-12-22T01:41:44Z",
+   "last_checked_at": "2026-12-22T02:03:02Z",
+   "last_success_at": "2026-12-22T02:03:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -572,8 +600,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T01:41:46Z",
-   "last_success_at": "2026-12-22T01:41:46Z",
+   "last_checked_at": "2026-12-22T02:03:05Z",
+   "last_success_at": "2026-12-22T02:03:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -581,8 +609,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T01:41:46Z",
-   "last_success_at": "2026-12-22T01:41:46Z",
+   "last_checked_at": "2026-12-22T02:03:04Z",
+   "last_success_at": "2026-12-22T02:03:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -624,7 +652,7 @@
    "source_id": "GL-GDELT",
    "runs": 72,
    "failed": 2,
-   "new_items": 15
+   "new_items": 21
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -658,19 +686,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 1
   }
@@ -686,7 +714,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 15
+   "n": 21
   },
   {
    "doc_kind": "ustr_press",
@@ -702,7 +730,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 5
+   "n": 7
   },
   {
    "doc_kind": "ustr_press",

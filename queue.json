@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:41:54Z",
+ "generated_at": "2026-12-22T02:03:13Z",
  "fr": [
   {
    "document_number": "2026-26060",
@@ -122,6 +122,32 @@
    "title_zh": "国际贸易法院判决 Slip Op. 26-157：FUJIFILM N. Am. Corp. 诉 美国",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "0b2ff317da4a3e5ef400cb1f7582fe00ed52dd17",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Thỏa thuận thuế quan Việt - Mỹ : Cơ hội và thách thức cho doanh nghiệp",
+   "body": null,
+   "url": "https://vneconomy.vn/thoa-thuan-thue-quan-voi-hoa-ky-minh-bach-nguon-goc-tu-chu-san-xuat.htm",
+   "extra": "{\"domain\":\"vneconomy.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-22T01:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "0f64123f3cc0ee7f9fa4bc0d8c83528fe5e30c38",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump Accounts Attract Billions in Contributions ; House Passes AI Chips Export Controls",
+   "body": null,
+   "url": "https://theepochtimes.com/epochtv/trump-accounts-attract-billions-in-contributions-house-passes-ai-chips-export-controls-6139667",
+   "extra": "{\"domain\":\"theepochtimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-22T01:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "d6ca850e288090e1a13ed4aa5eec53189befac2b",
