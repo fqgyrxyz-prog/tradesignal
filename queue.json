@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:41:22Z",
+ "generated_at": "2026-12-22T01:01:01Z",
  "fr": [
   {
    "document_number": "2026-26060",
@@ -122,6 +122,19 @@
    "title_zh": "国际贸易法院判决 Slip Op. 26-157：FUJIFILM N. Am. Corp. 诉 美国",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "d6ca850e288090e1a13ed4aa5eec53189befac2b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump imposes 100 % tariff on US anthracite coal imports",
+   "body": null,
+   "url": "https://wiky.com/2026/12/21/trump-imposes-100-tariff-on-us-anthracite-coal-imports",
+   "extra": "{\"domain\":\"wiky.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-21T23:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "c7b3b23466fd261ea2752baa592e3d8d5b03f80c",
