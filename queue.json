@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:42:36Z",
+ "generated_at": "2026-12-22T00:07:57Z",
  "fr": [
   {
    "document_number": "2026-26060",
@@ -122,6 +122,19 @@
    "title_zh": "国际贸易法院判决 Slip Op. 26-157：FUJIFILM N. Am. Corp. 诉 美国",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "c7b3b23466fd261ea2752baa592e3d8d5b03f80c",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Automakers Still in the Dark on Trump Threatened 50 Percent Tariffs on Canadian Cars and Parts , With the January 1 Deadline Less Than Two Weeks Away",
+   "body": null,
+   "url": "https://autospies.com/news/index.aspx?submissionid=133194",
+   "extra": "{\"domain\":\"autospies.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-21T23:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "9093e00a8f61cbdb2e45b74ba8761d42768bb90c",
