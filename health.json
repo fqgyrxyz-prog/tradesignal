@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-22T19:11:12Z",
+ "generated_at": "2026-12-22T19:42:37Z",
  "recent_items_72h": [
+  {
+   "item_id": "50c77b1ef8e55a0414ccd4a2c7a6a082220a76c7",
+   "source_id": "US-CBP-CSMS",
+   "doc_kind": "csms",
+   "title": "CSMS #70738275 - CORRECTION: CBP Intends to Issue a Temporary Final Rule for Phased Enforcement of the Interim Final Rule on Heightened Requirements for Foreign Importers of Record",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376163",
+   "published_at": "2026-12-22T19:17:46Z",
+   "first_seen_at": "2026-12-22T19:37:06Z",
+   "relevance": 0.6,
+   "status": "active",
+   "title_zh": "CSMS #70738275：更正：CBP 分阶段执行第关于境外登记进口商强化要求的临时最终规则（IFR）号指令的暂行最后规则",
+   "abstract_zh": "该信息在CSMS 70736993附件中又增加了澄清说明条, CSMS 的正文没有改变。 此信息旨在告知交易, 最迟在2027年1月5日之前, 美国 。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "856d39bbd785bd1a4245c271bba4d3fc0aff78b3",
    "source_id": "GL-GDELT",
@@ -931,8 +945,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T19:11:01Z",
-   "last_success_at": "2026-12-22T19:11:01Z",
+   "last_checked_at": "2026-12-22T19:42:20Z",
+   "last_success_at": "2026-12-22T19:42:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -940,8 +954,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T19:07:05Z",
-   "last_success_at": "2026-12-22T19:07:05Z",
+   "last_checked_at": "2026-12-22T19:37:09Z",
+   "last_success_at": "2026-12-22T19:37:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -958,8 +972,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T19:07:02Z",
-   "last_success_at": "2026-12-22T19:07:02Z",
+   "last_checked_at": "2026-12-22T19:37:06Z",
+   "last_success_at": "2026-12-22T19:37:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -967,8 +981,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T19:07:04Z",
-   "last_success_at": "2026-12-22T19:07:04Z",
+   "last_checked_at": "2026-12-22T19:37:08Z",
+   "last_success_at": "2026-12-22T19:37:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -976,8 +990,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T19:06:52Z",
-   "last_success_at": "2026-12-22T19:06:52Z",
+   "last_checked_at": "2026-12-22T19:36:57Z",
+   "last_success_at": "2026-12-22T19:36:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -985,8 +999,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T19:00:56Z",
-   "last_success_at": "2026-12-22T19:00:56Z",
+   "last_checked_at": "2026-12-22T19:30:56Z",
+   "last_success_at": "2026-12-22T19:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -994,8 +1008,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T19:11:02Z",
-   "last_success_at": "2026-12-22T19:11:02Z",
+   "last_checked_at": "2026-12-22T19:42:21Z",
+   "last_success_at": "2026-12-22T19:42:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1012,8 +1026,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T19:11:03Z",
-   "last_success_at": "2026-12-22T19:11:03Z",
+   "last_checked_at": "2026-12-22T19:42:23Z",
+   "last_success_at": "2026-12-22T19:42:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1021,8 +1035,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-22T19:11:03Z",
-   "last_success_at": "2026-12-22T19:11:03Z",
+   "last_checked_at": "2026-12-22T19:42:22Z",
+   "last_success_at": "2026-12-22T19:42:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1058,7 +1072,7 @@
    "source_id": "US-CBP-CSMS",
    "runs": 73,
    "failed": 0,
-   "new_items": 5
+   "new_items": 4
   },
   {
    "source_id": "US-CIT-SLIP",
@@ -1100,7 +1114,7 @@
  "new_items_24h": [
   {
    "doc_kind": "csms",
-   "n": 5
+   "n": 4
   },
   {
    "doc_kind": "news",

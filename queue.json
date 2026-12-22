@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:11:11Z",
+ "generated_at": "2026-12-22T19:42:37Z",
  "fr": [
   {
    "document_number": "2026-26089",
@@ -333,6 +333,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "50c77b1ef8e55a0414ccd4a2c7a6a082220a76c7",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70738275 - CORRECTION: CBP Intends to Issue a Temporary Final Rule for Phased Enforcement of the Interim Final Rule on Heightened Requirements for Foreign Importers of Record",
+   "body": "Cargo Systems Messaging Service CSMS # 70738275 - CORRECTION: CBP Intends to Issue a Temporary Final Rule for Phased Enforcement of the Interim Final Rule on Heightened Requirements for Foreign Importers of Record This message adds further clarification to the attachment to CSMS 70736993. The body of the CSMS is unchanged. This message is to inform the trade that no later than January 5, 2027 , U.S. Customs and Border Protection (CBP) intends to issue a Temporary Final Rule (TFR) announcing phased enforcement of the Interim Final Rule (IFR) for Heightened Requirements for Foreign Importers of Record, which was published on November 6, 2026, and is effective January 5, 2027. The TFR will publish in the Federal Register and detail two phased enforcement periods. First, from January 5, 2027, through May 5, 2027, there will be an informed compliance period (ICP) pertaining to Automated Commercial Environment (ACE) validations. Second, from January 5, 2027, through July 5, 2028, there will be a limited exemption to the IFR’s Customs Trade Partnership Against Terrorism (CTPAT) validation requirement, specifically a validation exemption period (VEP). Key Dates and Requirements: Informed Compliance Period (1/5/27-5/5/27) Once the IFR goes into effect on January 5, 2027, Importers of Record (IORs) must declare in ACE whether they qualify as a U.S. IOR or a foreign IOR. ACE will reject any entry lacking a declaration as to the status of the IOR. During the ICP, ACE will automatically s",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376163",
+   "seen": "2026-12-22T19:17:46Z",
+   "title_zh": "CSMS #70738275：更正：CBP 分阶段执行第关于境外登记进口商强化要求的临时最终规则（IFR）号指令的暂行最后规则",
+   "abstract_zh": "该信息在CSMS 70736993附件中又增加了澄清说明条, CSMS 的正文没有改变。 此信息旨在告知交易, 最迟在2027年1月5日之前, 美国 。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "89da814251ae72d44b196f7f1856f2ce16418cb4",
    "doc_kind": "csms",
