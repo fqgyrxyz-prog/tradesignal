@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:12:57Z",
+ "generated_at": "2026-12-22T18:41:43Z",
  "fr": [
   {
    "document_number": "2026-26089",
@@ -404,6 +404,71 @@
    "title_zh": "国际贸易法院判决 Slip Op. 26-157：FUJIFILM N. Am. Corp. 诉 美国",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "820208d803a67cff67e2338056a406a13380f567",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "ASI proposes trade remedies on lamb imports to the US International Trade Commission",
+   "body": null,
+   "url": "https://thefencepost.com/news/asi-proposes-trade-remedies-on-lamb-imports-to-the-us-international-trade-commission",
+   "extra": "{\"domain\":\"thefencepost.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-22T18:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "40d74c92c830ab0c9e29793b33eb67aadda5ab5f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Why AMD and Nvidia shares plunged after US export controls",
+   "body": null,
+   "url": "https://news.az/news/why-amd-and-nvidia-shares-plunged-after-us-export-controls",
+   "extra": "{\"domain\":\"news.az\",\"sourcecountry\":\"Azerbaijan\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-22T18:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "5ee5e51174cef2ffb37f41d90a1428bb4d74f1ab",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "EU Slams US Chip Export Control Law , Warns of Trade Fallout - Jowhar News Leader",
+   "body": null,
+   "url": "https://jowhar.com/eu-slams-us-chip-export-control-law-warns-of-trade-fallout",
+   "extra": "{\"domain\":\"jowhar.com\",\"sourcecountry\":\"Somalia\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-22T18:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "709d91e9df7a0128c89c9e9684156fafd2a65e66",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "China warns of countermeasures if US proceeds with AI export controls",
+   "body": null,
+   "url": "https://bostonherald.com/2026/12/22/china-countermeasures-ai-export-controls",
+   "extra": "{\"domain\":\"bostonherald.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-22T18:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "abdc1aa368c2f38e1d0529cdef5ebdc5f2bde448",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Nvidia shares fall as Congress tightens chip export controls . Key technical support is holding for now",
+   "body": null,
+   "url": "https://investinglive.com/education/nvidia-shares-fall-as-congress-tightens-chip-export-controls-key-technical-support-is-holding-for-now",
+   "extra": "{\"domain\":\"investinglive.com\",\"sourcecountry\":\"\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-22T18:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "0b2ff317da4a3e5ef400cb1f7582fe00ed52dd17",
