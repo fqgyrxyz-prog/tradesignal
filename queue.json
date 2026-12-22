@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:12:17Z",
+ "generated_at": "2026-12-22T21:39:13Z",
  "fr": [
   {
    "document_number": "2026-26089",
@@ -333,6 +333,42 @@
   }
  ],
  "items": [
+  {
+   "item_id": "0ae85a35f9d110bf70573d8afe6d72f0d8687c90",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70739661 - ACE Foreign Importer of Record Enhancement: Information Notice Posted ahead of January 5, 2026 Implementation Date",
+   "body": "Cargo Systems Messaging Service CSMS # 70739661 - ACE Foreign Importer of Record Enhancement: Information Notice Posted ahead of January 5, 2026 Implementation Date U.S. Customs and Border Protection (CBP) will implement the Foreign Importer of Record (IOR) enhancement in the Automated Commercial Environment (ACE) on January 5, 2027 (CBP-296). This enhancement supports Section 2 of Executive Order 14411, Strengthening Customs Enforcement , and the Interim Final Rule (IFR), Heightened Requirements for Foreign Importers of Record (91 FR 69977, November 6, 2026) , and the related forthcoming Temporary Final Rule (TFR). This enhancement will impact ACE Electronic Data Interchange (EDI). For more information about this enhancement, see the Additional Requirements for Foreign IORs Trade User Information Notice. Related Message Number(s): CSMS # 70729636, 70652318, 70614528, 70381183, 70573802, 70449794, 70409426, 70738275",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43766cd",
+   "seen": "2026-12-22T21:29:02Z",
+   "title_zh": "CSMS #70739661：ACE 外国登记进口商改进:在2026年1月5日执行日期之前发出通知",
+   "abstract_zh": "美国海关与边境保护局（CBP）将在2027年1月5日(CBP-296)的自动化商业环境（ACE）中实施外国登记进口商(登记进口商（IOR）)的强化。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "5e16e72cb9f88ea5e65c0a298d3c511a4f957adc",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70739631 - Use of CSV Files for CBP Forms 1303 and 1304: Vessel Arrival, Entry, and Clearance",
+   "body": "Cargo Systems Messaging Service CSMS # 70739631 - Use of CSV Files for CBP Forms 1303 and 1304: Vessel Arrival, Entry, and Clearance CBP encourages all eligible vessel agents and owners to participate in the Vessel Entrance and Clearance System (VECS) Pilot Program, which digitizes the arrival, entrance, and clearance process. Regardless of the method used to request processing, all participants are encouraged to complete the CSV files for CBP Form 1303, Ship’s Stores Declaration, and CBP Form 1304, Crew Effects Declaration. The CSV files are available at: CBP Form 1303 Ship’s Stores Declaration CBP Form2 1304 C2rew Effects Declaration Both CSV files are also attached to this CSMS. Completing these files will help streamline the arrival, entrance, and clearance process for both electronic and in-person filings. If completing an in-person filing, please email the completed CSV files to your local port office. For more information about VECS, visit the CBP website at VECS (Click Here) . CSV CBP Form 1304 Crew Effects Declaration.csv CSV CBP Form 1303 Ship’s Stores Declaration.csv",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43766af",
+   "seen": "2026-12-22T21:17:09Z",
+   "title_zh": "CSMS #70739631：在CBP 表格 1303和1304年使用CSV文件:船只抵达、进入和清除",
+   "abstract_zh": "海关和边境保护局鼓励所有合格的船舶代理商和船主参加船舶入境和清关系统试点方案,该方案将抵达、入境和清关过程数字化。不论请求处理的方法如何,都鼓励所有与会者填写CSV文件,共CBP 表格 1303份,《船舶仓库申报》和《船员效应申报》第CBP 表格 1304份。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "394314b305782b0ccb4e23adcb6f1b871e19f0e8",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70739585 - Periodic Monthly Statement (PMS) Dates for 2027",
+   "body": "Cargo Systems Messaging Service CSMS # 70739585 - Periodic Monthly Statement (PMS) Dates for 2027 Filers who are approved to participate in Periodic Monthly Statement (PMS) can pay duties for shipments entered or released during the previous calendar month. For 2027, those dates are available for reference in the attached file. For more information on PMS, please download a copy of the Periodic Monthly Statement User guide available at this URL: Periodic Monthly Statement | U.S. Customs and Border Protection periodic_monthly_statements_due_dates_for_2027.pdf",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376681",
+   "seen": "2026-12-22T21:09:02Z",
+   "title_zh": "CSMS #70739585：定期月度报表(PMS) 2027年日期",
+   "abstract_zh": "获准参加月度定期申报单的申报人,可就前一个日历月内进入或发运的货物支付关税美元。2027年,这些日期可在所附文件中查阅。关于PMS的更多信息,请下载该 URL 提供的定期月度报表用户指南副本 :美国定期月报",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "50c77b1ef8e55a0414ccd4a2c7a6a082220a76c7",
    "doc_kind": "csms",
