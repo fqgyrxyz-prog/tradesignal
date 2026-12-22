@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:39:13Z",
+ "generated_at": "2026-12-22T21:45:26Z",
  "fr": [
   {
    "document_number": "2026-26089",
@@ -333,6 +333,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "96d2cac2e2f5274b6a2691af7b422fa56970d192",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70739761 - Updates to Drug Enforcement Agency (DEA) Implementation Guide for ACE",
+   "body": "Cargo Systems Messaging Service CSMS # 70739761 - Updates to Drug Enforcement Agency (DEA) Implementation Guide for ACE U.S. Customs and Border Protection (CBP) has updated the Drug Enforcement Agency (DEA) Implementation Guide for transmitting data to CBP’s Automated Commercial Environment. This update corrects the PG14 LPCO Number position. For questions about this update, contact the DEA’s Diversion Control Division, Import/Export Section at DRI@dea.gov",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376731",
+   "seen": "2026-12-22T21:35:34Z",
+   "title_zh": "CSMS #70739761：向缉毒机构(DEA)提供实施指南份关于ACE的最新资料",
+   "abstract_zh": "美国海关与边境保护局（CBP）号已经更新了缉毒局(DEA)的实施指南号,以便向海关和边境保护局的自动化商业环境（ACE）号传送数据。 这一更新纠正了PG14 LPCO号的位置。 关于这一更新的问题,请联系缉毒局的进口/出口科,地址是DRI@dea.gov。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "0ae85a35f9d110bf70573d8afe6d72f0d8687c90",
    "doc_kind": "csms",
