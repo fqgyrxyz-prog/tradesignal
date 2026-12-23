@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:12:47Z",
+ "generated_at": "2026-12-23T19:41:38Z",
  "fr": [
   {
    "document_number": "2026-26454",
@@ -78,8 +78,8 @@
   },
   {
    "document_number": "2026-26341",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, from the People’s Republic of China",
-   "subject": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, from the People’s Republic of China",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, from the People's Republic of China",
+   "subject": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, from the People's Republic of China",
    "agencies": "[\"International Trade Administration\"]",
    "stage_detail": "admin_review:final",
    "case_numbers": "[\"A-570-979\"]",
@@ -168,6 +168,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "9e3e7692fac74898ea03dce1c0163e73dbe28eae",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70746295 - Harmonized System Update (HSU) 2631",
+   "body": "Cargo Systems Messaging Service CSMS # 70746295 - Harmonized System Update (HSU) 2631 The Harmonized System Update (HSU) 2631 was created on December 23, 2026. It contains 5,726 harmonized tariff records and 28,925 Automated Broker Interface (ABI) records. HSU 2631 includes the end of year Harmonized Tariff Schedule (HTS) updates effective January 1, 2027. For additional information on the 2027 HTS updates please refer to HTS.USITC.gov . Questions or concerns with the Harmonized System Update should be directed to HTSAdmin@cbp.dhs.gov .",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43780b7",
+   "seen": "2026-12-23T19:08:59Z",
+   "title_zh": "CSMS #70746295：协调制度更新（HSU）2631",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "c5369ba05a3f72438d0d837f2dfc86199e5e2de6",
    "doc_kind": "customs_bulletin",
