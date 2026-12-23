@@ -2,12 +2,12 @@
  "page": "https://www.cbp.gov/trade/rulings/bulletin-decisions",
  "followed": [],
  "issues_found": [
+  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-23-2026-no-42",
   "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-16-2026-no-41",
   "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-9-2026-no-40",
   "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-2-2026-no-39",
   "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-november-25-2026-no-38",
-  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-november-18-2026-no-37",
-  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-november-11-2026-no-36"
+  "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-november-18-2026-no-37"
  ],
  "links": [
   {
@@ -45,6 +45,10 @@
   {
    "href": "https://www.cbp.gov/trade/rulings/cbp-trade-related-federal-register-notices-2026",
    "text": "CBP Trade-Related Federal Register Notices - 2026"
+  },
+  {
+   "href": "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-23-2026-no-42",
+   "text": "Customs Bulletin Weekly Vol 60, December 23, 2026, No. 42"
   },
   {
    "href": "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-60-december-16-2026-no-41",
@@ -605,10 +609,6 @@
   {
    "href": "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-58-january-17-2024-no-02",
    "text": "Customs Bulletin Weekly, Vol. 58, January 17, 2024, No. 02"
-  },
-  {
-   "href": "https://www.cbp.gov/document/bulletins/customs-bulletin-weekly-vol-58-january-10-2024-no-01",
-   "text": "Customs Bulletin Weekly, Vol. 58, January 10, 2024, No. 01"
   }
  ]
 }

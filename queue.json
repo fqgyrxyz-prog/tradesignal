@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-23T16:13:36Z",
+ "generated_at": "2026-12-23T16:43:03Z",
  "fr": [
+  {
+   "document_number": "2026-26454",
+   "title": "Request for Comments: Section 232 National Security Investigation of Imports of Batteries and their Derivatives, Extension of Comment Period",
+   "subject": "Request for Comments: Section 232 National Security Investigation of Imports of Batteries and their Derivatives, Extension of Comment Period",
+   "agencies": "[\"Industry and Security Bureau\"]",
+   "stage_detail": "section_232",
+   "case_numbers": null,
+   "countries": null,
+   "abstract_en": "On December 16, 2025, the Bureau of Industry and Security (BIS) published in the Federal Register the notice, “Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and their Derivatives” with comments originally due January 6, 2027. This notification extends the deadline for written comments to January 15, 2027. This extension is being made to allow for commenters to have additional time to review the notice and to prepare their comments. Extending the public comment period will not in any way undermine the national security of the United States.",
+   "title_zh": "征求意见:232 条款国家电池进口及其衍生物安全调查,评论期延长",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-26454.pdf",
+   "seen": "2026-12-23T16:30:55Z"
+  },
   {
    "document_number": "2026-26229",
    "title": "Determination: Price-based Beef Safeguard Under the U.S.-Australia Free Trade Agreement",
@@ -153,6 +168,90 @@
   }
  ],
  "items": [
+  {
+   "item_id": "c5369ba05a3f72438d0d837f2dfc86199e5e2de6",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "Customs Bulletin and Decisions Vol. 60, No. 42 (2026-12-23)",
+   "body": "Notices: Technical Amendment to List of User Fee Airports: Adding Waterbury-oxford Airport and Removing Two Airports; Revocation of Two Ruling Letters and Revocation of Treatment Relating to the Tariff Classification of Shrimp Spring Rolls and Breaded Shrimp; Revocation of Two Ruling Letters and Revocation of Treatment Relating to the Tariff Classification of Battle Ropes; Receipt of Application for “Lever-rule” Protection; Receipt of Application for “Lever-rule” Protection; Request for Applicants for Appointment to the Commercial Customs Operations Advisory Committee (COAC)",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1223_bulletin_vol_60_no_42.pdf",
+   "seen": "2026-12-23",
+   "title_zh": "海关公报 第 60 卷第 42 期（2026年12月23日）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "5ba42c4bc91a235b29ddef738a8c02aff536ba4e",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-42: Technical Amendment to List of User Fee Airports: Adding Waterbury-oxford Airport and Removing Two Airports",
+   "body": "ACTION: Final rule; technical amendment. SUMMARY: This document amends U.S. Customs and Border Protection (CBP) regulations by revising the list of user fee airports. This document amends CBP’s regulations to reflect the designation of user fee status for the Waterbury-Oxford Airport in Oxford, Connecticut, and the termination of user fee status for the Greater Binghamton Airport in Johnson City, New York, and Ithaca Tompkins Regional Airport in Ithaca, New York.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1223_bulletin_vol_60_no_42.pdf#page=1",
+   "seen": "2026-12-23",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "18af9a3c4e4984450ac2797bc15dd5ecf528678f",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-42: Revocation of Two Ruling Letters and Revocation of Treatment Relating to the Tariff Classification of Shrimp Spring Rolls and Breaded Shrimp",
+   "body": "ACTION: Notice of revocation of two ruling letters, and of revocation of treatment relating to the tariff classification of shrimp spring rolls and breaded shrimp. SUMMARY: Pursuant to section 625(c), Tariff Act of 1930 (19 U.S.C. § 1625(c)), as amended by section 623 of title VI (Customs Modernization) of the North American Free Trade Agreement Implementation Act (Pub. L. 103–182, 107 Stat. 2057), this notice advises interested parties that U.S. Customs and Border Protection (CBP) is revoking two ruling letters concerning tariff classification of shrimp spring rolls and breaded shrimp under the Harmonized Tariff Schedule of the United States (HTSUS). Similarly, CBP is revoking any treatment previously accorded by CBP to substantially identical transactions. Notice of the proposed action was published in the Customs Bulletin, Vol. 59, No. 38, on September 17, 2025. No comments were received in response to that notice.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1223_bulletin_vol_60_no_42.pdf#page=6",
+   "seen": "2026-12-23",
+   "title_zh": "海关公报 60-42：撤销两份裁定函及撤销相关待遇（Shrimp Spring Rolls and Breaded Shrimp的税则归类）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "502e354d3cfa24dcf65861e4916261b1db04ffbe",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-42: Revocation of Two Ruling Letters and Revocation of Treatment Relating to the Tariff Classification of Battle Ropes",
+   "body": "ACTION: Notice of revocation of two ruling letters, and of revocation of treatment relating to the tariff classification of battle ropes. SUMMARY: Pursuant to section 625(c), Tariff Act of 1930 (19 U.S.C. § 1625(c)), as amended by section 623 of title VI (Customs Modernization) of the North American Free Trade Agreement Implementation Act (Pub. L. 103–182, 107 Stat. 2057), this notice advises interested parties that U.S. Customs and Border Protection (CBP) is revoking two ruling letters concerning tariff classification of battle ropes from China under the Harmonized Tariff Schedule of the United States (HTSUS). Similarly, CBP is revoking any treatment previously accorded by CBP to substantially identical transactions. Notice of the proposed action was published in the Customs Bulletin, Vol. 60, No. 10, on May 27, 2026. No comments were received in response to that notice.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1223_bulletin_vol_60_no_42.pdf#page=14",
+   "seen": "2026-12-23",
+   "title_zh": "海关公报 60-42：撤销两份裁定函及撤销相关待遇（Battle Ropes的税则归类）",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "ccaf6f10fc454180c5b2d498db808921dea3617d",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-42: Receipt of Application for “Lever-rule” Protection",
+   "body": "ACTION: Notice of receipt of application for “Lever-Rule” protection. SUMMARY: Pursuant to 19 CFR 133.2(f), this notice advises interested parties that CBP has received an application from The Procter & Gamble Company (“Procter & Gamble”) seeking “Lever-Rule” protection for certain laundry detergent products bearing the federally registered and recorded “ARIEL” trademark.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1223_bulletin_vol_60_no_42.pdf#page=22",
+   "seen": "2026-12-23",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "a448e962500b067d76092a7bddd1e224a9b5efe6",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-42: Receipt of Application for “Lever-rule” Protection",
+   "body": "ACTION: Notice of receipt of application for “Lever-Rule” protection. SUMMARY: Pursuant to 19 CFR 133.2(f), this notice advises interested parties that CBP has received an application from Bausch & Lomb Incorporated (“Bausch & Lomb”) seeking “Lever-Rule” protection for certain soft contact lenses bearing the federally registered and recorded “BAUSCH + LOMB ULTRA” trademark that are intended for sale outside of the United States.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1223_bulletin_vol_60_no_42.pdf#page=23",
+   "seen": "2026-12-23",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "709d91f1869fdf4f77e09a36ddd35522af96f900",
+   "doc_kind": "customs_bulletin",
+   "source_id": "US-CBP-BULLETIN",
+   "title": "CB 60-42: Request for Applicants for Appointment to the Commercial Customs Operations Advisory Committee (COAC)",
+   "body": "ACTION: Request for Applicants for Appointment to the Commercial Customs Operations Advisory Committee (Committee). SUMMARY: U.S. Customs and Border Protection is requesting that individuals who are interested in serving on the Commercial Customs Operations Advisory Committee (Committee) apply for membership. The Committee provides advice and makes recommendations to the Secretaries of the Department of the Treasury and the Department of Homeland Security on all matters involving the commercial operations of U.S. Customs and Border Protection and related functions.",
+   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1223_bulletin_vol_60_no_42.pdf#page=25",
+   "seen": "2026-12-23",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "1db299ca322734d3d023614899ce97db68d76ffe",
    "doc_kind": "itc_case",
