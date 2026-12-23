@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:47:08Z",
+ "generated_at": "2026-12-23T02:11:13Z",
  "recent_items_72h": [
   {
    "item_id": "96d2cac2e2f5274b6a2691af7b422fa56970d192",
@@ -11,9 +11,9 @@
    "first_seen_at": "2026-12-22T21:40:41Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70739761：向缉毒机构(DEA)提供实施指南份关于ACE的最新资料",
-   "abstract_zh": "美国海关与边境保护局（CBP）号已经更新了缉毒局(DEA)的实施指南号,以便向海关和边境保护局的自动化商业环境（ACE）号传送数据。 这一更新纠正了PG14 LPCO号的位置。 关于这一更新的问题,请联系缉毒局的进口/出口科,地址是DRI@dea.gov。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70739761：缉毒局（DEA）ACE 实施指南更新",
+   "abstract_zh": "CBP 更新了向自动化商业环境（ACE）传输数据所用的缉毒局（DEA）实施指南，本次更新更正了 PG14 LPCO Number 的位置。相关问题可联系 DEA 转移控制处进出口科（DRI@dea.gov）。",
+   "zh_method": "claude"
   },
   {
    "item_id": "0ae85a35f9d110bf70573d8afe6d72f0d8687c90",
@@ -25,9 +25,9 @@
    "first_seen_at": "2026-12-22T21:32:48Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "CSMS #70739661：ACE 外国登记进口商改进:在2026年1月5日执行日期之前发出通知",
-   "abstract_zh": "美国海关与边境保护局（CBP）将在2027年1月5日(CBP-296)的自动化商业环境（ACE）中实施外国登记进口商(登记进口商（IOR）)的强化。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70739661：ACE 境外登记进口商功能增强：在2027年1月5日实施日期前发布信息通知",
+   "abstract_zh": "CBP 将于2027年1月5日在 ACE 中实施境外登记进口商（IOR）功能增强（CBP-296），以支持第 14411 号行政命令《加强海关执法》第 2 条、关于境外登记进口商强化要求的临时最终规则（IFR）（91 FR 69977，2026年11月6日）及即将发布的相关暂行最终规则（TFR）。该功能增强将影响 ACE 电子数据交换（EDI）。原文标题中的实施日期写作 January 5, 2026，正文为2027年1月5日。",
+   "zh_method": "claude"
   },
   {
    "item_id": "5e16e72cb9f88ea5e65c0a298d3c511a4f957adc",
@@ -39,9 +39,9 @@
    "first_seen_at": "2026-12-22T21:32:48Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70739631：在CBP 表格 1303和1304年使用CSV文件:船只抵达、进入和清除",
-   "abstract_zh": "海关和边境保护局鼓励所有合格的船舶代理商和船主参加船舶入境和清关系统试点方案,该方案将抵达、入境和清关过程数字化。不论请求处理的方法如何,都鼓励所有与会者填写CSV文件,共CBP 表格 1303份,《船舶仓库申报》和《船员效应申报》第CBP 表格 1304份。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70739631：CBP 第 1303 号和第 1304 号表格使用 CSV 文件：船舶抵港、进港和结关",
+   "abstract_zh": "CBP 鼓励所有符合条件的船舶代理和船东参加船舶进出港系统（VECS）试点项目，该项目将抵港、进港和结关流程数字化。无论以何种方式申请办理，CBP 均鼓励参与方填写 CBP 第 1303 号表格（船舶物料申报单）和第 1304 号表格（船员物品申报单）的 CSV 文件；现场办理的，应将填好的 CSV 文件通过电子邮件发送至当地口岸办公室。",
+   "zh_method": "claude"
   },
   {
    "item_id": "394314b305782b0ccb4e23adcb6f1b871e19f0e8",
@@ -53,9 +53,9 @@
    "first_seen_at": "2026-12-22T21:32:48Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70739585：定期月度报表(PMS) 2027年日期",
-   "abstract_zh": "获准参加月度定期申报单的申报人,可就前一个日历月内进入或发运的货物支付关税美元。2027年,这些日期可在所附文件中查阅。关于PMS的更多信息,请下载该 URL 提供的定期月度报表用户指南副本 :美国定期月报",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70739585：2027 年定期月度报表（PMS）日期",
+   "abstract_zh": "获准参加定期月度报表（PMS）的申报人可就上一日历月内入境或放行的货物缴纳关税。2027 年的相关日期见本消息所附文件。",
+   "zh_method": "claude"
   },
   {
    "item_id": "d5aa2bc24af44bb02f5cbdda484f136f9603646a",
@@ -67,9 +67,9 @@
    "first_seen_at": "2026-12-22T20:12:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "情况说明：特朗普总统调整美国无烟煤进口",
+   "abstract_zh": "白宫情况说明称，特朗普总统依据1962年《贸易扩展法》第 232 条签署总统公告，对进口无烟煤征收 100% 从价关税；来自欧盟、日本、列支敦士登、韩国、瑞士和中国台湾的无烟煤适用 15% 从价关税，来自英国的无烟煤适用 10% 从价关税。关税自签署后 21 天生效。",
+   "zh_method": "claude"
   },
   {
    "item_id": "50c77b1ef8e55a0414ccd4a2c7a6a082220a76c7",
@@ -81,9 +81,9 @@
    "first_seen_at": "2026-12-22T19:37:06Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70738275：更正：CBP 分阶段执行第关于境外登记进口商强化要求的临时最终规则（IFR）号指令的暂行最后规则",
-   "abstract_zh": "该信息在CSMS 70736993附件中又增加了澄清说明条, CSMS 的正文没有改变。 此信息旨在告知交易, 最迟在2027年1月5日之前, 美国 。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70738275：更正：CBP 拟发布暂行最终规则，分阶段执行关于境外登记进口商强化要求的临时最终规则",
+   "abstract_zh": "本消息对 CSMS 70736993 的附件作进一步澄清，正文不变。CBP 拟最迟于2027年1月5日发布暂行最终规则（TFR），宣布分阶段执行2026年11月6日公布、2027年1月5日生效的临时最终规则（IFR）。2027年1月5日至2027年5月5日为与 ACE 校验相关的知情合规期（ICP）；2027年1月5日至2028年7月5日为 IFR 中海关-商界反恐伙伴计划（CTPAT）验证要求的有限豁免期（VEP）。",
+   "zh_method": "claude"
   },
   {
    "item_id": "856d39bbd785bd1a4245c271bba4d3fc0aff78b3",
@@ -137,9 +137,9 @@
    "first_seen_at": "2026-12-22T18:41:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "ASI 向美国国际贸易委员会提议对进口羊肉采取贸易救济措施",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "70a7d8458216b23b4900b96bb471e24b07712e10",
@@ -179,9 +179,9 @@
    "first_seen_at": "2026-12-22T18:41:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国实施出口管制后，AMD 和英伟达股价为何大跌",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "5ee5e51174cef2ffb37f41d90a1428bb4d74f1ab",
@@ -193,9 +193,9 @@
    "first_seen_at": "2026-12-22T18:41:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "欧盟抨击美国芯片出口管制法，警告将带来贸易影响",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "709d91e9df7a0128c89c9e9684156fafd2a65e66",
@@ -207,9 +207,9 @@
    "first_seen_at": "2026-12-22T18:41:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "中国警告称，若美国推进 AI 出口管制将采取反制措施",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "abdc1aa368c2f38e1d0529cdef5ebdc5f2bde448",
@@ -221,9 +221,9 @@
    "first_seen_at": "2026-12-22T18:41:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "国会收紧芯片出口管制，英伟达股价下跌；关键技术支撑位目前守住",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "89da814251ae72d44b196f7f1856f2ce16418cb4",
@@ -235,9 +235,9 @@
    "first_seen_at": "2026-12-22T17:36:59Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70736993：CBP 分阶段执行第关于境外登记进口商强化要求的临时最终规则（IFR）号指令的暂行最后规则",
-   "abstract_zh": "这一信息旨在向贸易界通报,最迟在2027年1月5日, 美国海关与边境保护局（CBP）打算发布一项临时最后规则,宣布分阶段执行关于境外登记进口商强化要求的临时最终规则（IFR）号规则,该规则于2026年11月6日年公布,有效期为2027年1月5日年。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70736993：CBP 拟发布暂行最终规则，分阶段执行关于境外登记进口商强化要求的临时最终规则",
+   "abstract_zh": "CBP 拟最迟于2027年1月5日发布暂行最终规则（TFR），宣布分阶段执行2026年11月6日公布、2027年1月5日生效的临时最终规则（IFR）：2027年1月5日至2027年5月5日为与 ACE 校验相关的知情合规期（ICP）；2027年1月5日至2028年7月5日为 IFR 中 CTPAT 验证要求的有限豁免期（VEP）。IFR 生效后，登记进口商须在 ACE 中申报其属于美国 IOR 还是境外 IOR，缺少该申报的条目将被 ACE 拒绝；知情合规期内校验未通过时，ACE 将自动发送警告消息。",
+   "zh_method": "claude"
   },
   {
    "item_id": "6921a3868a27fcde8c13c37b29e1574a6a4c4c41",
@@ -249,9 +249,9 @@
    "first_seen_at": "2026-12-22T14:36:51Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70729636：登记进口商:更新的CATAIR和错误字典",
-   "abstract_zh": "美国海关与边境保护局（CBP）将在下列日期对自动化商业环境（ACE）认证和PROD环境进行更新的外国登记进口商(登记进口商（IOR）)增强:2027年1月5日为支持这一部署,海关和边境保护局在“各章草案”下发表了下列文件:CBP的ACE CATAIR网页上的“未来能力”:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70729636：境外登记进口商：更新的 CATAIR 和错误字典",
+   "abstract_zh": "CBP 发布与境外登记进口商（Foreign Importer of Record）相关的更新版 CATAIR 和错误字典。具体内容见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "2d4c906127e5cc5ad2606db750e40fb53e672627",
@@ -347,9 +347,9 @@
    "first_seen_at": "2026-12-22T02:03:02Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "越美关税协议：企业面临的机遇与挑战",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "33e1d4e65d1219ac59dc9f5686e21b4e2ec21437",
@@ -375,9 +375,9 @@
    "first_seen_at": "2026-12-22T02:03:02Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "“特朗普账户”吸引数十亿美元存入；众议院通过 AI 芯片出口管制",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "d6ca850e288090e1a13ed4aa5eec53189befac2b",
@@ -389,9 +389,9 @@
    "first_seen_at": "2026-12-22T01:00:49Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普对美国无烟煤进口征收 100% 关税",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "f6c6c2954ec8712615ba255d2fdc34d3ac1bc2aa",
@@ -459,9 +459,9 @@
    "first_seen_at": "2026-12-22T00:07:48Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普威胁对加拿大汽车及零部件征收 50% 关税，距1月1日期限不足两周，汽车制造商仍不明情况",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "395ba27b16062a14d3eb275c61fd861e60f0d8b5",
@@ -487,9 +487,9 @@
    "first_seen_at": "2026-12-21T23:42:29Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国－哥伦比亚贸易协议获美国农民、生产商和制造商称赞",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "421a3c9a722968794696fb89e2dc4f4796839d7e",
@@ -543,9 +543,9 @@
    "first_seen_at": "2026-12-21T21:42:20Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "调整美国无烟煤进口",
+   "abstract_zh": "美国总统发布总统公告，依据1962年《贸易扩展法》第 232 条（19 U.S.C. 1862）调整无烟煤进口。公告称，商务部长在过去 90 天内提交的 232 调查报告（调查对象为无烟煤和冶金煤进口对美国国家安全的影响）认定，无烟煤的进口数量和进口情况威胁损害美国国家安全，并就调整无烟煤进口提出建议。具体措施、税率和生效日期见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "9dfa10dead660fc35b3a17d21db981e64f13df94",
@@ -557,9 +557,9 @@
    "first_seen_at": "2026-12-21T21:07:14Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70729566：CAPE 声明入门级别校验的补充更新",
-   "abstract_zh": "美国海关与边境保护局（CBP）更新了在自动化商业环境（ACE）中存档的合并管理和处理条目d的条目上进行的验证:新的验证和相关错误信息:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70729566：CAPE 申报条目级校验的补充更新",
+   "abstract_zh": "CBP 更新了对在自动化商业环境（ACE）中提交的 CAPE（Consolidated Administration and Processing of Entries）申报所含条目的校验。新增错误信息“PSC PAYMENT PROCESSING NOT COMPLETE”：条目摘要已提交摘要后更正（PSC）但该 PSC 的付款尚未计入时触发，付款计入后可重新提交新的 CAPE 申报；删除错误信息“UNABLE TO CALCULATE DUTY-'X' DUTY COMP CODE”对应的校验，此前触发该错误的条目现将被接受，应在新的 CAPE 申报中重新提交。ACE 技术问题联系 ACE.Support@cbp.dhs.gov，其他 IEEPA 退税问题联系 IEEPARefunds@cbp.dhs.gov。",
+   "zh_method": "claude"
   },
   {
    "item_id": "19e23821acadc705c28129081dd0a19ce9675e35",
@@ -571,9 +571,9 @@
    "first_seen_at": "2026-12-21T19:36:57Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70728380：资料:配额公告 27-201 2027 Beef",
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-201：2027 年度 Beef。具体配额数量和适用条件见原文。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70728380：配额公告 27-201：2027 年度牛肉",
+   "abstract_zh": "CBP 已在其网站发布配额公告 27-201（2027 年度牛肉）。具体配额数量和适用条件见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "cf76ef7684a6997c48aff7179ef35902a08fc8a1",
@@ -585,9 +585,9 @@
    "first_seen_at": "2026-12-21T19:36:57Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70728327：配额公告 27-212：2027 年度 Tuna Opening Moment",
-   "abstract_zh": "并在我们的网页上发表在以下的链接。美国海关与边境保护局（CBP）配额期:2027年1月1日 - 2027年12月31日开幕日期:2027年1月4日（星期一）号东部时间下午12:00号的开场程序将生效。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70728327：配额公告 27-212：2027 年度金枪鱼配额开放时点",
+   "abstract_zh": "CBP 发布配额公告 27-212，涉及 2027 年度金枪鱼配额的开放时点。配额期为2027年1月1日至2027年12月31日，开放程序于2027年1月4日（星期一）美国东部时间12:00生效。具体内容见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "7b227d0b9c6694d0980fdbd5950fcb72d2764f78",
@@ -601,7 +601,7 @@
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-158：Bio-Lab, Inc. 诉 美国",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "2fa360ddb5cc02c5a0c1332dc49d1fe9168b3bb0",
@@ -615,7 +615,7 @@
    "status": "active",
    "title_zh": "国际贸易法院判决 Slip Op. 26-157：FUJIFILM N. Am. Corp. 诉 美国",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "9093e00a8f61cbdb2e45b74ba8761d42768bb90c",
@@ -627,9 +627,9 @@
    "first_seen_at": "2026-12-21T14:04:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "参议院通过收紧芯片出口管制法案，AI 交易受关注",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "a4f61d7e5debb4f391470086d661b0d2ac06ddbd",
@@ -641,9 +641,9 @@
    "first_seen_at": "2026-12-21T14:04:14Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "英伟达丑闻后，美国参议院通过全面芯片出口管制立法",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "7396072409146db2b610600950e9b29fb0fe0ac5",
@@ -655,9 +655,9 @@
    "first_seen_at": "2026-12-21T06:42:13Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "斋浦尔数百年珠宝传统享誉全球，美国关税减免预期提振印度宝石出口行业",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "88fce39b10795f6b6e15f3c5151f260a9ad27c46",
@@ -752,9 +752,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自加拿大的Van-Type 轨迹及其子组装（Van-Type Trailers and Subassemblies Thereof）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自加拿大的厢式挂车及其子组件（反倾销 A-122-875）",
+   "abstract_zh": "美国商务部在反倾销调查（案号 A-122-875）中作出终裁，认定来自加拿大的厢式挂车及其子组件（van-type trailers）正在或可能以低于公平价值的价格在美国销售。调查期为2024年10月1日至2025年9月30日。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26089.pdf"
   },
   {
@@ -764,9 +764,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自墨西哥的Van-Type 轨迹及其子组装（Van-Type Trailers and Subassemblies Thereof）",
-   "abstract_zh": "美国商务部认定，涉案产品（Van-Type Trailers and Subassemblies Thereof from Mexico）的生产商和出口商获得了可抵消补贴，调查期为2024年1月1日至2024年12月31日。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自墨西哥的厢式挂车及其子组件（反补贴 C-201-868）",
+   "abstract_zh": "美国商务部在反补贴调查（案号 C-201-868）中裁定，来自墨西哥的厢式挂车及其子组件（van-type trailers）的生产商和出口商在调查期（2024年1月1日至2024年12月31日）内获得了可抵消补贴。同一产品的反倾销调查终裁见案号 A-201-867。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26088.pdf"
   },
   {
@@ -776,9 +776,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自印度的冷冻暖水虾",
-   "abstract_zh": "美国商务部初步认定，来自印度的冷冻暖水虾的生产商和出口商获得了可抵消补贴，复审期为2024年4月1日至2025年3月31日。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "rule",
+   "title_zh": "来自印度的冷冻暖水虾（反补贴 C-533-921）",
+   "abstract_zh": "美国商务部公布反补贴税令行政复审初步结果（案号 C-533-921），初步认定来自印度的冷冻暖水虾生产商和出口商 Devi Sea Foods Limited（Devi）和 Sandhya Aqua Exports Pvt. Ltd.（Sandhya）获得了可抵消补贴。复审期为2024年4月1日至2025年3月31日。利害关系方可就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26091.pdf"
   },
   {
@@ -788,9 +788,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自越南的冷冻暖水虾",
-   "abstract_zh": "美国商务部初步认定，来自越南的冷冻暖水虾的生产商和出口商获得了可抵消补贴，复审期为2024年4月1日至2024年12月31日。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "rule",
+   "title_zh": "来自越南的冷冻暖水虾（反补贴 C-552-838）",
+   "abstract_zh": "美国商务部公布反补贴税令行政复审初步结果（案号 C-552-838），初步认定来自越南的冷冻暖水虾生产商和出口商获得了可抵消补贴。复审期为2024年4月1日至2024年12月31日。商务部同时对 164 家公司部分撤销本次复审。利害关系方可就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26092.pdf"
   },
   {
@@ -800,9 +800,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自墨西哥的铁路油轮及其子组装（Railway Tank Cars and Subassemblies Thereof）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自墨西哥的某些铁路罐车及其子组件（反补贴 C-201-873）",
+   "abstract_zh": "美国商务部就来自墨西哥的某些铁路罐车及其子组件反补贴调查发布初裁阶段文件（案号 C-201-873）。裁定结果见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26093.pdf"
   },
   {
@@ -812,9 +812,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自图尔基耶共和国的钢筋人",
-   "abstract_zh": "美国商务部初步认定，来自图尔基耶共和国的钢筋人的生产商和出口商获得了可抵消补贴，复审期为2024年1月1日至2024年12月31日。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自土耳其的钢筋（反补贴 C-489-819）",
+   "abstract_zh": "美国商务部公布反补贴税令行政复审初步结果（案号 C-489-819），初步认定 Colakoglu Metalurji A.S.（Colakoglu）及来自土耳其的钢筋生产商和出口商获得了可抵消补贴。复审期为2024年1月1日至2024年12月31日。商务部拟对两家公司部分撤销本次复审。利害关系方可就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26094.pdf"
   },
   {
@@ -824,9 +824,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自越南的钢钉",
-   "abstract_zh": null,
-   "zh_method": "rule",
+   "title_zh": "来自越南的某些钢钉（反补贴 C-552-819）",
+   "abstract_zh": "美国商务部撤销对来自越南的某些钢钉反补贴税令的行政复审（案号 C-552-819）。复审期为2025年1月1日至2025年12月31日。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26095.pdf"
   },
   {
@@ -836,9 +836,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自泰国王国的卡车和公共汽车轮胎",
-   "abstract_zh": "商务部同时撤销对 10 家公司的复审。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自泰国的卡车和公共汽车轮胎（反倾销 A-549-848）",
+   "abstract_zh": "美国商务部公布反倾销税令行政复审初步结果（案号 A-549-848），初步认定接受本次复审的生产商／出口商在复审期（2024年5月20日至2025年11月30日）内以低于正常价值的价格销售涉案产品。商务部同时对 10 家公司撤销复审。利害关系方可就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26096.pdf"
   },
   {
@@ -848,9 +848,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自墨西哥的Van-Type 轨迹及其子组装（Van-Type Trailers and Subassemblies Thereof）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自墨西哥的厢式挂车及其子组件（反倾销 A-201-867）",
+   "abstract_zh": "美国商务部在反倾销调查（案号 A-201-867）中作出终裁，认定来自墨西哥的厢式挂车及其子组件（van-type trailers）正在或可能以低于公平价值的价格在美国销售。调查期为2024年10月1日至2025年9月30日。同一产品的反补贴调查见案号 C-201-868。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26097.pdf"
   },
   {
@@ -860,9 +860,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "拟议生产活动:Vulcaflex公司、外贸区222号、Auburn、AL",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "拟议生产活动：Vulcaflex Inc.，第 222 号对外贸易区，亚拉巴马州 Auburn",
+   "abstract_zh": "对外贸易区委员会发布通知，涉及 Vulcaflex Inc. 在亚拉巴马州 Auburn 第 222 号对外贸易区的拟议生产活动。涉及产品、程序和评论期限见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26098.pdf"
   },
   {
@@ -872,9 +872,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "拟议生产活动:Phillips 66公司,外贸区129,Ferndale,西澳大利亚州",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "拟议生产活动：Phillips 66 Co.，第 129 号对外贸易区，华盛顿州 Ferndale",
+   "abstract_zh": "对外贸易区委员会发布通知，涉及 Phillips 66 Co. 在华盛顿州 Ferndale 第 129 号对外贸易区的拟议生产活动。涉及产品、程序和评论期限见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26099.pdf"
   },
   {
@@ -884,9 +884,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自印度的焊接无盐气管（Welded Stainless Pressure Pipe）",
-   "abstract_zh": "欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自印度的焊接不锈钢压力管（反倾销 A-533-867）",
+   "abstract_zh": "美国商务部公布反倾销税令行政复审初步结果（案号 A-533-867），初步认定 Ratnamani Metals & Tubes Ltd., India（Ratnamani）和 Suncity Metals & Tubes Private Ltd（Suncity）在复审期（2024年11月1日至2025年10月31日）内以低于正常价值的价格销售焊接不锈钢压力管（WSPP）。利害关系方可就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26101.pdf"
   },
   {
@@ -896,9 +896,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "某些运动鞋",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "某些运动鞋（337-TA-1534，立案）",
+   "abstract_zh": "美国国际贸易委员会（USITC）就某些运动鞋发布 337 调查立案阶段通知（案号 337-TA-1534）。申诉由马萨诸塞州 Boston 的 New Balance Athletics, Inc. 于2026年11月18日依据《1930年关税法》第 337 条提交，指控相关进口产品侵犯美国商标注册号 1,308,133、3,282,106、1,344,589 和 6,354,028。申诉人请求发布有限排除令和停止令。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26104.pdf"
   },
   {
@@ -908,9 +908,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自中国、德国、印度、意大利的流体末端块（Fluid End Blocks）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自中国、德国、印度和意大利的流体端块（701-TA-632-635、731-TA-1466，日落复审裁定）",
+   "abstract_zh": "美国国际贸易委员会（USITC）就来自中国、德国、印度和意大利的流体端块（fluid end blocks）反补贴（701-TA-632-635）和反倾销（731-TA-1466）案件发布日落复审裁定。裁定结果见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26105.pdf"
   },
   {
@@ -920,9 +920,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "生物技术部门中国项国家支助和定价做法对美国工业的影响",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "中国生物技术领域的国家支持和定价做法对美国产业的影响（332-610 调查）",
+   "abstract_zh": "美国国际贸易委员会（USITC）拟于2027年2月19日发布第 332-610 号调查《中国生物技术领域的国家支持和定价做法对美国产业的影响》的报告。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26118.pdf"
   },
   {
@@ -932,9 +932,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "某些存储容器和工具箱、组织者、组件盒和冷却器; 终止",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "某些储物容器及工具箱、收纳盒、元件盒和冷藏箱；终止（337-TA-1409，终止调查）",
+   "abstract_zh": "美国国际贸易委员会（USITC）决定不复审首席行政法官的初步裁定（第 26 号令），该裁定以申诉中撤回相关指控为由，批准一项无异议动议，终止对剩余专利（美国专利第 11,952,167 号，“’167 专利”）的调查。本项 337 调查（案号 337-TA-1409）已终止。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26120.pdf"
   },
   {
@@ -944,9 +944,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "监管NMS的 \" 贸易走廊规则 \" 以及 \" 锁定市场 \" 和 \" 跨市场 \" 规定",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "《NMS 规则》中的交易穿价规则及锁定和交叉市场条款",
+   "abstract_zh": "美国证券交易委员会（SEC）通过对《1934年证券交易法》下《NMS 规则》（Regulation NMS）的修订，废除针对 NMS 股票的交易穿价规则（trade-through rule）、关于 NMS 股票锁定和交叉报价的条款以及若干定义术语。SEC 同时修订“全国最优买价和全国最优卖价”及“订单规模基准”的定义，并对其他相关条款作出配套修改和技术性修订。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26206.pdf"
   },
   {
@@ -956,9 +956,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": null,
-   "title_zh": "圆形焊接的非合金钢铁管道,来自韩国;撤销",
-   "abstract_zh": "商务部同时撤销对 13 家公司的复审。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自韩国的圆形焊接非合金钢管；撤销（反倾销 A-580-809）",
+   "abstract_zh": "美国商务部公布反倾销税令行政复审初步结果（案号 A-580-809），初步认定 Hyundai Steel Pipe Co., Ltd.（HSP）和 Husteel Co., Ltd.（Husteel）在复审期（2024年11月1日至2025年10月31日）内以低于正常价值的价格销售涉案产品。商务部同时对 13 家公司撤销复审。利害关系方可就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26207.pdf"
   },
   {
@@ -968,9 +968,9 @@
    "status": "published",
    "pi_first_seen_at": "2026-12-21T13:45:56Z",
    "published_at": "2026-12-22",
-   "title_zh": "来自中国、马来西亚、越南的空气压缩机（Air Compressors）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自中国、马来西亚和越南的空气压缩机（701-TA-794-796、731-TA-1790-1792，终裁阶段日程安排）",
+   "abstract_zh": "美国国际贸易委员会（USITC）发布通知，安排第 701-TA-794-796 号反补贴调查和第 731-TA-1790-1792 号反倾销调查的终裁阶段（Final），依据《1930年关税法》判定来自中国、马来西亚和越南的空气压缩机进口是否对美国产业造成实质性损害或实质性损害威胁，或实质性阻碍美国相关产业的建立。涉案产品归入美国协调关税表（HTSUS）子目 8414.80.16，美国商务部已初步裁定其获得补贴并以低于公平价值销售。听证会等具体日程见原文。",
+   "zh_method": "claude",
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26060/air-compressors-from-china-malaysia-and-vietnam-scheduling-of-the-final-phase-of-countervailing-duty"
   },
   {
@@ -980,9 +980,9 @@
    "status": "published",
    "pi_first_seen_at": "2026-12-21T13:45:56Z",
    "published_at": "2026-12-22",
-   "title_zh": "北美自由贸易协定:两国小组审查:完成小组审查",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "北美自由贸易协定：两国专家组审查：专家组审查完成",
+   "abstract_zh": "根据《NAFTA 第 1904 条两国专家组审查程序规则》第 78 条和第 80 条，针对「来自加拿大的某些软木木材产品：低于公平价值肯定性终裁」的两国专家组审查已经完成（秘书处档案号原文写作 USA-CDA-20171904-03），专家组成员自2026年12月18日起解除职务。",
+   "zh_method": "claude",
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26063/north-american-free-trade-agreement-nafta-article-1904-binational-panel-review-notice-of-completion"
   },
   {
@@ -992,9 +992,9 @@
    "status": "published",
    "pi_first_seen_at": "2026-12-21T13:45:56Z",
    "published_at": "2026-12-22",
-   "title_zh": "制裁行动",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "制裁行动（美国国务院）",
+   "abstract_zh": "美国国务院公布一个实体的名称，该实体已从美国财政部海外资产控制办公室（OFAC）管理的特别指定国民和被封锁人员名单（SDN 名单）中移除。",
+   "zh_method": "claude",
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26075/notice-of-department-of-state-sanctions-action"
   },
   {
@@ -1004,9 +1004,9 @@
    "status": "published",
    "pi_first_seen_at": "2026-12-21T13:45:56Z",
    "published_at": "2026-12-22",
-   "title_zh": "制裁行动",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "制裁行动（美国财政部海外资产控制办公室）",
+   "abstract_zh": "美国财政部海外资产控制办公室（OFAC）公布对特别指定国民和被封锁人员名单（SDN 名单）上一名现列人员识别信息的更新；该人员的财产及财产权益仍处于封锁状态。",
+   "zh_method": "claude",
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26077/notice-of-ofac-sanctions-action"
   }
  ],
@@ -1015,8 +1015,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T01:46:58Z",
-   "last_success_at": "2026-12-23T01:46:58Z",
+   "last_checked_at": "2026-12-23T02:10:59Z",
+   "last_success_at": "2026-12-23T02:10:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1024,8 +1024,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T01:43:20Z",
-   "last_success_at": "2026-12-23T01:43:20Z",
+   "last_checked_at": "2026-12-23T02:07:10Z",
+   "last_success_at": "2026-12-23T02:07:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1042,8 +1042,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T01:43:17Z",
-   "last_success_at": "2026-12-23T01:43:17Z",
+   "last_checked_at": "2026-12-23T02:07:08Z",
+   "last_success_at": "2026-12-23T02:07:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1051,8 +1051,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T01:43:19Z",
-   "last_success_at": "2026-12-23T01:43:19Z",
+   "last_checked_at": "2026-12-23T02:07:09Z",
+   "last_success_at": "2026-12-23T02:07:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1060,8 +1060,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T01:43:10Z",
-   "last_success_at": "2026-12-23T01:43:10Z",
+   "last_checked_at": "2026-12-23T02:07:00Z",
+   "last_success_at": "2026-12-23T02:07:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1069,8 +1069,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T01:30:55Z",
-   "last_success_at": "2026-12-23T01:30:55Z",
+   "last_checked_at": "2026-12-23T02:00:56Z",
+   "last_success_at": "2026-12-23T02:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1078,8 +1078,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T01:46:59Z",
-   "last_success_at": "2026-12-23T01:46:59Z",
+   "last_checked_at": "2026-12-23T02:11:00Z",
+   "last_success_at": "2026-12-23T02:11:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1096,8 +1096,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T01:47:00Z",
-   "last_success_at": "2026-12-23T01:47:00Z",
+   "last_checked_at": "2026-12-23T02:11:02Z",
+   "last_success_at": "2026-12-23T02:11:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1105,8 +1105,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T01:46:59Z",
-   "last_success_at": "2026-12-23T01:46:59Z",
+   "last_checked_at": "2026-12-23T02:11:02Z",
+   "last_success_at": "2026-12-23T02:11:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1164,31 +1164,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 74,
+   "runs": 73,
    "failed": 2,
-   "new_items": 19
+   "new_items": 13
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 7
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 74,
+   "runs": 73,
    "failed": 6,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
@@ -1224,7 +1224,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 19
+   "n": 13
   },
   {
    "doc_kind": "wh_action",
@@ -1232,35 +1232,11 @@
   }
  ],
  "new_fr_24h": 18,
- "zh_items_7d_untranslated": [
-  {
-   "doc_kind": "news",
-   "zh_method": "editor",
-   "n": 12
-  },
-  {
-   "doc_kind": "ustr_press",
-   "zh_method": "editor",
-   "n": 1
-  },
-  {
-   "doc_kind": "wh_action",
-   "zh_method": "editor",
-   "n": 2
-  }
- ],
+ "zh_items_7d_untranslated": [],
  "zh_fr_7d_by_method": [
   {
    "zh_method": "claude",
-   "n": 54
-  },
-  {
-   "zh_method": "mt:opus-mt-en-zh",
-   "n": 19
-  },
-  {
-   "zh_method": "rule",
-   "n": 3
+   "n": 76
   }
  ]
 }
