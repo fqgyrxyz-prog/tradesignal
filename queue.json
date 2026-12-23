@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:50:30Z",
+ "generated_at": "2026-12-23T16:13:36Z",
  "fr": [
   {
    "document_number": "2026-26229",
@@ -152,5 +152,18 @@
    "seen": "2026-12-23T13:45:55Z"
   }
  ],
- "items": []
+ "items": [
+  {
+   "item_id": "1db299ca322734d3d023614899ce97db68d76ffe",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC 337-TA-1534 (Section 337): Certain Athletic Footwear",
+   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 18, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of New Balance Athletics, Inc. of Boston, Massachusetts. The complaint alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain athletic footwear by reason of the infringement of one or more of U.S. Trademark Registration No. 1,308,133 (\"the '133 mark\"); U.S. Trademark Registration No. 3,282,106 (\"the '106 mark\"); U.S. Trademark Registration No. 1,344,589 (\"the '589 mark); and U.S. Trademark Registration No. 6,354,028 (\"the '028 mark\"). The complaint further alleges that an industry in the United States exists as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26104/certain-athletic-footwear-notice-of-institution-of-investigation",
+   "seen": "2026-12-23",
+   "title_zh": "USITC 新立案 337-TA-1534（337 调查立案）：Certain Athletic Footwear",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  }
+ ]
 }

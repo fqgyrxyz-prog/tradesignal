@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-23T15:50:30Z",
+ "generated_at": "2026-12-23T16:13:36Z",
  "recent_items_72h": [
+  {
+   "item_id": "1db299ca322734d3d023614899ce97db68d76ffe",
+   "source_id": "US-ITC-FR",
+   "doc_kind": "itc_case",
+   "title": "USITC 337-TA-1534 (Section 337): Certain Athletic Footwear",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26104/certain-athletic-footwear-notice-of-institution-of-investigation",
+   "published_at": "2026-12-23",
+   "first_seen_at": "2026-12-23T16:13:26Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "USITC 新立案 337-TA-1534（337 调查立案）：Certain Athletic Footwear",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "96d2cac2e2f5274b6a2691af7b422fa56970d192",
    "source_id": "US-CBP-CSMS",
@@ -841,49 +855,49 @@
    "document_number": "2026-26089",
    "title": "Sales at Less Than Fair Value; Determinations, Investigations, etc.: Van-Type Trailers and Subassemblies Thereof from Canada",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "来自加拿大的厢式挂车及其子组件（反倾销 A-122-875）",
    "abstract_zh": "美国商务部在反倾销调查（案号 A-122-875）中作出终裁，认定来自加拿大的厢式挂车及其子组件（van-type trailers）正在或可能以低于公平价值的价格在美国销售。调查期为2024年10月1日至2025年9月30日。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26089.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26089/van-type-trailers-and-subassemblies-thereof-from-canada-final-affirmative-determination-of-sales-at"
   },
   {
    "document_number": "2026-26088",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Van-Type Trailers and Subassemblies Thereof from Mexico",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "来自墨西哥的厢式挂车及其子组件（反补贴 C-201-868）",
    "abstract_zh": "美国商务部在反补贴调查（案号 C-201-868）中裁定，来自墨西哥的厢式挂车及其子组件（van-type trailers）的生产商和出口商在调查期（2024年1月1日至2024年12月31日）内获得了可抵消补贴。同一产品的反倾销调查终裁见案号 A-201-867。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26088.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26088/van-type-trailers-and-subassemblies-thereof-from-mexico-final-affirmative-countervailing-duty"
   },
   {
    "document_number": "2026-26091",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Frozen Warmwater Shrimp from India",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "来自印度的冷冻暖水虾（反补贴 C-533-921）",
    "abstract_zh": "美国商务部公布反补贴税令行政复审初步结果（案号 C-533-921），初步认定来自印度的冷冻暖水虾生产商和出口商 Devi Sea Foods Limited（Devi）和 Sandhya Aqua Exports Pvt. Ltd.（Sandhya）获得了可抵消补贴。复审期为2024年4月1日至2025年3月31日。利害关系方可就初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26091.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26091/frozen-warmwater-shrimp-from-india-preliminary-results-and-intent-to-rescind-in-part-of"
   },
   {
    "document_number": "2026-26092",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Frozen Warmwater Shrimp from the Socialist Republic of Vietnam",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "来自越南的冷冻暖水虾（反补贴 C-552-838）",
    "abstract_zh": "美国商务部公布反补贴税令行政复审初步结果（案号 C-552-838），初步认定来自越南的冷冻暖水虾生产商和出口商获得了可抵消补贴。复审期为2024年4月1日至2024年12月31日。商务部同时对 164 家公司部分撤销本次复审。利害关系方可就初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26092.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26092/frozen-warmwater-shrimp-from-the-socialist-republic-of-vietnam-preliminary-results-and-rescission-in"
   },
   {
    "document_number": "2026-26093",
@@ -925,49 +939,49 @@
    "document_number": "2026-26096",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Truck and Bus Tires from the Kingdom of Thailand",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "来自泰国的卡车和公共汽车轮胎（反倾销 A-549-848）",
    "abstract_zh": "美国商务部公布反倾销税令行政复审初步结果（案号 A-549-848），初步认定接受本次复审的生产商／出口商在复审期（2024年5月20日至2025年11月30日）内以低于正常价值的价格销售涉案产品。商务部同时对 10 家公司撤销复审。利害关系方可就初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26096.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26096/truck-and-bus-tires-from-the-kingdom-of-thailand-preliminary-results-and-rescission-in-part-of"
   },
   {
    "document_number": "2026-26097",
    "title": "Sales at Less Than Fair Value; Determinations, Investigations, etc.: Van-Type Trailers and Subassemblies Thereof from Mexico",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "来自墨西哥的厢式挂车及其子组件（反倾销 A-201-867）",
    "abstract_zh": "美国商务部在反倾销调查（案号 A-201-867）中作出终裁，认定来自墨西哥的厢式挂车及其子组件（van-type trailers）正在或可能以低于公平价值的价格在美国销售。调查期为2024年10月1日至2025年9月30日。同一产品的反补贴调查见案号 C-201-868。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26097.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26097/van-type-trailers-and-subassemblies-thereof-from-mexico-final-affirmative-determination-of-sales-at"
   },
   {
    "document_number": "2026-26098",
    "title": "Proposed Production Activity: Vulcaflex Inc., Foreign-Trade Zone 222,  Auburn, AL",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "拟议生产活动：Vulcaflex Inc.，第 222 号对外贸易区，亚拉巴马州 Auburn",
    "abstract_zh": "对外贸易区委员会发布通知，涉及 Vulcaflex Inc. 在亚拉巴马州 Auburn 第 222 号对外贸易区的拟议生产活动。涉及产品、程序和评论期限见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26098.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26098/foreign-trade-zone-ftz-222-notification-of-proposed-production-activity-vulcaflex-inc-polyvinyl"
   },
   {
    "document_number": "2026-26099",
    "title": "Proposed Production Activity: Phillips 66 Co., Foreign-Trade Zone 129, Ferndale, WA",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "拟议生产活动：Phillips 66 Co.，第 129 号对外贸易区，华盛顿州 Ferndale",
    "abstract_zh": "对外贸易区委员会发布通知，涉及 Phillips 66 Co. 在华盛顿州 Ferndale 第 129 号对外贸易区的拟议生产活动。涉及产品、程序和评论期限见原文。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26099.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26099/foreign-trade-zone-ftz-129-notification-of-proposed-production-activity-phillips-66-company"
   },
   {
    "document_number": "2026-26101",
@@ -1021,37 +1035,37 @@
    "document_number": "2026-26120",
    "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Storage Containers and Toolboxes, Organizers, Component Boxes, and Coolers; Termination",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "某些储物容器及工具箱、收纳盒、元件盒和冷藏箱；终止（337-TA-1409，终止调查）",
    "abstract_zh": "美国国际贸易委员会（USITC）决定不复审首席行政法官的初步裁定（第 26 号令），该裁定以申诉中撤回相关指控为由，批准一项无异议动议，终止对剩余专利（美国专利第 11,952,167 号，“’167 专利”）的调查。本项 337 调查（案号 337-TA-1409）已终止。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26120.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26120/certain-storage-containers-and-toolboxes-organizers-component-boxes-and-coolers-notice-of-a"
   },
   {
    "document_number": "2026-26206",
    "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "《NMS 规则》中的交易穿价规则及锁定和交叉市场条款",
    "abstract_zh": "美国证券交易委员会（SEC）通过对《1934年证券交易法》下《NMS 规则》（Regulation NMS）的修订，废除针对 NMS 股票的交易穿价规则（trade-through rule）、关于 NMS 股票锁定和交叉报价的条款以及若干定义术语。SEC 同时修订“全国最优买价和全国最优卖价”及“订单规模基准”的定义，并对其他相关条款作出配套修改和技术性修订。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26206.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms"
   },
   {
    "document_number": "2026-26207",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Circular Welded Non-Alloy Steel Pipe from the Republic of Korea; Rescission",
    "trade_relevant": 1,
-   "status": "missing_check",
+   "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
-   "published_at": null,
+   "published_at": "2026-12-23",
    "title_zh": "来自韩国的圆形焊接非合金钢管；撤销（反倾销 A-580-809）",
    "abstract_zh": "美国商务部公布反倾销税令行政复审初步结果（案号 A-580-809），初步认定 Hyundai Steel Pipe Co., Ltd.（HSP）和 Husteel Co., Ltd.（Husteel）在复审期（2024年11月1日至2025年10月31日）内以低于正常价值的价格销售涉案产品。商务部同时对 13 家公司撤销复审。利害关系方可就初步结果提交评论。",
    "zh_method": "claude",
-   "url": "https://public-inspection.federalregister.gov/2026-26207.pdf"
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26207/circular-welded-non-alloy-steel-pipe-from-the-republic-of-korea-preliminary-results-and-rescission"
   },
   {
    "document_number": "2026-26060",
@@ -1107,8 +1121,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T15:50:17Z",
-   "last_success_at": "2026-12-23T15:50:17Z",
+   "last_checked_at": "2026-12-23T16:13:26Z",
+   "last_success_at": "2026-12-23T16:13:26Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1116,8 +1130,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T15:45:16Z",
-   "last_success_at": "2026-12-23T15:45:16Z",
+   "last_checked_at": "2026-12-23T16:07:49Z",
+   "last_success_at": "2026-12-23T16:07:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1134,8 +1148,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T15:45:14Z",
-   "last_success_at": "2026-12-23T15:45:14Z",
+   "last_checked_at": "2026-12-23T16:07:46Z",
+   "last_success_at": "2026-12-23T16:07:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1143,8 +1157,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T15:45:16Z",
-   "last_success_at": "2026-12-23T15:45:16Z",
+   "last_checked_at": "2026-12-23T16:07:48Z",
+   "last_success_at": "2026-12-23T16:07:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1152,8 +1166,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T15:45:05Z",
-   "last_success_at": "2026-12-23T15:45:05Z",
+   "last_checked_at": "2026-12-23T16:07:38Z",
+   "last_success_at": "2026-12-23T16:07:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1161,8 +1175,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T15:30:55Z",
-   "last_success_at": "2026-12-23T15:30:55Z",
+   "last_checked_at": "2026-12-23T16:00:55Z",
+   "last_success_at": "2026-12-23T16:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1170,8 +1184,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T15:50:20Z",
-   "last_success_at": "2026-12-23T15:50:20Z",
+   "last_checked_at": "2026-12-23T16:13:26Z",
+   "last_success_at": "2026-12-23T16:13:26Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1188,8 +1202,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T15:50:22Z",
-   "last_success_at": "2026-12-23T15:50:22Z",
+   "last_checked_at": "2026-12-23T16:13:28Z",
+   "last_success_at": "2026-12-23T16:13:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1197,8 +1211,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T15:50:21Z",
-   "last_success_at": "2026-12-23T15:50:21Z",
+   "last_checked_at": "2026-12-23T16:13:27Z",
+   "last_success_at": "2026-12-23T16:13:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1306,7 +1320,7 @@
    "source_id": "US-ITC-FR",
    "runs": 73,
    "failed": 1,
-   "new_items": 0
+   "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
@@ -1325,6 +1339,10 @@
   {
    "doc_kind": "csms",
    "n": 6
+  },
+  {
+   "doc_kind": "itc_case",
+   "n": 1
   },
   {
    "doc_kind": "news",
