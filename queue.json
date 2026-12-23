@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:20:46Z",
+ "generated_at": "2026-12-23T21:42:39Z",
  "fr": [
   {
    "document_number": "2026-26454",
@@ -275,6 +275,19 @@
    "title_zh": "USITC 新立案 337-TA-1534（337 调查立案）：Certain Athletic Footwear",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "ce6ed7825bc85f2db197da6b0aad910b1bb5d8df",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+   "body": null,
+   "url": "https://batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+   "extra": "{\"domain\":\"batonrougepost.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-23T21:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   }
  ]
 }
