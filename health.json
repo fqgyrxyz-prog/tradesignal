@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:18:37Z",
+ "generated_at": "2026-12-24T23:42:28Z",
  "recent_items_72h": [
   {
    "item_id": "50e2d93ea1ac9e20b71f3b20c34086ddc66d6c2e",
@@ -994,48 +994,6 @@
    "title_zh": "美国－哥伦比亚贸易协议获美国农民、生产商和制造商称赞",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "421a3c9a722968794696fb89e2dc4f4796839d7e",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "House passes bill to tighten AI chip export controls in aftermath of Nvidia hearings",
-   "url": "https://adn.com/nation-world/2026/12/21/house-passes-bill-to-tighten-ai-chip-export-controls-in-aftermath-of-nvidia-hearings",
-   "published_at": "2026-12-21T23:15:00Z",
-   "first_seen_at": "2026-12-21T23:42:26Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "4ae840c665a755af0d99b846f7d8957f01951223",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "House passes AI export control bill in aftermath of Nvidia hearings",
-   "url": "https://mynbc5.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
-   "published_at": "2026-12-21T23:15:00Z",
-   "first_seen_at": "2026-12-21T23:42:26Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "8106c78dacc35025b104018f99bd42524811b2da",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "IMF Urges Nigeria , Other Resource - Rich Nations To Strengthen Customs Oversight To Prevent Revenue Losses",
-   "url": "https://naija247news.com/imf-urges-nigeria-other-resource-rich-nations-to-strengthen-customs-oversight-to-prevent-revenue-losses",
-   "published_at": "2026-12-21T23:15:00Z",
-   "first_seen_at": "2026-12-21T23:42:26Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -1393,8 +1351,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:18:26Z",
-   "last_success_at": "2026-12-24T23:18:26Z",
+   "last_checked_at": "2026-12-24T23:42:19Z",
+   "last_success_at": "2026-12-24T23:42:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1402,8 +1360,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:14:37Z",
-   "last_success_at": "2026-12-24T23:14:37Z",
+   "last_checked_at": "2026-12-24T23:36:57Z",
+   "last_success_at": "2026-12-24T23:36:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1420,8 +1378,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:14:34Z",
-   "last_success_at": "2026-12-24T23:14:34Z",
+   "last_checked_at": "2026-12-24T23:36:56Z",
+   "last_success_at": "2026-12-24T23:36:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1429,8 +1387,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:14:36Z",
-   "last_success_at": "2026-12-24T23:14:36Z",
+   "last_checked_at": "2026-12-24T23:36:57Z",
+   "last_success_at": "2026-12-24T23:36:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1438,8 +1396,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:14:27Z",
-   "last_success_at": "2026-12-24T23:14:27Z",
+   "last_checked_at": "2026-12-24T23:36:48Z",
+   "last_success_at": "2026-12-24T23:36:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1447,8 +1405,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:00:56Z",
-   "last_success_at": "2026-12-24T23:00:56Z",
+   "last_checked_at": "2026-12-24T23:30:55Z",
+   "last_success_at": "2026-12-24T23:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1456,8 +1414,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:18:27Z",
-   "last_success_at": "2026-12-24T23:18:27Z",
+   "last_checked_at": "2026-12-24T23:42:20Z",
+   "last_success_at": "2026-12-24T23:42:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1474,8 +1432,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:18:29Z",
-   "last_success_at": "2026-12-24T23:18:29Z",
+   "last_checked_at": "2026-12-24T23:42:21Z",
+   "last_success_at": "2026-12-24T23:42:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1483,8 +1441,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:18:28Z",
-   "last_success_at": "2026-12-24T23:18:28Z",
+   "last_checked_at": "2026-12-24T23:42:21Z",
+   "last_success_at": "2026-12-24T23:42:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1572,19 +1530,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   }
