@@ -1,6 +1,118 @@
 {
- "generated_at": "2026-12-24T16:09:38Z",
+ "generated_at": "2026-12-24T16:40:14Z",
  "recent_items_72h": [
+  {
+   "item_id": "d456605626726e44d37661e6fe1dd3e062e2e75b",
+   "source_id": "US-ITC-FR",
+   "doc_kind": "itc_case",
+   "title": "USITC DN 3962 (Section 337 complaint): Certain LED Lighting Devices, Connected Lighting Systems, Products Containing the Same, and Components Thereof",
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26364/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "published_at": "2026-12-28",
+   "first_seen_at": "2026-12-24T16:40:03Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "USITC 收到 337 申诉 DN 3962（尚未立案）：Certain LED Lighting Devices, Connected Lighting Systems, Products Containing the Same, and Components Thereof",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "ddc03fbbbfc25701da0bda2e4f233051aa5de9b2",
+   "source_id": "US-ITC-FR",
+   "doc_kind": "itc_case",
+   "title": "USITC DN 3961 (Section 337 complaint): Certain Semaglutide Compounds and Products Containing Same",
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26363/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "published_at": "2026-12-28",
+   "first_seen_at": "2026-12-24T16:40:03Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "USITC 收到 337 申诉 DN 3961（尚未立案）：Certain Semaglutide Compounds and Products Containing Same",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "83311c8c845fb6d75c3d96476e009f45c258e739",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "China calls US a bully for abuse of tariff – news24",
+   "url": "https://news24.com/business/economy/china-calls-us-a-bully-for-abuse-of-tariffs-20261224",
+   "published_at": "2026-12-24T16:00:00Z",
+   "first_seen_at": "2026-12-24T16:40:02Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "d10cdd3b1eeef9b13296f6ab90beb75409cb7bcc",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US , China agree to extend trade truce for six months despite chip tensions",
+   "url": "https://newstribune.com/news/2026/dec/24/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+   "published_at": "2026-12-24T16:00:00Z",
+   "first_seen_at": "2026-12-24T16:40:02Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "43a162f735ddd50f58b1af295a7c17016259ca46",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US and China agree to extend their trade truce for 6 months",
+   "url": "https://hngnews.com/nation_world/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_0733132d-ca74-54b7-b296-25b3aa729850.html",
+   "published_at": "2026-12-24T16:00:00Z",
+   "first_seen_at": "2026-12-24T16:40:02Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "733e0238ba5a712cc71fae84d60ae4a65cc4b0a7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "U . S . And China Extend Trade Truce Through July 2027",
+   "url": "https://veropatriot.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027",
+   "published_at": "2026-12-24T16:00:00Z",
+   "first_seen_at": "2026-12-24T16:40:02Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "4936fbc097a6a6ec0a80db04db610394fc7f5a77",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US and China extend trade truce , but tech restrictions could complicate future talks",
+   "url": "https://wdsu.com/article/us-china-extend-trade-truce-but-tech-restrictions-could-complicate-future-talks/74788754",
+   "published_at": "2026-12-24T16:00:00Z",
+   "first_seen_at": "2026-12-24T16:40:02Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "0f622fdcf2ba1a8f29de0f1deb4c300f97f60808",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US Congress sends sweeping chip export control bill to Trump with potential exception for South Korean plants in China",
+   "url": "https://voanews.com/a/us-congress-sends-sweeping-chip-export-control-bill-to-trump-with-potential-exception-for-south-korean-plants-in-china/8239625.html",
+   "published_at": "2026-12-24T16:00:00Z",
+   "first_seen_at": "2026-12-24T16:40:02Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "990fdf9ba8f40b92e5b0dc9929fa9f188bf26f86",
    "source_id": "GL-GDELT",
@@ -1267,8 +1379,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T16:09:28Z",
-   "last_success_at": "2026-12-24T16:09:28Z",
+   "last_checked_at": "2026-12-24T16:40:02Z",
+   "last_success_at": "2026-12-24T16:40:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1276,8 +1388,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T16:06:55Z",
-   "last_success_at": "2026-12-24T16:06:55Z",
+   "last_checked_at": "2026-12-24T16:37:04Z",
+   "last_success_at": "2026-12-24T16:37:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1294,8 +1406,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T16:06:52Z",
-   "last_success_at": "2026-12-24T16:06:52Z",
+   "last_checked_at": "2026-12-24T16:37:01Z",
+   "last_success_at": "2026-12-24T16:37:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1303,8 +1415,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T16:06:54Z",
-   "last_success_at": "2026-12-24T16:06:54Z",
+   "last_checked_at": "2026-12-24T16:37:03Z",
+   "last_success_at": "2026-12-24T16:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1312,8 +1424,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T16:06:44Z",
-   "last_success_at": "2026-12-24T16:06:44Z",
+   "last_checked_at": "2026-12-24T16:36:54Z",
+   "last_success_at": "2026-12-24T16:36:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1321,8 +1433,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T16:00:56Z",
-   "last_success_at": "2026-12-24T16:00:56Z",
+   "last_checked_at": "2026-12-24T16:30:55Z",
+   "last_success_at": "2026-12-24T16:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1330,8 +1442,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T16:09:29Z",
-   "last_success_at": "2026-12-24T16:09:29Z",
+   "last_checked_at": "2026-12-24T16:40:03Z",
+   "last_success_at": "2026-12-24T16:40:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1348,8 +1460,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T16:09:31Z",
-   "last_success_at": "2026-12-24T16:09:31Z",
+   "last_checked_at": "2026-12-24T16:40:05Z",
+   "last_success_at": "2026-12-24T16:40:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1357,8 +1469,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T16:09:30Z",
-   "last_success_at": "2026-12-24T16:09:30Z",
+   "last_checked_at": "2026-12-24T16:40:05Z",
+   "last_success_at": "2026-12-24T16:40:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1448,13 +1560,13 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 4,
-   "new_items": 10
+   "new_items": 16
   },
   {
    "source_id": "US-CBP-BULLETIN",
    "runs": 73,
    "failed": 0,
-   "new_items": 7
+   "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
@@ -1478,13 +1590,13 @@
    "source_id": "US-FR-PI",
    "runs": 56,
    "failed": 0,
-   "new_items": 1
+   "new_items": 0
   },
   {
    "source_id": "US-ITC-FR",
    "runs": 74,
    "failed": 0,
-   "new_items": 1
+   "new_items": 2
   },
   {
    "source_id": "US-USTR-PRESS",
@@ -1505,24 +1617,26 @@
    "n": 1
   },
   {
-   "doc_kind": "customs_bulletin",
-   "n": 7
-  },
-  {
    "doc_kind": "itc_case",
-   "n": 1
+   "n": 2
   },
   {
    "doc_kind": "news",
-   "n": 10
+   "n": 16
   },
   {
    "doc_kind": "ustr_press",
    "n": 2
   }
  ],
- "new_fr_24h": 1,
- "zh_items_7d_untranslated": [],
+ "new_fr_24h": 0,
+ "zh_items_7d_untranslated": [
+  {
+   "doc_kind": "news",
+   "zh_method": "editor",
+   "n": 5
+  }
+ ],
  "zh_fr_7d_by_method": [
   {
    "zh_method": "claude",
