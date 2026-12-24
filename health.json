@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:48:19Z",
+ "generated_at": "2026-12-24T21:11:04Z",
  "recent_items_72h": [
   {
    "item_id": "50e2d93ea1ac9e20b71f3b20c34086ddc66d6c2e",
@@ -1050,20 +1050,6 @@
    "title_zh": "调整美国无烟煤进口",
    "abstract_zh": "美国总统发布总统公告，依据1962年《贸易扩展法》第 232 条（19 U.S.C. 1862）调整无烟煤进口。公告称，商务部长在过去 90 天内提交的 232 调查报告（调查对象为无烟煤和冶金煤进口对美国国家安全的影响）认定，无烟煤的进口数量和进口情况威胁损害美国国家安全，并就调整无烟煤进口提出建议。具体措施、税率和生效日期见原文。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "9dfa10dead660fc35b3a17d21db981e64f13df94",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70729566 - Additional Update to Entry-Level Validations for CAPE Declarations",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4373f5e",
-   "published_at": "2026-12-21T21:06:54Z",
-   "first_seen_at": "2026-12-21T21:07:14Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "CSMS #70729566：CAPE 申报条目级校验的补充更新",
-   "abstract_zh": "CBP 更新了对在自动化商业环境（ACE）中提交的 CAPE（Consolidated Administration and Processing of Entries）申报所含条目的校验。新增错误信息“PSC PAYMENT PROCESSING NOT COMPLETE”：条目摘要已提交摘要后更正（PSC）但该 PSC 的付款尚未计入时触发，付款计入后可重新提交新的 CAPE 申报；删除错误信息“UNABLE TO CALCULATE DUTY-'X' DUTY COMP CODE”对应的校验，此前触发该错误的条目现将被接受，应在新的 CAPE 申报中重新提交。ACE 技术问题联系 ACE.Support@cbp.dhs.gov，其他 IEEPA 退税问题联系 IEEPARefunds@cbp.dhs.gov。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -1421,8 +1407,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T20:48:10Z",
-   "last_success_at": "2026-12-24T20:48:10Z",
+   "last_checked_at": "2026-12-24T21:10:54Z",
+   "last_success_at": "2026-12-24T21:10:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1430,8 +1416,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T20:43:27Z",
-   "last_success_at": "2026-12-24T20:43:27Z",
+   "last_checked_at": "2026-12-24T21:07:06Z",
+   "last_success_at": "2026-12-24T21:07:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1448,8 +1434,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T20:43:24Z",
-   "last_success_at": "2026-12-24T20:43:24Z",
+   "last_checked_at": "2026-12-24T21:07:04Z",
+   "last_success_at": "2026-12-24T21:07:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1457,8 +1443,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T20:43:26Z",
-   "last_success_at": "2026-12-24T20:43:26Z",
+   "last_checked_at": "2026-12-24T21:07:06Z",
+   "last_success_at": "2026-12-24T21:07:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1466,8 +1452,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T20:43:17Z",
-   "last_success_at": "2026-12-24T20:43:17Z",
+   "last_checked_at": "2026-12-24T21:06:55Z",
+   "last_success_at": "2026-12-24T21:06:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1475,8 +1461,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T20:30:56Z",
-   "last_success_at": "2026-12-24T20:30:56Z",
+   "last_checked_at": "2026-12-24T21:00:55Z",
+   "last_success_at": "2026-12-24T21:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1484,8 +1470,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T20:48:10Z",
-   "last_success_at": "2026-12-24T20:48:10Z",
+   "last_checked_at": "2026-12-24T21:10:55Z",
+   "last_success_at": "2026-12-24T21:10:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1502,8 +1488,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T20:48:12Z",
-   "last_success_at": "2026-12-24T20:48:12Z",
+   "last_checked_at": "2026-12-24T21:10:57Z",
+   "last_success_at": "2026-12-24T21:10:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1511,8 +1497,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T20:48:11Z",
-   "last_success_at": "2026-12-24T20:48:11Z",
+   "last_checked_at": "2026-12-24T21:10:56Z",
+   "last_success_at": "2026-12-24T21:10:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1571,12 +1557,6 @@
    "started_at": "2026-12-23T21:37:02Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-23T21:07:02Z",
-   "error_type": "RemoteDisconnected",
-   "error_detail": "Remote end closed connection without response"
   }
  ],
  "runs_24h": [
@@ -1601,7 +1581,7 @@
   {
    "source_id": "US-CIT-SLIP",
    "runs": 73,
-   "failed": 6,
+   "failed": 5,
    "new_items": 0
   },
   {
