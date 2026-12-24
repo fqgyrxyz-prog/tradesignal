@@ -1,6 +1,118 @@
 {
- "generated_at": "2026-12-24T01:43:15Z",
+ "generated_at": "2026-12-24T02:02:03Z",
  "recent_items_72h": [
+  {
+   "item_id": "990fdf9ba8f40b92e5b0dc9929fa9f188bf26f86",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump says U . S . & China extend trade truce for 6 months",
+   "url": "https://wpde.com/news/nation-world/trump-says-us-china-extend-trade-truce-for-6-months-busan-agreement-chinese-leader-xi-jinping-tariffs-exports-politics-president-donald-trump",
+   "published_at": "2026-12-24T01:15:00Z",
+   "first_seen_at": "2026-12-24T02:01:52Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "bbc6efc8503fb25c2a54dcff152c8559ef88929d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump administration says the US , China have agreed to extend their trade truce",
+   "url": "https://wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+   "published_at": "2026-12-24T01:15:00Z",
+   "first_seen_at": "2026-12-24T02:01:52Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "2a7fcbc4c811164725310c2160a6a870b36131df",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump extends China trade truce , holding down tariffs",
+   "url": "https://inquisitr.com/trump-extends-china-trade-truce",
+   "published_at": "2026-12-24T01:15:00Z",
+   "first_seen_at": "2026-12-24T02:01:52Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "dbf770f8f1ffe5783ce8edc86c79d48a6c7235a7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
+   "url": "https://dailyadvance.com/news/national/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6/article_1b74bb4a-d729-5e52-a1aa-26051c962e0f.html",
+   "published_at": "2026-12-24T01:15:00Z",
+   "first_seen_at": "2026-12-24T02:01:52Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b9cad25d4f23a06060c6c534257f204d6a5c4fd9",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US and China agree to extend their trade truce for 6 months",
+   "url": "https://wsbradio.com/news/politics/trump-administration/GWCYN7M6MU4IROT3EVMNQSHTUI",
+   "published_at": "2026-12-24T01:15:00Z",
+   "first_seen_at": "2026-12-24T02:01:52Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "0bd9c119373f162117685012c2e85d65d4c0e4c1",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US trade commissioners propose tiered tariffs on lamb imports | Farm Weekly",
+   "url": "https://farmweekly.com.au/story/9413828/us-trade-commissioners-propose-tiered-tariffs-on-lamb-imports",
+   "published_at": "2026-12-24T01:15:00Z",
+   "first_seen_at": "2026-12-24T02:01:52Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "cdcdacc2240bfae1a67580954ab33558df23b216",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Loose ends in India - US trade deal - The HinduBusinessLine",
+   "url": "https://thehindubusinessline.com/opinion/loose-ends-in-india-us-trade-deal/article71849825.ece",
+   "published_at": "2026-12-24T01:15:00Z",
+   "first_seen_at": "2026-12-24T02:01:52Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "ab7d25e0eea64152dfe14978bb8d4b4c36e32832",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US and China agree to extend Busan trade pact till July 2027",
+   "url": "https://afr.com/world/north-america/us-and-china-agree-six-month-extension-of-busan-trade-pact-20261224-p61olz",
+   "published_at": "2026-12-24T01:15:00Z",
+   "first_seen_at": "2026-12-24T02:01:52Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "62249b22a2c954d78e233368fce982d55fdcad53",
    "source_id": "US-USTR-PRESS",
@@ -1273,17 +1385,17 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T01:43:04Z",
-   "last_success_at": "2026-12-24T01:02:18Z",
-   "consecutive_failures": 2,
+   "last_checked_at": "2026-12-24T02:01:52Z",
+   "last_success_at": "2026-12-24T02:01:52Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T01:37:04Z",
-   "last_success_at": "2026-12-24T01:37:04Z",
+   "last_checked_at": "2026-12-24T01:58:00Z",
+   "last_success_at": "2026-12-24T01:58:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1300,8 +1412,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T01:37:01Z",
-   "last_success_at": "2026-12-24T01:37:01Z",
+   "last_checked_at": "2026-12-24T01:57:57Z",
+   "last_success_at": "2026-12-24T01:57:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1309,8 +1421,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T01:37:03Z",
-   "last_success_at": "2026-12-24T01:37:03Z",
+   "last_checked_at": "2026-12-24T01:57:59Z",
+   "last_success_at": "2026-12-24T01:57:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1318,8 +1430,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T01:36:54Z",
-   "last_success_at": "2026-12-24T01:36:54Z",
+   "last_checked_at": "2026-12-24T01:57:50Z",
+   "last_success_at": "2026-12-24T01:57:50Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1327,8 +1439,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T01:30:56Z",
-   "last_success_at": "2026-12-24T01:30:56Z",
+   "last_checked_at": "2026-12-24T02:00:56Z",
+   "last_success_at": "2026-12-24T02:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1336,8 +1448,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T01:43:05Z",
-   "last_success_at": "2026-12-24T01:43:05Z",
+   "last_checked_at": "2026-12-24T02:01:53Z",
+   "last_success_at": "2026-12-24T02:01:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1354,8 +1466,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T01:43:07Z",
-   "last_success_at": "2026-12-24T01:43:07Z",
+   "last_checked_at": "2026-12-24T02:01:55Z",
+   "last_success_at": "2026-12-24T02:01:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1363,8 +1475,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T01:43:06Z",
-   "last_success_at": "2026-12-24T01:43:06Z",
+   "last_checked_at": "2026-12-24T02:01:55Z",
+   "last_success_at": "2026-12-24T02:01:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1448,7 +1560,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 5,
-   "new_items": 2
+   "new_items": 10
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -1458,7 +1570,7 @@
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 1
   },
@@ -1470,7 +1582,7 @@
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
@@ -1514,7 +1626,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 2
+   "n": 10
   },
   {
    "doc_kind": "ustr_press",
@@ -1531,7 +1643,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 1
+   "n": 9
   },
   {
    "doc_kind": "ustr_press",

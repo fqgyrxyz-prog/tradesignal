@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:43:15Z",
+ "generated_at": "2026-12-24T02:02:02Z",
  "fr": [
   {
    "document_number": "2026-26454",
@@ -299,6 +299,110 @@
    "title_zh": "USITC 新立案 337-TA-1534（337 调查立案）：Certain Athletic Footwear",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "990fdf9ba8f40b92e5b0dc9929fa9f188bf26f86",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says U . S . & China extend trade truce for 6 months",
+   "body": null,
+   "url": "https://wpde.com/news/nation-world/trump-says-us-china-extend-trade-truce-for-6-months-busan-agreement-chinese-leader-xi-jinping-tariffs-exports-politics-president-donald-trump",
+   "extra": "{\"domain\":\"wpde.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2026-12-24T01:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "bbc6efc8503fb25c2a54dcff152c8559ef88929d",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump administration says the US , China have agreed to extend their trade truce",
+   "body": null,
+   "url": "https://wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+   "extra": "{\"domain\":\"wcvb.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-24T01:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "2a7fcbc4c811164725310c2160a6a870b36131df",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump extends China trade truce , holding down tariffs",
+   "body": null,
+   "url": "https://inquisitr.com/trump-extends-china-trade-truce",
+   "extra": "{\"domain\":\"inquisitr.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-24T01:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "dbf770f8f1ffe5783ce8edc86c79d48a6c7235a7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
+   "body": null,
+   "url": "https://dailyadvance.com/news/national/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6/article_1b74bb4a-d729-5e52-a1aa-26051c962e0f.html",
+   "extra": "{\"domain\":\"dailyadvance.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-24T01:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b9cad25d4f23a06060c6c534257f204d6a5c4fd9",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US and China agree to extend their trade truce for 6 months",
+   "body": null,
+   "url": "https://wsbradio.com/news/politics/trump-administration/GWCYN7M6MU4IROT3EVMNQSHTUI",
+   "extra": "{\"domain\":\"wsbradio.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-24T01:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "0bd9c119373f162117685012c2e85d65d4c0e4c1",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US trade commissioners propose tiered tariffs on lamb imports | Farm Weekly",
+   "body": null,
+   "url": "https://farmweekly.com.au/story/9413828/us-trade-commissioners-propose-tiered-tariffs-on-lamb-imports",
+   "extra": "{\"domain\":\"farmweekly.com.au\",\"sourcecountry\":\"Australia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-24T01:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "cdcdacc2240bfae1a67580954ab33558df23b216",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Loose ends in India - US trade deal - The HinduBusinessLine",
+   "body": null,
+   "url": "https://thehindubusinessline.com/opinion/loose-ends-in-india-us-trade-deal/article71849825.ece",
+   "extra": "{\"domain\":\"thehindubusinessline.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-24T01:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "ab7d25e0eea64152dfe14978bb8d4b4c36e32832",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US and China agree to extend Busan trade pact till July 2027",
+   "body": null,
+   "url": "https://afr.com/world/north-america/us-and-china-agree-six-month-extension-of-busan-trade-pact-20261224-p61olz",
+   "extra": "{\"domain\":\"afr.com\",\"sourcecountry\":\"Australia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-24T01:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "ce6ed7825bc85f2db197da6b0aad910b1bb5d8df",
