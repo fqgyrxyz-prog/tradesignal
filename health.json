@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:12:02Z",
+ "generated_at": "2026-12-24T19:41:32Z",
  "recent_items_72h": [
   {
    "item_id": "50e2d93ea1ac9e20b71f3b20c34086ddc66d6c2e",
@@ -1064,34 +1064,6 @@
    "title_zh": "CSMS #70729566：CAPE 申报条目级校验的补充更新",
    "abstract_zh": "CBP 更新了对在自动化商业环境（ACE）中提交的 CAPE（Consolidated Administration and Processing of Entries）申报所含条目的校验。新增错误信息“PSC PAYMENT PROCESSING NOT COMPLETE”：条目摘要已提交摘要后更正（PSC）但该 PSC 的付款尚未计入时触发，付款计入后可重新提交新的 CAPE 申报；删除错误信息“UNABLE TO CALCULATE DUTY-'X' DUTY COMP CODE”对应的校验，此前触发该错误的条目现将被接受，应在新的 CAPE 申报中重新提交。ACE 技术问题联系 ACE.Support@cbp.dhs.gov，其他 IEEPA 退税问题联系 IEEPARefunds@cbp.dhs.gov。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "19e23821acadc705c28129081dd0a19ce9675e35",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70728380 - Information: Quota Bulletin 27-201 2027 Beef",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4373abc",
-   "published_at": "2026-12-21T19:25:58Z",
-   "first_seen_at": "2026-12-21T19:36:57Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70728380：配额公告 27-201：2027 年度牛肉",
-   "abstract_zh": "CBP 已在其网站发布配额公告 27-201（2027 年度牛肉）。具体配额数量和适用条件见原文。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "cf76ef7684a6997c48aff7179ef35902a08fc8a1",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70728327 - Quota Bulletin 27-212 2027 Tuna Opening Moment",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4373a87",
-   "published_at": "2026-12-21T19:18:01Z",
-   "first_seen_at": "2026-12-21T19:36:57Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70728327：配额公告 27-212：2027 年度金枪鱼配额开放时点",
-   "abstract_zh": "CBP 发布配额公告 27-212，涉及 2027 年度金枪鱼配额的开放时点。配额期为2027年1月1日至2027年12月31日，开放程序于2027年1月4日（星期一）美国东部时间12:00生效。具体内容见原文。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -1449,8 +1421,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T19:11:51Z",
-   "last_success_at": "2026-12-24T19:11:51Z",
+   "last_checked_at": "2026-12-24T19:41:23Z",
+   "last_success_at": "2026-12-24T19:41:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1458,8 +1430,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T19:07:05Z",
-   "last_success_at": "2026-12-24T19:07:05Z",
+   "last_checked_at": "2026-12-24T19:37:04Z",
+   "last_success_at": "2026-12-24T19:37:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1476,8 +1448,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T19:07:03Z",
-   "last_success_at": "2026-12-24T19:07:03Z",
+   "last_checked_at": "2026-12-24T19:37:02Z",
+   "last_success_at": "2026-12-24T19:37:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1485,8 +1457,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T19:07:04Z",
-   "last_success_at": "2026-12-24T19:07:04Z",
+   "last_checked_at": "2026-12-24T19:37:03Z",
+   "last_success_at": "2026-12-24T19:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1494,8 +1466,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T19:06:55Z",
-   "last_success_at": "2026-12-24T19:06:55Z",
+   "last_checked_at": "2026-12-24T19:36:55Z",
+   "last_success_at": "2026-12-24T19:36:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1503,8 +1475,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T19:00:55Z",
-   "last_success_at": "2026-12-24T19:00:55Z",
+   "last_checked_at": "2026-12-24T19:30:55Z",
+   "last_success_at": "2026-12-24T19:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1512,8 +1484,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T19:11:52Z",
-   "last_success_at": "2026-12-24T19:11:52Z",
+   "last_checked_at": "2026-12-24T19:41:23Z",
+   "last_success_at": "2026-12-24T19:41:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1530,8 +1502,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T19:11:53Z",
-   "last_success_at": "2026-12-24T19:11:53Z",
+   "last_checked_at": "2026-12-24T19:41:25Z",
+   "last_success_at": "2026-12-24T19:41:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1539,8 +1511,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T19:11:53Z",
-   "last_success_at": "2026-12-24T19:11:53Z",
+   "last_checked_at": "2026-12-24T19:41:24Z",
+   "last_success_at": "2026-12-24T19:41:24Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1630,7 +1602,7 @@
    "source_id": "US-CBP-CSMS",
    "runs": 73,
    "failed": 0,
-   "new_items": 1
+   "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
@@ -1652,28 +1624,24 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   }
  ],
  "new_items_24h": [
-  {
-   "doc_kind": "csms",
-   "n": 1
-  },
   {
    "doc_kind": "itc_case",
    "n": 2
