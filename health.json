@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:11:52Z",
+ "generated_at": "2026-12-24T18:42:11Z",
  "recent_items_72h": [
   {
    "item_id": "50e2d93ea1ac9e20b71f3b20c34086ddc66d6c2e",
@@ -1092,34 +1092,6 @@
    "title_zh": "CSMS #70728327：配额公告 27-212：2027 年度金枪鱼配额开放时点",
    "abstract_zh": "CBP 发布配额公告 27-212，涉及 2027 年度金枪鱼配额的开放时点。配额期为2027年1月1日至2027年12月31日，开放程序于2027年1月4日（星期一）美国东部时间12:00生效。具体内容见原文。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "7b227d0b9c6694d0980fdbd5950fcb72d2764f78",
-   "source_id": "US-CIT-SLIP",
-   "doc_kind": "court_opinion",
-   "title": "CIT Slip Op. 26-158: Bio-Lab, Inc. v. United States",
-   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-158.pdf",
-   "published_at": "2026-12-21",
-   "first_seen_at": "2026-12-21T18:37:12Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-158：Bio-Lab, Inc. 诉 美国",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "2fa360ddb5cc02c5a0c1332dc49d1fe9168b3bb0",
-   "source_id": "US-CIT-SLIP",
-   "doc_kind": "court_opinion",
-   "title": "CIT Slip Op. 26-157: FUJIFILM N. Am. Corp. v. United States",
-   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-157.pdf",
-   "published_at": "2026-12-21",
-   "first_seen_at": "2026-12-21T18:37:12Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "国际贸易法院判决 Slip Op. 26-157：FUJIFILM N. Am. Corp. 诉 美国",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -1477,8 +1449,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T18:11:42Z",
-   "last_success_at": "2026-12-24T18:11:42Z",
+   "last_checked_at": "2026-12-24T18:42:02Z",
+   "last_success_at": "2026-12-24T18:42:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1486,8 +1458,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T18:06:55Z",
-   "last_success_at": "2026-12-24T18:06:55Z",
+   "last_checked_at": "2026-12-24T18:36:52Z",
+   "last_success_at": "2026-12-24T18:36:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1504,8 +1476,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T18:06:53Z",
-   "last_success_at": "2026-12-24T18:06:53Z",
+   "last_checked_at": "2026-12-24T18:36:50Z",
+   "last_success_at": "2026-12-24T18:36:50Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1513,8 +1485,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T18:06:55Z",
-   "last_success_at": "2026-12-24T18:06:55Z",
+   "last_checked_at": "2026-12-24T18:36:51Z",
+   "last_success_at": "2026-12-24T18:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1522,8 +1494,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T18:06:46Z",
-   "last_success_at": "2026-12-24T18:06:46Z",
+   "last_checked_at": "2026-12-24T18:36:42Z",
+   "last_success_at": "2026-12-24T18:36:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1531,8 +1503,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T18:00:55Z",
-   "last_success_at": "2026-12-24T18:00:55Z",
+   "last_checked_at": "2026-12-24T18:30:55Z",
+   "last_success_at": "2026-12-24T18:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1540,8 +1512,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T18:11:43Z",
-   "last_success_at": "2026-12-24T18:11:43Z",
+   "last_checked_at": "2026-12-24T18:42:03Z",
+   "last_success_at": "2026-12-24T18:42:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1558,8 +1530,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T18:11:44Z",
-   "last_success_at": "2026-12-24T18:11:44Z",
+   "last_checked_at": "2026-12-24T18:42:04Z",
+   "last_success_at": "2026-12-24T18:42:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1567,8 +1539,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T18:11:44Z",
-   "last_success_at": "2026-12-24T18:11:44Z",
+   "last_checked_at": "2026-12-24T18:42:04Z",
+   "last_success_at": "2026-12-24T18:42:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1639,12 +1611,6 @@
    "started_at": "2026-12-23T20:43:43Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-23T18:37:24Z",
-   "error_type": "RemoteDisconnected",
-   "error_detail": "Remote end closed connection without response"
   }
  ],
  "runs_24h": [
@@ -1669,7 +1635,7 @@
   {
    "source_id": "US-CIT-SLIP",
    "runs": 73,
-   "failed": 8,
+   "failed": 7,
    "new_items": 0
   },
   {
@@ -1686,19 +1652,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   }
