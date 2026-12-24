@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-23T23:42:35Z",
+ "generated_at": "2026-12-24T00:08:46Z",
  "recent_items_72h": [
+  {
+   "item_id": "62249b22a2c954d78e233368fce982d55fdcad53",
+   "source_id": "US-USTR-PRESS",
+   "doc_kind": "ustr_press",
+   "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex",
+   "published_at": "2026-12-23",
+   "first_seen_at": "2026-12-24T00:08:38Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "9615297b5b470693b8d1d21f038570af30d3616a",
+   "source_id": "US-USTR-PRESS",
+   "doc_kind": "ustr_press",
+   "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Javid de Mexico",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-javid-de-mexico",
+   "published_at": "2026-12-23",
+   "first_seen_at": "2026-12-24T00:08:38Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "628eb8b39990a7a07e382cd091205ff8a5eb51e0",
    "source_id": "GL-GDELT",
@@ -840,20 +868,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "3174cd22632997d3de033e959921da0e1936010b",
-   "source_id": "US-ITC-FR",
-   "doc_kind": "itc_case",
-   "title": "USITC 337-TA-1533 (Section 337): Certain Mammography Systems With Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes",
-   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25934/certain-mammography-systems-with-focal-spot-compensation-technology-and-components-thereof-including",
-   "published_at": "2026-12-21",
-   "first_seen_at": "2026-12-19T09:12:06Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "USITC 新立案 337-TA-1533（337 调查立案）：某些具有焦点补偿技术的乳腺X射线摄影系统及其组件（包括X射线管）",
-   "abstract_zh": "Hologic, Inc.（马萨诸塞州 Marlborough）于2026年11月16日依据经修订的《1930年关税法》第337条向美国国际贸易委员会提交申诉，并于2026年11月19日提交补充材料。申诉称，某些具有焦点补偿技术的乳腺X射线摄影系统及其组件（包括X射线管）的进口、为进口而销售及进口后在美国境内销售，侵犯了美国专利第 8,457,282 号、第 8,515,005 号、第 8,767,911 号、第 9,502,148 号和第 9,895,115 号的部分权利要求，并称美国存在相关国内产业。申诉人请求委员会立案调查，并在调查后发布有限排除令和禁止令（cease and desist orders）。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -1259,8 +1273,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T23:42:24Z",
-   "last_success_at": "2026-12-23T23:42:24Z",
+   "last_checked_at": "2026-12-24T00:08:35Z",
+   "last_success_at": "2026-12-24T00:08:35Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1268,8 +1282,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T23:37:04Z",
-   "last_success_at": "2026-12-23T23:37:04Z",
+   "last_checked_at": "2026-12-24T00:04:40Z",
+   "last_success_at": "2026-12-24T00:04:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1286,8 +1300,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T23:37:01Z",
-   "last_success_at": "2026-12-23T23:37:01Z",
+   "last_checked_at": "2026-12-24T00:04:37Z",
+   "last_success_at": "2026-12-24T00:04:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1295,8 +1309,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T23:37:03Z",
-   "last_success_at": "2026-12-23T23:37:03Z",
+   "last_checked_at": "2026-12-24T00:04:39Z",
+   "last_success_at": "2026-12-24T00:04:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1304,8 +1318,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T23:36:53Z",
-   "last_success_at": "2026-12-23T23:36:53Z",
+   "last_checked_at": "2026-12-24T00:04:29Z",
+   "last_success_at": "2026-12-24T00:04:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1313,8 +1327,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T23:30:55Z",
-   "last_success_at": "2026-12-23T23:30:55Z",
+   "last_checked_at": "2026-12-24T00:00:55Z",
+   "last_success_at": "2026-12-24T00:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1322,8 +1336,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T23:42:25Z",
-   "last_success_at": "2026-12-23T23:42:25Z",
+   "last_checked_at": "2026-12-24T00:08:36Z",
+   "last_success_at": "2026-12-24T00:08:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1340,8 +1354,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T23:42:27Z",
-   "last_success_at": "2026-12-23T23:42:27Z",
+   "last_checked_at": "2026-12-24T00:08:38Z",
+   "last_success_at": "2026-12-24T00:08:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1349,8 +1363,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-23T23:42:26Z",
-   "last_success_at": "2026-12-23T23:42:26Z",
+   "last_checked_at": "2026-12-24T00:08:37Z",
+   "last_success_at": "2026-12-24T00:08:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1415,42 +1429,36 @@
    "started_at": "2026-12-23T04:37:01Z",
    "error_type": "ValueError",
    "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-22T23:43:36Z",
-   "error_type": "RemoteDisconnected",
-   "error_detail": "Remote end closed connection without response"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 73,
+   "runs": 72,
    "failed": 3,
    "new_items": 2
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 7
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 73,
-   "failed": 7,
+   "runs": 72,
+   "failed": 6,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 0
   },
@@ -1470,7 +1478,7 @@
    "source_id": "US-USTR-PRESS",
    "runs": 73,
    "failed": 0,
-   "new_items": 0
+   "new_items": 2
   },
   {
    "source_id": "US-WH",
@@ -1495,6 +1503,10 @@
   {
    "doc_kind": "news",
    "n": 2
+  },
+  {
+   "doc_kind": "ustr_press",
+   "n": 2
   }
  ],
  "new_fr_24h": 11,
@@ -1508,6 +1520,11 @@
    "doc_kind": "news",
    "zh_method": "editor",
    "n": 1
+  },
+  {
+   "doc_kind": "ustr_press",
+   "zh_method": "editor",
+   "n": 2
   }
  ],
  "zh_fr_7d_by_method": [

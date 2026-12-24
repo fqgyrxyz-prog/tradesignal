@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:42:35Z",
+ "generated_at": "2026-12-24T00:08:46Z",
  "fr": [
   {
    "document_number": "2026-26454",
@@ -179,6 +179,30 @@
    "title_zh": "CSMS #70746295：协调制度更新（HSU）2631",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "62249b22a2c954d78e233368fce982d55fdcad53",
+   "doc_kind": "ustr_press",
+   "source_id": "US-USTR-PRESS",
+   "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
+   "body": null,
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex",
+   "seen": "2026-12-23",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "9615297b5b470693b8d1d21f038570af30d3616a",
+   "doc_kind": "ustr_press",
+   "source_id": "US-USTR-PRESS",
+   "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Javid de Mexico",
+   "body": null,
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-javid-de-mexico",
+   "seen": "2026-12-23",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "c5369ba05a3f72438d0d837f2dfc86199e5e2de6",
