@@ -3,7 +3,7 @@
 --    a short marker the Chinese rule recognises (the collector now does this for new opinions).
 UPDATE items SET title = replace(title, ' This opinion is confidential. The public version will be posted as soon as it is available.',
                                  ' (confidential; public version pending)')
- WHERE source_id = 'US-CIT-SLIP' AND title LIKE '% This opinion is confidential. The public version will be posted as soon as it is available.';
+ WHERE source_id = 'US-CIT-SLIP' AND title LIKE '%This opinion is confidential.%';   -- D1: LIKE patterns <= 50 bytes
 -- 2. Customs Bulletin: drop machine-translated Chinese titles (place and firm names were mistranslated); the Claude
 --    editor rewrites them, and the original English title shows until then.
 UPDATE items SET title_zh = NULL, zh_method = 'editor'

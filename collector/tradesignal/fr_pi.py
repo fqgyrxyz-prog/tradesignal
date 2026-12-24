@@ -87,7 +87,7 @@ def classify(doc: PIDocument, rules: Rules | None = None) -> PIDocument:
     hits = [k for k in rules.title_keywords if re.search(r"(?<![a-z])" + re.escape(k) + r"(?![a-z])", subject_l)]
     if agencies_l & rules.trade_agencies:
         doc.relevance = "agency"
-    elif hits:
+    elif hits and not agencies_l & {a.lower() for a in rules.raw.get("fr_keyword_excluded_agencies", [])}:
         doc.relevance = "keyword"
     if doc.relevance != "none" and doc.heading_kind == "noise":
         doc.relevance = "low"   # routine paperwork / meeting notices: stored, hidden by default

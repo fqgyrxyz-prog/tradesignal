@@ -110,7 +110,7 @@ ALL_ADAPTERS: list[tuple[str, Callable]] = [
     (bulletin.SOURCE_ID, fetch_bulletin),
     (gdelt.SOURCE_ID, lambda get: gdelt.fetch(get)),
     (itc_fr.SOURCE_ID, lambda get: itc_fr.fetch(get)),
-    (whitehouse.SOURCE_ID, lambda get: whitehouse.fetch(lambda url: _request(url, timeout=60, max_bytes=whitehouse.MAX_BYTES))),
+    (whitehouse.SOURCE_ID, lambda get: whitehouse.fetch(lambda url: _request(url, timeout=60, max_bytes=whitehouse.MAX_BYTES), diag=_diag)),
     (ustr.SOURCE_ID, lambda get: ustr.fetch(get, diag=_diag)),
     (itc_ids.SOURCE_ID, lambda get: itc_ids.fetch(lambda url: _request(url, timeout=120, max_bytes=itc_ids.MAX_BYTES), diag=_diag)),
 ]

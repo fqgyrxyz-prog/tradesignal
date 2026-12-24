@@ -75,7 +75,7 @@ def parse_feed(data: bytes) -> list[Item]:
     return items
 
 
-def fetch(get) -> list[Item]:
+def fetch(get, diag=None) -> list[Item]:
     seen: dict[str, Item] = {}
     errors = []
     for url in FEEDS:
@@ -86,4 +86,6 @@ def fetch(get) -> list[Item]:
             errors.append(f"{url}: {type(e).__name__}: {e}"[:200])
     if errors and len(errors) == len(FEEDS):
         raise RuntimeError("; ".join(errors))
+    if errors and diag:                          # one feed down: keep the other, but leave a trace (monitor 2026-12-24)
+        diag("whitehouse_feed_errors.json", {"errors": errors})
     return list(seen.values())

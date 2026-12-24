@@ -24,6 +24,7 @@ export interface PIDoc {
 }
 
 const tradeAgencies = new Set(rules.fr_trade_agencies.map((a) => a.toLowerCase()));
+const keywordExcluded = new Set(((rules as any).fr_keyword_excluded_agencies || []).map((a: string) => a.toLowerCase()));
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const titleKeywords = rules.fr_trade_title_keywords.map(
   (k) => new RegExp(`(?<![a-z])${esc(k.toLowerCase())}(?![a-z])`),
@@ -62,7 +63,8 @@ export function parseDoc(raw: any): PIDoc | null {
   const lowerSubject = subject.toLowerCase();
   let relevance: PIDoc["relevance"] = "none";
   if (agencies.some((a) => tradeAgencies.has(a.toLowerCase()))) relevance = "agency";
-  else if (titleKeywords.some((re) => re.test(lowerSubject))) relevance = "keyword";
+  else if (!agencies.some((a) => keywordExcluded.has(a.toLowerCase())) && titleKeywords.some((re) => re.test(lowerSubject)))
+    relevance = "keyword";
   if (relevance !== "none" && kind === "noise") relevance = "low";
   let proc = relevance === "none" ? null : proceeding.find(([, re]) => re.test(subject))?.[0] ?? null;
   if (relevance !== "none" && proc === null && kind === "adcvd") proc = "adcvd"; // phase is only in the PDF
