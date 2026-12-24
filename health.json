@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:12:28Z",
+ "generated_at": "2026-12-24T02:42:47Z",
  "recent_items_72h": [
   {
    "item_id": "990fdf9ba8f40b92e5b0dc9929fa9f188bf26f86",
@@ -11,9 +11,9 @@
    "first_seen_at": "2026-12-24T02:01:52Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称美中将贸易休战延长 6 个月",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "bbc6efc8503fb25c2a54dcff152c8559ef88929d",
@@ -25,9 +25,9 @@
    "first_seen_at": "2026-12-24T02:01:52Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普政府称美中已同意延长贸易休战",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "2a7fcbc4c811164725310c2160a6a870b36131df",
@@ -39,9 +39,9 @@
    "first_seen_at": "2026-12-24T02:01:52Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普延长对华贸易休战，关税维持在较低水平",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "dbf770f8f1ffe5783ce8edc86c79d48a6c7235a7",
@@ -53,9 +53,9 @@
    "first_seen_at": "2026-12-24T02:01:52Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普政府称美中同意将贸易休战延长 6 个月",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "b9cad25d4f23a06060c6c534257f204d6a5c4fd9",
@@ -67,9 +67,9 @@
    "first_seen_at": "2026-12-24T02:01:52Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美中同意将贸易休战延长 6 个月",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "0bd9c119373f162117685012c2e85d65d4c0e4c1",
@@ -81,9 +81,9 @@
    "first_seen_at": "2026-12-24T02:01:52Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易委员会委员提议对进口羊肉实行分级关税 | Farm Weekly",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "cdcdacc2240bfae1a67580954ab33558df23b216",
@@ -95,9 +95,9 @@
    "first_seen_at": "2026-12-24T02:01:52Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印美贸易协议的遗留问题 - The HinduBusinessLine",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "ab7d25e0eea64152dfe14978bb8d4b4c36e32832",
@@ -109,9 +109,9 @@
    "first_seen_at": "2026-12-24T02:01:52Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美中同意将釜山贸易协定延长至 2027 年 7 月",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "62249b22a2c954d78e233368fce982d55fdcad53",
@@ -123,9 +123,9 @@
    "first_seen_at": "2026-12-24T00:08:38Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国要求墨西哥审查 Jugomex 涉嫌剥夺工人权利问题",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "9615297b5b470693b8d1d21f038570af30d3616a",
@@ -137,9 +137,9 @@
    "first_seen_at": "2026-12-24T00:08:38Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国要求墨西哥审查 Javid de Mexico 涉嫌剥夺工人权利问题",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "628eb8b39990a7a07e382cd091205ff8a5eb51e0",
@@ -165,9 +165,9 @@
    "first_seen_at": "2026-12-23T21:42:29Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普警告称，拟议中的美国对华芯片出口限制可能引发大规模贸易战",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "9e3e7692fac74898ea03dce1c0163e73dbe28eae",
@@ -180,8 +180,8 @@
    "relevance": 0.6,
    "status": "active",
    "title_zh": "CSMS #70746295：协调制度更新（HSU）2631",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "abstract_zh": "协调制度更新（HSU）2631 于2026年12月23日创建，包含 5,726 条协调关税记录和 28,925 条自动经纪人接口（ABI）记录。HSU 2631 包括自2027年1月1日起生效的年末美国协调关税表（HTS）更新；2027 年 HTS 更新详情见 HTS.USITC.gov。",
+   "zh_method": "claude"
   },
   {
    "item_id": "c5369ba05a3f72438d0d837f2dfc86199e5e2de6",
@@ -194,8 +194,8 @@
    "relevance": 0.6,
    "status": "active",
    "title_zh": "海关公报 第 60 卷第 42 期（2026年12月23日）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "abstract_zh": "本期刊登 6 项 CBP 通知：使用费机场名单技术修正（新增 Waterbury-Oxford 机场、移除两个机场）；撤销两份关于虾春卷和裹粉虾税则归类的裁定函及相关待遇；撤销两份关于战绳税则归类的裁定函及相关待遇；两项“Lever-rule”保护申请受理通知；征集海关商业运营咨询委员会（COAC）成员申请。",
+   "zh_method": "claude"
   },
   {
    "item_id": "5ba42c4bc91a235b29ddef738a8c02aff536ba4e",
@@ -207,9 +207,9 @@
    "first_seen_at": "2026-12-23T16:36:57Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "海关公报 60-42：使用费机场名单技术修正：新增 Waterbury-Oxford 机场并移除两个机场",
+   "abstract_zh": "CBP 发布最终规则（技术修正），修订其法规中的使用费机场名单：指定康涅狄格州 Oxford 的 Waterbury-Oxford Airport 为使用费机场，并终止纽约州 Johnson City 的 Greater Binghamton Airport 和纽约州 Ithaca 的 Ithaca Tompkins Regional Airport 的使用费机场地位。",
+   "zh_method": "claude"
   },
   {
    "item_id": "18af9a3c4e4984450ac2797bc15dd5ecf528678f",
@@ -221,9 +221,9 @@
    "first_seen_at": "2026-12-23T16:36:57Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "海关公报 60-42：撤销两份裁定函及撤销相关待遇（Shrimp Spring Rolls and Breaded Shrimp的税则归类）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "海关公报 60-42：撤销两份裁定函及相关待遇（虾春卷和裹粉虾的税则归类）",
+   "abstract_zh": "根据 1930 年《关税法》第 625(c) 条（19 U.S.C. § 1625(c)），CBP 撤销两份关于虾春卷和裹粉虾在美国协调关税表（HTSUS）下税则归类的裁定函，并撤销此前对实质相同交易给予的任何待遇。拟议撤销通知已于2025年9月17日刊登于海关公报第 59 卷第 38 期，未收到评论。",
+   "zh_method": "claude"
   },
   {
    "item_id": "502e354d3cfa24dcf65861e4916261b1db04ffbe",
@@ -235,9 +235,9 @@
    "first_seen_at": "2026-12-23T16:36:57Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "海关公报 60-42：撤销两份裁定函及撤销相关待遇（Battle Ropes的税则归类）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "海关公报 60-42：撤销两份裁定函及相关待遇（战绳的税则归类）",
+   "abstract_zh": "根据 1930 年《关税法》第 625(c) 条（19 U.S.C. § 1625(c)），CBP 撤销两份关于来自中国的战绳在美国协调关税表（HTSUS）下税则归类的裁定函，并撤销此前对实质相同交易给予的任何待遇。拟议撤销通知已于2026年5月27日刊登于海关公报第 60 卷第 10 期，未收到评论。",
+   "zh_method": "claude"
   },
   {
    "item_id": "ccaf6f10fc454180c5b2d498db808921dea3617d",
@@ -249,9 +249,9 @@
    "first_seen_at": "2026-12-23T16:36:57Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "海关公报 60-42：收到“Lever-rule”保护申请（Procter & Gamble “ARIEL”洗衣剂产品）",
+   "abstract_zh": "根据 19 CFR 133.2(f)，CBP 通知利害关系方，已收到 The Procter & Gamble Company（“Procter & Gamble”）的申请，请求对带有联邦注册并备案的“ARIEL”商标的某些洗衣剂产品给予“Lever-rule”保护。",
+   "zh_method": "claude"
   },
   {
    "item_id": "a448e962500b067d76092a7bddd1e224a9b5efe6",
@@ -263,9 +263,9 @@
    "first_seen_at": "2026-12-23T16:36:57Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "海关公报 60-42：收到“Lever-rule”保护申请（Bausch & Lomb “BAUSCH + LOMB ULTRA”软性隐形眼镜）",
+   "abstract_zh": "根据 19 CFR 133.2(f)，CBP 通知利害关系方，已收到 Bausch & Lomb Incorporated（“Bausch & Lomb”）的申请，请求对带有联邦注册并备案的“BAUSCH + LOMB ULTRA”商标、拟在美国境外销售的某些软性隐形眼镜给予“Lever-rule”保护。",
+   "zh_method": "claude"
   },
   {
    "item_id": "709d91f1869fdf4f77e09a36ddd35522af96f900",
@@ -277,9 +277,9 @@
    "first_seen_at": "2026-12-23T16:36:57Z",
    "relevance": 0.5,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "海关公报 60-42：征集海关商业运营咨询委员会（COAC）成员申请",
+   "abstract_zh": "CBP 征集有意担任海关商业运营咨询委员会成员的人士提交申请。该委员会就涉及 CBP 商业运营及相关职能的所有事项，向财政部长和国土安全部长提供建议。",
+   "zh_method": "claude"
   },
   {
    "item_id": "1db299ca322734d3d023614899ce97db68d76ffe",
@@ -291,9 +291,9 @@
    "first_seen_at": "2026-12-23T16:13:26Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 新立案 337-TA-1534（337 调查立案）：Certain Athletic Footwear",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 新立案 337-TA-1534（337 调查立案）：某些运动鞋",
+   "abstract_zh": "2026年11月18日，New Balance Athletics, Inc.（马萨诸塞州波士顿）依据 1930 年《关税法》第 337 条向 USITC 提出申诉，指控某些运动鞋的进口、为进口而销售及进口后在美国境内销售侵犯其美国商标注册第 1,308,133 号、第 3,282,106 号、第 1,344,589 号和第 6,354,028 号中的一项或多项。申诉方请求委员会立案调查，并在调查后发布有限排除令和禁止令。",
+   "zh_method": "claude"
   },
   {
    "item_id": "96d2cac2e2f5274b6a2691af7b422fa56970d192",
@@ -319,7 +319,7 @@
    "first_seen_at": "2026-12-22T21:32:48Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "CSMS #70739661：ACE 境外登记进口商功能增强：在2027年1月5日实施日期前发布信息通知",
+   "title_zh": "CSMS #70739661：ACE 境外登记进口商功能增强：在 2026年1月5日实施日期前发布信息通知（原文标题如此，正文为2027年1月5日）",
    "abstract_zh": "CBP 将于2027年1月5日在 ACE 中实施境外登记进口商（IOR）功能增强（CBP-296），以支持第 14411 号行政命令《加强海关执法》第 2 条、关于境外登记进口商强化要求的临时最终规则（IFR）（91 FR 69977，2026年11月6日）及即将发布的相关暂行最终规则（TFR）。该功能增强将影响 ACE 电子数据交换（EDI）。原文标题中的实施日期写作 January 5, 2026，正文为2027年1月5日。",
    "zh_method": "claude"
   },
@@ -990,9 +990,9 @@
    "status": "pi_special",
    "pi_first_seen_at": "2026-12-23T16:30:55Z",
    "published_at": null,
-   "title_zh": "征求意见:232 条款国家电池进口及其衍生物安全调查,评论期延长",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "征求意见：电池及其衍生产品进口的 232 条款国家安全调查，延长评论期",
+   "abstract_zh": "美国商务部工业与安全局（BIS）宣布延长电池及其衍生产品进口 232 条款国家安全调查的书面评论期。BIS 于2025年12月16日在联邦公报发布征求公众意见通知，原定评论截止日期为2027年1月6日，现延长至2027年1月15日。延期目的是让评论方有更多时间审阅通知并准备评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26454.pdf"
   },
   {
@@ -1002,9 +1002,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-23T13:45:55Z",
    "published_at": null,
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "failed",
+   "title_zh": "裁定：《美国—澳大利亚自由贸易协定》项下基于价格的牛肉保障措施",
+   "abstract_zh": "美国贸易代表办公室（USTR）宣布，根据美国农业部（USDA）公布的 Wholesale Boxed Beef Cut-Out Value Select 1-3 Central U.S. 600-750 pounds 月均指数价格，认定《美国—澳大利亚自由贸易协定》项下基于价格的牛肉保障措施的触发价格标准未满足。因此，美国协调关税表（HTSUS）第 98 章第 XXII 分章美国注释 8(c) 所述针对某些澳大利亚牛肉产品的价格保障措施及附加关税不适用。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26229.pdf"
   },
   {
@@ -1015,8 +1015,8 @@
    "pi_first_seen_at": "2026-12-23T13:45:55Z",
    "published_at": null,
    "title_zh": "制裁行动",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "abstract_zh": "美国财政部海外资产控制办公室（OFAC）公布一名或多名人员的名称，这些人员的财产及财产权益已解除冻结，并已从特别指定国民和被封锁人员清单（SDN 清单）中移除。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26296.pdf"
   },
   {
@@ -1026,9 +1026,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-23T13:45:55Z",
    "published_at": null,
-   "title_zh": "美国墨西哥-加拿大协定:两国小组审查",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "《美墨加协定》：双边专家组审查",
+   "abstract_zh": "2026年11月25日、26日和27日，USMCA 秘书处墨西哥分部先后收到三份专家组审查请求，涉及来自美国的聚氯乙烯（未与任何其他物质混合，均聚物悬浮型）案，涉案产品目前归入墨西哥税号 3904.10.03。三份请求分别代表 Royal Plastic Pipe, S.A. de C.V.、Tuberías Advance del Caribe, S.A. de C.V. 和 Chemical Additives de Mexico, S.A. de C.V.，Shintech Incorporated，以及 Sinteplast, S.A. de C.V. 提交。USMCA 秘书处为该请求分配案号 MEXUSA-2026-10.12-02。该文件定于2026年12月28日在联邦公报正式发布。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26335.pdf"
   },
   {
@@ -1038,9 +1038,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-23T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自德国的伪造的钢铁条流体末端块（Forged Steel Fluid End Blocks）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自德国的锻钢流体端块（反倾销 A-428-847）",
+   "abstract_zh": "2026年12月11日，美国国际贸易法院（CIT）在 Ellwood City Forge Co., et al. v. United States 案（Consol. Court No. 21-00077）中作出最终判决，维持美国商务部就来自德国的锻钢流体端块反倾销调查（调查期为2018年10月1日至2019年9月30日）作出的第三次发回重审裁定。商务部通知公众，CIT 最终判决与商务部在该调查中的终裁不一致，商务部据此修正终裁及由此产生的反倾销税令中 BGH Edelstahl Siegen GmbH（BGH）的倾销幅度（案号 A-428-847）。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26339.pdf"
   },
   {
@@ -1050,9 +1050,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-23T13:45:55Z",
    "published_at": null,
-   "title_zh": "晶体硅光伏电池（无论是否组装成组件）,来自中国人民共和国",
-   "abstract_zh": "商务部同时撤销对 3 家公司的复审。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自中国的晶体硅光伏电池（无论是否组装成组件）（反倾销 A-570-979）",
+   "abstract_zh": "美国商务部公布反倾销行政复审最终结果（案号 A-570-979），认定获得单独税率的公司在复审期2023年12月1日至2024年11月30日内以低于正常价值的价格销售涉案产品。商务部同时撤销对三家公司的复审，并不给予五家公司单独税率。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26341.pdf"
   },
   {
@@ -1062,9 +1062,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-23T13:45:55Z",
    "published_at": null,
-   "title_zh": "特基耶共和国的铝箔人",
-   "abstract_zh": "美国商务部初步认定，特基耶共和国的铝箔人的生产商和出口商获得了可抵消补贴，复审期为2024年1月1日至2024年12月31日。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自土耳其的某些铝箔（反补贴 C-489-845）",
+   "abstract_zh": "美国商务部公布反补贴行政复审初步结果（案号 C-489-845），初步认定来自土耳其的某些铝箔的生产商和出口商获得了可抵消补贴。复审期为2024年1月1日至2024年12月31日。欢迎利害关系方就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26351.pdf"
   },
   {
@@ -1074,9 +1074,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-23T13:45:55Z",
    "published_at": null,
-   "title_zh": "来自中国的铝制平版印刷版",
-   "abstract_zh": "欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "rule",
+   "title_zh": "来自中国的铝制平版印刷版（反倾销 A-570-156）",
+   "abstract_zh": "美国商务部公布反倾销行政复审初步结果（案号 A-570-156），初步认定 Fujifilm Printing Plate (China) Co., Ltd.（Fujifilm）在复审期2024年5月1日至2025年10月31日内以低于正常价值的价格销售涉案产品。欢迎利害关系方就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26352.pdf"
   },
   {
@@ -1086,9 +1086,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-23T13:45:55Z",
    "published_at": null,
-   "title_zh": "其中的某些饮料浸泡产品和部件",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "某些饮料冲泡产品及其组件（337-TA-1485，终止调查）",
+   "abstract_zh": "美国国际贸易委员会（USITC）在 337 调查（案号 337-TA-1485）中决定不复审主审行政法官作出的初裁（第 9 号命令）。该初裁批准了申诉方以撤回申诉为由全部终止调查的无异议动议，撤回申诉系鉴于相关诉讼中已作出侵权认定。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26354.pdf"
   },
   {
@@ -1098,9 +1098,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-23T13:45:55Z",
    "published_at": null,
-   "title_zh": "申诉:某些含硫酸盐的化合物和产品",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "申诉：某些司美格鲁肽化合物及含有该化合物的产品（DN 3961）",
+   "abstract_zh": "美国国际贸易委员会（USITC）宣布收到题为 Certain Semaglutide Compounds and Products Containing Same 的申诉（DN 3961），目前尚未立案。委员会依据其《业务规则与程序》，就该申诉或申诉方提交文件所涉及的公共利益问题征求意见。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26363.pdf"
   },
   {
@@ -1110,9 +1110,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-23T13:45:55Z",
    "published_at": null,
-   "title_zh": "申诉:某些LED照明设备、连通照明系统、含有相同材料的产品及其部件",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "申诉：某些 LED 照明设备、互联照明系统、含有该等设备的产品及其组件（DN 3962）",
+   "abstract_zh": "美国国际贸易委员会（USITC）宣布收到题为 Certain LED Lighting Devices, Connected Lighting Systems, Products Containing the Same, and Components Thereof 的申诉（DN 3962），目前尚未立案。委员会依据其《业务规则与程序》，就该申诉或申诉方提交文件所涉及的公共利益问题征求意见。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26364.pdf"
   },
   {
@@ -1278,8 +1278,8 @@
    "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": "2026-12-23",
-   "title_zh": "来自中国、德国、印度和意大利的流体端块（701-TA-632-635、731-TA-1466，日落复审裁定）",
-   "abstract_zh": "美国国际贸易委员会（USITC）就来自中国、德国、印度和意大利的流体端块（fluid end blocks）反补贴（701-TA-632-635）和反倾销（731-TA-1466）案件发布日落复审裁定。裁定结果见原文。",
+   "title_zh": "来自中国、德国、印度和意大利的流体端块（701-TA-632-635、731-TA-1466 和 1468，日落复审裁定）",
+   "abstract_zh": "美国国际贸易委员会（USITC）就来自中国、德国、印度和意大利的流体端块（fluid end blocks）反补贴（701-TA-632-635）和反倾销（731-TA-1466 和 1468）案件发布日落复审裁定。裁定结果见原文。",
    "zh_method": "claude",
    "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26105/fluid-end-blocks-from-china-germany-india-and-italy-determinations"
   },
@@ -1310,7 +1310,7 @@
   {
    "document_number": "2026-26206",
    "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
-   "trade_relevant": 1,
+   "trade_relevant": 0,
    "status": "published",
    "pi_first_seen_at": "2026-12-22T13:45:55Z",
    "published_at": "2026-12-23",
@@ -1385,8 +1385,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T02:12:16Z",
-   "last_success_at": "2026-12-24T02:12:16Z",
+   "last_checked_at": "2026-12-24T02:42:36Z",
+   "last_success_at": "2026-12-24T02:42:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1394,8 +1394,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T02:07:05Z",
-   "last_success_at": "2026-12-24T02:07:05Z",
+   "last_checked_at": "2026-12-24T02:37:08Z",
+   "last_success_at": "2026-12-24T02:37:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1412,8 +1412,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T02:07:04Z",
-   "last_success_at": "2026-12-24T02:07:04Z",
+   "last_checked_at": "2026-12-24T02:37:05Z",
+   "last_success_at": "2026-12-24T02:37:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1421,17 +1421,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T02:07:04Z",
-   "last_success_at": "2026-12-24T01:57:59Z",
-   "consecutive_failures": 1,
+   "last_checked_at": "2026-12-24T02:37:07Z",
+   "last_success_at": "2026-12-24T02:37:07Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T02:06:55Z",
-   "last_success_at": "2026-12-24T02:06:55Z",
+   "last_checked_at": "2026-12-24T02:36:57Z",
+   "last_success_at": "2026-12-24T02:36:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1439,8 +1439,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T02:00:56Z",
-   "last_success_at": "2026-12-24T02:00:56Z",
+   "last_checked_at": "2026-12-24T02:30:55Z",
+   "last_success_at": "2026-12-24T02:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1448,8 +1448,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T02:12:17Z",
-   "last_success_at": "2026-12-24T02:12:17Z",
+   "last_checked_at": "2026-12-24T02:42:37Z",
+   "last_success_at": "2026-12-24T02:42:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1466,8 +1466,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T02:12:19Z",
-   "last_success_at": "2026-12-24T02:12:19Z",
+   "last_checked_at": "2026-12-24T02:42:38Z",
+   "last_success_at": "2026-12-24T02:42:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1475,8 +1475,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T02:12:19Z",
-   "last_success_at": "2026-12-24T02:12:19Z",
+   "last_checked_at": "2026-12-24T02:42:38Z",
+   "last_success_at": "2026-12-24T02:42:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1640,39 +1640,11 @@
   }
  ],
  "new_fr_24h": 11,
- "zh_items_7d_untranslated": [
-  {
-   "doc_kind": "customs_bulletin",
-   "zh_method": "editor",
-   "n": 4
-  },
-  {
-   "doc_kind": "news",
-   "zh_method": "editor",
-   "n": 9
-  },
-  {
-   "doc_kind": "ustr_press",
-   "zh_method": "editor",
-   "n": 2
-  }
- ],
+ "zh_items_7d_untranslated": [],
  "zh_fr_7d_by_method": [
   {
    "zh_method": "claude",
-   "n": 67
-  },
-  {
-   "zh_method": "failed",
-   "n": 1
-  },
-  {
-   "zh_method": "mt:opus-mt-en-zh",
-   "n": 9
-  },
-  {
-   "zh_method": "rule",
-   "n": 1
+   "n": 77
   }
  ]
 }
