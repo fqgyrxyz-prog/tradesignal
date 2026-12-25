@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:10:40Z",
+ "generated_at": "2026-12-25T17:38:48Z",
  "recent_items_72h": [
   {
    "item_id": "a2467132b64e78d435effc1ede11ce2fbca40417",
@@ -784,20 +784,6 @@
    "title_zh": "国会收紧芯片出口管制，英伟达股价下跌；关键技术支撑位目前守住",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "89da814251ae72d44b196f7f1856f2ce16418cb4",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70736993 - CBP Intends to Issue a Temporary Final Rule for Phased Enforcement of the Interim Final Rule on Heightened Requirements for Foreign Importers of Record",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4375c61",
-   "published_at": "2026-12-22T17:20:00Z",
-   "first_seen_at": "2026-12-22T17:36:59Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "CSMS #70736993：CBP 拟发布暂行最终规则，分阶段执行关于境外登记进口商强化要求的临时最终规则",
-   "abstract_zh": "CBP 拟最迟于2027年1月5日发布暂行最终规则（TFR），宣布分阶段执行2026年11月6日公布、2027年1月5日生效的临时最终规则（IFR）：2027年1月5日至2027年5月5日为与 ACE 校验相关的知情合规期（ICP）；2027年1月5日至2028年7月5日为 IFR 中 CTPAT 验证要求的有限豁免期（VEP）。IFR 生效后，登记进口商须在 ACE 中申报其属于美国 IOR 还是境外 IOR，缺少该申报的条目将被 ACE 拒绝；知情合规期内校验未通过时，ACE 将自动发送警告消息。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -939,8 +925,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T17:10:28Z",
-   "last_success_at": "2026-12-25T17:10:28Z",
+   "last_checked_at": "2026-12-25T17:38:38Z",
+   "last_success_at": "2026-12-25T17:38:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -948,8 +934,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T17:07:08Z",
-   "last_success_at": "2026-12-25T17:07:08Z",
+   "last_checked_at": "2026-12-25T17:35:52Z",
+   "last_success_at": "2026-12-25T17:35:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -966,8 +952,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T17:07:05Z",
-   "last_success_at": "2026-12-25T17:07:05Z",
+   "last_checked_at": "2026-12-25T17:35:49Z",
+   "last_success_at": "2026-12-25T17:35:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -975,8 +961,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T17:07:07Z",
-   "last_success_at": "2026-12-25T17:07:07Z",
+   "last_checked_at": "2026-12-25T17:35:51Z",
+   "last_success_at": "2026-12-25T17:35:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -984,8 +970,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T17:06:57Z",
-   "last_success_at": "2026-12-25T17:06:57Z",
+   "last_checked_at": "2026-12-25T17:35:41Z",
+   "last_success_at": "2026-12-25T17:35:41Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -993,8 +979,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T17:00:56Z",
-   "last_success_at": "2026-12-25T17:00:56Z",
+   "last_checked_at": "2026-12-25T17:30:56Z",
+   "last_success_at": "2026-12-25T17:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1002,8 +988,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T17:10:29Z",
-   "last_success_at": "2026-12-25T17:10:29Z",
+   "last_checked_at": "2026-12-25T17:38:39Z",
+   "last_success_at": "2026-12-25T17:38:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1020,8 +1006,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T17:10:31Z",
-   "last_success_at": "2026-12-25T17:10:31Z",
+   "last_checked_at": "2026-12-25T17:38:41Z",
+   "last_success_at": "2026-12-25T17:38:41Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1029,8 +1015,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T17:10:30Z",
-   "last_success_at": "2026-12-25T17:10:30Z",
+   "last_checked_at": "2026-12-25T17:38:40Z",
+   "last_success_at": "2026-12-25T17:38:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1132,7 +1118,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 11
+   "n": 4
   }
  ],
  "new_fr_24h": 0,
@@ -1146,7 +1132,7 @@
  "zh_fr_7d_by_method": [
   {
    "zh_method": "claude",
-   "n": 34
+   "n": 33
   }
  ]
 }
