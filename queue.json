@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-25T12:10:52Z",
+ "generated_at": "2026-12-25T12:41:37Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "a2467132b64e78d435effc1ede11ce2fbca40417",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Tổng thống Donald Trump cam kết ký dự luật siết kiểm soát xuất khẩu chip",
+   "body": null,
+   "url": "https://vietbao.vn/tong-thong-donald-trump-cam-ket-ky-du-luat-siet-kiem-soat-xuat-khau-chip-620004.html",
+   "extra": "{\"domain\":\"vietbao.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-25T12:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "011baf52ea1794652bb768fd37a394096ea86dfe",
    "doc_kind": "news",
