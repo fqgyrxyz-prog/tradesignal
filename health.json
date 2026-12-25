@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:17:28Z",
+ "generated_at": "2026-12-25T21:41:31Z",
  "recent_items_72h": [
   {
    "item_id": "a2467132b64e78d435effc1ede11ce2fbca40417",
@@ -560,62 +560,6 @@
    "title_zh": "USITC 新立案 337-TA-1534（337 调查立案）：某些运动鞋",
    "abstract_zh": "2026年11月18日，New Balance Athletics, Inc.（马萨诸塞州波士顿）依据 1930 年《关税法》第 337 条向 USITC 提出申诉，指控某些运动鞋的进口、为进口而销售及进口后在美国境内销售侵犯其美国商标注册第 1,308,133 号、第 3,282,106 号、第 1,344,589 号和第 6,354,028 号中的一项或多项。申诉方请求委员会立案调查，并在调查后发布有限排除令和禁止令。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "96d2cac2e2f5274b6a2691af7b422fa56970d192",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70739761 - Updates to Drug Enforcement Agency (DEA) Implementation Guide for ACE",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376731",
-   "published_at": "2026-12-22T21:35:34Z",
-   "first_seen_at": "2026-12-22T21:40:41Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "CSMS #70739761：缉毒局（DEA）ACE 实施指南更新",
-   "abstract_zh": "CBP 更新了向自动化商业环境（ACE）传输数据所用的缉毒局（DEA）实施指南，本次更新更正了 PG14 LPCO Number 的位置。相关问题可联系 DEA 转移控制处进出口科（DRI@dea.gov）。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "0ae85a35f9d110bf70573d8afe6d72f0d8687c90",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70739661 - ACE Foreign Importer of Record Enhancement: Information Notice Posted ahead of January 5, 2026 Implementation Date",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43766cd",
-   "published_at": "2026-12-22T21:29:02Z",
-   "first_seen_at": "2026-12-22T21:32:48Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "CSMS #70739661：ACE 境外登记进口商功能增强：在 2026年1月5日实施日期前发布信息通知（原文标题如此，正文为2027年1月5日）",
-   "abstract_zh": "CBP 将于2027年1月5日在 ACE 中实施境外登记进口商（IOR）功能增强（CBP-296），以支持第 14411 号行政命令《加强海关执法》第 2 条、关于境外登记进口商强化要求的临时最终规则（IFR）（91 FR 69977，2026年11月6日）及即将发布的相关暂行最终规则（TFR）。该功能增强将影响 ACE 电子数据交换（EDI）。原文标题中的实施日期写作 January 5, 2026，正文为2027年1月5日。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "5e16e72cb9f88ea5e65c0a298d3c511a4f957adc",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70739631 - Use of CSV Files for CBP Forms 1303 and 1304: Vessel Arrival, Entry, and Clearance",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43766af",
-   "published_at": "2026-12-22T21:17:09Z",
-   "first_seen_at": "2026-12-22T21:32:48Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "CSMS #70739631：CBP 第 1303 号和第 1304 号表格使用 CSV 文件：船舶抵港、进港和结关",
-   "abstract_zh": "CBP 鼓励所有符合条件的船舶代理和船东参加船舶进出港系统（VECS）试点项目，该项目将抵港、进港和结关流程数字化。无论以何种方式申请办理，CBP 均鼓励参与方填写 CBP 第 1303 号表格（船舶物料申报单）和第 1304 号表格（船员物品申报单）的 CSV 文件；现场办理的，应将填好的 CSV 文件通过电子邮件发送至当地口岸办公室。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "394314b305782b0ccb4e23adcb6f1b871e19f0e8",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70739585 - Periodic Monthly Statement (PMS) Dates for 2027",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376681",
-   "published_at": "2026-12-22T21:09:02Z",
-   "first_seen_at": "2026-12-22T21:32:48Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "CSMS #70739585：2027 年定期月度报表（PMS）日期",
-   "abstract_zh": "获准参加定期月度报表（PMS）的申报人可就上一日历月内入境或放行的货物缴纳关税。2027 年的相关日期见本消息所附文件。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -757,8 +701,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T21:17:17Z",
-   "last_success_at": "2026-12-25T21:17:17Z",
+   "last_checked_at": "2026-12-25T21:41:21Z",
+   "last_success_at": "2026-12-25T21:41:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -766,8 +710,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T21:12:27Z",
-   "last_success_at": "2026-12-25T21:12:27Z",
+   "last_checked_at": "2026-12-25T21:36:56Z",
+   "last_success_at": "2026-12-25T21:36:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -784,8 +728,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T21:12:23Z",
-   "last_success_at": "2026-12-25T21:12:23Z",
+   "last_checked_at": "2026-12-25T21:36:53Z",
+   "last_success_at": "2026-12-25T21:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -793,8 +737,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T21:12:26Z",
-   "last_success_at": "2026-12-25T21:12:26Z",
+   "last_checked_at": "2026-12-25T21:36:55Z",
+   "last_success_at": "2026-12-25T21:36:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -802,8 +746,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T21:12:15Z",
-   "last_success_at": "2026-12-25T21:12:15Z",
+   "last_checked_at": "2026-12-25T21:36:45Z",
+   "last_success_at": "2026-12-25T21:36:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -811,8 +755,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T21:00:56Z",
-   "last_success_at": "2026-12-25T21:00:56Z",
+   "last_checked_at": "2026-12-25T21:30:56Z",
+   "last_success_at": "2026-12-25T21:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -820,8 +764,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T21:17:18Z",
-   "last_success_at": "2026-12-25T21:17:18Z",
+   "last_checked_at": "2026-12-25T21:41:22Z",
+   "last_success_at": "2026-12-25T21:41:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -838,8 +782,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T21:17:19Z",
-   "last_success_at": "2026-12-25T21:17:19Z",
+   "last_checked_at": "2026-12-25T21:41:23Z",
+   "last_success_at": "2026-12-25T21:41:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -847,8 +791,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T21:17:19Z",
-   "last_success_at": "2026-12-25T21:17:19Z",
+   "last_checked_at": "2026-12-25T21:41:23Z",
+   "last_success_at": "2026-12-25T21:41:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -964,7 +908,7 @@
  "zh_fr_7d_by_method": [
   {
    "zh_method": "claude",
-   "n": 33
+   "n": 32
   }
  ]
 }
