@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:12:31Z",
+ "generated_at": "2026-12-25T01:42:11Z",
  "recent_items_72h": [
   {
    "item_id": "50e2d93ea1ac9e20b71f3b20c34086ddc66d6c2e",
@@ -1239,8 +1239,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:12:22Z",
-   "last_success_at": "2026-12-25T01:12:22Z",
+   "last_checked_at": "2026-12-25T01:42:01Z",
+   "last_success_at": "2026-12-25T01:42:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1248,8 +1248,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:07:16Z",
-   "last_success_at": "2026-12-25T01:07:16Z",
+   "last_checked_at": "2026-12-25T01:37:00Z",
+   "last_success_at": "2026-12-25T01:37:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1266,8 +1266,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:07:13Z",
-   "last_success_at": "2026-12-25T01:07:13Z",
+   "last_checked_at": "2026-12-25T01:36:57Z",
+   "last_success_at": "2026-12-25T01:36:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1275,8 +1275,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:07:15Z",
-   "last_success_at": "2026-12-25T01:07:15Z",
+   "last_checked_at": "2026-12-25T01:36:59Z",
+   "last_success_at": "2026-12-25T01:36:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1284,8 +1284,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:07:06Z",
-   "last_success_at": "2026-12-25T01:07:06Z",
+   "last_checked_at": "2026-12-25T01:36:48Z",
+   "last_success_at": "2026-12-25T01:36:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1293,8 +1293,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:00:56Z",
-   "last_success_at": "2026-12-25T01:00:56Z",
+   "last_checked_at": "2026-12-25T01:30:55Z",
+   "last_success_at": "2026-12-25T01:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1302,8 +1302,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:12:23Z",
-   "last_success_at": "2026-12-25T01:12:23Z",
+   "last_checked_at": "2026-12-25T01:42:01Z",
+   "last_success_at": "2026-12-25T01:42:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1320,8 +1320,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:12:24Z",
-   "last_success_at": "2026-12-25T01:12:24Z",
+   "last_checked_at": "2026-12-25T01:42:03Z",
+   "last_success_at": "2026-12-25T01:42:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1329,8 +1329,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:12:24Z",
-   "last_success_at": "2026-12-25T01:12:24Z",
+   "last_checked_at": "2026-12-25T01:42:02Z",
+   "last_success_at": "2026-12-25T01:42:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1365,19 +1365,13 @@
    "started_at": "2026-12-24T02:07:04Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "GL-GDELT",
-   "started_at": "2026-12-24T01:37:05Z",
-   "error_type": "ValueError",
-   "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
    "runs": 73,
-   "failed": 2,
+   "failed": 1,
    "new_items": 21
   },
   {
