@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:42:28Z",
+ "generated_at": "2026-12-25T00:09:21Z",
  "recent_items_72h": [
   {
    "item_id": "50e2d93ea1ac9e20b71f3b20c34086ddc66d6c2e",
@@ -910,90 +910,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "61b725b8adb92d64121b0ecfc5238eb8b05e7bad",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-   "url": "https://republicanherald.com/2026/12/21/congress-export-controls",
-   "published_at": "2026-12-21T23:30:00Z",
-   "first_seen_at": "2026-12-22T00:07:48Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "e5c4e83e38b6496b180f283286211016a9ef337f",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "House passes AI export control bill in aftermath of Nvidia hearings",
-   "url": "https://wmur.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
-   "published_at": "2026-12-21T23:30:00Z",
-   "first_seen_at": "2026-12-22T00:07:48Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "882ada756d91d2440cfedcde7f063b084fa28ba4",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Analysis of Iranian Import of Gold ; A Follow - up to the New York Times | ISIS Reports | Institute For Science And International Security",
-   "url": "https://isis-online.org/isis-reports/analysis-of-iranian-import-of-gold-a-follow-up-to-the-new-york-times",
-   "published_at": "2026-12-21T23:30:00Z",
-   "first_seen_at": "2026-12-22T00:07:48Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "c7b3b23466fd261ea2752baa592e3d8d5b03f80c",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Automakers Still in the Dark on Trump Threatened 50 Percent Tariffs on Canadian Cars and Parts , With the January 1 Deadline Less Than Two Weeks Away",
-   "url": "https://autospies.com/news/index.aspx?submissionid=133194",
-   "published_at": "2026-12-21T23:15:00Z",
-   "first_seen_at": "2026-12-22T00:07:48Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普威胁对加拿大汽车及零部件征收 50% 关税，距1月1日期限不足两周，汽车制造商仍不明情况",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "395ba27b16062a14d3eb275c61fd861e60f0d8b5",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "The Tariff Bill Could Finally Land on Window Stickers in 2027 as Automakers Weigh Passing Costs They Have Been Absorbing",
-   "url": "https://autospies.com/news/index.aspx?submissionid=133195",
-   "published_at": "2026-12-21T23:15:00Z",
-   "first_seen_at": "2026-12-22T00:07:48Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "65e0c557512efd618581e239c5eae35f6437c390",
-   "source_id": "US-USTR-PRESS",
-   "doc_kind": "ustr_press",
-   "title": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers",
-   "published_at": "2026-12-21",
-   "first_seen_at": "2026-12-21T23:42:29Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美国－哥伦比亚贸易协议获美国农民、生产商和制造商称赞",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -1351,8 +1267,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:42:19Z",
-   "last_success_at": "2026-12-24T23:42:19Z",
+   "last_checked_at": "2026-12-25T00:09:10Z",
+   "last_success_at": "2026-12-25T00:09:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1360,8 +1276,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:36:57Z",
-   "last_success_at": "2026-12-24T23:36:57Z",
+   "last_checked_at": "2026-12-25T00:04:34Z",
+   "last_success_at": "2026-12-25T00:04:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1378,8 +1294,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:36:56Z",
-   "last_success_at": "2026-12-24T23:36:56Z",
+   "last_checked_at": "2026-12-25T00:04:32Z",
+   "last_success_at": "2026-12-25T00:04:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1387,8 +1303,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:36:57Z",
-   "last_success_at": "2026-12-24T23:36:57Z",
+   "last_checked_at": "2026-12-25T00:04:33Z",
+   "last_success_at": "2026-12-25T00:04:33Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1396,8 +1312,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:36:48Z",
-   "last_success_at": "2026-12-24T23:36:48Z",
+   "last_checked_at": "2026-12-25T00:04:24Z",
+   "last_success_at": "2026-12-25T00:04:24Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1405,8 +1321,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:30:55Z",
-   "last_success_at": "2026-12-24T23:30:55Z",
+   "last_checked_at": "2026-12-25T00:00:55Z",
+   "last_success_at": "2026-12-25T00:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1414,8 +1330,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:42:20Z",
-   "last_success_at": "2026-12-24T23:42:20Z",
+   "last_checked_at": "2026-12-25T00:09:11Z",
+   "last_success_at": "2026-12-25T00:09:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1432,8 +1348,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:42:21Z",
-   "last_success_at": "2026-12-24T23:42:21Z",
+   "last_checked_at": "2026-12-25T00:09:12Z",
+   "last_success_at": "2026-12-25T00:09:12Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1441,8 +1357,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-24T23:42:21Z",
-   "last_success_at": "2026-12-24T23:42:21Z",
+   "last_checked_at": "2026-12-25T00:09:12Z",
+   "last_success_at": "2026-12-25T00:09:12Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1538,7 +1454,7 @@
    "source_id": "US-USTR-PRESS",
    "runs": 73,
    "failed": 0,
-   "new_items": 2
+   "new_items": 0
   },
   {
    "source_id": "US-WH",
@@ -1555,10 +1471,6 @@
   {
    "doc_kind": "news",
    "n": 21
-  },
-  {
-   "doc_kind": "ustr_press",
-   "n": 2
   }
  ],
  "new_fr_24h": 0,
