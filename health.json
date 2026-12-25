@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:02:21Z",
+ "generated_at": "2026-12-25T02:12:33Z",
  "recent_items_72h": [
   {
    "item_id": "50e2d93ea1ac9e20b71f3b20c34086ddc66d6c2e",
@@ -798,90 +798,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "406d158e77a1dad2aff293ef4af01c1796d7bf50",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Điều chỉnh khung thuế xuất khẩu đối với 6 nhóm hàng",
-   "url": "https://daidoanket.vn/dieu-chinh-khung-thue-xuat-khau-doi-voi-6-nhom-hang.html",
-   "published_at": "2026-12-22T01:15:00Z",
-   "first_seen_at": "2026-12-22T02:03:02Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "b8349387dbf30dd435edbeff7c574b761dfbd957",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Sony to receive $500 million in tariff refunds but judge says it wont have to give any to customers",
-   "url": "https://fortune.com/2026/12/21/sony-500-million-tariff-refunds-lawsuit-none-to-playstation-ps5-customers",
-   "published_at": "2026-12-22T01:15:00Z",
-   "first_seen_at": "2026-12-22T02:03:02Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "50b1afdede6df25f0848e44bb6f608dbe83b1aec",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "50 % 关税大限临近 ， 加拿大等待 靴子落地 - 新浪汽车",
-   "url": "https://k.sina.com.cn/article_1686546714_6486a91a019056n0k.html",
-   "published_at": "2026-12-22T01:15:00Z",
-   "first_seen_at": "2026-12-22T02:03:02Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "0b2ff317da4a3e5ef400cb1f7582fe00ed52dd17",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Thỏa thuận thuế quan Việt - Mỹ : Cơ hội và thách thức cho doanh nghiệp",
-   "url": "https://vneconomy.vn/thoa-thuan-thue-quan-voi-hoa-ky-minh-bach-nguon-goc-tu-chu-san-xuat.htm",
-   "published_at": "2026-12-22T01:15:00Z",
-   "first_seen_at": "2026-12-22T02:03:02Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "越美关税协议：企业面临的机遇与挑战",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "33e1d4e65d1219ac59dc9f5686e21b4e2ec21437",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Venezuela trở lại Hệ thống ưu đãi thuế quan phổ cập của EU",
-   "url": "https://baomoi.com/venezuela-tro-lai-he-thong-uu-dai-thue-quan-pho-cap-cua-eu-c56815978.epi",
-   "published_at": "2026-12-22T01:15:00Z",
-   "first_seen_at": "2026-12-22T02:03:02Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "0f64123f3cc0ee7f9fa4bc0d8c83528fe5e30c38",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump Accounts Attract Billions in Contributions ; House Passes AI Chips Export Controls",
-   "url": "https://theepochtimes.com/epochtv/trump-accounts-attract-billions-in-contributions-house-passes-ai-chips-export-controls-6139667",
-   "published_at": "2026-12-22T01:15:00Z",
-   "first_seen_at": "2026-12-22T02:03:02Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "“特朗普账户”吸引数十亿美元存入；众议院通过 AI 芯片出口管制",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -1239,8 +1155,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T02:02:12Z",
-   "last_success_at": "2026-12-25T02:02:12Z",
+   "last_checked_at": "2026-12-25T02:12:22Z",
+   "last_success_at": "2026-12-25T02:12:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1248,8 +1164,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:57:22Z",
-   "last_success_at": "2026-12-25T01:57:22Z",
+   "last_checked_at": "2026-12-25T02:07:11Z",
+   "last_success_at": "2026-12-25T02:07:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1266,8 +1182,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:57:20Z",
-   "last_success_at": "2026-12-25T01:57:20Z",
+   "last_checked_at": "2026-12-25T02:07:05Z",
+   "last_success_at": "2026-12-25T02:07:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1275,8 +1191,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:57:21Z",
-   "last_success_at": "2026-12-25T01:57:21Z",
+   "last_checked_at": "2026-12-25T02:07:11Z",
+   "last_success_at": "2026-12-25T02:07:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1284,8 +1200,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T01:57:11Z",
-   "last_success_at": "2026-12-25T01:57:11Z",
+   "last_checked_at": "2026-12-25T02:06:57Z",
+   "last_success_at": "2026-12-25T02:06:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1302,8 +1218,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T02:02:13Z",
-   "last_success_at": "2026-12-25T02:02:13Z",
+   "last_checked_at": "2026-12-25T02:12:23Z",
+   "last_success_at": "2026-12-25T02:12:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1320,8 +1236,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T02:02:15Z",
-   "last_success_at": "2026-12-25T02:02:15Z",
+   "last_checked_at": "2026-12-25T02:12:25Z",
+   "last_success_at": "2026-12-25T02:12:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1329,8 +1245,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T02:02:14Z",
-   "last_success_at": "2026-12-25T02:02:14Z",
+   "last_checked_at": "2026-12-25T02:12:25Z",
+   "last_success_at": "2026-12-25T02:12:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1359,12 +1275,6 @@
    "started_at": "2026-12-24T02:47:44Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-24T02:07:04Z",
-   "error_type": "RemoteDisconnected",
-   "error_detail": "Remote end closed connection without response"
   }
  ],
  "runs_24h": [
@@ -1389,7 +1299,7 @@
   {
    "source_id": "US-CIT-SLIP",
    "runs": 73,
-   "failed": 4,
+   "failed": 3,
    "new_items": 0
   },
   {
