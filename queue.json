@@ -1,5 +1,19 @@
 {
- "generated_at": "2026-12-25T10:12:25Z",
+ "generated_at": "2026-12-25T10:40:22Z",
  "fr": [],
- "items": []
+ "items": [
+  {
+   "item_id": "011baf52ea1794652bb768fd37a394096ea86dfe",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "India should seek 10 % tariff parity with competing economies under US trade deal : IIFT VC",
+   "body": null,
+   "url": "https://southeastasiapost.com/news/279524336/india-should-seek-10-tariff-parity-with-competing-economies-under-us-trade-deal-iift-vc",
+   "extra": "{\"domain\":\"southeastasiapost.com\",\"sourcecountry\":\"Pakistan\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-25T10:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  }
+ ]
 }
