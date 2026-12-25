@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:18:13Z",
+ "generated_at": "2026-12-25T18:43:29Z",
  "recent_items_72h": [
   {
    "item_id": "a2467132b64e78d435effc1ede11ce2fbca40417",
@@ -644,146 +644,6 @@
    "title_zh": "CSMS #70738275：更正：CBP 拟发布暂行最终规则，分阶段执行关于境外登记进口商强化要求的临时最终规则",
    "abstract_zh": "本消息对 CSMS 70736993 的附件作进一步澄清，正文不变。CBP 拟最迟于2027年1月5日发布暂行最终规则（TFR），宣布分阶段执行2026年11月6日公布、2027年1月5日生效的临时最终规则（IFR）。2027年1月5日至2027年5月5日为与 ACE 校验相关的知情合规期（ICP）；2027年1月5日至2028年7月5日为 IFR 中海关-商界反恐伙伴计划（CTPAT）验证要求的有限豁免期（VEP）。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "856d39bbd785bd1a4245c271bba4d3fc0aff78b3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "How news editors across the country picked U . S . tariffs as CP top 2026 story",
-   "url": "https://pentictonherald.ca/news/national_news/article_4aafb034-aef9-5df3-a6d9-07b26e4029d1.html",
-   "published_at": "2026-12-22T18:15:00Z",
-   "first_seen_at": "2026-12-22T18:41:32Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "661751be6ba23dab2c9f839f434e87a91c95d3f7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Why editors picked U . S . tariffs as the top news story of 2026",
-   "url": "https://panow.com/2026/12/22/why-editors-picked-u-s-tariffs-as-the-top-news-story-of-2026",
-   "published_at": "2026-12-22T18:15:00Z",
-   "first_seen_at": "2026-12-22T18:41:32Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "4a77714c4c638d4932f914f5440b05ecc7f6bdc5",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
-   "url": "https://pentictonherald.ca/news/national_news/article_aca274a8-7f07-5b4a-833a-133fed7e433b.html",
-   "published_at": "2026-12-22T18:15:00Z",
-   "first_seen_at": "2026-12-22T18:41:32Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "820208d803a67cff67e2338056a406a13380f567",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "ASI proposes trade remedies on lamb imports to the US International Trade Commission",
-   "url": "https://thefencepost.com/news/asi-proposes-trade-remedies-on-lamb-imports-to-the-us-international-trade-commission",
-   "published_at": "2026-12-22T18:15:00Z",
-   "first_seen_at": "2026-12-22T18:41:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "ASI 向美国国际贸易委员会提议对进口羊肉采取贸易救济措施",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "70a7d8458216b23b4900b96bb471e24b07712e10",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "PURC increases electricity and water tariffs for early 2027 – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-   "url": "https://thestatesmanonline.com/purc-increases-electricity-and-water-tariffs-for-early-2027",
-   "published_at": "2026-12-22T18:15:00Z",
-   "first_seen_at": "2026-12-22T18:41:32Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "ddb66228f906a2a4ba502cbe13893e8177432df4",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Stalled rule at secretive export control office highlights U . S . AI chips dysfunction",
-   "url": "https://krcu.org/2026-12-22/stalled-rule-at-secretive-export-control-office-highlights-u-s-ai-chips-dysfunction",
-   "published_at": "2026-12-22T18:15:00Z",
-   "first_seen_at": "2026-12-22T18:41:32Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "40d74c92c830ab0c9e29793b33eb67aadda5ab5f",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Why AMD and Nvidia shares plunged after US export controls",
-   "url": "https://news.az/news/why-amd-and-nvidia-shares-plunged-after-us-export-controls",
-   "published_at": "2026-12-22T18:15:00Z",
-   "first_seen_at": "2026-12-22T18:41:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美国实施出口管制后，AMD 和英伟达股价为何大跌",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "5ee5e51174cef2ffb37f41d90a1428bb4d74f1ab",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "EU Slams US Chip Export Control Law , Warns of Trade Fallout - Jowhar News Leader",
-   "url": "https://jowhar.com/eu-slams-us-chip-export-control-law-warns-of-trade-fallout",
-   "published_at": "2026-12-22T18:15:00Z",
-   "first_seen_at": "2026-12-22T18:41:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "欧盟抨击美国芯片出口管制法，警告将带来贸易影响",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "709d91e9df7a0128c89c9e9684156fafd2a65e66",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "China warns of countermeasures if US proceeds with AI export controls",
-   "url": "https://bostonherald.com/2026/12/22/china-countermeasures-ai-export-controls",
-   "published_at": "2026-12-22T18:15:00Z",
-   "first_seen_at": "2026-12-22T18:41:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "中国警告称，若美国推进 AI 出口管制将采取反制措施",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "abdc1aa368c2f38e1d0529cdef5ebdc5f2bde448",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Nvidia shares fall as Congress tightens chip export controls . Key technical support is holding for now",
-   "url": "https://investinglive.com/education/nvidia-shares-fall-as-congress-tightens-chip-export-controls-key-technical-support-is-holding-for-now",
-   "published_at": "2026-12-22T18:15:00Z",
-   "first_seen_at": "2026-12-22T18:41:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "国会收紧芯片出口管制，英伟达股价下跌；关键技术支撑位目前守住",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -925,8 +785,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T18:18:04Z",
-   "last_success_at": "2026-12-25T18:18:04Z",
+   "last_checked_at": "2026-12-25T18:43:19Z",
+   "last_success_at": "2026-12-25T18:43:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -934,8 +794,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T18:13:03Z",
-   "last_success_at": "2026-12-25T18:13:03Z",
+   "last_checked_at": "2026-12-25T18:37:23Z",
+   "last_success_at": "2026-12-25T18:37:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -952,8 +812,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T18:13:01Z",
-   "last_success_at": "2026-12-25T18:13:01Z",
+   "last_checked_at": "2026-12-25T18:37:20Z",
+   "last_success_at": "2026-12-25T18:37:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -961,8 +821,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T18:13:02Z",
-   "last_success_at": "2026-12-25T18:13:02Z",
+   "last_checked_at": "2026-12-25T18:37:22Z",
+   "last_success_at": "2026-12-25T18:37:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -970,8 +830,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T18:12:53Z",
-   "last_success_at": "2026-12-25T18:12:53Z",
+   "last_checked_at": "2026-12-25T18:37:10Z",
+   "last_success_at": "2026-12-25T18:37:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -979,8 +839,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T18:00:56Z",
-   "last_success_at": "2026-12-25T18:00:56Z",
+   "last_checked_at": "2026-12-25T18:30:55Z",
+   "last_success_at": "2026-12-25T18:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -988,8 +848,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T18:18:05Z",
-   "last_success_at": "2026-12-25T18:18:05Z",
+   "last_checked_at": "2026-12-25T18:43:20Z",
+   "last_success_at": "2026-12-25T18:43:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1006,8 +866,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T18:18:07Z",
-   "last_success_at": "2026-12-25T18:18:07Z",
+   "last_checked_at": "2026-12-25T18:43:22Z",
+   "last_success_at": "2026-12-25T18:43:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1015,8 +875,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-25T18:18:06Z",
-   "last_success_at": "2026-12-25T18:18:06Z",
+   "last_checked_at": "2026-12-25T18:43:21Z",
+   "last_success_at": "2026-12-25T18:43:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1062,31 +922,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 74,
+   "runs": 73,
    "failed": 3,
    "new_items": 4
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 74,
+   "runs": 73,
    "failed": 3,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
