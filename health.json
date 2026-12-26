@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T05:46:01Z",
+ "generated_at": "2026-12-26T06:10:52Z",
  "recent_items_72h": [
   {
    "item_id": "a2467132b64e78d435effc1ede11ce2fbca40417",
@@ -701,8 +701,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-26T05:45:51Z",
-   "last_success_at": "2026-12-26T05:45:51Z",
+   "last_checked_at": "2026-12-26T06:10:43Z",
+   "last_success_at": "2026-12-26T06:10:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -710,8 +710,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-26T05:42:25Z",
-   "last_success_at": "2026-12-26T05:42:25Z",
+   "last_checked_at": "2026-12-26T06:07:11Z",
+   "last_success_at": "2026-12-26T06:07:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -728,8 +728,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-26T05:42:22Z",
-   "last_success_at": "2026-12-26T05:42:22Z",
+   "last_checked_at": "2026-12-26T06:07:08Z",
+   "last_success_at": "2026-12-26T06:07:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -737,8 +737,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-26T05:42:24Z",
-   "last_success_at": "2026-12-26T05:42:24Z",
+   "last_checked_at": "2026-12-26T06:07:10Z",
+   "last_success_at": "2026-12-26T06:07:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -746,8 +746,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-26T05:42:14Z",
-   "last_success_at": "2026-12-26T05:42:14Z",
+   "last_checked_at": "2026-12-26T06:06:59Z",
+   "last_success_at": "2026-12-26T06:06:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -755,8 +755,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-26T05:30:56Z",
-   "last_success_at": "2026-12-26T05:30:56Z",
+   "last_checked_at": "2026-12-26T06:00:55Z",
+   "last_success_at": "2026-12-26T06:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -764,8 +764,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-26T05:45:52Z",
-   "last_success_at": "2026-12-26T05:45:52Z",
+   "last_checked_at": "2026-12-26T06:10:44Z",
+   "last_success_at": "2026-12-26T06:10:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -782,8 +782,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-26T05:45:54Z",
-   "last_success_at": "2026-12-26T05:45:54Z",
+   "last_checked_at": "2026-12-26T06:10:45Z",
+   "last_success_at": "2026-12-26T06:10:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -791,8 +791,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-26T05:45:53Z",
-   "last_success_at": "2026-12-26T05:45:53Z",
+   "last_checked_at": "2026-12-26T06:10:45Z",
+   "last_success_at": "2026-12-26T06:10:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -826,31 +826,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 76,
+   "runs": 75,
    "failed": 3,
    "new_items": 4
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 76,
+   "runs": 75,
    "failed": 1,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
