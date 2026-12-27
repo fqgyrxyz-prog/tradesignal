@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-27T02:51:47Z",
+ "generated_at": "2026-12-27T03:11:21Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "df198e2ca1669cd4bf92c6115942687409d27bc3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "下周外盘看点丨美联储公布最新会议纪要 ， 美国加拿大贸易战要升级 ？",
+   "body": null,
+   "url": "https://yicai.com/news/103508267.html",
+   "extra": "{\"domain\":\"yicai.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-27T03:00:00Z",
+   "title_zh": "下周外盘看点丨美联储公布最新会议纪要 ， 美国加拿大贸易战要升级 ？",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "a2467132b64e78d435effc1ede11ce2fbca40417",
    "doc_kind": "news",
