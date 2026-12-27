@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-27T15:36:06Z",
+ "generated_at": "2026-12-27T15:40:49Z",
  "recent_items_72h": [
+  {
+   "item_id": "904b9fbc9961ff437d17ff7128d98c61a8d851ab",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "CAPITOL ROUNDUP : Meuser applauds tariff on anthracite coal imports",
+   "url": "https://timesleader.com/news/1772728/capitol-roundup-meuser-applauds-tariff-on-anthracite-coal-imports",
+   "published_at": "2026-12-27T14:45:00Z",
+   "first_seen_at": "2026-12-27T15:40:38Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "ac6a56665ddb5dbbd8b43c8b9f4459c6576e4390",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Water tariffs to increase by up to 25 %: What awaits Jordanians in 2027 ? | Business",
+   "url": "https://en.ammonnews.net/article/98573",
+   "published_at": "2026-12-27T14:45:00Z",
+   "first_seen_at": "2026-12-27T15:40:38Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "1d39a060df16306fc0696553bcfebeb6e6f128a4",
    "source_id": "GL-GDELT",
@@ -400,8 +428,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T15:35:56Z",
-   "last_success_at": "2026-12-27T15:35:56Z",
+   "last_checked_at": "2026-12-27T15:40:38Z",
+   "last_success_at": "2026-12-27T15:40:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -409,8 +437,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T15:30:41Z",
-   "last_success_at": "2026-12-27T15:30:41Z",
+   "last_checked_at": "2026-12-27T15:37:09Z",
+   "last_success_at": "2026-12-27T15:37:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -427,8 +455,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T15:30:38Z",
-   "last_success_at": "2026-12-27T15:30:38Z",
+   "last_checked_at": "2026-12-27T15:37:07Z",
+   "last_success_at": "2026-12-27T15:37:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -436,8 +464,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T15:30:41Z",
-   "last_success_at": "2026-12-27T15:30:41Z",
+   "last_checked_at": "2026-12-27T15:37:08Z",
+   "last_success_at": "2026-12-27T15:37:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -445,8 +473,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T15:30:31Z",
-   "last_success_at": "2026-12-27T15:30:31Z",
+   "last_checked_at": "2026-12-27T15:36:58Z",
+   "last_success_at": "2026-12-27T15:36:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -463,8 +491,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T15:35:56Z",
-   "last_success_at": "2026-12-27T15:35:56Z",
+   "last_checked_at": "2026-12-27T15:40:39Z",
+   "last_success_at": "2026-12-27T15:40:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -481,8 +509,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T15:35:58Z",
-   "last_success_at": "2026-12-27T15:35:58Z",
+   "last_checked_at": "2026-12-27T15:40:41Z",
+   "last_success_at": "2026-12-27T15:40:41Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -490,8 +518,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T15:35:58Z",
-   "last_success_at": "2026-12-27T15:35:58Z",
+   "last_checked_at": "2026-12-27T15:40:40Z",
+   "last_success_at": "2026-12-27T15:40:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -527,7 +555,7 @@
    "source_id": "GL-GDELT",
    "runs": 82,
    "failed": 2,
-   "new_items": 8
+   "new_items": 10
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -581,7 +609,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 8
+   "n": 10
   }
  ],
  "new_fr_24h": 0,
