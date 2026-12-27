@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-27T12:17:51Z",
+ "generated_at": "2026-12-27T12:40:46Z",
  "recent_items_72h": [
+  {
+   "item_id": "52eb5a30c9573617a8978d1875d28d80423fe8f2",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "ट्रेड डील , अर्थव्यवस्था , पर्यटन अन् …; मन की बात मध्ये पंतप्रधान मोदींनी कोणते मुद्दे मांडले ? - Marathi News | pm narendra modi mann ki baat 141th episode trade deal indian economy tourism and many more issues mentioned",
+   "url": "https://lokmat.com/national/pm-narendra-modi-mann-ki-baat-141th-episode-trade-deal-indian-economy-tourism-and-many-more-issues-mentioned-a719",
+   "published_at": "2026-12-27T12:00:00Z",
+   "first_seen_at": "2026-12-27T12:40:37Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "df198e2ca1669cd4bf92c6115942687409d27bc3",
    "source_id": "GL-GDELT",
@@ -330,8 +344,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T12:17:41Z",
-   "last_success_at": "2026-12-27T12:17:41Z",
+   "last_checked_at": "2026-12-27T12:40:37Z",
+   "last_success_at": "2026-12-27T12:40:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -339,8 +353,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T12:14:05Z",
-   "last_success_at": "2026-12-27T12:14:05Z",
+   "last_checked_at": "2026-12-27T12:37:13Z",
+   "last_success_at": "2026-12-27T12:37:13Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -357,8 +371,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T12:14:02Z",
-   "last_success_at": "2026-12-27T12:14:02Z",
+   "last_checked_at": "2026-12-27T12:37:11Z",
+   "last_success_at": "2026-12-27T12:37:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -366,8 +380,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T12:14:04Z",
-   "last_success_at": "2026-12-27T12:14:04Z",
+   "last_checked_at": "2026-12-27T12:37:12Z",
+   "last_success_at": "2026-12-27T12:37:12Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -375,8 +389,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T12:13:54Z",
-   "last_success_at": "2026-12-27T12:13:54Z",
+   "last_checked_at": "2026-12-27T12:37:03Z",
+   "last_success_at": "2026-12-27T12:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -384,8 +398,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T12:00:55Z",
-   "last_success_at": "2026-12-27T12:00:55Z",
+   "last_checked_at": "2026-12-27T12:30:55Z",
+   "last_success_at": "2026-12-27T12:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -393,8 +407,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T12:17:42Z",
-   "last_success_at": "2026-12-27T12:17:42Z",
+   "last_checked_at": "2026-12-27T12:40:38Z",
+   "last_success_at": "2026-12-27T12:40:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -411,8 +425,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T12:17:44Z",
-   "last_success_at": "2026-12-27T12:17:44Z",
+   "last_checked_at": "2026-12-27T12:40:39Z",
+   "last_success_at": "2026-12-27T12:40:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -420,8 +434,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T12:17:43Z",
-   "last_success_at": "2026-12-27T12:17:43Z",
+   "last_checked_at": "2026-12-27T12:40:38Z",
+   "last_success_at": "2026-12-27T12:40:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -451,7 +465,7 @@
    "source_id": "GL-GDELT",
    "runs": 83,
    "failed": 1,
-   "new_items": 3
+   "new_items": 4
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -505,7 +519,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 3
+   "n": 4
   }
  ],
  "new_fr_24h": 0,
