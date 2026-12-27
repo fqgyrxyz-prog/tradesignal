@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:43:22Z",
+ "generated_at": "2026-12-27T17:11:38Z",
  "recent_items_72h": [
   {
    "item_id": "966b24f0f0d4ae8958c59f98a2d66392a56a3eec",
@@ -226,104 +226,6 @@
    "zh_method": null
   },
   {
-   "item_id": "50e2d93ea1ac9e20b71f3b20c34086ddc66d6c2e",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US and China announce six - month trade truce extension",
-   "url": "https://centralwesterndaily.com.au/story/9414038/us-and-china-announce-six-month-trade-truce-extension",
-   "published_at": "2026-12-24T16:45:00Z",
-   "first_seen_at": "2026-12-24T17:11:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美中宣布将贸易休战延长六个月",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "301f8597e5d7f2fe1422e8d8a688a1acf38bf836",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US and China agree to extend their trade truce for 6 months",
-   "url": "https://jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html",
-   "published_at": "2026-12-24T16:45:00Z",
-   "first_seen_at": "2026-12-24T17:11:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美中同意将贸易休战延长6个月",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "5e27416016b6a5b4ddac900562f9f9f1937029e2",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "When does the consumer get relief ? Amanda Clinton worried over latest utility tariff hikes",
-   "url": "https://myjoyonline.com/when-does-the-consumer-get-relief-amanda-clinton-worried-over-latest-utility-tariff-hikes",
-   "published_at": "2026-12-24T16:45:00Z",
-   "first_seen_at": "2026-12-24T17:11:32Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "8d772ec64748eceb0fffd14b132f8263b06330d4",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "U . S . And China Extend Trade Truce Through July 2027 | Sports Radio 800 KXIC",
-   "url": "https://kxic.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027",
-   "published_at": "2026-12-24T16:45:00Z",
-   "first_seen_at": "2026-12-24T17:11:32Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "1e50e044c6f756cac8bdd668b4520de53e978b17",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "As tariff hike looms over auto market , experts advise against rushing to buy new cars",
-   "url": "https://toronto.citynews.ca/2026/12/24/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars",
-   "published_at": "2026-12-24T16:45:00Z",
-   "first_seen_at": "2026-12-24T17:11:32Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "1ade000f62b3e4fba64504b13ee6bc52d3df4a21",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US ex - White House official warns Northern Virginia could become a Chinese AI hub",
-   "url": "https://tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
-   "published_at": "2026-12-24T16:45:00Z",
-   "first_seen_at": "2026-12-24T17:11:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "前白宫官员警告：出口管制漏洞使中国企业得以在美国境内租用 AI GPU，北弗吉尼亚州或成中国 AI 中心",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "ffbedefaa12921e62f1efd53cd48f95851538c97",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "China chipmaking equipment imports hit a record $31 . 5 billion US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
-   "url": "https://tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
-   "published_at": "2026-12-24T16:45:00Z",
-   "first_seen_at": "2026-12-24T17:11:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "中国芯片制造设备进口额创 315 亿美元纪录；ASML 供应紧张限制光刻机采购，美国供应商转向东南亚",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
    "item_id": "d456605626726e44d37661e6fe1dd3e062e2e75b",
    "source_id": "US-ITC-FR",
    "doc_kind": "itc_case",
@@ -358,8 +260,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:43:13Z",
-   "last_success_at": "2026-12-27T16:43:13Z",
+   "last_checked_at": "2026-12-27T17:11:27Z",
+   "last_success_at": "2026-12-27T17:11:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -367,8 +269,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:39:21Z",
-   "last_success_at": "2026-12-27T16:39:21Z",
+   "last_checked_at": "2026-12-27T17:05:37Z",
+   "last_success_at": "2026-12-27T17:05:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -385,8 +287,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:39:19Z",
-   "last_success_at": "2026-12-27T16:39:19Z",
+   "last_checked_at": "2026-12-27T17:05:34Z",
+   "last_success_at": "2026-12-27T17:05:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -394,8 +296,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:39:20Z",
-   "last_success_at": "2026-12-27T16:39:20Z",
+   "last_checked_at": "2026-12-27T17:05:36Z",
+   "last_success_at": "2026-12-27T17:05:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -403,8 +305,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:39:11Z",
-   "last_success_at": "2026-12-27T16:39:11Z",
+   "last_checked_at": "2026-12-27T17:05:25Z",
+   "last_success_at": "2026-12-27T17:05:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -412,8 +314,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:30:56Z",
-   "last_success_at": "2026-12-27T16:30:56Z",
+   "last_checked_at": "2026-12-27T17:00:56Z",
+   "last_success_at": "2026-12-27T17:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -421,8 +323,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:43:14Z",
-   "last_success_at": "2026-12-27T16:43:14Z",
+   "last_checked_at": "2026-12-27T17:11:28Z",
+   "last_success_at": "2026-12-27T17:11:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -439,8 +341,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:43:16Z",
-   "last_success_at": "2026-12-27T16:43:16Z",
+   "last_checked_at": "2026-12-27T17:11:29Z",
+   "last_success_at": "2026-12-27T17:11:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -448,8 +350,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:43:15Z",
-   "last_success_at": "2026-12-27T16:43:15Z",
+   "last_checked_at": "2026-12-27T17:11:29Z",
+   "last_success_at": "2026-12-27T17:11:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -483,31 +385,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 82,
+   "runs": 81,
    "failed": 2,
    "new_items": 11
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 82,
+   "runs": 81,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 82,
+   "runs": 81,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 82,
+   "runs": 81,
    "failed": 2,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 82,
+   "runs": 81,
    "failed": 0,
    "new_items": 0
   },
@@ -519,19 +421,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 83,
+   "runs": 82,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 83,
+   "runs": 82,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 83,
+   "runs": 82,
    "failed": 0,
    "new_items": 0
   }
