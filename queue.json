@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-27T14:42:35Z",
+ "generated_at": "2026-12-27T15:08:16Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "1d39a060df16306fc0696553bcfebeb6e6f128a4",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Japan , South Korea and Europe push back against US chip export controls",
+   "body": null,
+   "url": "https://sundayworld.co.za/business/japan-south-korea-and-europe-push-back-against-us-chip-export-controls",
+   "extra": "{\"domain\":\"sundayworld.co.za\",\"sourcecountry\":\"South Africa\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2026-12-27T14:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "df198e2ca1669cd4bf92c6115942687409d27bc3",
    "doc_kind": "news",
