@@ -1,7 +1,59 @@
 {
- "generated_at": "2026-12-27T23:08:49Z",
+ "generated_at": "2026-12-27T23:14:31Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "64cdf6d50d92b5f485ff32490e6ab618e756f3f3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but it can become law without him",
+   "body": null,
+   "url": "https://aol.com/articles/trump-says-won-t-sign-215410000.html",
+   "extra": "{\"domain\":\"aol.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2026-12-27T22:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "43680ef9c5b00de8356754f9624da0dfdea8b46f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill",
+   "body": null,
+   "url": "https://wgauradio.com/news/politics/trump-says-he-wont/RIV6NGLWIA2MPKM4A5IIX7PPPI",
+   "extra": "{\"domain\":\"wgauradio.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-27T22:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "df2f3500e1560d6a85c90c153424fe0147d4387f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump chips export control Bill becomes law | The Straits Times",
+   "body": null,
+   "url": "https://straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
+   "extra": "{\"domain\":\"straitstimes.com\",\"sourcecountry\":\"Singapore\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-27T22:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "dd7b7f43c59bc29615f7817977f3cf91e77359e3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump wont sign chips export control bill",
+   "body": null,
+   "url": "https://wlwt.com/article/trump-chips-export-control-bill-china/74799377",
+   "extra": "{\"domain\":\"wlwt.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-27T22:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "d8821fe132ee2eb68eaf9c2089ab5a20115100dd",
    "doc_kind": "news",
