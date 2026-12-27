@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-27T16:38:25Z",
+ "generated_at": "2026-12-27T16:43:22Z",
  "recent_items_72h": [
+  {
+   "item_id": "966b24f0f0d4ae8958c59f98a2d66392a56a3eec",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Produits ciblés , pays visés , taxation … Tout sur les mesures antidumping initiées par le Maroc en 2026",
+   "url": "https://fr.le360.ma/economie/produits-cibles-pays-vises-taxation-tout-sur-les-mesures-antidumping-initiees-par-le-maroc-en-2026_XWK6OJOZEZEVFFFQEELTATOUFA",
+   "published_at": "2026-12-27T16:00:00Z",
+   "first_seen_at": "2026-12-27T16:43:13Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "904b9fbc9961ff437d17ff7128d98c61a8d851ab",
    "source_id": "GL-GDELT",
@@ -336,90 +350,6 @@
    "title_zh": "USITC 收到 337 申诉 DN 3961（尚未立案）：某些司美格鲁肽化合物及含有该化合物的产品",
    "abstract_zh": "美国国际贸易委员会（USITC）宣布收到题为“某些司美格鲁肽化合物及含有该化合物的产品”的 337 申诉（DN 3961）。委员会依据其《业务与程序规则》，就该申诉或申诉方提交文件所涉及的公共利益问题征求意见。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "83311c8c845fb6d75c3d96476e009f45c258e739",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "China calls US a bully for abuse of tariff – news24",
-   "url": "https://news24.com/business/economy/china-calls-us-a-bully-for-abuse-of-tariffs-20261224",
-   "published_at": "2026-12-24T16:00:00Z",
-   "first_seen_at": "2026-12-24T16:40:02Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "中国称美国滥用关税是霸凌行为",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "d10cdd3b1eeef9b13296f6ab90beb75409cb7bcc",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US , China agree to extend trade truce for six months despite chip tensions",
-   "url": "https://newstribune.com/news/2026/dec/24/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
-   "published_at": "2026-12-24T16:00:00Z",
-   "first_seen_at": "2026-12-24T16:40:02Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "尽管芯片问题关系紧张，美中仍同意将贸易休战延长六个月",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "43a162f735ddd50f58b1af295a7c17016259ca46",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US and China agree to extend their trade truce for 6 months",
-   "url": "https://hngnews.com/nation_world/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_0733132d-ca74-54b7-b296-25b3aa729850.html",
-   "published_at": "2026-12-24T16:00:00Z",
-   "first_seen_at": "2026-12-24T16:40:02Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美中同意将贸易休战延长6个月",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "733e0238ba5a712cc71fae84d60ae4a65cc4b0a7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "U . S . And China Extend Trade Truce Through July 2027",
-   "url": "https://veropatriot.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027",
-   "published_at": "2026-12-24T16:00:00Z",
-   "first_seen_at": "2026-12-24T16:40:02Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "4936fbc097a6a6ec0a80db04db610394fc7f5a77",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US and China extend trade truce , but tech restrictions could complicate future talks",
-   "url": "https://wdsu.com/article/us-china-extend-trade-truce-but-tech-restrictions-could-complicate-future-talks/74788754",
-   "published_at": "2026-12-24T16:00:00Z",
-   "first_seen_at": "2026-12-24T16:40:02Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美中延长贸易休战，但技术限制可能令未来谈判复杂化",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "0f622fdcf2ba1a8f29de0f1deb4c300f97f60808",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US Congress sends sweeping chip export control bill to Trump with potential exception for South Korean plants in China",
-   "url": "https://voanews.com/a/us-congress-sends-sweeping-chip-export-control-bill-to-trump-with-potential-exception-for-south-korean-plants-in-china/8239625.html",
-   "published_at": "2026-12-24T16:00:00Z",
-   "first_seen_at": "2026-12-24T16:40:02Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美国国会将全面芯片出口管制法案送交特朗普，或为韩国在华工厂设例外",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [],
@@ -428,8 +358,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:38:14Z",
-   "last_success_at": "2026-12-27T16:38:14Z",
+   "last_checked_at": "2026-12-27T16:43:13Z",
+   "last_success_at": "2026-12-27T16:43:13Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -437,8 +367,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:33:19Z",
-   "last_success_at": "2026-12-27T16:33:19Z",
+   "last_checked_at": "2026-12-27T16:39:21Z",
+   "last_success_at": "2026-12-27T16:39:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -455,8 +385,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:33:16Z",
-   "last_success_at": "2026-12-27T16:33:16Z",
+   "last_checked_at": "2026-12-27T16:39:19Z",
+   "last_success_at": "2026-12-27T16:39:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -464,8 +394,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:33:18Z",
-   "last_success_at": "2026-12-27T16:33:18Z",
+   "last_checked_at": "2026-12-27T16:39:20Z",
+   "last_success_at": "2026-12-27T16:39:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -473,8 +403,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:33:08Z",
-   "last_success_at": "2026-12-27T16:33:08Z",
+   "last_checked_at": "2026-12-27T16:39:11Z",
+   "last_success_at": "2026-12-27T16:39:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -491,8 +421,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:38:15Z",
-   "last_success_at": "2026-12-27T16:38:15Z",
+   "last_checked_at": "2026-12-27T16:43:14Z",
+   "last_success_at": "2026-12-27T16:43:14Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -509,8 +439,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:38:17Z",
-   "last_success_at": "2026-12-27T16:38:17Z",
+   "last_checked_at": "2026-12-27T16:43:16Z",
+   "last_success_at": "2026-12-27T16:43:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -518,8 +448,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T16:38:16Z",
-   "last_success_at": "2026-12-27T16:38:16Z",
+   "last_checked_at": "2026-12-27T16:43:15Z",
+   "last_success_at": "2026-12-27T16:43:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -555,7 +485,7 @@
    "source_id": "GL-GDELT",
    "runs": 82,
    "failed": 2,
-   "new_items": 10
+   "new_items": 11
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -589,19 +519,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   }
@@ -609,7 +539,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 10
+   "n": 11
   }
  ],
  "new_fr_24h": 0,
