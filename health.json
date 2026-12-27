@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-27T13:31:51Z",
+ "generated_at": "2026-12-27T13:42:29Z",
  "recent_items_72h": [
+  {
+   "item_id": "7cc0da266dea645487a423ff458de216c1ff59a1",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "印尼对中国武钢部分热轧卷材加征4 . 87 % 反倾销税",
+   "url": "https://shangbaoindonesia.com/read/2026/12/27/economy-1798376082",
+   "published_at": "2026-12-27T13:15:00Z",
+   "first_seen_at": "2026-12-27T13:42:19Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "52eb5a30c9573617a8978d1875d28d80423fe8f2",
    "source_id": "GL-GDELT",
@@ -344,8 +358,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T13:31:39Z",
-   "last_success_at": "2026-12-27T13:31:39Z",
+   "last_checked_at": "2026-12-27T13:42:20Z",
+   "last_success_at": "2026-12-27T13:42:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -353,8 +367,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T13:26:10Z",
-   "last_success_at": "2026-12-27T13:26:10Z",
+   "last_checked_at": "2026-12-27T13:36:54Z",
+   "last_success_at": "2026-12-27T13:36:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -371,8 +385,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T13:26:08Z",
-   "last_success_at": "2026-12-27T13:26:08Z",
+   "last_checked_at": "2026-12-27T13:36:51Z",
+   "last_success_at": "2026-12-27T13:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -380,8 +394,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T13:26:10Z",
-   "last_success_at": "2026-12-27T13:26:10Z",
+   "last_checked_at": "2026-12-27T13:36:53Z",
+   "last_success_at": "2026-12-27T13:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -389,8 +403,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T13:26:00Z",
-   "last_success_at": "2026-12-27T13:26:00Z",
+   "last_checked_at": "2026-12-27T13:36:43Z",
+   "last_success_at": "2026-12-27T13:36:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -407,8 +421,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T13:31:40Z",
-   "last_success_at": "2026-12-27T13:31:40Z",
+   "last_checked_at": "2026-12-27T13:42:20Z",
+   "last_success_at": "2026-12-27T13:42:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -425,8 +439,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T13:31:42Z",
-   "last_success_at": "2026-12-27T13:31:42Z",
+   "last_checked_at": "2026-12-27T13:42:22Z",
+   "last_success_at": "2026-12-27T13:42:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -434,8 +448,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T13:31:42Z",
-   "last_success_at": "2026-12-27T13:31:42Z",
+   "last_checked_at": "2026-12-27T13:42:22Z",
+   "last_success_at": "2026-12-27T13:42:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -465,7 +479,7 @@
    "source_id": "GL-GDELT",
    "runs": 83,
    "failed": 1,
-   "new_items": 4
+   "new_items": 5
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -519,7 +533,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 4
+   "n": 5
   }
  ],
  "new_fr_24h": 0,
