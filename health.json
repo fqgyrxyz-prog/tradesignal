@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-27T18:46:52Z",
+ "generated_at": "2026-12-27T19:12:35Z",
  "recent_items_72h": [
+  {
+   "item_id": "636dae95f1fb5f535e0f1016d711226b403df18a",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "贸易战又要回来了 ？ | www . wenxuecity . com",
+   "url": "https://wenxuecity.com/blog/202612/82461/19416.html",
+   "published_at": "2026-12-27T17:45:00Z",
+   "first_seen_at": "2026-12-27T19:12:25Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "d8821fe132ee2eb68eaf9c2089ab5a20115100dd",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Whitmer : Trump Chaotic Tariff Making Republicans Unelectable",
+   "url": "https://breitbart.com/clips/2026/12/27/whitmer-trumps-chaotic-tariffs-making-republicans-unelectable",
+   "published_at": "2026-12-27T17:45:00Z",
+   "first_seen_at": "2026-12-27T19:12:25Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "966b24f0f0d4ae8958c59f98a2d66392a56a3eec",
    "source_id": "GL-GDELT",
@@ -260,8 +288,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T18:46:43Z",
-   "last_success_at": "2026-12-27T18:46:43Z",
+   "last_checked_at": "2026-12-27T19:12:25Z",
+   "last_success_at": "2026-12-27T19:12:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -269,8 +297,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T18:43:38Z",
-   "last_success_at": "2026-12-27T18:43:38Z",
+   "last_checked_at": "2026-12-27T19:07:22Z",
+   "last_success_at": "2026-12-27T19:07:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -287,8 +315,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T18:43:36Z",
-   "last_success_at": "2026-12-27T18:43:36Z",
+   "last_checked_at": "2026-12-27T19:07:20Z",
+   "last_success_at": "2026-12-27T19:07:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -296,8 +324,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T18:43:38Z",
-   "last_success_at": "2026-12-27T18:43:38Z",
+   "last_checked_at": "2026-12-27T19:07:22Z",
+   "last_success_at": "2026-12-27T19:07:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -305,8 +333,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T18:43:28Z",
-   "last_success_at": "2026-12-27T18:43:28Z",
+   "last_checked_at": "2026-12-27T19:07:12Z",
+   "last_success_at": "2026-12-27T19:07:12Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -314,8 +342,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T18:30:56Z",
-   "last_success_at": "2026-12-27T18:30:56Z",
+   "last_checked_at": "2026-12-27T19:00:55Z",
+   "last_success_at": "2026-12-27T19:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -323,8 +351,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T18:46:44Z",
-   "last_success_at": "2026-12-27T18:46:44Z",
+   "last_checked_at": "2026-12-27T19:12:26Z",
+   "last_success_at": "2026-12-27T19:12:26Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -341,8 +369,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T18:46:45Z",
-   "last_success_at": "2026-12-27T18:46:45Z",
+   "last_checked_at": "2026-12-27T19:12:28Z",
+   "last_success_at": "2026-12-27T19:12:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -350,8 +378,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-27T18:46:45Z",
-   "last_success_at": "2026-12-27T18:46:45Z",
+   "last_checked_at": "2026-12-27T19:12:27Z",
+   "last_success_at": "2026-12-27T19:12:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -381,7 +409,7 @@
    "source_id": "GL-GDELT",
    "runs": 82,
    "failed": 1,
-   "new_items": 11
+   "new_items": 13
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -415,19 +443,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   }
@@ -435,7 +463,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 11
+   "n": 13
   }
  ],
  "new_fr_24h": 0,
@@ -443,7 +471,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 3
+   "n": 4
   }
  ],
  "zh_fr_7d_by_method": [

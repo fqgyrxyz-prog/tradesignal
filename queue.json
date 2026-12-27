@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-27T18:46:52Z",
+ "generated_at": "2026-12-27T19:12:35Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "d8821fe132ee2eb68eaf9c2089ab5a20115100dd",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Whitmer : Trump Chaotic Tariff Making Republicans Unelectable",
+   "body": null,
+   "url": "https://breitbart.com/clips/2026/12/27/whitmer-trumps-chaotic-tariffs-making-republicans-unelectable",
+   "extra": "{\"domain\":\"breitbart.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-27T17:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "1d39a060df16306fc0696553bcfebeb6e6f128a4",
    "doc_kind": "news",
