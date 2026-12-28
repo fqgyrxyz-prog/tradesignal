@@ -1,7 +1,46 @@
 {
- "generated_at": "2026-12-28T04:42:23Z",
+ "generated_at": "2026-12-28T05:07:56Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "f05a803bf2cba84770e029f5ba164a41043f02e0",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
+   "body": null,
+   "url": "https://mexicostar.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
+   "extra": "{\"domain\":\"mexicostar.com\",\"sourcecountry\":\"Mexico\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-28T04:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "de410d9e885435eedc0df814f7fe05913e85169a",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but it will become law without him | National & World",
+   "body": null,
+   "url": "https://dailyadvance.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_bc068a94-db5b-5a9a-a86c-ac48ba9f7a49.html",
+   "extra": "{\"domain\":\"dailyadvance.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T04:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "ece10225927c6ca2273b6e3b0eb3d3df33794fc7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says chips export control bill can become law , but he wont sign it",
+   "body": null,
+   "url": "https://cinaradio.com/2026/12/27/trump-says-chips-export-control-bill-can-become-law-but-he-wont-sign-it",
+   "extra": "{\"domain\":\"cinaradio.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T03:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "64b69d63b02f306aa22d2d76f29e798e5a9e375d",
    "doc_kind": "news",
@@ -284,45 +323,6 @@
    "url": "https://straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
    "extra": "{\"domain\":\"straitstimes.com\",\"sourcecountry\":\"Singapore\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-27T22:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "dd7b7f43c59bc29615f7817977f3cf91e77359e3",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump wont sign chips export control bill",
-   "body": null,
-   "url": "https://wlwt.com/article/trump-chips-export-control-bill-china/74799377",
-   "extra": "{\"domain\":\"wlwt.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-27T22:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "d8821fe132ee2eb68eaf9c2089ab5a20115100dd",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Whitmer : Trump Chaotic Tariff Making Republicans Unelectable",
-   "body": null,
-   "url": "https://breitbart.com/clips/2026/12/27/whitmer-trumps-chaotic-tariffs-making-republicans-unelectable",
-   "extra": "{\"domain\":\"breitbart.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-27T17:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "1d39a060df16306fc0696553bcfebeb6e6f128a4",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Japan , South Korea and Europe push back against US chip export controls",
-   "body": null,
-   "url": "https://sundayworld.co.za/business/japan-south-korea-and-europe-push-back-against-us-chip-export-controls",
-   "extra": "{\"domain\":\"sundayworld.co.za\",\"sourcecountry\":\"South Africa\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2026-12-27T14:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
