@@ -1,7 +1,46 @@
 {
- "generated_at": "2026-12-28T05:14:16Z",
+ "generated_at": "2026-12-28T05:40:18Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "2d6013a8b627a806c105576b741324446c54c2f8",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Asian equities open week cautiously as US chip - export controls move toward law – Thailand Business News",
+   "body": null,
+   "url": "https://thailand-business-news.com/markets/347969-asian-equities-open-week-cautiously-as-us-chip-export-controls-move-toward-law",
+   "extra": "{\"domain\":\"thailand-business-news.com\",\"sourcecountry\":\"Thailand\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T05:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b29bfc22dea02885dde49d61f9764018a5f3b309",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
+   "body": null,
+   "url": "https://163.com/news/article/LF7O0PGU00019K82.html",
+   "extra": "{\"domain\":\"163.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-28T05:00:00Z",
+   "title_zh": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "af4af7eb8855df13cac71fe31b07057bd7ffbf06",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US President Trump refuses to sign chip export controls bill",
+   "body": null,
+   "url": "https://organiser.org/2026/12/28/434995/international/us-president-trump-refuses-to-sign-chip-export-controls-bill-defends-chinese-trade-ties-against-congressional-curbs",
+   "extra": "{\"domain\":\"organiser.org\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T05:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "f05a803bf2cba84770e029f5ba164a41043f02e0",
    "doc_kind": "news",
@@ -284,45 +323,6 @@
    "url": "https://cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward",
    "extra": "{\"domain\":\"cbsnews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-27T23:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "64cdf6d50d92b5f485ff32490e6ab618e756f3f3",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it can become law without him",
-   "body": null,
-   "url": "https://aol.com/articles/trump-says-won-t-sign-215410000.html",
-   "extra": "{\"domain\":\"aol.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2026-12-27T22:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "43680ef9c5b00de8356754f9624da0dfdea8b46f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill",
-   "body": null,
-   "url": "https://wgauradio.com/news/politics/trump-says-he-wont/RIV6NGLWIA2MPKM4A5IIX7PPPI",
-   "extra": "{\"domain\":\"wgauradio.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-27T22:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "df2f3500e1560d6a85c90c153424fe0147d4387f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump chips export control Bill becomes law | The Straits Times",
-   "body": null,
-   "url": "https://straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
-   "extra": "{\"domain\":\"straitstimes.com\",\"sourcecountry\":\"Singapore\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-27T22:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"

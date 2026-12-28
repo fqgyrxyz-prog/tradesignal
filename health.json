@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-28T05:14:16Z",
+ "generated_at": "2026-12-28T05:40:18Z",
  "recent_items_72h": [
+  {
+   "item_id": "b800dd81a0eac798bad7b1928258c1aa3ce29358",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Quick Overview : 301 Tariffs Unlikely to Affect Asia - Pacific Growth Projections – Thailand Business News",
+   "url": "https://thailand-business-news.com/united-states/345225-quick-overview-301-tariffs-unlikely-to-affect-asia-pacific-growth-projections",
+   "published_at": "2026-12-28T05:15:00Z",
+   "first_seen_at": "2026-12-28T05:40:09Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "ecb13844ecee8453f51ef8b82fc374d5e1afaac7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "AI攻击席卷全球 ！ 韩国海关86万旅客信息外泄 多股获融资净买入 ( 名单 )_ 基金动态 _ 基金 _ 中金在线",
+   "url": "https://fund.cnfol.com/jijindongtai/20261228/32455240.shtml",
+   "published_at": "2026-12-28T05:15:00Z",
+   "first_seen_at": "2026-12-28T05:40:09Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "b29bfc22dea02885dde49d61f9764018a5f3b309",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
+   "url": "https://163.com/news/article/LF7O0PGU00019K82.html",
+   "published_at": "2026-12-28T05:00:00Z",
+   "first_seen_at": "2026-12-28T05:40:09Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "2d6013a8b627a806c105576b741324446c54c2f8",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Asian equities open week cautiously as US chip - export controls move toward law – Thailand Business News",
+   "url": "https://thailand-business-news.com/markets/347969-asian-equities-open-week-cautiously-as-us-chip-export-controls-move-toward-law",
+   "published_at": "2026-12-28T05:15:00Z",
+   "first_seen_at": "2026-12-28T05:40:09Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "af4af7eb8855df13cac71fe31b07057bd7ffbf06",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US President Trump refuses to sign chip export controls bill",
+   "url": "https://organiser.org/2026/12/28/434995/international/us-president-trump-refuses-to-sign-chip-export-controls-bill-defends-chinese-trade-ties-against-congressional-curbs",
+   "published_at": "2026-12-28T05:00:00Z",
+   "first_seen_at": "2026-12-28T05:40:09Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "f05a803bf2cba84770e029f5ba164a41043f02e0",
    "source_id": "GL-GDELT",
@@ -722,8 +792,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:14:05Z",
-   "last_success_at": "2026-12-28T05:14:05Z",
+   "last_checked_at": "2026-12-28T05:40:09Z",
+   "last_success_at": "2026-12-28T05:40:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -731,8 +801,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:09:20Z",
-   "last_success_at": "2026-12-28T05:09:20Z",
+   "last_checked_at": "2026-12-28T05:36:55Z",
+   "last_success_at": "2026-12-28T05:36:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -749,8 +819,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:09:17Z",
-   "last_success_at": "2026-12-28T05:09:17Z",
+   "last_checked_at": "2026-12-28T05:36:53Z",
+   "last_success_at": "2026-12-28T05:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -758,8 +828,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:09:19Z",
-   "last_success_at": "2026-12-28T05:09:19Z",
+   "last_checked_at": "2026-12-28T05:36:54Z",
+   "last_success_at": "2026-12-28T05:36:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -767,8 +837,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:09:08Z",
-   "last_success_at": "2026-12-28T05:09:08Z",
+   "last_checked_at": "2026-12-28T05:36:45Z",
+   "last_success_at": "2026-12-28T05:36:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -776,8 +846,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:00:56Z",
-   "last_success_at": "2026-12-28T05:00:56Z",
+   "last_checked_at": "2026-12-28T05:30:56Z",
+   "last_success_at": "2026-12-28T05:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -785,8 +855,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:14:06Z",
-   "last_success_at": "2026-12-28T05:14:06Z",
+   "last_checked_at": "2026-12-28T05:40:10Z",
+   "last_success_at": "2026-12-28T05:40:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -803,8 +873,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:14:07Z",
-   "last_success_at": "2026-12-28T05:14:07Z",
+   "last_checked_at": "2026-12-28T05:40:11Z",
+   "last_success_at": "2026-12-28T05:40:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -812,8 +882,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:14:07Z",
-   "last_success_at": "2026-12-28T05:14:07Z",
+   "last_checked_at": "2026-12-28T05:40:11Z",
+   "last_success_at": "2026-12-28T05:40:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -849,7 +919,7 @@
    "source_id": "GL-GDELT",
    "runs": 82,
    "failed": 1,
-   "new_items": 41
+   "new_items": 46
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -883,19 +953,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   }
@@ -903,7 +973,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 41
+   "n": 46
   }
  ],
  "new_fr_24h": 0,
@@ -911,7 +981,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 29
+   "n": 31
   }
  ],
  "zh_fr_7d_by_method": [
