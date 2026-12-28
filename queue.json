@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:53:49Z",
+ "generated_at": "2026-12-28T17:11:54Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -146,6 +146,19 @@
    "title_zh": "CSMS #70767290：所需行动:电子CBP门户开放2027 报关行",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "32ace2169b6d89d071a19fbfbd629f521485718b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but itll become law",
+   "body": null,
+   "url": "https://coloradohometownweekly.com/2026/12/28/trump-chip-export-control-bill",
+   "extra": "{\"domain\":\"coloradohometownweekly.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T16:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "82a1df5dcce50fad1d204cda154bc117fe664491",
@@ -458,19 +471,6 @@
    "title_zh": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "af4af7eb8855df13cac71fe31b07057bd7ffbf06",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US President Trump refuses to sign chip export controls bill",
-   "body": null,
-   "url": "https://organiser.org/2026/12/28/434995/international/us-president-trump-refuses-to-sign-chip-export-controls-bill-defends-chinese-trade-ties-against-congressional-curbs",
-   "extra": "{\"domain\":\"organiser.org\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T05:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ]
 }
