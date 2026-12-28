@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-28T13:11:29Z",
+ "generated_at": "2026-12-28T13:41:22Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "6d882cd2c84570ce8e08d0327578538eb20286c5",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Chip stocks under pressure as Trump allows export control bill to advance",
+   "body": null,
+   "url": "https://seekingalpha.com/news/4686802-chip-stocks-under-pressure-as-trump-allows-export-control-bill-to-advance",
+   "extra": "{\"domain\":\"seekingalpha.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T12:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "0a8563e479f291dc112e04e36ae6b424593b6bf4",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but it will become law without him",
+   "body": null,
+   "url": "https://dailypioneer.com/technology/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
+   "extra": "{\"domain\":\"dailypioneer.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T12:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "c6de7297b242549ade8e90bff83789cd2ec30f05",
    "doc_kind": "news",
@@ -296,32 +322,6 @@
    "body": null,
    "url": "https://wptf.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
    "extra": "{\"domain\":\"wptf.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "297af10220f503b4ec816bee991fe3760ca5bcb5",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill",
-   "body": null,
-   "url": "https://chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill",
-   "extra": "{\"domain\":\"chicagotribune.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "d22cc13c7dea769a52119af285a979e13603c0ec",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he will not sign new export control bill – NBC10 Philadelphia",
-   "body": null,
-   "url": "https://nbcphiladelphia.com/news/national-international/trump-will-not-sign-export-control-bill/4517940",
-   "extra": "{\"domain\":\"nbcphiladelphia.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T01:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
