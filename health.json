@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-28T20:47:13Z",
+ "generated_at": "2026-12-28T21:10:09Z",
  "recent_items_72h": [
+  {
+   "item_id": "49ad40a02ec97dcfc0dc30190ae5e85806621ffb",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "1st LD - Writethru - Economic Watch : China to adjust import tariff rates and tariff lines from 2027",
+   "url": "https://cambodiantimes.com/news/279530047/1st-ld-writethru-economic-watch-china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
+   "published_at": "2026-12-28T20:30:00Z",
+   "first_seen_at": "2026-12-28T21:09:57Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "8164738142acab76a9e9b4025e23006374cd5844",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
+   "url": "https://kxlf.com/politics/how-2026-reshaped-us-politics-maduros-capture-a-tariff-showdown-war-with-iran-and-a-blue-midterm-wave",
+   "published_at": "2026-12-28T20:30:00Z",
+   "first_seen_at": "2026-12-28T21:09:57Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "b7a91acb809af5acaeb34981e5a6b87c4f874f5f",
    "source_id": "GL-GDELT",
@@ -1751,8 +1779,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T20:47:02Z",
-   "last_success_at": "2026-12-28T20:47:02Z",
+   "last_checked_at": "2026-12-28T21:09:57Z",
+   "last_success_at": "2026-12-28T21:09:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1760,8 +1788,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T20:43:05Z",
-   "last_success_at": "2026-12-28T20:43:05Z",
+   "last_checked_at": "2026-12-28T21:07:05Z",
+   "last_success_at": "2026-12-28T21:07:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1778,8 +1806,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T20:43:02Z",
-   "last_success_at": "2026-12-28T20:43:02Z",
+   "last_checked_at": "2026-12-28T21:07:03Z",
+   "last_success_at": "2026-12-28T21:07:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1787,17 +1815,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T20:43:04Z",
+   "last_checked_at": "2026-12-28T21:07:03Z",
    "last_success_at": "2026-12-28T20:43:04Z",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T20:42:54Z",
-   "last_success_at": "2026-12-28T20:42:54Z",
+   "last_checked_at": "2026-12-28T21:06:55Z",
+   "last_success_at": "2026-12-28T21:06:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1805,8 +1833,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T20:30:56Z",
-   "last_success_at": "2026-12-28T20:30:56Z",
+   "last_checked_at": "2026-12-28T21:00:56Z",
+   "last_success_at": "2026-12-28T21:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1814,8 +1842,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T20:47:03Z",
-   "last_success_at": "2026-12-28T20:47:03Z",
+   "last_checked_at": "2026-12-28T21:09:58Z",
+   "last_success_at": "2026-12-28T21:09:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1832,8 +1860,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T20:47:05Z",
-   "last_success_at": "2026-12-28T20:47:05Z",
+   "last_checked_at": "2026-12-28T21:10:00Z",
+   "last_success_at": "2026-12-28T21:10:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1841,13 +1869,19 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T20:47:04Z",
-   "last_success_at": "2026-12-28T20:47:04Z",
+   "last_checked_at": "2026-12-28T21:09:59Z",
+   "last_success_at": "2026-12-28T21:09:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
  ],
  "errors_24h": [
+  {
+   "source_id": "US-CIT-SLIP",
+   "started_at": "2026-12-28T21:07:03Z",
+   "error_type": "RemoteDisconnected",
+   "error_detail": "Remote end closed connection without response"
+  },
   {
    "source_id": "US-CIT-SLIP",
    "started_at": "2026-12-28T11:07:12Z",
@@ -1865,12 +1899,6 @@
    "started_at": "2026-12-27T22:33:36Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-27T21:04:09Z",
-   "error_type": "RemoteDisconnected",
-   "error_detail": "Remote end closed connection without response"
   }
  ],
  "runs_24h": [
@@ -1878,7 +1906,7 @@
    "source_id": "GL-GDELT",
    "runs": 75,
    "failed": 0,
-   "new_items": 93
+   "new_items": 95
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -1936,7 +1964,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 93
+   "n": 95
   }
  ],
  "new_fr_24h": 8,
