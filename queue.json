@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:11:39Z",
+ "generated_at": "2026-12-28T18:43:15Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -146,6 +146,19 @@
    "title_zh": "CSMS #70767290：所需行动:电子CBP门户开放2027 报关行",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "fa7e72fa7c58d626109e2c538e33089e88886486",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but itll become law",
+   "body": null,
+   "url": "https://advocate-news.com/2026/12/28/trump-chip-export-control-bill",
+   "extra": "{\"domain\":\"advocate-news.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-28T18:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "ebeed0e9babceb2d54f55f2676f5f25937d2c197",
@@ -455,19 +468,6 @@
    "url": "https://sentinelandenterprise.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
    "extra": "{\"domain\":\"sentinelandenterprise.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T05:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "2d6013a8b627a806c105576b741324446c54c2f8",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Asian equities open week cautiously as US chip - export controls move toward law – Thailand Business News",
-   "body": null,
-   "url": "https://thailand-business-news.com/markets/347969-asian-equities-open-week-cautiously-as-us-chip-export-controls-move-toward-law",
-   "extra": "{\"domain\":\"thailand-business-news.com\",\"sourcecountry\":\"Thailand\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T05:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
