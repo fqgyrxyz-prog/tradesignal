@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-28T10:55:20Z",
+ "generated_at": "2026-12-28T11:11:58Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "ba68c8d3ab84d3a099803ff0c572543945060c3b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump rejects Export Controls Modernisation Act targeting China – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+   "body": null,
+   "url": "https://thestatesmanonline.com/trump-rejects-export-controls-modernisation-act-targeting-china",
+   "extra": "{\"domain\":\"thestatesmanonline.com\",\"sourcecountry\":\"Ghana\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2026-12-28T10:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "26c79c042d56b6c4abf2a9dfab7f30734d0b1c71",
    "doc_kind": "news",
@@ -309,19 +322,6 @@
    "body": null,
    "url": "https://idahostatejournal.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_71095872-932a-539c-8f48-bdb8ca57b2da.html",
    "extra": "{\"domain\":\"idahostatejournal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T00:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "411ca7ac9137ececbf03ae4836d220ce8406762c",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Arab News | Trump says he wont sign chips export control bill but it can become law without him",
-   "body": null,
-   "url": "https://arabnews.com/world/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-3017990",
-   "extra": "{\"domain\":\"arabnews.com\",\"sourcecountry\":\"Saudi Arabia\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T00:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
