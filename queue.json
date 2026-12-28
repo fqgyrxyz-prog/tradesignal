@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:52:47Z",
+ "generated_at": "2026-12-28T16:11:52Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -123,6 +123,43 @@
   }
  ],
  "items": [
+  {
+   "item_id": "1a32904700b7adc5e06a3ec09fa5b2630f04c763",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70767395 - Harmonized System Update (HSU) 2630",
+   "body": "Cargo Systems Messaging Service CSMS # 70767395 - Harmonized System Update (HSU) 2630 Harmonized System Update (HSU) 2630 was created on December 4, 2026, and contains 13 Harmonized Tariff Records and 40 ABI records. HSU 2630 contains Section 232 Polysilicon updates. For more information, please see CSMS # 70580692 . Questions or concerns with the Section 232 Polysilicon updates should be directed to traderemedy@cbp.dhs.gov . Questions or concerns with this HSU should be directed to the HTS Administrator at HTSadmin@cbp.dhs.gov .",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437d323",
+   "seen": "2026-12-28T16:00:17Z",
+   "title_zh": "CSMS #70767395：协调制度更新（HSU）2630",
+   "abstract_zh": "于2026年12月4日年创建,载有13个统一关税记录和40个ABI记录。HSU 2630载有232 条款多晶硅更新。详情请见.有关232 条款多晶硅最新资料的问题或关切应发至Traderemedy@cbp.dhs.gov。有关该特别股的问题或关切应向HTS管理员提出,地址是:HTSadmin@cbp.dhs.gov。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "5e6363a84250d87f17669509daabcc715a166e90",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70767290 - ACTION REQUIRED: eCBP Portal Open for 2027 Customs Broker Compliance Requirements",
+   "body": "Cargo Systems Messaging Service CSMS # 70767290 - ACTION REQUIRED: eCBP Portal Open for 2027 Customs Broker Compliance Requirements CBP reminds all licensed customs brokers to use the eCBP Portal now to submit Triennial Status Reports (TSRs), certify Continuing Education (CE) completion, and pay the Annual Permit User Fee. Failure to meet any applicable requirement will result in revocation of the applicable license or permit by operation of law. Customs Broker Compliance Deadlines: Activity Date Notes Annual Permit User Fee Due Date January 29, 2027 The annual permit user fee must be paid by January 29, 2027. Failure to pay the annual permit user fee will result in permit revocation by operation of law. CE Deadline January 31, 2027 Active individual brokers must complete CE by January 31, 2027, and certify completion on the TSR. Failure to complete CE will result in license revocation by operation of law. TSR Deadline February 28, 2027 All licensed brokers must file a TSR for each applicable individual and organization license. Active individual brokers must complete CE by January 31, 2027, and certify completion on the TSR. Notice of Consequences: Compliance with these requirements is mandatory. Under 19 CFR 111.30(d), 19 CFR 111.102, and 19 CFR 111.96(c), brokers who fail to meet applicable TSR, CE, and annual permit user fee requirements will have their license or permit revoked by operation of law.",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437d2ba",
+   "seen": "2026-12-28T15:54:57Z",
+   "title_zh": "CSMS #70767290：所需行动:电子CBP门户开放2027 报关行",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "c1ca6dbbb6d8538a11060ec3466b2456736e2320",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "$162 . 7 Billion In One Month : AI Import Bill Sends US Goods Deficit To Record High",
+   "body": null,
+   "url": "https://zerohedge.com/economics/1627-billion-one-month-ais-import-bill-sends-us-goods-deficit-record-high",
+   "extra": "{\"domain\":\"zerohedge.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-28T15:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "ee8e7306f7e56f4b847ada360850a460fe6d2f45",
    "doc_kind": "news",
@@ -431,19 +468,6 @@
    "url": "https://dailyadvance.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_bc068a94-db5b-5a9a-a86c-ac48ba9f7a49.html",
    "extra": "{\"domain\":\"dailyadvance.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T04:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "ece10225927c6ca2273b6e3b0eb3d3df33794fc7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says chips export control bill can become law , but he wont sign it",
-   "body": null,
-   "url": "https://cinaradio.com/2026/12/27/trump-says-chips-export-control-bill-can-become-law-but-he-wont-sign-it",
-   "extra": "{\"domain\":\"cinaradio.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T03:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
