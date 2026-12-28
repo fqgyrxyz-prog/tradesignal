@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-28T23:12:26Z",
+ "generated_at": "2026-12-28T23:19:15Z",
  "recent_items_72h": [
+  {
+   "item_id": "57a24a7072dd0947db6698c76b048d4d763226e7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Colombia Flower Growers Await US Tariff Cut",
+   "url": "https://riotimesonline.com/colombia-flower-growers-2026-tariff-relief-2027-challenges",
+   "published_at": "2026-12-28T22:45:00Z",
+   "first_seen_at": "2026-12-28T23:19:03Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "02dfe0e3f3686490162d204e086f3f2f0e13f927",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Local apparel exporters gain US tariff edge , but India EU deal looms",
+   "url": "https://ft.lk/front-page/Local-apparel-exporters-gain-US-tariff-edge-but-India-s-EU-deal-looms/44-802076",
+   "published_at": "2026-12-28T22:45:00Z",
+   "first_seen_at": "2026-12-28T23:19:03Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "03755d46bb1119f2c4482d0cab99db7f304a7cf0",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "明年起我国将调整部分商品关税税率税目",
+   "url": "https://baijiahao.baidu.com/s?id=1885808253877203350",
+   "published_at": "2026-12-28T22:45:00Z",
+   "first_seen_at": "2026-12-28T23:19:03Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "4730777eca3db7d82f1f4900e65d7ba8797eb0e4",
    "source_id": "GL-GDELT",
@@ -1807,8 +1849,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T23:12:17Z",
-   "last_success_at": "2026-12-28T23:12:17Z",
+   "last_checked_at": "2026-12-28T23:19:03Z",
+   "last_success_at": "2026-12-28T23:19:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1816,8 +1858,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T23:07:08Z",
-   "last_success_at": "2026-12-28T23:07:08Z",
+   "last_checked_at": "2026-12-28T23:13:38Z",
+   "last_success_at": "2026-12-28T23:13:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1834,8 +1876,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T23:07:01Z",
-   "last_success_at": "2026-12-28T23:07:01Z",
+   "last_checked_at": "2026-12-28T23:13:36Z",
+   "last_success_at": "2026-12-28T23:13:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1843,8 +1885,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T23:07:07Z",
-   "last_success_at": "2026-12-28T23:07:07Z",
+   "last_checked_at": "2026-12-28T23:13:37Z",
+   "last_success_at": "2026-12-28T23:13:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1852,8 +1894,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T23:06:54Z",
-   "last_success_at": "2026-12-28T23:06:54Z",
+   "last_checked_at": "2026-12-28T23:13:27Z",
+   "last_success_at": "2026-12-28T23:13:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1870,8 +1912,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T23:12:18Z",
-   "last_success_at": "2026-12-28T23:12:18Z",
+   "last_checked_at": "2026-12-28T23:19:04Z",
+   "last_success_at": "2026-12-28T23:19:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1888,8 +1930,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T23:12:19Z",
-   "last_success_at": "2026-12-28T23:12:19Z",
+   "last_checked_at": "2026-12-28T23:19:05Z",
+   "last_success_at": "2026-12-28T23:19:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1897,8 +1939,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T23:12:19Z",
-   "last_success_at": "2026-12-28T23:12:19Z",
+   "last_checked_at": "2026-12-28T23:19:05Z",
+   "last_success_at": "2026-12-28T23:19:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1926,31 +1968,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
-   "new_items": 92
+   "new_items": 95
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 72,
+   "runs": 73,
    "failed": 3,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
@@ -1986,7 +2028,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 96
+   "n": 95
   }
  ],
  "new_fr_24h": 8,
@@ -1994,7 +2036,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 56
+   "n": 58
   }
  ],
  "zh_fr_7d_by_method": [

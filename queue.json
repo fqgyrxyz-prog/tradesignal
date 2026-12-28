@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:12:26Z",
+ "generated_at": "2026-12-28T23:19:14Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -170,6 +170,32 @@
    "title_zh": "CSMS #70767290：所需行动:电子CBP门户开放2027 报关行",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "57a24a7072dd0947db6698c76b048d4d763226e7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Colombia Flower Growers Await US Tariff Cut",
+   "body": null,
+   "url": "https://riotimesonline.com/colombia-flower-growers-2026-tariff-relief-2027-challenges",
+   "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-28T22:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "02dfe0e3f3686490162d204e086f3f2f0e13f927",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Local apparel exporters gain US tariff edge , but India EU deal looms",
+   "body": null,
+   "url": "https://ft.lk/front-page/Local-apparel-exporters-gain-US-tariff-edge-but-India-s-EU-deal-looms/44-802076",
+   "extra": "{\"domain\":\"ft.lk\",\"sourcecountry\":\"Sri Lanka\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-28T22:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "09ec085e21884b528927f21b993b3a385951c77e",
@@ -465,32 +491,6 @@
    "body": null,
    "url": "https://theglobeandmail.com/business/commentary/article-trump-tariffs-canadian-mexican-autos-failed-to-shift-production-to-us",
    "extra": "{\"domain\":\"theglobeandmail.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2026-12-28T06:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "0344f271fee5b1e4fd583280118ad85cbb22cc81",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "比亚迪呼吁美国加入竞争 ： 靠关税保护 、 玩政治把戏 ， 永远不会让你变得强大",
-   "body": null,
-   "url": "https://k.sina.com.cn/article_7879996653_1d5af34ed02001rc6b.html",
-   "extra": "{\"domain\":\"k.sina.com.cn\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-28T06:45:00Z",
-   "title_zh": "比亚迪呼吁美国加入竞争 ： 靠关税保护 、 玩政治把戏 ， 永远不会让你变得强大",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "5b525edeca6914256e2ace7aafae83e41ccb33a3",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it will become law without him",
-   "body": null,
-   "url": "https://newindianexpress.com/world/2026/Dec/28/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
-   "extra": "{\"domain\":\"newindianexpress.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T06:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
