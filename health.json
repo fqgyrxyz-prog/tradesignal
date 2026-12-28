@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-28T19:11:59Z",
+ "generated_at": "2026-12-28T19:42:45Z",
  "recent_items_72h": [
+  {
+   "item_id": "773fcab7af39e993d6b8c1cbd78154aaae4ba4b3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "促发展 、 惠民生 ， 解读2027年关税调整方案",
+   "url": "https://finance.qianlong.com/2026/1229/8768689.shtml",
+   "published_at": "2026-12-28T19:15:00Z",
+   "first_seen_at": "2026-12-28T19:42:32Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "36952f68d68b9459257b62b1d5cee373e2ac5b27",
+   "source_id": "US-CBP-CSMS",
+   "doc_kind": "csms",
+   "title": "CSMS #70769190 - ACE Certification Standard Invasive Maintenance Window on Tuesday, December 29, 2026",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437da26",
+   "published_at": "2026-12-28T19:07:37Z",
+   "first_seen_at": "2026-12-28T19:37:07Z",
+   "relevance": 0.2,
+   "status": "active",
+   "title_zh": "CSMS #70769190：ACE 认证（测试）环境例行停机维护：2026年12月29日（星期二）",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "280d0feff0e4719a7d1f34efd4d099bda4bf4d72",
    "source_id": "GL-GDELT",
@@ -1695,8 +1723,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T19:11:42Z",
-   "last_success_at": "2026-12-28T19:11:42Z",
+   "last_checked_at": "2026-12-28T19:42:32Z",
+   "last_success_at": "2026-12-28T19:42:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1704,8 +1732,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T19:06:58Z",
-   "last_success_at": "2026-12-28T19:06:58Z",
+   "last_checked_at": "2026-12-28T19:37:11Z",
+   "last_success_at": "2026-12-28T19:37:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1722,8 +1750,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T19:06:56Z",
-   "last_success_at": "2026-12-28T19:06:56Z",
+   "last_checked_at": "2026-12-28T19:37:07Z",
+   "last_success_at": "2026-12-28T19:37:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1731,8 +1759,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T19:06:57Z",
-   "last_success_at": "2026-12-28T19:06:57Z",
+   "last_checked_at": "2026-12-28T19:37:10Z",
+   "last_success_at": "2026-12-28T19:37:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1740,8 +1768,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T19:06:48Z",
-   "last_success_at": "2026-12-28T19:06:48Z",
+   "last_checked_at": "2026-12-28T19:36:59Z",
+   "last_success_at": "2026-12-28T19:36:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1749,8 +1777,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T19:00:56Z",
-   "last_success_at": "2026-12-28T19:00:56Z",
+   "last_checked_at": "2026-12-28T19:30:56Z",
+   "last_success_at": "2026-12-28T19:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1758,8 +1786,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T19:11:43Z",
-   "last_success_at": "2026-12-28T19:11:43Z",
+   "last_checked_at": "2026-12-28T19:42:33Z",
+   "last_success_at": "2026-12-28T19:42:33Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1776,8 +1804,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T19:11:45Z",
-   "last_success_at": "2026-12-28T19:11:45Z",
+   "last_checked_at": "2026-12-28T19:42:36Z",
+   "last_success_at": "2026-12-28T19:42:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1785,8 +1813,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T19:11:44Z",
-   "last_success_at": "2026-12-28T19:11:44Z",
+   "last_checked_at": "2026-12-28T19:42:35Z",
+   "last_success_at": "2026-12-28T19:42:35Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1820,31 +1848,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 92
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
-   "new_items": 3
+   "new_items": 4
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 76,
+   "runs": 75,
    "failed": 4,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 76,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
@@ -1856,19 +1884,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 77,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 77,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 77,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   }
@@ -1876,11 +1904,11 @@
  "new_items_24h": [
   {
    "doc_kind": "csms",
-   "n": 3
+   "n": 4
   },
   {
    "doc_kind": "news",
-   "n": 94
+   "n": 92
   }
  ],
  "new_fr_24h": 8,
