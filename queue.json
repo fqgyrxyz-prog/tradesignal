@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:10:09Z",
+ "generated_at": "2026-12-28T21:42:09Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -123,6 +123,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "4acf41d7e709a4e6b16de852d6d0e9c93636ac6c",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70770148 - GUIDANCE:  Implementation of Section 301 Additional Duties on Products of Nicaragua",
+   "body": "Cargo Systems Messaging Service CSMS # 70770148 - GUIDANCE: Implementation of Section 301 Additional Duties on Products of Nicaragua This message provides guidance on the implementation of additional duties on certain products of Nicaragua, as announced by the Office of the U.S. Trade Representative (USTR). BACKGROUND On December 29, 2025, USTR issued, “ Notice of Implementation of Action: Nicaragua's Acts, Policies, and Practices Related to Labor Rights, Human Rights and Fundamental Freedoms, and the Rule of Law ,” imposing additional duties on products of Nicaragua under Section 301 of the Trade Act of 1974. See 90 FR 60850 . These tariffs apply to products entered for consumption or withdrawn from warehouse for consumption on or after 12:01 a.m. eastern time on January 1, 2027. GUIDANCE This guidance provides instructions for importers, brokers, and filers on submitting entries to U.S. Customs and Border Protection (CBP) on products of Nicaragua as provided in Harmonized Tariff System of the United States (HTSUS) heading 9903.89.01. The additional duties will take effect with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on January 1, 2027. 9903.89.01: Articles the product of Nicaragua, as provided for in U.S. note 29 to subchapter III. 10% additional ad valorem rate of duty On January 1, 2028, the additional ad valorem rate of duty increases to 15%. CAFTA-DR Provisions The additional duties do no",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437dde4",
+   "seen": "2026-12-28T21:19:28Z",
+   "title_zh": "CSMS #70770148：指引：实施关于尼加拉瓜产品的301 条款加征关税",
+   "abstract_zh": "执行关于尼加拉瓜产品的第301 条款加征关税号公告。 该公告提供了第指引号公告,涉及美国办事处宣布的关于尼加拉瓜某些产品的第加征关税号公告。贸易代表。背景:2025年12月29日,USTR 发布, \" 行动执行通知:",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "d4e466da573d96f2ec22ddc41c1aa924b3c50948",
    "doc_kind": "csms",
