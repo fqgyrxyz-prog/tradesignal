@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-28T06:11:43Z",
+ "generated_at": "2026-12-28T06:42:25Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "21ef4c896dd515c0882c9aea225db84789e464b7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
+   "body": null,
+   "url": "https://milwaukeesun.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
+   "extra": "{\"domain\":\"milwaukeesun.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-28T06:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "bfe574d19ac2e31ff419574d84b37d418161d606",
    "doc_kind": "news",
@@ -309,19 +322,6 @@
    "body": null,
    "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
    "extra": "{\"domain\":\"finance.yahoo.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-27T23:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "3368c2ccc741391df6a68402a0eead574f8c3c98",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he will let US chip export controls bill become law without his signature",
-   "body": null,
-   "url": "https://aa.com.tr/en/americas/trump-says-he-will-let-us-chip-export-controls-bill-become-law-without-his-signature/4172806",
-   "extra": "{\"domain\":\"aa.com.tr\",\"sourcecountry\":\"Turkey\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-27T23:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
