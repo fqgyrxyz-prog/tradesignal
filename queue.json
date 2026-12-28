@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:11:52Z",
+ "generated_at": "2026-12-28T16:41:41Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -146,6 +146,32 @@
    "title_zh": "CSMS #70767290：所需行动:电子CBP门户开放2027 报关行",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "82a1df5dcce50fad1d204cda154bc117fe664491",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but itll become law",
+   "body": null,
+   "url": "https://thetimes-tribune.com/2026/12/28/trump-chip-export-control-bill",
+   "extra": "{\"domain\":\"thetimes-tribune.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-28T16:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "943c4e5fc74db953cef9a9e203ecd66153e6bf76",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump lets chip export controls become law without signature",
+   "body": null,
+   "url": "https://fox10tv.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him",
+   "extra": "{\"domain\":\"fox10tv.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T15:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "c1ca6dbbb6d8538a11060ec3466b2456736e2320",
@@ -442,32 +468,6 @@
    "url": "https://organiser.org/2026/12/28/434995/international/us-president-trump-refuses-to-sign-chip-export-controls-bill-defends-chinese-trade-ties-against-congressional-curbs",
    "extra": "{\"domain\":\"organiser.org\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T05:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "f05a803bf2cba84770e029f5ba164a41043f02e0",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
-   "body": null,
-   "url": "https://mexicostar.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
-   "extra": "{\"domain\":\"mexicostar.com\",\"sourcecountry\":\"Mexico\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T04:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "de410d9e885435eedc0df814f7fe05913e85169a",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it will become law without him | National & World",
-   "body": null,
-   "url": "https://dailyadvance.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_bc068a94-db5b-5a9a-a86c-ac48ba9f7a49.html",
-   "extra": "{\"domain\":\"dailyadvance.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T04:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
