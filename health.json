@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-28T07:22:33Z",
+ "generated_at": "2026-12-28T07:40:39Z",
  "recent_items_72h": [
+  {
+   "item_id": "520cd5fdd99946486bfc2c60a789f0c6309236d0",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
+   "url": "https://russiaherald.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
+   "published_at": "2026-12-28T07:15:00Z",
+   "first_seen_at": "2026-12-28T07:40:29Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "a4817d27ae7ad2d792d4a1f30685e9d32ed7aed5",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "From Tariffs To Trade Deals : How India Navigated A Changing Global Economy In 2026",
+   "url": "https://freepressjournal.in/business/from-tariffs-to-trade-deals-how-india-navigated-a-changing-global-economy-in-2026",
+   "published_at": "2026-12-28T07:00:00Z",
+   "first_seen_at": "2026-12-28T07:40:29Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "219f304f2ae8c736a33a82e3c0066fdf601f0ca1",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India needs FTA advisors in every export cluster , three - year customs duty roadmap : EAC - PM member Gourav Vallabh",
+   "url": "https://moneycontrol.com/news/business/economy/india-needs-fta-advisors-in-every-export-cluster-three-year-customs-duty-roadmap-eac-pm-member-gourav-vallabh-14112209.html",
+   "published_at": "2026-12-28T07:00:00Z",
+   "first_seen_at": "2026-12-28T07:40:29Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "4c989a3656dfda6e503f369c3c24d329118a6796",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "海关总署15项举措支持北京 （ 京津冀 ） 国际科技创新中心建设",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfsnqf5148078.shtml",
+   "published_at": "2026-12-28T07:15:00Z",
+   "first_seen_at": "2026-12-28T07:40:29Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "872d4bee0770d41c91fabe7c0dc0eb7e4a03cc56",
    "source_id": "GL-GDELT",
@@ -876,8 +932,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T07:22:23Z",
-   "last_success_at": "2026-12-28T07:22:23Z",
+   "last_checked_at": "2026-12-28T07:40:29Z",
+   "last_success_at": "2026-12-28T07:40:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -885,8 +941,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T07:17:30Z",
-   "last_success_at": "2026-12-28T07:17:30Z",
+   "last_checked_at": "2026-12-28T07:36:58Z",
+   "last_success_at": "2026-12-28T07:36:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -903,8 +959,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T07:17:28Z",
-   "last_success_at": "2026-12-28T07:17:28Z",
+   "last_checked_at": "2026-12-28T07:36:56Z",
+   "last_success_at": "2026-12-28T07:36:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -912,8 +968,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T07:17:29Z",
-   "last_success_at": "2026-12-28T07:17:29Z",
+   "last_checked_at": "2026-12-28T07:36:57Z",
+   "last_success_at": "2026-12-28T07:36:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -921,8 +977,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T07:17:21Z",
-   "last_success_at": "2026-12-28T07:17:21Z",
+   "last_checked_at": "2026-12-28T07:36:49Z",
+   "last_success_at": "2026-12-28T07:36:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -930,8 +986,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T07:00:55Z",
-   "last_success_at": "2026-12-28T07:00:55Z",
+   "last_checked_at": "2026-12-28T07:30:56Z",
+   "last_success_at": "2026-12-28T07:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -939,8 +995,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T07:22:23Z",
-   "last_success_at": "2026-12-28T07:22:23Z",
+   "last_checked_at": "2026-12-28T07:40:29Z",
+   "last_success_at": "2026-12-28T07:40:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -957,8 +1013,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T07:22:25Z",
-   "last_success_at": "2026-12-28T07:22:25Z",
+   "last_checked_at": "2026-12-28T07:40:31Z",
+   "last_success_at": "2026-12-28T07:40:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -966,8 +1022,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T07:22:24Z",
-   "last_success_at": "2026-12-28T07:22:24Z",
+   "last_checked_at": "2026-12-28T07:40:30Z",
+   "last_success_at": "2026-12-28T07:40:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -1009,7 +1065,7 @@
    "source_id": "GL-GDELT",
    "runs": 82,
    "failed": 1,
-   "new_items": 52
+   "new_items": 56
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -1043,19 +1099,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   }
@@ -1063,7 +1119,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 52
+   "n": 56
   }
  ],
  "new_fr_24h": 0,
@@ -1071,7 +1127,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 35
+   "n": 36
   }
  ],
  "zh_fr_7d_by_method": [

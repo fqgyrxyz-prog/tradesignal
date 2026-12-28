@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-28T07:22:32Z",
+ "generated_at": "2026-12-28T07:40:39Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "520cd5fdd99946486bfc2c60a789f0c6309236d0",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
+   "body": null,
+   "url": "https://russiaherald.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
+   "extra": "{\"domain\":\"russiaherald.com\",\"sourcecountry\":\"Russia\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\"]}",
+   "seen": "2026-12-28T07:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "872d4bee0770d41c91fabe7c0dc0eb7e4a03cc56",
    "doc_kind": "news",
@@ -309,19 +322,6 @@
    "body": null,
    "url": "https://bozemandailychronicle.com/wire/business/trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law/article_2082de5a-692c-5c7c-9d43-c48243aeb5bb.html",
    "extra": "{\"domain\":\"bozemandailychronicle.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-27T23:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "0743ea1937f80b02143ef255364245e46c5bbb2f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he will not sign new export control bill – NBC New York",
-   "body": null,
-   "url": "https://nbcnewyork.com/news/national-international/trump-will-not-sign-export-control-bill/6588961",
-   "extra": "{\"domain\":\"nbcnewyork.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-27T23:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
