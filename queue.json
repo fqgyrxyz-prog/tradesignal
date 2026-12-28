@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:50:17Z",
+ "generated_at": "2026-12-28T18:11:39Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -146,6 +146,19 @@
    "title_zh": "CSMS #70767290：所需行动:电子CBP门户开放2027 报关行",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "ebeed0e9babceb2d54f55f2676f5f25937d2c197",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but itll become law",
+   "body": null,
+   "url": "https://timescall.com/2026/12/28/trump-chip-export-control-bill",
+   "extra": "{\"domain\":\"timescall.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-28T17:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "32ace2169b6d89d071a19fbfbd629f521485718b",
@@ -458,19 +471,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "b29bfc22dea02885dde49d61f9764018a5f3b309",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
-   "body": null,
-   "url": "https://163.com/news/article/LF7O0PGU00019K82.html",
-   "extra": "{\"domain\":\"163.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-28T05:00:00Z",
-   "title_zh": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
-   "abstract_zh": null,
-   "zh_method": "rule"
   }
  ]
 }
