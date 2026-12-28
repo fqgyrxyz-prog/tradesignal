@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-28T07:40:39Z",
+ "generated_at": "2026-12-28T08:11:58Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "79cc591976b5e9903945417720db66e8ee3bc34f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump refuses to sign chip export controls but lets them become law",
+   "body": null,
+   "url": "https://euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+   "extra": "{\"domain\":\"euronews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-28T07:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "520cd5fdd99946486bfc2c60a789f0c6309236d0",
    "doc_kind": "news",
@@ -309,19 +322,6 @@
    "body": null,
    "url": "https://wdbo.com/news/politics/trump-says-he-wont/RIV6NGLWIA2MPKM4A5IIX7PPPI",
    "extra": "{\"domain\":\"wdbo.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\"]}",
-   "seen": "2026-12-27T23:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "920ec6b3e1470afcdc6710e8739b0636e692597f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it can become law without him",
-   "body": null,
-   "url": "https://bozemandailychronicle.com/wire/business/trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law/article_2082de5a-692c-5c7c-9d43-c48243aeb5bb.html",
-   "extra": "{\"domain\":\"bozemandailychronicle.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-27T23:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
