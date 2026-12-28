@@ -1,7 +1,46 @@
 {
- "generated_at": "2026-12-28T00:41:59Z",
+ "generated_at": "2026-12-28T00:58:02Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "210172d6844b8a4c117578a3b6474ad0452446ec",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump wont sign chips export control bill",
+   "body": null,
+   "url": "https://wdsu.com/article/trump-chips-export-control-bill-china/74799377",
+   "extra": "{\"domain\":\"wdsu.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T00:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "16f7fa50e15c393a54c72c3ac7f261c47703ee46",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but it will become law without him",
+   "body": null,
+   "url": "https://idahostatejournal.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_71095872-932a-539c-8f48-bdb8ca57b2da.html",
+   "extra": "{\"domain\":\"idahostatejournal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T00:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "411ca7ac9137ececbf03ae4836d220ce8406762c",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Arab News | Trump says he wont sign chips export control bill but it can become law without him",
+   "body": null,
+   "url": "https://arabnews.com/world/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-3017990",
+   "extra": "{\"domain\":\"arabnews.com\",\"sourcecountry\":\"Saudi Arabia\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T00:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "c795b5ee0113a174e5cee9b1318e4825a6fe6734",
    "doc_kind": "news",
