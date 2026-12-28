@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-28T00:04:27Z",
+ "generated_at": "2026-12-28T00:13:03Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "c795b5ee0113a174e5cee9b1318e4825a6fe6734",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "BREAKING : Trump says he WONT sign Export Controls Act",
+   "body": null,
+   "url": "https://therightscoop.com/breaking-trump-says-he-wont-sign-export-controls-act",
+   "extra": "{\"domain\":\"therightscoop.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-28T00:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "dfcbc21c50b4383b7380ef400bca4a006bc388bb",
    "doc_kind": "news",
