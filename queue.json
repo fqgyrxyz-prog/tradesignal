@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:07:44Z",
+ "generated_at": "2026-12-28T14:12:53Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -132,6 +132,19 @@
    "url": "https://cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
    "extra": "{\"domain\":\"cnbc.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
    "seen": "2026-12-28T13:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "5124aeabfc8aa98c16be55cd159aebe3532a3a6e",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "TIMELINE - Sanctions to strikes : How Trump escalated US pressure on Cuba",
+   "body": null,
+   "url": "https://aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497",
+   "extra": "{\"domain\":\"aa.com.tr\",\"sourcecountry\":\"Turkey\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-28T13:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
@@ -434,19 +447,6 @@
    "title_zh": "川普態度大轉彎 ， 宣布拒絕簽署國會剛通過的 《 2026 年出口管制現代化法案 》「 不簽署 ， 但也不動用否決權 」",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "d6df4d54636fdc76d978cb52ef56ec498d987fa4",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump wont sign chips export control bill",
-   "body": null,
-   "url": "https://wtae.com/article/trump-chips-export-control-bill-china/74799377",
-   "extra": "{\"domain\":\"wtae.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ]
 }
