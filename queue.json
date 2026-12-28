@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-28T11:43:02Z",
+ "generated_at": "2026-12-28T11:51:05Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "c6de7297b242549ade8e90bff83789cd2ec30f05",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "The Real Nvidia Chip Scandal Is Trump China Trade War",
+   "body": null,
+   "url": "https://washingtonmonthly.com/2026/12/28/nvidia-chip-scandal-trump-china-trade-war",
+   "extra": "{\"domain\":\"washingtonmonthly.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2026-12-28T11:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "94c497b82d3f84b359967218e5088f8cd7ef5cbc",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "India - US interim trade deal gives competitive edge to labour - intensive sectors despite tariff : Jitan Ram Manjhi",
+   "body": null,
+   "url": "https://russiaherald.com/news/279529389/india-us-interim-trade-deal-gives-competitive-edge-to-labour-intensive-sectors-despite-tariff-jitan-ram-manjhi",
+   "extra": "{\"domain\":\"russiaherald.com\",\"sourcecountry\":\"Russia\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-28T11:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "ba68c8d3ab84d3a099803ff0c572543945060c3b",
    "doc_kind": "news",
@@ -297,32 +323,6 @@
    "url": "https://nbcphiladelphia.com/news/national-international/trump-will-not-sign-export-control-bill/4517940",
    "extra": "{\"domain\":\"nbcphiladelphia.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "210172d6844b8a4c117578a3b6474ad0452446ec",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump wont sign chips export control bill",
-   "body": null,
-   "url": "https://wdsu.com/article/trump-chips-export-control-bill-china/74799377",
-   "extra": "{\"domain\":\"wdsu.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T00:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "16f7fa50e15c393a54c72c3ac7f261c47703ee46",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it will become law without him",
-   "body": null,
-   "url": "https://idahostatejournal.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_71095872-932a-539c-8f48-bdb8ca57b2da.html",
-   "extra": "{\"domain\":\"idahostatejournal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T00:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
