@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:12:53Z",
+ "generated_at": "2026-12-28T14:41:45Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -132,6 +132,19 @@
    "url": "https://cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
    "extra": "{\"domain\":\"cnbc.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
    "seen": "2026-12-28T13:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "2a5eba10a26d0f300685773f6a0608252e2cc8e1",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "AI , Tech Stocks Fall After Trump Says He Would Allow Export Controls Act to Pass",
+   "body": null,
+   "url": "https://morningstar.com/news/dow-jones/202612281514/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass",
+   "extra": "{\"domain\":\"morningstar.com\",\"sourcecountry\":\"China\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T13:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
@@ -434,19 +447,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "2837416cf67f50e65c397a1b71b3132072df6cef",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "川普態度大轉彎 ， 宣布拒絕簽署國會剛通過的 《 2026 年出口管制現代化法案 》「 不簽署 ， 但也不動用否決權 」",
-   "body": null,
-   "url": "https://n.yam.com/Article/20261228643389",
-   "extra": "{\"domain\":\"n.yam.com\",\"sourcecountry\":\"Taiwan\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": "川普態度大轉彎 ， 宣布拒絕簽署國會剛通過的 《 2026 年出口管制現代化法案 》「 不簽署 ， 但也不動用否決權 」",
-   "abstract_zh": null,
-   "zh_method": "rule"
   }
  ]
 }
