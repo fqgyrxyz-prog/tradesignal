@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:12:04Z",
+ "generated_at": "2026-12-28T15:42:12Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -123,6 +123,19 @@
   }
  ],
  "items": [
+  {
+   "item_id": "ee8e7306f7e56f4b847ada360850a460fe6d2f45",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but itll become law",
+   "body": null,
+   "url": "https://akronnewsreporter.com/2026/12/28/trump-chip-export-control-bill",
+   "extra": "{\"domain\":\"akronnewsreporter.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-28T15:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "090673d2ea47648f33dd4997b27845a492a3a068",
    "doc_kind": "news",
@@ -431,19 +444,6 @@
    "url": "https://cinaradio.com/2026/12/27/trump-says-chips-export-control-bill-can-become-law-but-he-wont-sign-it",
    "extra": "{\"domain\":\"cinaradio.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T03:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "64b69d63b02f306aa22d2d76f29e798e5a9e375d",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump declines to sign unnecessary chip bill , citing tariffs and existing authority",
-   "body": null,
-   "url": "https://oann.com/newsroom/trump-declines-to-sign-unnecessary-chip-bill-citing-tariffs-and-existing-authority",
-   "extra": "{\"domain\":\"oann.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2026-12-28T02:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
