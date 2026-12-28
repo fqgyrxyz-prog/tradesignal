@@ -1,7 +1,59 @@
 {
- "generated_at": "2026-12-28T01:12:54Z",
+ "generated_at": "2026-12-28T01:42:28Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "d6df4d54636fdc76d978cb52ef56ec498d987fa4",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump wont sign chips export control bill",
+   "body": null,
+   "url": "https://wtae.com/article/trump-chips-export-control-bill-china/74799377",
+   "extra": "{\"domain\":\"wtae.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-28T01:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "7f81d61257d403f17c3a335513c6d9f665e062b7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but it can become law without him",
+   "body": null,
+   "url": "https://wptf.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
+   "extra": "{\"domain\":\"wptf.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T01:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "297af10220f503b4ec816bee991fe3760ca5bcb5",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill",
+   "body": null,
+   "url": "https://chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill",
+   "extra": "{\"domain\":\"chicagotribune.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T01:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "d22cc13c7dea769a52119af285a979e13603c0ec",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he will not sign new export control bill – NBC10 Philadelphia",
+   "body": null,
+   "url": "https://nbcphiladelphia.com/news/national-international/trump-will-not-sign-export-control-bill/4517940",
+   "extra": "{\"domain\":\"nbcphiladelphia.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T01:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "210172d6844b8a4c117578a3b6474ad0452446ec",
    "doc_kind": "news",
