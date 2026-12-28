@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-28T06:03:59Z",
+ "generated_at": "2026-12-28T06:11:43Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "bfe574d19ac2e31ff419574d84b37d418161d606",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says he wont sign chips export control bill but it will become law without him – Sentinel and Enterprise",
+   "body": null,
+   "url": "https://sentinelandenterprise.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
+   "extra": "{\"domain\":\"sentinelandenterprise.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-28T05:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "2d6013a8b627a806c105576b741324446c54c2f8",
    "doc_kind": "news",
@@ -310,19 +323,6 @@
    "url": "https://aa.com.tr/en/americas/trump-says-he-will-let-us-chip-export-controls-bill-become-law-without-his-signature/4172806",
    "extra": "{\"domain\":\"aa.com.tr\",\"sourcecountry\":\"Turkey\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-27T23:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "b5fcf9a780da6ef9c6e77ff8114840f9eda4a277",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chip export control bill , but will allow it to move forward",
-   "body": null,
-   "url": "https://cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward",
-   "extra": "{\"domain\":\"cbsnews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-27T23:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"

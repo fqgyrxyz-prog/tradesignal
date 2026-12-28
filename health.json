@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-28T06:03:59Z",
+ "generated_at": "2026-12-28T06:11:44Z",
  "recent_items_72h": [
+  {
+   "item_id": "bfe574d19ac2e31ff419574d84b37d418161d606",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump says he wont sign chips export control bill but it will become law without him – Sentinel and Enterprise",
+   "url": "https://sentinelandenterprise.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
+   "published_at": "2026-12-28T05:45:00Z",
+   "first_seen_at": "2026-12-28T06:11:33Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "b800dd81a0eac798bad7b1928258c1aa3ce29358",
    "source_id": "GL-GDELT",
@@ -792,8 +806,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T06:03:48Z",
-   "last_success_at": "2026-12-28T06:03:48Z",
+   "last_checked_at": "2026-12-28T06:11:34Z",
+   "last_success_at": "2026-12-28T06:11:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -801,8 +815,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:58:19Z",
-   "last_success_at": "2026-12-28T05:58:19Z",
+   "last_checked_at": "2026-12-28T06:06:55Z",
+   "last_success_at": "2026-12-28T06:06:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -819,8 +833,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:58:15Z",
-   "last_success_at": "2026-12-28T05:58:15Z",
+   "last_checked_at": "2026-12-28T06:06:53Z",
+   "last_success_at": "2026-12-28T06:06:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -828,8 +842,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:58:17Z",
-   "last_success_at": "2026-12-28T05:58:17Z",
+   "last_checked_at": "2026-12-28T06:06:54Z",
+   "last_success_at": "2026-12-28T06:06:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -837,8 +851,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T05:58:07Z",
-   "last_success_at": "2026-12-28T05:58:07Z",
+   "last_checked_at": "2026-12-28T06:06:45Z",
+   "last_success_at": "2026-12-28T06:06:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -855,8 +869,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T06:03:49Z",
-   "last_success_at": "2026-12-28T06:03:49Z",
+   "last_checked_at": "2026-12-28T06:11:34Z",
+   "last_success_at": "2026-12-28T06:11:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -873,8 +887,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T06:03:51Z",
-   "last_success_at": "2026-12-28T06:03:51Z",
+   "last_checked_at": "2026-12-28T06:11:36Z",
+   "last_success_at": "2026-12-28T06:11:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -882,8 +896,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-28T06:03:51Z",
-   "last_success_at": "2026-12-28T06:03:51Z",
+   "last_checked_at": "2026-12-28T06:11:35Z",
+   "last_success_at": "2026-12-28T06:11:35Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -919,7 +933,7 @@
    "source_id": "GL-GDELT",
    "runs": 82,
    "failed": 1,
-   "new_items": 46
+   "new_items": 47
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -953,19 +967,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 82,
+   "runs": 83,
    "failed": 0,
    "new_items": 0
   }
@@ -973,7 +987,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 46
+   "n": 47
   }
  ],
  "new_fr_24h": 0,
@@ -981,7 +995,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 31
+   "n": 32
   }
  ],
  "zh_fr_7d_by_method": [
