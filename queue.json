@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:11:55Z",
+ "generated_at": "2026-12-29T01:41:53Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -170,6 +170,19 @@
    "title_zh": "CSMS #70767290：所需行动:电子CBP门户开放2027 报关行",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "a070c9e659b069c6860b1b9371636688e070046d",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "AI投资热潮推高进口 ， 美国11月商品贸易逆差创历史新高",
+   "body": null,
+   "url": "https://finance.ifeng.com/c/8zEfgiUMzTa",
+   "extra": "{\"domain\":\"finance.ifeng.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-29T01:00:00Z",
+   "title_zh": "AI投资热潮推高进口 ， 美国11月商品贸易逆差创历史新高",
+   "abstract_zh": null,
+   "zh_method": "rule"
   },
   {
    "item_id": "9e9bcc1ea650d3094537f06a0f7ab5c4b2ee678e",
@@ -479,19 +492,6 @@
    "url": "https://bignewsnetwork.com/news/279529389/india-us-interim-trade-deal-gives-competitive-edge-to-labour-intensive-sectors-despite-tariff-jitan-ram-manjhi",
    "extra": "{\"domain\":\"bignewsnetwork.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
    "seen": "2026-12-28T10:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "a2ca094f72d4a9d53b16a14461c01e913f5e453a",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trade topping on a turbulent year marked by US tariff threats , anti - India rhetoric",
-   "body": null,
-   "url": "https://dailyexcelsior.com/trade-topping-on-a-turbulent-year-marked-by-us-tariff-threats-anti-india-rhetoric",
-   "extra": "{\"domain\":\"dailyexcelsior.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-28T09:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
