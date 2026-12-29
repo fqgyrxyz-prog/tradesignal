@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-29T20:41:54Z",
+ "generated_at": "2026-12-29T21:12:13Z",
  "recent_items_72h": [
+  {
+   "item_id": "94af31af1f4d4908f3e6ee78a958830b70c66447",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "U . S . Goods Trade Deficit Hits Record $162 . 7 Billion Peter Schiff : Tariffs Not Only Failed ; They Backfired",
+   "url": "https://2paragraphs.com/2026/12/u-s-goods-trade-deficit-hits-record-162-7-billion-peter-schiff-tariffs-not-only-failed-they-backfired",
+   "published_at": "2026-12-29T20:45:00Z",
+   "first_seen_at": "2026-12-29T21:12:00Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "d7480ad40afc52d81366194dbe0c9fc7d4ab2f20",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "LePage talks tariffs , immigration ahead of being sworn into Congress",
+   "url": "https://fox23maine.com/news/beyond-the-podium/lepage-talks-tariffs-immigration-ahead-of-being-sworn-into-congress",
+   "published_at": "2026-12-29T20:15:00Z",
+   "first_seen_at": "2026-12-29T21:12:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b0051a5212a1e82a2dcffe6a130f8257196d0922",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "China Exempts Africa from Customs Duties and Calls for a Multipolar World – الشروق أونلاين",
+   "url": "https://echoroukonline.com/china-exempts-africa-from-customs-duties-and-calls-for-a-multipolar-world",
+   "published_at": "2026-12-29T20:15:00Z",
+   "first_seen_at": "2026-12-29T21:12:00Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "baf25406704e3f86ce0b0ae59bb147db1394ce60",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "CBP confirms it : The United States will not charge duties on any of these products from Mexico or Canada when traveling , as long as they stay under the allowed dollar limit",
+   "url": "https://cronista.com/en/today/cbp-confirms-it-the-united-states-will-not-charge-duties-on-any-of-these-products-from-mexico-or-canada-when-traveling-as-long-as-they-stay-under-the-allowed-dollar-limit",
+   "published_at": "2026-12-29T20:15:00Z",
+   "first_seen_at": "2026-12-29T21:12:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "6ed9a9d4d13e139f1a95c00dd9c2a60a01af6a1f",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "San Francisco officials release autopsy of educator fatally shot by off - duty CBP officer",
+   "url": "https://aol.co.uk/articles/san-francisco-officials-release-autopsy-193341000.html",
+   "published_at": "2026-12-29T20:00:00Z",
+   "first_seen_at": "2026-12-29T21:12:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "b4dc648c3263f5d8f0f03662b76180c41d4a2870",
    "source_id": "GL-GDELT",
@@ -3257,8 +3327,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T20:41:43Z",
-   "last_success_at": "2026-12-29T20:41:43Z",
+   "last_checked_at": "2026-12-29T21:12:00Z",
+   "last_success_at": "2026-12-29T21:12:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3266,8 +3336,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T20:36:59Z",
-   "last_success_at": "2026-12-29T20:36:59Z",
+   "last_checked_at": "2026-12-29T21:07:23Z",
+   "last_success_at": "2026-12-29T21:07:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3284,8 +3354,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T20:36:57Z",
-   "last_success_at": "2026-12-29T20:36:57Z",
+   "last_checked_at": "2026-12-29T21:07:21Z",
+   "last_success_at": "2026-12-29T21:07:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3293,8 +3363,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T20:36:59Z",
-   "last_success_at": "2026-12-29T20:36:59Z",
+   "last_checked_at": "2026-12-29T21:07:22Z",
+   "last_success_at": "2026-12-29T21:07:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3302,8 +3372,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T20:36:49Z",
-   "last_success_at": "2026-12-29T20:36:49Z",
+   "last_checked_at": "2026-12-29T21:07:11Z",
+   "last_success_at": "2026-12-29T21:07:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3311,8 +3381,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T20:30:56Z",
-   "last_success_at": "2026-12-29T20:30:56Z",
+   "last_checked_at": "2026-12-29T21:00:56Z",
+   "last_success_at": "2026-12-29T21:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3320,8 +3390,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T20:41:43Z",
-   "last_success_at": "2026-12-29T20:41:43Z",
+   "last_checked_at": "2026-12-29T21:12:01Z",
+   "last_success_at": "2026-12-29T21:12:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3338,8 +3408,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T20:41:45Z",
-   "last_success_at": "2026-12-29T20:41:45Z",
+   "last_checked_at": "2026-12-29T21:12:03Z",
+   "last_success_at": "2026-12-29T21:12:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3347,8 +3417,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T20:41:45Z",
-   "last_success_at": "2026-12-29T20:41:45Z",
+   "last_checked_at": "2026-12-29T21:12:02Z",
+   "last_success_at": "2026-12-29T21:12:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -3377,42 +3447,36 @@
    "started_at": "2026-12-29T07:14:42Z",
    "error_type": "ValueError",
    "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
-  },
-  {
-   "source_id": "US-CIT-SLIP",
-   "started_at": "2026-12-28T21:07:03Z",
-   "error_type": "RemoteDisconnected",
-   "error_detail": "Remote end closed connection without response"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 70,
+   "runs": 69,
    "failed": 2,
-   "new_items": 98
+   "new_items": 99
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 70,
-   "failed": 3,
+   "runs": 69,
+   "failed": 2,
    "new_items": 2
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
@@ -3424,19 +3488,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   }
@@ -3452,7 +3516,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 98
+   "n": 99
   }
  ],
  "new_fr_24h": 10,
@@ -3460,7 +3524,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 51
+   "n": 54
   }
  ],
  "zh_fr_7d_by_method": [

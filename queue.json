@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:41:54Z",
+ "generated_at": "2026-12-29T21:12:12Z",
  "fr": [
   {
    "document_number": "2026-26497",
@@ -188,6 +188,45 @@
    "title_zh": "国际贸易法院判决 Slip Op. 26-159：JA Solar Vietnam Co. Ltd. 诉 美国",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "d7480ad40afc52d81366194dbe0c9fc7d4ab2f20",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "LePage talks tariffs , immigration ahead of being sworn into Congress",
+   "body": null,
+   "url": "https://fox23maine.com/news/beyond-the-podium/lepage-talks-tariffs-immigration-ahead-of-being-sworn-into-congress",
+   "extra": "{\"domain\":\"fox23maine.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-29T20:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "baf25406704e3f86ce0b0ae59bb147db1394ce60",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "CBP confirms it : The United States will not charge duties on any of these products from Mexico or Canada when traveling , as long as they stay under the allowed dollar limit",
+   "body": null,
+   "url": "https://cronista.com/en/today/cbp-confirms-it-the-united-states-will-not-charge-duties-on-any-of-these-products-from-mexico-or-canada-when-traveling-as-long-as-they-stay-under-the-allowed-dollar-limit",
+   "extra": "{\"domain\":\"cronista.com\",\"sourcecountry\":\"Argentina\",\"language\":\"English\",\"topic\":\"customs_origin\"}",
+   "seen": "2026-12-29T20:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "6ed9a9d4d13e139f1a95c00dd9c2a60a01af6a1f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "San Francisco officials release autopsy of educator fatally shot by off - duty CBP officer",
+   "body": null,
+   "url": "https://aol.co.uk/articles/san-francisco-officials-release-autopsy-193341000.html",
+   "extra": "{\"domain\":\"aol.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"customs_origin\"}",
+   "seen": "2026-12-29T20:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "a04d5a3752e3bcf19c8688d52b390c0301f870a9",
@@ -471,45 +510,6 @@
    "url": "https://newindianexpress.com/world/2026/Dec/28/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
    "extra": "{\"domain\":\"newindianexpress.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T06:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "21ef4c896dd515c0882c9aea225db84789e464b7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
-   "body": null,
-   "url": "https://milwaukeesun.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
-   "extra": "{\"domain\":\"milwaukeesun.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2026-12-28T06:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "bfe574d19ac2e31ff419574d84b37d418161d606",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it will become law without him – Sentinel and Enterprise",
-   "body": null,
-   "url": "https://sentinelandenterprise.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
-   "extra": "{\"domain\":\"sentinelandenterprise.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T05:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "2d6013a8b627a806c105576b741324446c54c2f8",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Asian equities open week cautiously as US chip - export controls move toward law – Thailand Business News",
-   "body": null,
-   "url": "https://thailand-business-news.com/markets/347969-asian-equities-open-week-cautiously-as-us-chip-export-controls-move-toward-law",
-   "extra": "{\"domain\":\"thailand-business-news.com\",\"sourcecountry\":\"Thailand\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T05:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
