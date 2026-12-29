@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-29T16:42:07Z",
+ "generated_at": "2026-12-29T17:10:45Z",
  "recent_items_72h": [
+  {
+   "item_id": "9dbaf892fd29a1b7c7466e7984c5453fb8915b12",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Iceland Allocates 2027 Agricultural Import Quotas for EU Food",
+   "url": "https://icelandreview.com/news/iceland-agricultural-import-quotas-eu-food-january-2027",
+   "published_at": "2026-12-29T16:45:00Z",
+   "first_seen_at": "2026-12-29T17:10:34Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "cd1cf676bf883411756d72e93b94be75f5af654d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Costco drops prices on popular products after tariff refunds – NBC Bay Area",
+   "url": "https://nbcbayarea.com/news/national-international/costco-drops-prices-products-tariff-refunds/4196712",
+   "published_at": "2026-12-29T16:30:00Z",
+   "first_seen_at": "2026-12-29T17:10:34Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "194b50973c0ec4619cbc4c363793dd9bd0e04bc3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Hải quan cải cách toàn diện , hướng tới quản lý hiệu quả dòng hàng hóa hơn 1 . 400 tỷ USD",
+   "url": "https://baodautu.vn/hai-quan-cai-cach-toan-dien-huong-toi-quan-ly-hieu-qua-dong-hang-hoa-hon-1400-ty-usd-d768754.html",
+   "published_at": "2026-12-29T16:30:00Z",
+   "first_seen_at": "2026-12-29T17:10:34Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "81210b4915dd86bf2882a6ec1949f7c80b464e4d",
    "source_id": "GL-GDELT",
@@ -3019,8 +3061,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:41:53Z",
-   "last_success_at": "2026-12-29T16:41:53Z",
+   "last_checked_at": "2026-12-29T17:10:34Z",
+   "last_success_at": "2026-12-29T17:10:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3028,8 +3070,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:37:13Z",
-   "last_success_at": "2026-12-29T16:37:13Z",
+   "last_checked_at": "2026-12-29T17:07:20Z",
+   "last_success_at": "2026-12-29T17:07:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3046,8 +3088,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:37:10Z",
-   "last_success_at": "2026-12-29T16:37:10Z",
+   "last_checked_at": "2026-12-29T17:07:17Z",
+   "last_success_at": "2026-12-29T17:07:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3055,8 +3097,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:37:12Z",
-   "last_success_at": "2026-12-29T16:37:12Z",
+   "last_checked_at": "2026-12-29T17:07:19Z",
+   "last_success_at": "2026-12-29T17:07:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3064,8 +3106,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:37:02Z",
-   "last_success_at": "2026-12-29T16:37:02Z",
+   "last_checked_at": "2026-12-29T17:07:09Z",
+   "last_success_at": "2026-12-29T17:07:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3073,8 +3115,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:30:56Z",
-   "last_success_at": "2026-12-29T16:30:56Z",
+   "last_checked_at": "2026-12-29T17:00:56Z",
+   "last_success_at": "2026-12-29T17:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3082,8 +3124,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:41:55Z",
-   "last_success_at": "2026-12-29T16:41:55Z",
+   "last_checked_at": "2026-12-29T17:10:35Z",
+   "last_success_at": "2026-12-29T17:10:35Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3100,8 +3142,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:41:57Z",
-   "last_success_at": "2026-12-29T16:41:57Z",
+   "last_checked_at": "2026-12-29T17:10:36Z",
+   "last_success_at": "2026-12-29T17:10:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3109,8 +3151,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:41:56Z",
-   "last_success_at": "2026-12-29T16:41:56Z",
+   "last_checked_at": "2026-12-29T17:10:36Z",
+   "last_success_at": "2026-12-29T17:10:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -3144,31 +3186,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 70,
+   "runs": 69,
    "failed": 1,
    "new_items": 94
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 4
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 70,
+   "runs": 69,
    "failed": 3,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
@@ -3204,7 +3246,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 94
+   "n": 96
   }
  ],
  "new_fr_24h": 10,
