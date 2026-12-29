@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-29T08:41:58Z",
+ "generated_at": "2026-12-29T09:12:46Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "8855bb1fb5a9f5f2b600200e17c5517097bf29a6",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump not to sign chips export control bill , but claims it will become law without him",
+   "body": null,
+   "url": "https://theshillongtimes.com/2026/12/29/trump-not-to-sign-chips-export-control-bill-but-claims-it-will-become-law-without-him",
+   "extra": "{\"domain\":\"theshillongtimes.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-29T08:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "dba420d4c899af9d5746745c950b8cdfefd204ea",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US Sanctions 10 Cuban Firms and London Bank",
+   "body": null,
+   "url": "https://riotimesonline.com/us-sanctions-cuban-firms-london-bank-havin-2026-12-18",
+   "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-29T08:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "9f610fd8227aecd6dd3bb815c8c0b50301ea78a3",
    "doc_kind": "news",
@@ -300,32 +326,6 @@
    "title_zh": "川普態度大轉彎 ， 宣布拒絕簽署國會剛通過的 《 2026 年出口管制現代化法案 》「 不簽署 ， 但也不動用否決權 」",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "d6df4d54636fdc76d978cb52ef56ec498d987fa4",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump wont sign chips export control bill",
-   "body": null,
-   "url": "https://wtae.com/article/trump-chips-export-control-bill-china/74799377",
-   "extra": "{\"domain\":\"wtae.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7f81d61257d403f17c3a335513c6d9f665e062b7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it can become law without him",
-   "body": null,
-   "url": "https://wptf.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
-   "extra": "{\"domain\":\"wptf.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ]
 }
