@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:12:38Z",
+ "generated_at": "2026-12-29T19:33:12Z",
  "fr": [
   {
    "document_number": "2026-26497",
@@ -164,6 +164,30 @@
    "title_zh": "CSMS #70774246：农业销售处提供指引份销售订单,进口Kiwifruit文件",
    "abstract_zh": "农业部(USDA)农业营销服务处(AMS)正在通知这一贸易,由于对加利福尼亚kiwifruit的质量要求中止,在2026年12月31日年,进口kiwifruit将获准进入美国商业,但不符合USDA AMS营销令(MO)的进口要求。东部标准时间2026年12月31日,美国。",
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "52b46ca51478626cf5f00120a5b803d7808d2a32",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-160: Trina Solar Sci. & Tech. (Thailand) Ltd. v. United States",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-160.pdf",
+   "seen": "2026-12-29",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-160：Trina Solar Sci. & Tech. (Thailand) Ltd. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "96d957fecf45d1895d55aefff86686f98efa0bb0",
+   "doc_kind": "court_opinion",
+   "source_id": "US-CIT-SLIP",
+   "title": "CIT Slip Op. 26-159: JA Solar Vietnam Co. Ltd. v. United States",
+   "body": null,
+   "url": "https://www.cit.uscourts.gov/sites/cit/files/26-159.pdf",
+   "seen": "2026-12-29",
+   "title_zh": "国际贸易法院判决 Slip Op. 26-159：JA Solar Vietnam Co. Ltd. 诉 美国",
+   "abstract_zh": null,
+   "zh_method": "rule"
   },
   {
    "item_id": "a04d5a3752e3bcf19c8688d52b390c0301f870a9",
