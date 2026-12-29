@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:40:17Z",
+ "generated_at": "2026-12-29T13:46:29Z",
  "recent_items_72h": [
   {
    "item_id": "8288f9666c6b0f3ec7069f0f78d86b7a2d4ce48a",
@@ -2538,10 +2538,130 @@
  ],
  "recent_fr_72h": [
   {
+   "document_number": "2026-26497",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Chlorinated Isocyanurates from the People's Republic of China",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-29T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-26497.pdf"
+  },
+  {
+   "document_number": "2026-26498",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Frozen Warmwater Shrimp from Indonesia",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-29T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-26498.pdf"
+  },
+  {
+   "document_number": "2026-26499",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain New Pneumatic Off-The-Road Tires from India",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-29T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-26499.pdf"
+  },
+  {
+   "document_number": "2026-26496",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Common Alloy Aluminum Sheet from Bahrain; Correction",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-29T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-26496.pdf"
+  },
+  {
+   "document_number": "2026-26500",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Paper File Folders from India",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-29T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-26500.pdf"
+  },
+  {
+   "document_number": "2026-26501",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Thermal Paper from Germany",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-29T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-26501.pdf"
+  },
+  {
+   "document_number": "2026-26502",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Pasta from Italy",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-29T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-26502.pdf"
+  },
+  {
+   "document_number": "2026-26503",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Rescission of Administrative Reviews",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-29T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-26503.pdf"
+  },
+  {
+   "document_number": "2026-26505",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Welded Line Pipe from the Republic of Korea",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-29T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-26505.pdf"
+  },
+  {
+   "document_number": "2026-26557",
+   "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Vaporizer Devices, Cartridges Used Therewith, and Components Thereof II",
+   "trade_relevant": 1,
+   "status": "pi_regular",
+   "pi_first_seen_at": "2026-12-29T13:45:55Z",
+   "published_at": null,
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null,
+   "url": "https://public-inspection.federalregister.gov/2026-26557.pdf"
+  },
+  {
    "document_number": "2026-26370",
    "title": "Complaint",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": "申诉：某些低 GWP 制冷剂、其组件及含有该制冷剂的产品（DN 3963）",
@@ -2553,7 +2673,7 @@
    "document_number": "2026-26371",
    "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Consolidated Forms for Plant and Plant Product Movement and Import Permits",
    "trade_relevant": 0,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": null,
@@ -2565,7 +2685,7 @@
    "document_number": "2026-26372",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Steel Concrete Reinforcing Bar from Mexico",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": "来自墨西哥的钢筋（反倾销 A-201-844）",
@@ -2577,7 +2697,7 @@
    "document_number": "2026-26373",
    "title": "Sales at Less Than Fair Value; Determinations, Investigations, etc.: Gas Powered Pressure Washers from Thailand",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": "来自泰国的汽油动力高压清洗机（反倾销 A-549-857）",
@@ -2589,7 +2709,7 @@
    "document_number": "2026-26374",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Gas Powered Pressure Washers from Thailand",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": "来自泰国的汽油动力高压清洗机（反补贴 C-549-858）",
@@ -2601,7 +2721,7 @@
    "document_number": "2026-26382",
    "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Potassium Phosphate Salts from the People's Republic of China",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": "来自中国的某些磷酸钾盐（反倾销 A-570-962）",
@@ -2613,7 +2733,7 @@
    "document_number": "2026-26388",
    "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Multiple Alcohol and Tobacco Tax and Trade Bureau Information Collection Requests",
    "trade_relevant": 0,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": null,
@@ -2625,7 +2745,7 @@
    "document_number": "2026-26457",
    "title": "Sanctions Action",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": "制裁行动（美国财政部海外资产控制办公室）",
@@ -2637,7 +2757,7 @@
    "document_number": "2026-26458",
    "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": "2027 年款及以后重型公路发动机的修订与不合规罚款，以及配备 SCR 的柴油发动机诱导条款修订",
@@ -2649,7 +2769,7 @@
    "document_number": "2026-26466",
    "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals: Export Health Certificate Request Forms",
    "trade_relevant": 0,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": null,
@@ -2661,7 +2781,7 @@
    "document_number": "2026-26489",
    "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Cut-to-Length Carbon Steel Plate from China, Russia, and Ukraine",
    "trade_relevant": 1,
-   "status": "pi_regular",
+   "status": "missing_check",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
    "title_zh": "来自中国、俄罗斯和乌克兰的定尺碳钢板（731-TA-753）",
@@ -2675,8 +2795,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T13:40:07Z",
-   "last_success_at": "2026-12-29T13:40:07Z",
+   "last_checked_at": "2026-12-29T13:46:16Z",
+   "last_success_at": "2026-12-29T13:46:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2684,8 +2804,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T13:36:57Z",
-   "last_success_at": "2026-12-29T13:36:57Z",
+   "last_checked_at": "2026-12-29T13:41:33Z",
+   "last_success_at": "2026-12-29T13:41:33Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2702,8 +2822,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T13:36:55Z",
-   "last_success_at": "2026-12-29T13:36:55Z",
+   "last_checked_at": "2026-12-29T13:41:30Z",
+   "last_success_at": "2026-12-29T13:41:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2711,8 +2831,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T13:36:56Z",
-   "last_success_at": "2026-12-29T13:36:56Z",
+   "last_checked_at": "2026-12-29T13:41:32Z",
+   "last_success_at": "2026-12-29T13:41:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2720,8 +2840,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T13:36:48Z",
-   "last_success_at": "2026-12-29T13:36:48Z",
+   "last_checked_at": "2026-12-29T13:41:23Z",
+   "last_success_at": "2026-12-29T13:41:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2729,8 +2849,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T13:30:55Z",
-   "last_success_at": "2026-12-29T13:30:55Z",
+   "last_checked_at": "2026-12-29T13:45:55Z",
+   "last_success_at": "2026-12-29T13:45:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2738,8 +2858,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T13:40:08Z",
-   "last_success_at": "2026-12-29T13:40:08Z",
+   "last_checked_at": "2026-12-29T13:46:16Z",
+   "last_success_at": "2026-12-29T13:46:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2756,8 +2876,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T13:40:09Z",
-   "last_success_at": "2026-12-29T13:40:09Z",
+   "last_checked_at": "2026-12-29T13:46:18Z",
+   "last_success_at": "2026-12-29T13:46:18Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2765,8 +2885,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T13:40:08Z",
-   "last_success_at": "2026-12-29T13:40:08Z",
+   "last_checked_at": "2026-12-29T13:46:18Z",
+   "last_success_at": "2026-12-29T13:46:18Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2800,31 +2920,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 69,
+   "runs": 70,
    "failed": 1,
    "new_items": 96
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 69,
+   "runs": 70,
    "failed": 3,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
@@ -2832,7 +2952,7 @@
    "source_id": "US-FR-PI",
    "runs": 56,
    "failed": 0,
-   "new_items": 11
+   "new_items": 10
   },
   {
    "source_id": "US-ITC-FR",
@@ -2860,10 +2980,10 @@
   },
   {
    "doc_kind": "news",
-   "n": 99
+   "n": 96
   }
  ],
- "new_fr_24h": 8,
+ "new_fr_24h": 10,
  "zh_items_7d_untranslated": [
   {
    "doc_kind": "news",
@@ -2873,8 +2993,12 @@
  ],
  "zh_fr_7d_by_method": [
   {
+   "zh_method": "none",
+   "n": 10
+  },
+  {
    "zh_method": "claude",
-   "n": 36
+   "n": 19
   }
  ]
 }
