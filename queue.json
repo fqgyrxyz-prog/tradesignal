@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:18:51Z",
+ "generated_at": "2026-12-29T00:41:34Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -170,6 +170,19 @@
    "title_zh": "CSMS #70767290：所需行动:电子CBP门户开放2027 报关行",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "9e9bcc1ea650d3094537f06a0f7ab5c4b2ee678e",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "美国11月商品贸易逆差创历史新高 ， AI投资热潮推高进口 ， 四季度GDP再添压力",
+   "body": null,
+   "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkftuiw1405494.shtml",
+   "extra": "{\"domain\":\"finance.sina.com.cn\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-29T00:00:00Z",
+   "title_zh": "美国11月商品贸易逆差创历史新高 ， AI投资热潮推高进口 ， 四季度GDP再添压力",
+   "abstract_zh": null,
+   "zh_method": "rule"
   },
   {
    "item_id": "36fc6a409c7cc0bf1779241dfd15d89abc08a315",
@@ -479,19 +492,6 @@
    "url": "https://dailyexcelsior.com/trade-topping-on-a-turbulent-year-marked-by-us-tariff-threats-anti-india-rhetoric",
    "extra": "{\"domain\":\"dailyexcelsior.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-28T09:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "79cc591976b5e9903945417720db66e8ee3bc34f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump refuses to sign chip export controls but lets them become law",
-   "body": null,
-   "url": "https://euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
-   "extra": "{\"domain\":\"euronews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T07:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
