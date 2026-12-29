@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:42:47Z",
+ "generated_at": "2026-12-29T16:12:40Z",
  "fr": [
   {
    "document_number": "2026-26497",
@@ -153,6 +153,31 @@
   }
  ],
  "items": [
+  {
+   "item_id": "7a92d32572d07df8c2317392b2d11a95d08ec0fd",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70774246 - Agricultural Marketing Service (AMS) is providing guidance for Marketing Order Import Kiwifruit filings",
+   "body": "Cargo Systems Messaging Service CSMS # 70774246 - Agricultural Marketing Service (AMS) is providing guidance for Marketing Order Import Kiwifruit filings The U.S. Department of Agriculture’s (USDA) Agricultural Marketing Service (AMS) is notifying the trade that on December 31, 2026, due to the suspension of the quality requirements on California kiwifruit, imported kiwifruit will be allowed into the U.S. commerce without meeting the USDA AMS Marketing Order (MO) import requirements. By 05:00 p.m. Eastern Standard Time on December 31, 2026, U.S. Customs and Border Protection (CBP) will remove the AM4 tariff flags on tariff codes 0810.50.0010 and 0810.50.0090. CBP will also update the affected tariff code at the six-digit level (0810.50) in the Automated Commercial Environment system to remove AMS requirements for kiwifruit. This change will affect import entries of kiwifruit under various Marketing Order (MO) message sets 1, 3, 4, 6, and 8. For questions related to Section 8e import requirements, please contact the AMS Specialty Crops Program Compliance and Enforcement Branch at 1-202-720-1509, complianceinfo@usda.gov . Information is also available on the Section 8e webpage of the AMS website .",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437ede6",
+   "seen": "2026-12-29T15:41:09Z",
+   "title_zh": "CSMS #70774246：农业销售处提供指引份销售订单,进口Kiwifruit文件",
+   "abstract_zh": "农业部(USDA)农业营销服务处(AMS)正在通知这一贸易,由于对加利福尼亚kiwifruit的质量要求中止,在2026年12月31日年,进口kiwifruit将获准进入美国商业,但不符合USDA AMS营销令(MO)的进口要求。东部标准时间2026年12月31日,美国。",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "8a87c1f13b420d0042e2b9e4d312374c1541e2dc",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump snubs AI chip curbs , calls Taiwan part of China : What behind it ? | Trade War News",
+   "body": null,
+   "url": "https://aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
+   "extra": "{\"domain\":\"aljazeera.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-29T15:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "8288f9666c6b0f3ec7069f0f78d86b7a2d4ce48a",
    "doc_kind": "news",
@@ -460,19 +485,6 @@
    "body": null,
    "url": "https://mexicostar.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
    "extra": "{\"domain\":\"mexicostar.com\",\"sourcecountry\":\"Mexico\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T04:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "de410d9e885435eedc0df814f7fe05913e85169a",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it will become law without him | National & World",
-   "body": null,
-   "url": "https://dailyadvance.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_bc068a94-db5b-5a9a-a86c-ac48ba9f7a49.html",
-   "extra": "{\"domain\":\"dailyadvance.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T04:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
