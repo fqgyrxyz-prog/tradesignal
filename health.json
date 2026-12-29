@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-29T05:41:02Z",
+ "generated_at": "2026-12-29T05:52:07Z",
  "recent_items_72h": [
+  {
+   "item_id": "1f20e0e73117ef8e8fc89ab76236e19401fe822d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "电商交易量东南亚居首 泰国2027年起上调小包裹关税率",
+   "url": "https://zaobao.com.sg/news/sea/story20261229-10217954",
+   "published_at": "2026-12-29T04:30:00Z",
+   "first_seen_at": "2026-12-29T05:51:56Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "e3d1671838d77d0a18ae95443d7ffb57c94412c3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Mỹ có thể tăng gấp đôi thuế nhập khẩu ô tô và phụ tùng từ Canada",
+   "url": "https://baomoi.com/my-co-the-tang-gap-doi-thue-nhap-khau-o-to-va-phu-tung-tu-canada-c56873570.epi",
+   "published_at": "2026-12-29T04:30:00Z",
+   "first_seen_at": "2026-12-29T05:51:56Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "fde58aef6aeb5849e684780551e8becddb306ee8",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "美晶片出口管制法案將生效 經長 ： AI趨勢不變 、 訂單持續 | 產經",
+   "url": "https://cna.com.tw:443/news/afe/202612290033.aspx",
+   "published_at": "2026-12-29T04:30:00Z",
+   "first_seen_at": "2026-12-29T05:51:56Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "3c00d585048f240200dfb421553dad4bf4f9dd04",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "特朗普拒签出口管制法案难阻生效 ， 中方反制工具充足",
+   "url": "https://sputniknews.cn/20261229/1074867044.html",
+   "published_at": "2026-12-29T05:15:00Z",
+   "first_seen_at": "2026-12-29T05:51:56Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "特朗普拒签出口管制法案难阻生效 ， 中方反制工具充足",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "028e7b58ae0e6e19e257fde3d3e1370dff556f9c",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Tougher U . S . chip curbs put Washington and Beijing trade truce to test",
+   "url": "https://cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "published_at": "2026-12-29T05:15:00Z",
+   "first_seen_at": "2026-12-29T05:51:56Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "50668c74c70bd7c21bb7d90f2e960cc428310758",
    "source_id": "GL-GDELT",
@@ -2199,8 +2269,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T05:40:51Z",
-   "last_success_at": "2026-12-29T05:40:51Z",
+   "last_checked_at": "2026-12-29T05:51:56Z",
+   "last_success_at": "2026-12-29T05:51:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2208,8 +2278,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T05:37:05Z",
-   "last_success_at": "2026-12-29T05:37:05Z",
+   "last_checked_at": "2026-12-29T05:48:00Z",
+   "last_success_at": "2026-12-29T05:48:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2226,8 +2296,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T05:37:01Z",
-   "last_success_at": "2026-12-29T05:37:01Z",
+   "last_checked_at": "2026-12-29T05:47:56Z",
+   "last_success_at": "2026-12-29T05:47:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2235,8 +2305,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T05:37:04Z",
-   "last_success_at": "2026-12-29T05:37:04Z",
+   "last_checked_at": "2026-12-29T05:47:59Z",
+   "last_success_at": "2026-12-29T05:47:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2244,8 +2314,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T05:36:53Z",
-   "last_success_at": "2026-12-29T05:36:53Z",
+   "last_checked_at": "2026-12-29T05:47:48Z",
+   "last_success_at": "2026-12-29T05:47:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2262,8 +2332,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T05:40:52Z",
-   "last_success_at": "2026-12-29T05:40:52Z",
+   "last_checked_at": "2026-12-29T05:51:56Z",
+   "last_success_at": "2026-12-29T05:51:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2280,8 +2350,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T05:40:54Z",
-   "last_success_at": "2026-12-29T05:40:54Z",
+   "last_checked_at": "2026-12-29T05:51:58Z",
+   "last_success_at": "2026-12-29T05:51:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2289,8 +2359,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T05:40:53Z",
-   "last_success_at": "2026-12-29T05:40:53Z",
+   "last_checked_at": "2026-12-29T05:51:57Z",
+   "last_success_at": "2026-12-29T05:51:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2318,31 +2388,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
-   "new_items": 90
+   "new_items": 95
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 69,
+   "runs": 70,
    "failed": 3,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
@@ -2354,19 +2424,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   }
@@ -2378,7 +2448,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 90
+   "n": 95
   }
  ],
  "new_fr_24h": 8,
@@ -2386,7 +2456,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 39
+   "n": 41
   }
  ],
  "zh_fr_7d_by_method": [

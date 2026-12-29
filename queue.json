@@ -1,7 +1,46 @@
 {
- "generated_at": "2026-12-29T05:41:02Z",
+ "generated_at": "2026-12-29T05:52:07Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "3c00d585048f240200dfb421553dad4bf4f9dd04",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "特朗普拒签出口管制法案难阻生效 ， 中方反制工具充足",
+   "body": null,
+   "url": "https://sputniknews.cn/20261229/1074867044.html",
+   "extra": "{\"domain\":\"sputniknews.cn\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-29T05:15:00Z",
+   "title_zh": "特朗普拒签出口管制法案难阻生效 ， 中方反制工具充足",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "028e7b58ae0e6e19e257fde3d3e1370dff556f9c",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Tougher U . S . chip curbs put Washington and Beijing trade truce to test",
+   "body": null,
+   "url": "https://cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "extra": "{\"domain\":\"cnbc.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-29T05:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "e3d1671838d77d0a18ae95443d7ffb57c94412c3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mỹ có thể tăng gấp đôi thuế nhập khẩu ô tô và phụ tùng từ Canada",
+   "body": null,
+   "url": "https://baomoi.com/my-co-the-tang-gap-doi-thue-nhap-khau-o-to-va-phu-tung-tu-canada-c56873570.epi",
+   "extra": "{\"domain\":\"baomoi.com\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-29T04:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "1194b1835292e5b8b055af3c0ff797a1fb82e8db",
    "doc_kind": "news",
@@ -284,45 +323,6 @@
    "url": "https://chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill",
    "extra": "{\"domain\":\"chicagotribune.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "d22cc13c7dea769a52119af285a979e13603c0ec",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he will not sign new export control bill – NBC10 Philadelphia",
-   "body": null,
-   "url": "https://nbcphiladelphia.com/news/national-international/trump-will-not-sign-export-control-bill/4517940",
-   "extra": "{\"domain\":\"nbcphiladelphia.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "210172d6844b8a4c117578a3b6474ad0452446ec",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump wont sign chips export control bill",
-   "body": null,
-   "url": "https://wdsu.com/article/trump-chips-export-control-bill-china/74799377",
-   "extra": "{\"domain\":\"wdsu.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T00:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "16f7fa50e15c393a54c72c3ac7f261c47703ee46",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it will become law without him",
-   "body": null,
-   "url": "https://idahostatejournal.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_71095872-932a-539c-8f48-bdb8ca57b2da.html",
-   "extra": "{\"domain\":\"idahostatejournal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T00:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
