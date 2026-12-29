@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-29T14:29:48Z",
+ "generated_at": "2026-12-29T14:41:30Z",
  "recent_items_72h": [
+  {
+   "item_id": "37b85395292bf0e2a9bbfb7d5da04feb29ed6682",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Hưng Yên khánh thành nhà máy ô tô Trung Quốc bất chấp rào cản thuế quan",
+   "url": "https://rfa.org:443/vietnamese/trong-nuoc/2026/12/29/nha-may-trung-quoc-o-viet-nam",
+   "published_at": "2026-12-29T14:15:00Z",
+   "first_seen_at": "2026-12-29T14:41:19Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "585535cc77daad117180bfacf0513f490946c024",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "新华解码｜促发展 、 惠民生 ， 解读2027年关税调整方案 - 水母网",
+   "url": "https://news.shm.com.cn/2026-12/29/content_5521478.htm",
+   "published_at": "2026-12-29T14:00:00Z",
+   "first_seen_at": "2026-12-29T14:41:19Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "bbcc8e15fac87d5ea5b2bf33b160949c9b7c36fa",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "新华解码丨促发展 、 惠民生 ， 解读2027年关税调整方案",
+   "url": "https://baijiahao.baidu.com/s?id=1885825077585696106",
+   "published_at": "2026-12-29T14:00:00Z",
+   "first_seen_at": "2026-12-29T14:41:19Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "5716c94205e8666d2e72564dd2963c3c3c3d369f",
    "source_id": "GL-GDELT",
@@ -2809,8 +2851,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T14:29:35Z",
-   "last_success_at": "2026-12-29T14:29:35Z",
+   "last_checked_at": "2026-12-29T14:41:19Z",
+   "last_success_at": "2026-12-29T14:41:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2818,8 +2860,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T14:24:05Z",
-   "last_success_at": "2026-12-29T14:24:05Z",
+   "last_checked_at": "2026-12-29T14:37:01Z",
+   "last_success_at": "2026-12-29T14:37:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2836,8 +2878,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T14:24:03Z",
-   "last_success_at": "2026-12-29T14:24:03Z",
+   "last_checked_at": "2026-12-29T14:36:59Z",
+   "last_success_at": "2026-12-29T14:36:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2845,8 +2887,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T14:24:05Z",
-   "last_success_at": "2026-12-29T14:24:05Z",
+   "last_checked_at": "2026-12-29T14:37:00Z",
+   "last_success_at": "2026-12-29T14:37:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2854,8 +2896,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T14:23:55Z",
-   "last_success_at": "2026-12-29T14:23:55Z",
+   "last_checked_at": "2026-12-29T14:36:51Z",
+   "last_success_at": "2026-12-29T14:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2863,8 +2905,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T14:20:56Z",
-   "last_success_at": "2026-12-29T14:20:56Z",
+   "last_checked_at": "2026-12-29T14:30:55Z",
+   "last_success_at": "2026-12-29T14:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2872,8 +2914,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T14:29:36Z",
-   "last_success_at": "2026-12-29T14:29:36Z",
+   "last_checked_at": "2026-12-29T14:41:20Z",
+   "last_success_at": "2026-12-29T14:41:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2890,8 +2932,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T14:29:38Z",
-   "last_success_at": "2026-12-29T14:29:38Z",
+   "last_checked_at": "2026-12-29T14:41:22Z",
+   "last_success_at": "2026-12-29T14:41:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2899,8 +2941,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T14:29:37Z",
-   "last_success_at": "2026-12-29T14:29:37Z",
+   "last_checked_at": "2026-12-29T14:41:21Z",
+   "last_success_at": "2026-12-29T14:41:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2970,19 +3012,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 70,
+   "runs": 71,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 70,
+   "runs": 71,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 70,
+   "runs": 71,
    "failed": 0,
    "new_items": 0
   }
@@ -2994,7 +3036,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 95
+   "n": 98
   }
  ],
  "new_fr_24h": 10,
