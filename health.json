@@ -1,6 +1,104 @@
 {
- "generated_at": "2026-12-29T16:12:41Z",
+ "generated_at": "2026-12-29T16:27:09Z",
  "recent_items_72h": [
+  {
+   "item_id": "dd41bb09c5a3ed1bd19f434fc32448b7f8527011",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "PM Shehbaz Sets Industrial Power Tariff at Rs25 . 20 From January",
+   "url": "https://arynews.tv/pm-shehbaz-announces-cut-in-electricity-tariff-nationwide-from-january",
+   "published_at": "2026-12-29T16:00:00Z",
+   "first_seen_at": "2026-12-29T16:26:56Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "d40dde1f6249b8e0c74b35ffbf1b4c4e50b5bc8f",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trade deal to lift Himadri Speciality US export volumes by 15 - 20 % on tariff certainty , says CMD",
+   "url": "https://thehindubusinessline.com/companies/trade-deal-to-lift-himadri-specialitys-us-export-volumes-by-15-20-on-tariff-certainty-says-cmd/article71868227.ece",
+   "published_at": "2026-12-29T15:45:00Z",
+   "first_seen_at": "2026-12-29T16:26:56Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "acdf3751e6853798478f7a9dc7fb734a39fb1a2e",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "LePage talks tariffs , immigration ahead of being sworn into Congress",
+   "url": "https://fox23maine.com/news/local/lepage-talks-tariffs-immigration-ahead-of-being-sworn-into-congress",
+   "published_at": "2026-12-29T15:45:00Z",
+   "first_seen_at": "2026-12-29T16:26:56Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "aea314ae8e8e0069833c424277c343cb91f754c5",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Türkiye - UK trade ties set to hinge on updated Free Trade Agreement in 2027",
+   "url": "https://aa.com.tr/en/turkiye/turkiye-uk-trade-ties-set-to-hinge-on-updated-free-trade-agreement-in-2027/4174848",
+   "published_at": "2026-12-29T15:45:00Z",
+   "first_seen_at": "2026-12-29T16:26:56Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "01131d34853db4375308859cf9ee25bde9a8de25",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Einride raises $20M+ , LA imports surge , Hub Group faces risk",
+   "url": "https://fleetowner.com:443/news/news/55427306/einride-raises-20m-la-imports-surge-hub-group-faces-risk",
+   "published_at": "2026-12-29T15:45:00Z",
+   "first_seen_at": "2026-12-29T16:26:56Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "57ca87b980d6ebe52d63b814a6b45ef9ec5060dc",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Industrial inputs , capital goods dominate India imports from China as economy grows : Govt",
+   "url": "https://thehindubusinessline.com/economy/industrial-inputs-capital-goods-dominate-indias-imports-from-china-as-economy-grows-govt/article71869042.ece",
+   "published_at": "2026-12-29T15:45:00Z",
+   "first_seen_at": "2026-12-29T16:26:56Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "cb1069a9e71b582c4171bbe8f8b2b2930f73a65f",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Serial road rage driver Olivia Kim Quinn died of single gunshot wound to the chest , autopsy reveals , after threatening to kill off - duty fed who had child in his car",
+   "url": "https://dailymail.com/news/article-16399493/Serial-road-rage-driver-Olivia-Kim-Quinn-died-single-gunshot-wound-chest-autopsy-reveals-threatening-kill-duty-fed-child-car.html",
+   "published_at": "2026-12-29T16:00:00Z",
+   "first_seen_at": "2026-12-29T16:26:56Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "8a87c1f13b420d0042e2b9e4d312374c1541e2dc",
    "source_id": "GL-GDELT",
@@ -2907,8 +3005,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:12:22Z",
-   "last_success_at": "2026-12-29T16:12:22Z",
+   "last_checked_at": "2026-12-29T16:26:56Z",
+   "last_success_at": "2026-12-29T16:26:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2916,8 +3014,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:07:08Z",
-   "last_success_at": "2026-12-29T16:07:08Z",
+   "last_checked_at": "2026-12-29T16:22:44Z",
+   "last_success_at": "2026-12-29T16:22:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2934,8 +3032,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:07:05Z",
-   "last_success_at": "2026-12-29T16:07:05Z",
+   "last_checked_at": "2026-12-29T16:22:41Z",
+   "last_success_at": "2026-12-29T16:22:41Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2943,8 +3041,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:07:07Z",
-   "last_success_at": "2026-12-29T16:07:07Z",
+   "last_checked_at": "2026-12-29T16:22:43Z",
+   "last_success_at": "2026-12-29T16:22:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2952,8 +3050,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:06:53Z",
-   "last_success_at": "2026-12-29T16:06:53Z",
+   "last_checked_at": "2026-12-29T16:22:33Z",
+   "last_success_at": "2026-12-29T16:22:33Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2970,8 +3068,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:12:23Z",
-   "last_success_at": "2026-12-29T16:12:23Z",
+   "last_checked_at": "2026-12-29T16:26:57Z",
+   "last_success_at": "2026-12-29T16:26:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2988,8 +3086,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:12:25Z",
-   "last_success_at": "2026-12-29T16:12:25Z",
+   "last_checked_at": "2026-12-29T16:26:59Z",
+   "last_success_at": "2026-12-29T16:26:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2997,8 +3095,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:12:24Z",
-   "last_success_at": "2026-12-29T16:12:24Z",
+   "last_checked_at": "2026-12-29T16:26:58Z",
+   "last_success_at": "2026-12-29T16:26:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -3032,31 +3130,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 69,
+   "runs": 70,
    "failed": 1,
-   "new_items": 88
+   "new_items": 95
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 4
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 69,
+   "runs": 70,
    "failed": 3,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
@@ -3068,19 +3166,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 69,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   }
@@ -3092,7 +3190,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 88
+   "n": 95
   }
  ],
  "new_fr_24h": 10,
@@ -3100,7 +3198,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 48
+   "n": 50
   }
  ],
  "zh_fr_7d_by_method": [

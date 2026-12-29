@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:12:40Z",
+ "generated_at": "2026-12-29T16:27:08Z",
  "fr": [
   {
    "document_number": "2026-26497",
@@ -164,6 +164,32 @@
    "title_zh": "CSMS #70774246：农业销售处提供指引份销售订单,进口Kiwifruit文件",
    "abstract_zh": "农业部(USDA)农业营销服务处(AMS)正在通知这一贸易,由于对加利福尼亚kiwifruit的质量要求中止,在2026年12月31日年,进口kiwifruit将获准进入美国商业,但不符合USDA AMS营销令(MO)的进口要求。东部标准时间2026年12月31日,美国。",
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "d40dde1f6249b8e0c74b35ffbf1b4c4e50b5bc8f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trade deal to lift Himadri Speciality US export volumes by 15 - 20 % on tariff certainty , says CMD",
+   "body": null,
+   "url": "https://thehindubusinessline.com/companies/trade-deal-to-lift-himadri-specialitys-us-export-volumes-by-15-20-on-tariff-certainty-says-cmd/article71868227.ece",
+   "extra": "{\"domain\":\"thehindubusinessline.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-29T15:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "acdf3751e6853798478f7a9dc7fb734a39fb1a2e",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "LePage talks tariffs , immigration ahead of being sworn into Congress",
+   "body": null,
+   "url": "https://fox23maine.com/news/local/lepage-talks-tariffs-immigration-ahead-of-being-sworn-into-congress",
+   "extra": "{\"domain\":\"fox23maine.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-29T15:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "8a87c1f13b420d0042e2b9e4d312374c1541e2dc",
@@ -463,32 +489,6 @@
    "title_zh": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "af4af7eb8855df13cac71fe31b07057bd7ffbf06",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US President Trump refuses to sign chip export controls bill",
-   "body": null,
-   "url": "https://organiser.org/2026/12/28/434995/international/us-president-trump-refuses-to-sign-chip-export-controls-bill-defends-chinese-trade-ties-against-congressional-curbs",
-   "extra": "{\"domain\":\"organiser.org\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T05:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "f05a803bf2cba84770e029f5ba164a41043f02e0",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
-   "body": null,
-   "url": "https://mexicostar.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
-   "extra": "{\"domain\":\"mexicostar.com\",\"sourcecountry\":\"Mexico\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T04:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ]
 }
