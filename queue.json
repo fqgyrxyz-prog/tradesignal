@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-29T06:10:25Z",
+ "generated_at": "2026-12-29T06:41:49Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "9f610fd8227aecd6dd3bb815c8c0b50301ea78a3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "小心美加贸易战再升温 ！ 特朗普或于1月1日将加拿大汽车及零部件关税提高至50 %_ 财经要闻 _ 黄金网 _ 中金在线",
+   "body": null,
+   "url": "https://gold.cnfol.com/caijingyaowen/20261229/32456443.shtml",
+   "extra": "{\"domain\":\"gold.cnfol.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-29T06:00:00Z",
+   "title_zh": "小心美加贸易战再升温 ！ 特朗普或于1月1日将加拿大汽车及零部件关税提高至50 %_ 财经要闻 _ 黄金网 _ 中金在线",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
   {
    "item_id": "3c00d585048f240200dfb421553dad4bf4f9dd04",
    "doc_kind": "news",
@@ -309,19 +322,6 @@
    "body": null,
    "url": "https://wptf.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
    "extra": "{\"domain\":\"wptf.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "297af10220f503b4ec816bee991fe3760ca5bcb5",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill",
-   "body": null,
-   "url": "https://chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill",
-   "extra": "{\"domain\":\"chicagotribune.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T01:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
