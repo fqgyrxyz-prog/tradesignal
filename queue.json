@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-29T04:06:21Z",
+ "generated_at": "2026-12-29T04:12:46Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "1194b1835292e5b8b055af3c0ff797a1fb82e8db",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump to let China chip curbs become law , testing trade truce",
+   "body": null,
+   "url": "https://thehindubusinessline.com/news/world/trump-to-let-china-chip-curbs-become-law-testing-trade-truce/article71867278.ece",
+   "extra": "{\"domain\":\"thehindubusinessline.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-29T04:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "f8b0d5dcb72ce1ae6e96a6fb65c1ffa14fcdef66",
    "doc_kind": "news",
@@ -309,19 +322,6 @@
    "body": null,
    "url": "https://idahostatejournal.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_71095872-932a-539c-8f48-bdb8ca57b2da.html",
    "extra": "{\"domain\":\"idahostatejournal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T00:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "411ca7ac9137ececbf03ae4836d220ce8406762c",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Arab News | Trump says he wont sign chips export control bill but it can become law without him",
-   "body": null,
-   "url": "https://arabnews.com/world/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-3017990",
-   "extra": "{\"domain\":\"arabnews.com\",\"sourcecountry\":\"Saudi Arabia\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T00:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
