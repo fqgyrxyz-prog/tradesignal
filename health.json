@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-29T16:27:09Z",
+ "generated_at": "2026-12-29T16:42:07Z",
  "recent_items_72h": [
+  {
+   "item_id": "81210b4915dd86bf2882a6ec1949f7c80b464e4d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Saudi Cabinet approves energy agreements with Qatar and Mongolia , Pakistan trade pact",
+   "url": "https://samaa.tv/2087363069-saudi-cabinet-approves-energy-agreements-with-qatar-and-mongolia-pakistan-trade-pact",
+   "published_at": "2026-12-29T15:30:00Z",
+   "first_seen_at": "2026-12-29T16:41:53Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "dd41bb09c5a3ed1bd19f434fc32448b7f8527011",
    "source_id": "GL-GDELT",
@@ -3005,8 +3019,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:26:56Z",
-   "last_success_at": "2026-12-29T16:26:56Z",
+   "last_checked_at": "2026-12-29T16:41:53Z",
+   "last_success_at": "2026-12-29T16:41:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3014,8 +3028,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:22:44Z",
-   "last_success_at": "2026-12-29T16:22:44Z",
+   "last_checked_at": "2026-12-29T16:37:13Z",
+   "last_success_at": "2026-12-29T16:37:13Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3032,8 +3046,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:22:41Z",
-   "last_success_at": "2026-12-29T16:22:41Z",
+   "last_checked_at": "2026-12-29T16:37:10Z",
+   "last_success_at": "2026-12-29T16:37:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3041,8 +3055,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:22:43Z",
-   "last_success_at": "2026-12-29T16:22:43Z",
+   "last_checked_at": "2026-12-29T16:37:12Z",
+   "last_success_at": "2026-12-29T16:37:12Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3050,8 +3064,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:22:33Z",
-   "last_success_at": "2026-12-29T16:22:33Z",
+   "last_checked_at": "2026-12-29T16:37:02Z",
+   "last_success_at": "2026-12-29T16:37:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3059,8 +3073,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:00:56Z",
-   "last_success_at": "2026-12-29T16:00:56Z",
+   "last_checked_at": "2026-12-29T16:30:56Z",
+   "last_success_at": "2026-12-29T16:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3068,8 +3082,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:26:57Z",
-   "last_success_at": "2026-12-29T16:26:57Z",
+   "last_checked_at": "2026-12-29T16:41:55Z",
+   "last_success_at": "2026-12-29T16:41:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3086,8 +3100,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:26:59Z",
-   "last_success_at": "2026-12-29T16:26:59Z",
+   "last_checked_at": "2026-12-29T16:41:57Z",
+   "last_success_at": "2026-12-29T16:41:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3095,8 +3109,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T16:26:58Z",
-   "last_success_at": "2026-12-29T16:26:58Z",
+   "last_checked_at": "2026-12-29T16:41:56Z",
+   "last_success_at": "2026-12-29T16:41:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -3132,7 +3146,7 @@
    "source_id": "GL-GDELT",
    "runs": 70,
    "failed": 1,
-   "new_items": 95
+   "new_items": 94
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -3190,7 +3204,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 95
+   "n": 94
   }
  ],
  "new_fr_24h": 10,
