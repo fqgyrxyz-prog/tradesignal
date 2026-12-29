@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-29T22:16:35Z",
+ "generated_at": "2026-12-29T22:40:40Z",
  "recent_items_72h": [
+  {
+   "item_id": "9924977b151444b8d46892bfa342ea838b009366",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Tariff package a milestone , says Aurangzeb",
+   "url": "https://tribune.com.pk/story/2648036/tariff-package-a-milestone-says-aurangzeb",
+   "published_at": "2026-12-29T22:15:00Z",
+   "first_seen_at": "2026-12-29T22:40:28Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "bbded4a411f3330ef6212c20d095c50ba18e8ab7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "He spent 10 years helping firefighters in Mexico . Now , U . S . tariffs are getting in the way",
+   "url": "https://cbc.ca/news/canada/prince-edward-island/pei-us-tariffs-donating-firefighting-gear-mexico-9.7476458",
+   "published_at": "2026-12-29T22:00:00Z",
+   "first_seen_at": "2026-12-29T22:40:28Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "edde3bc1592c6f8919c422433f1f37933ec416b8",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Conservative MP bill strengthens Canada sanctions on those abusing human rights",
+   "url": "https://wellandtribune.ca/news/canada/conservative-mp-s-bill-strengthens-canada-s-sanctions-on-those-abusing-human-rights/article_a872da36-8d4a-5f88-8853-abf8dc21885c.html",
+   "published_at": "2026-12-29T22:15:00Z",
+   "first_seen_at": "2026-12-29T22:40:28Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "ef063912757d757d057c25b90110209954242ebf",
    "source_id": "GL-GDELT",
@@ -3383,8 +3425,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T22:16:23Z",
-   "last_success_at": "2026-12-29T22:16:23Z",
+   "last_checked_at": "2026-12-29T22:40:28Z",
+   "last_success_at": "2026-12-29T22:40:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3392,8 +3434,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T22:12:20Z",
-   "last_success_at": "2026-12-29T22:12:20Z",
+   "last_checked_at": "2026-12-29T22:37:16Z",
+   "last_success_at": "2026-12-29T22:37:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3410,8 +3452,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T22:12:17Z",
-   "last_success_at": "2026-12-29T22:12:17Z",
+   "last_checked_at": "2026-12-29T22:37:13Z",
+   "last_success_at": "2026-12-29T22:37:13Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3419,8 +3461,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T22:12:19Z",
-   "last_success_at": "2026-12-29T22:12:19Z",
+   "last_checked_at": "2026-12-29T22:37:15Z",
+   "last_success_at": "2026-12-29T22:37:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3428,8 +3470,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T22:12:09Z",
-   "last_success_at": "2026-12-29T22:12:09Z",
+   "last_checked_at": "2026-12-29T22:37:03Z",
+   "last_success_at": "2026-12-29T22:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3437,8 +3479,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T22:00:56Z",
-   "last_success_at": "2026-12-29T22:00:56Z",
+   "last_checked_at": "2026-12-29T22:30:55Z",
+   "last_success_at": "2026-12-29T22:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3446,8 +3488,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T22:16:24Z",
-   "last_success_at": "2026-12-29T22:16:24Z",
+   "last_checked_at": "2026-12-29T22:40:28Z",
+   "last_success_at": "2026-12-29T22:40:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3464,8 +3506,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T22:16:26Z",
-   "last_success_at": "2026-12-29T22:16:26Z",
+   "last_checked_at": "2026-12-29T22:40:30Z",
+   "last_success_at": "2026-12-29T22:40:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3473,8 +3515,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T22:16:25Z",
-   "last_success_at": "2026-12-29T22:16:25Z",
+   "last_checked_at": "2026-12-29T22:40:30Z",
+   "last_success_at": "2026-12-29T22:40:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -3510,7 +3552,7 @@
    "source_id": "GL-GDELT",
    "runs": 69,
    "failed": 2,
-   "new_items": 102
+   "new_items": 105
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -3572,7 +3614,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 102
+   "n": 105
   }
  ],
  "new_fr_24h": 10,
