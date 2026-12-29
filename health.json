@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:42:12Z",
+ "generated_at": "2026-12-29T03:12:39Z",
  "recent_items_72h": [
   {
    "item_id": "1b981ee1abe8f3454ebec032fa16dea4f4272b40",
@@ -69,7 +69,7 @@
    "status": "active",
    "title_zh": "AI投资热潮推高进口 ， 美国11月商品贸易逆差创历史新高",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "32d42a3c8fffbe73d841ee95ba369ff0659112a7",
@@ -97,7 +97,7 @@
    "status": "active",
    "title_zh": "美国11月商品贸易逆差创历史新高 ， AI投资热潮推高进口 ， 四季度GDP再添压力",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "36fc6a409c7cc0bf1779241dfd15d89abc08a315",
@@ -109,9 +109,9 @@
    "first_seen_at": "2026-12-29T00:18:39Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易政策将重塑2027年初航运前景｜Hellenic Shipping News Worldwide",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "b8e1b4c8f83e8e49a6cbed5bd87c158911e1c0e4",
@@ -125,7 +125,7 @@
    "status": "active",
    "title_zh": "川普关税副作用浮现 欧洲筑贸易高墙挡美企财路",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "b2df0cd52669468caba4f23b32716cea74ea1d2d",
@@ -151,9 +151,9 @@
    "first_seen_at": "2026-12-28T23:19:03Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "哥伦比亚花卉种植者等待美国下调关税",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "02dfe0e3f3686490162d204e086f3f2f0e13f927",
@@ -165,9 +165,9 @@
    "first_seen_at": "2026-12-28T23:19:03Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "本地服装出口商获得美国关税优势，但印度与欧盟的协议迫近",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "03755d46bb1119f2c4482d0cab99db7f304a7cf0",
@@ -207,9 +207,9 @@
    "first_seen_at": "2026-12-28T21:36:51Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "CSMS #70770148：指引：实施关于尼加拉瓜产品的301 条款加征关税",
-   "abstract_zh": "执行关于尼加拉瓜产品的第301 条款加征关税号公告。 该公告提供了第指引号公告,涉及美国办事处宣布的关于尼加拉瓜某些产品的第加征关税号公告。贸易代表。背景:2025年12月29日,USTR 发布, \" 行动执行通知:",
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70770148：指引：对尼加拉瓜产品实施 301 条款加征关税",
+   "abstract_zh": "CBP 就美国贸易代表办公室宣布的对尼加拉瓜某些产品加征关税发布实施指引。2025年12月29日，美国贸易代表办公室发布关于尼加拉瓜在劳工权利、人权与基本自由及法治方面的行为、政策和做法的行动实施通知，依据1974年《贸易法》301 条款对尼加拉瓜产品加征关税（90 FR 60850）。加征关税适用于美国东部时间2027年1月1日00:01或之后进口消费或出仓消费的货物，申报 HTSUS 税号 9903.89.01，从价加征 10%，2028年1月1日起提高至 15%。CAFTA-DR 相关规定见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "49ad40a02ec97dcfc0dc30190ae5e85806621ffb",
@@ -291,9 +291,9 @@
    "first_seen_at": "2026-12-28T19:37:07Z",
    "relevance": 0.2,
    "status": "active",
-   "title_zh": "CSMS #70769190：ACE 认证（测试）环境例行停机维护：2026年12月29日（星期二）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70769190：ACE 认证环境标准侵入式维护窗口：2026年12月29日（星期二）",
+   "abstract_zh": "CBP 将于2026年12月29日（星期二）对 ACE 认证（Certification）环境进行标准侵入式维护。维护时段及影响范围见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "280d0feff0e4719a7d1f34efd4d099bda4bf4d72",
@@ -319,9 +319,9 @@
    "first_seen_at": "2026-12-28T19:11:42Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称不会签署芯片出口管制法案，但该法案将成为法律",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "d4e466da573d96f2ec22ddc41c1aa924b3c50948",
@@ -333,9 +333,9 @@
    "first_seen_at": "2026-12-28T19:06:56Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "CSMS #70768940：USDA 农业营销服务 -- -- 国家有机方案 -- -- 新的HTS编码标记和存档提醒",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70768940：美国农业部农业营销服务局国家有机计划：新 HTS 编码标记及申报提醒",
+   "abstract_zh": "美国农业部国家有机计划（NOP）提醒，在 ACE 中申报有机产品及新有机 HTS 编码须满足相关要求。2027年1月4日（星期一）起，相关 HTS 编码的 AMS 税则标记代码由 AM7（可申报）改为 AM8（必须申报），未提供 NOP 有机数据的报关将被拒绝；有机货物须使用相应的有机专用 HTS 编码。无有效 NOP 进口证书（NOP-IC）编号的有机货物须退运、捐赠（有限制）或销毁，含有或后接 “draft” 的 NOP-IC 编号无效。涉及的 HTS 编码见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "46af21b6e5cf6b65ef5c8977af4847acb509f1ce",
@@ -349,7 +349,7 @@
    "status": "active",
    "title_zh": "产业链面临新一轮冲击 ！ 美国对加拿大汽车关税或于1月1日翻倍至50 %",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "67c7a6d3eca1733352b88d52f82e3a29a92a8566",
@@ -375,9 +375,9 @@
    "first_seen_at": "2026-12-28T18:43:04Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称不会签署芯片出口管制法案，但该法案将成为法律",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "ebeed0e9babceb2d54f55f2676f5f25937d2c197",
@@ -389,9 +389,9 @@
    "first_seen_at": "2026-12-28T18:11:29Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称不会签署芯片出口管制法案，但该法案将成为法律",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "2ec8d4d9f1ac60c404adca8d4b77656c001688b7",
@@ -431,9 +431,9 @@
    "first_seen_at": "2026-12-28T17:11:42Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称不会签署芯片出口管制法案，但该法案将成为法律",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "e32e7e36625595fefb1a378cee9ea7659596a492",
@@ -459,9 +459,9 @@
    "first_seen_at": "2026-12-28T16:41:30Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称不会签署芯片出口管制法案，但该法案将成为法律",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "943c4e5fc74db953cef9a9e203ecd66153e6bf76",
@@ -473,9 +473,9 @@
    "first_seen_at": "2026-12-28T16:41:30Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普让芯片出口管制法案在未经其签署的情况下成为法律",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "4bbda5a56389d06558ea1f0280f5054c205c842d",
@@ -571,9 +571,9 @@
    "first_seen_at": "2026-12-28T16:11:23Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "单月 162.7 亿美元？不，单月 $162.7 billion：AI 进口支出推动美国商品贸易逆差创历史新高",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "1a32904700b7adc5e06a3ec09fa5b2630f04c763",
@@ -586,8 +586,8 @@
    "relevance": 0.6,
    "status": "active",
    "title_zh": "CSMS #70767395：协调制度更新（HSU）2630",
-   "abstract_zh": "于2026年12月4日年创建,载有13个统一关税记录和40个ABI记录。HSU 2630载有232 条款多晶硅更新。详情请见.有关232 条款多晶硅最新资料的问题或关切应发至Traderemedy@cbp.dhs.gov。有关该特别股的问题或关切应向HTS管理员提出,地址是:HTSadmin@cbp.dhs.gov。",
-   "zh_method": "mt:opus-mt-en-zh"
+   "abstract_zh": "协调制度更新（HSU）2630 于2026年12月4日创建，包含 13 条协调关税记录和 40 条 ABI 记录，内容涉及 232 条款多晶硅更新，详见 CSMS # 70580692。232 条款多晶硅更新的问题可发送至 traderemedy@cbp.dhs.gov，本次 HSU 的问题可联系 HTS 管理员 HTSadmin@cbp.dhs.gov。",
+   "zh_method": "claude"
   },
   {
    "item_id": "5e6363a84250d87f17669509daabcc715a166e90",
@@ -599,9 +599,9 @@
    "first_seen_at": "2026-12-28T16:06:55Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": "CSMS #70767290：所需行动:电子CBP门户开放2027 报关行",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh"
+   "title_zh": "CSMS #70767290：需采取行动：eCBP 门户已开放办理 2027 年报关行合规要求",
+   "abstract_zh": "CBP 提醒所有持证报关行通过 eCBP 门户提交三年期状态报告（TSR）、认证继续教育（CE）完成情况并缴纳年度许可使用费。年度许可使用费截止日期为2027年1月29日，CE 截止日期为2027年1月31日，TSR 截止日期为2027年2月28日。依据 19 CFR 111.30(d)、19 CFR 111.102 和 19 CFR 111.96(c)，未满足相应要求的报关行，其执照或许可将依法撤销。",
+   "zh_method": "claude"
   },
   {
    "item_id": "8ade43e8d5dc09e6b1766293ad2384f3877f52af",
@@ -627,9 +627,9 @@
    "first_seen_at": "2026-12-28T15:42:01Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称不会签署芯片出口管制法案，但该法案将成为法律",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "090673d2ea47648f33dd4997b27845a492a3a068",
@@ -641,9 +641,9 @@
    "first_seen_at": "2026-12-28T15:11:53Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称不会签署芯片出口管制法案，但该法案将成为法律",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "a2831ccea83ecd9de6808db86e6bf468c104357f",
@@ -683,9 +683,9 @@
    "first_seen_at": "2026-12-28T14:41:35Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称将允许《出口管制法》通过后，AI 与科技股下跌",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "5124aeabfc8aa98c16be55cd159aebe3532a3a6e",
@@ -697,9 +697,9 @@
    "first_seen_at": "2026-12-28T14:12:42Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "时间线——从制裁到打击：特朗普如何加大美国对古巴的施压",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "7b8c917ed299c92edc85445addbe269cb1abf3e7",
@@ -711,9 +711,9 @@
    "first_seen_at": "2026-12-28T14:07:27Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普或于1月1日上调对加拿大汽车及汽车零部件的关税",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "6d882cd2c84570ce8e08d0327578538eb20286c5",
@@ -725,9 +725,9 @@
    "first_seen_at": "2026-12-28T13:41:10Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普允许出口管制法案推进，芯片股承压",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "0a8563e479f291dc112e04e36ae6b424593b6bf4",
@@ -739,9 +739,9 @@
    "first_seen_at": "2026-12-28T13:41:10Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普称不会签署芯片出口管制法案，但该法案将在未经其签署的情况下成为法律",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "df4ae037797d95224f3d184e41bc13d5210653f7",
@@ -795,9 +795,9 @@
    "first_seen_at": "2026-12-28T11:50:55Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "真正的英伟达芯片丑闻是特朗普的对华贸易战",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "94c497b82d3f84b359967218e5088f8cd7ef5cbc",
@@ -809,9 +809,9 @@
    "first_seen_at": "2026-12-28T11:50:55Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印美临时贸易协议在关税之下仍为劳动密集型行业带来竞争优势：Jitan Ram Manjhi",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "ba68c8d3ab84d3a099803ff0c572543945060c3b",
@@ -823,9 +823,9 @@
    "first_seen_at": "2026-12-28T11:11:48Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普拒绝针对中国的《出口管制现代化法案》——The New Statesman（加纳）",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "c3614502450ac861b627e35efd1e4d1ab0c6c68d",
@@ -851,9 +851,9 @@
    "first_seen_at": "2026-12-28T10:55:10Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印美临时贸易协议在关税之下仍为劳动密集型行业带来竞争优势：Jitan Ram Manjhi",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "3c997601f75c489b879db20b1f0ea9b419b1a5b8",
@@ -1858,9 +1858,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
-   "title_zh": "申诉",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "申诉：某些低 GWP 制冷剂、其组件及含有该制冷剂的产品（DN 3963）",
+   "abstract_zh": "美国国际贸易委员会（USITC）收到题为“Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same”的申诉，档案号 DN 3963。委员会依据其《业务规则与程序》，就该申诉或申诉人提交文件所涉的公共利益问题征求意见。申诉公开版本可在 USITC 电子文件信息系统（EDIS）查阅。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26370.pdf"
   },
   {
@@ -1882,9 +1882,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
-   "title_zh": "来自墨西哥的钢筋",
-   "abstract_zh": "美国商务部正在修正来自墨西哥的钢筋相关复审的最终结果，以更正计算或文书性错误（ministerial errors）；复审期为2023年11月1日至2024年10月31日。",
-   "zh_method": "rule",
+   "title_zh": "来自墨西哥的钢筋（反倾销 A-201-844）",
+   "abstract_zh": "美国商务部修正对来自墨西哥的钢筋反倾销税令行政复审的最终结果，以更正计算或文书性错误（ministerial errors）。复审期为2023年11月1日至2024年10月31日。案号 A-201-844。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26372.pdf"
   },
   {
@@ -1894,9 +1894,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
-   "title_zh": "来自泰国的气压洗涤器（Gas Powered Pressure Washers）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自泰国的汽油动力高压清洗机（反倾销 A-549-857）",
+   "abstract_zh": "美国商务部对来自泰国的汽油动力高压清洗机发起反倾销调查（案号 A-549-857）。同一产品的反补贴调查案号为 C-549-858。调查范围、时间表和答卷要求见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26373.pdf"
   },
   {
@@ -1906,9 +1906,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
-   "title_zh": "来自泰国的气压洗涤器（Gas Powered Pressure Washers）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自泰国的汽油动力高压清洗机（反补贴 C-549-858）",
+   "abstract_zh": "美国商务部对来自泰国的汽油动力高压清洗机发起反补贴调查（案号 C-549-858）。同一产品的反倾销调查案号为 A-549-857。调查范围、时间表和答卷要求见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26374.pdf"
   },
   {
@@ -1918,9 +1918,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
-   "title_zh": "来自中国人民共和国的磷酸钾",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自中国的某些磷酸钾盐（反倾销 A-570-962）",
+   "abstract_zh": "美国商务部和美国国际贸易委员会在日落复审中裁定，撤销对来自中国的某些磷酸钾盐的反倾销税令可能导致倾销及对美国产业的实质损害继续或再度发生。据此，商务部发布继续实施该反倾销税令的通知（案号 A-570-962）。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26382.pdf"
   },
   {
@@ -1942,9 +1942,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
-   "title_zh": "制裁行动",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "制裁行动（美国财政部海外资产控制办公室）",
+   "abstract_zh": "美国财政部海外资产控制办公室（OFAC）公布一名或多名人员的名称，其财产及财产权益已被解除冻结，并已从特别指定国民和被冻结人员名单（SDN 名单）中移除。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26457.pdf"
   },
   {
@@ -1954,9 +1954,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
-   "title_zh": "对2027年和以后的重型-关税号公路发动机的示范年进行修正和处罚,并对SCR装有柴油发动机的引文条款进行修正",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "2027 年款及以后重型公路发动机的修订与不合规罚款，以及配备 SCR 的柴油发动机诱导条款修订",
+   "abstract_zh": "美国环境保护署（EPA）修订与 2027 年款及以后重型公路发动机相关的部分合规条款和测试程序，包括调整法规使用寿命期和排放相关保修期，并对 2023年1月及更早规则中通过的部分合规条款作出澄清和更正。EPA 自 2027 年款起向中型重型发动机（Medium HDE）和重型重型发动机（Heavy HDE）制造商提供不合规罚款（NCP）安排，并修订新制造柴油公路发动机及车辆和非道路发动机及设备的选择性催化还原（SCR）系统诱导要求。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26458.pdf"
   },
   {
@@ -1978,9 +1978,9 @@
    "status": "pi_regular",
    "pi_first_seen_at": "2026-12-28T13:45:56Z",
    "published_at": null,
-   "title_zh": "来自中国、俄罗斯、乌克兰的切到链碳钢铁板（Cut-to-Length Carbon Steel Plate）",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自中国、俄罗斯和乌克兰的定尺碳钢板（731-TA-753）",
+   "abstract_zh": "美国国际贸易委员会就来自中国、俄罗斯和乌克兰的定尺碳钢板作出日落复审裁定（反倾销，案号 731-TA-753）。裁定结果见原文。",
+   "zh_method": "claude",
    "url": "https://public-inspection.federalregister.gov/2026-26489.pdf"
   }
  ],
@@ -1989,8 +1989,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T02:42:01Z",
-   "last_success_at": "2026-12-29T02:42:01Z",
+   "last_checked_at": "2026-12-29T03:12:28Z",
+   "last_success_at": "2026-12-29T03:12:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -1998,8 +1998,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T02:37:22Z",
-   "last_success_at": "2026-12-29T02:37:22Z",
+   "last_checked_at": "2026-12-29T03:07:04Z",
+   "last_success_at": "2026-12-29T03:07:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2016,8 +2016,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T02:37:20Z",
-   "last_success_at": "2026-12-29T02:37:20Z",
+   "last_checked_at": "2026-12-29T03:07:01Z",
+   "last_success_at": "2026-12-29T03:07:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2025,8 +2025,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T02:37:21Z",
-   "last_success_at": "2026-12-29T02:37:21Z",
+   "last_checked_at": "2026-12-29T03:07:03Z",
+   "last_success_at": "2026-12-29T03:07:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2034,8 +2034,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T02:37:11Z",
-   "last_success_at": "2026-12-29T02:37:11Z",
+   "last_checked_at": "2026-12-29T03:06:54Z",
+   "last_success_at": "2026-12-29T03:06:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2043,8 +2043,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T02:30:56Z",
-   "last_success_at": "2026-12-29T02:30:56Z",
+   "last_checked_at": "2026-12-29T03:00:55Z",
+   "last_success_at": "2026-12-29T03:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2052,8 +2052,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T02:42:02Z",
-   "last_success_at": "2026-12-29T02:42:02Z",
+   "last_checked_at": "2026-12-29T03:12:28Z",
+   "last_success_at": "2026-12-29T03:12:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2070,8 +2070,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T02:42:03Z",
-   "last_success_at": "2026-12-29T02:42:03Z",
+   "last_checked_at": "2026-12-29T03:12:30Z",
+   "last_success_at": "2026-12-29T03:12:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2079,8 +2079,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T02:42:03Z",
-   "last_success_at": "2026-12-29T02:42:03Z",
+   "last_checked_at": "2026-12-29T03:12:29Z",
+   "last_success_at": "2026-12-29T03:12:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2108,31 +2108,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 71,
+   "runs": 70,
    "failed": 0,
    "new_items": 84
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 71,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 71,
+   "runs": 70,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 71,
+   "runs": 70,
    "failed": 3,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 71,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
@@ -2144,19 +2144,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 71,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 71,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 71,
+   "runs": 70,
    "failed": 0,
    "new_items": 0
   }
@@ -2176,21 +2176,13 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 59
+   "n": 38
   }
  ],
  "zh_fr_7d_by_method": [
   {
    "zh_method": "claude",
-   "n": 28
-  },
-  {
-   "zh_method": "mt:opus-mt-en-zh",
-   "n": 7
-  },
-  {
-   "zh_method": "rule",
-   "n": 1
+   "n": 36
   }
  ]
 }
