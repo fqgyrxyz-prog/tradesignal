@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-29T11:26:18Z",
+ "generated_at": "2026-12-29T11:40:39Z",
  "recent_items_72h": [
+  {
+   "item_id": "43c95087657baf5029c36fb0738ee45c83df9556",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Người nộp thuế lưu ý đăng ký người phụ thuộc trước ngày 31 . 12",
+   "url": "https://thanhnien.vn/nguoi-nop-thue-luu-y-dang-ky-nguoi-phu-thuoc-truoc-ngay-3112-185261229170936895.htm",
+   "published_at": "2026-12-29T11:15:00Z",
+   "first_seen_at": "2026-12-29T11:40:28Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "c654c78cf2fbab131fe89a48f291c7387411e48b",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "中国将调整部分商品关税税率税目",
+   "url": "https://baijiahao.baidu.com/s?id=1885866133653185624",
+   "published_at": "2026-12-29T11:15:00Z",
+   "first_seen_at": "2026-12-29T11:40:28Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "1750b7fb93e160692b01f87edd3a2f9ff31969ac",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Relief for Industries as PM Shehbaz announces Rs7 Per Unit Power Tariff Cut today",
+   "url": "https://en.dailypakistan.com.pk/29-Dec-2026/relief-for-industries-as-pm-shehbaz-announces-rs7-per-unit-power-tariff-cut-today",
+   "published_at": "2026-12-29T11:00:00Z",
+   "first_seen_at": "2026-12-29T11:40:28Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "6f508c2f0c22025f441a8f2baa9c6cce765453fa",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Industrial electricity tariff to be cut by Rs5 per unit",
+   "url": "https://samaa.tv/2087363043-industrial-electricity-tariff-to-be-cut-by-over-rs5-per-unit",
+   "published_at": "2026-12-29T11:00:00Z",
+   "first_seen_at": "2026-12-29T11:40:28Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "b7e02d013d6b5a8b78dab84078a300906d676b05",
    "source_id": "GL-GDELT",
@@ -2577,8 +2633,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T11:26:09Z",
-   "last_success_at": "2026-12-29T11:26:09Z",
+   "last_checked_at": "2026-12-29T11:40:28Z",
+   "last_success_at": "2026-12-29T11:40:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2586,8 +2642,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T11:21:51Z",
-   "last_success_at": "2026-12-29T11:21:51Z",
+   "last_checked_at": "2026-12-29T11:36:54Z",
+   "last_success_at": "2026-12-29T11:36:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2604,8 +2660,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T11:21:49Z",
-   "last_success_at": "2026-12-29T11:21:49Z",
+   "last_checked_at": "2026-12-29T11:36:51Z",
+   "last_success_at": "2026-12-29T11:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2613,8 +2669,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T11:21:50Z",
-   "last_success_at": "2026-12-29T11:21:50Z",
+   "last_checked_at": "2026-12-29T11:36:53Z",
+   "last_success_at": "2026-12-29T11:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2622,8 +2678,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T11:21:41Z",
-   "last_success_at": "2026-12-29T11:21:41Z",
+   "last_checked_at": "2026-12-29T11:36:44Z",
+   "last_success_at": "2026-12-29T11:36:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2631,8 +2687,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T11:00:56Z",
-   "last_success_at": "2026-12-29T11:00:56Z",
+   "last_checked_at": "2026-12-29T11:30:56Z",
+   "last_success_at": "2026-12-29T11:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2640,8 +2696,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T11:26:10Z",
-   "last_success_at": "2026-12-29T11:26:10Z",
+   "last_checked_at": "2026-12-29T11:40:29Z",
+   "last_success_at": "2026-12-29T11:40:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2658,8 +2714,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T11:26:11Z",
-   "last_success_at": "2026-12-29T11:26:11Z",
+   "last_checked_at": "2026-12-29T11:40:31Z",
+   "last_success_at": "2026-12-29T11:40:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -2667,8 +2723,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T11:26:11Z",
-   "last_success_at": "2026-12-29T11:26:11Z",
+   "last_checked_at": "2026-12-29T11:40:30Z",
+   "last_success_at": "2026-12-29T11:40:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -2704,7 +2760,7 @@
    "source_id": "GL-GDELT",
    "runs": 70,
    "failed": 1,
-   "new_items": 96
+   "new_items": 100
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -2738,19 +2794,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 70,
+   "runs": 71,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 70,
+   "runs": 71,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 70,
+   "runs": 71,
    "failed": 0,
    "new_items": 0
   }
@@ -2762,7 +2818,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 96
+   "n": 100
   }
  ],
  "new_fr_24h": 8,
