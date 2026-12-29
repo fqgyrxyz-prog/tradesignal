@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-29T11:11:37Z",
+ "generated_at": "2026-12-29T11:26:18Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "d5920989df8df38ab03d70514c5b61ac96541f21",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Cuba Nickel Mine Halts After US Sanctions",
+   "body": null,
+   "url": "https://riotimesonline.com/cuba-cobalt-nickel-us-sanctions-minerals",
+   "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-29T10:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "8855bb1fb5a9f5f2b600200e17c5517097bf29a6",
    "doc_kind": "news",
@@ -309,19 +322,6 @@
    "body": null,
    "url": "https://oann.com/newsroom/trump-declines-to-sign-unnecessary-chip-bill-citing-tariffs-and-existing-authority",
    "extra": "{\"domain\":\"oann.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2026-12-28T02:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "6242b32446f3b8c5098a01dce8962bd02e8cd01c",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
-   "body": null,
-   "url": "https://asiabulletin.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
-   "extra": "{\"domain\":\"asiabulletin.com\",\"sourcecountry\":\"China\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-28T02:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
