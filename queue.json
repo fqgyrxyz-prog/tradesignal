@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-29T12:42:09Z",
+ "generated_at": "2026-12-29T13:11:53Z",
  "fr": [],
  "items": [
+  {
+   "item_id": "8288f9666c6b0f3ec7069f0f78d86b7a2d4ce48a",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Congress overrode Trump on Epstein . Are Canada tariffs next ?",
+   "body": null,
+   "url": "https://nationalpost.com/news/congress-overrode-trump-on-epstein-it-doesnt-mean-canadian-tariffs-are-next",
+   "extra": "{\"domain\":\"nationalpost.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2026-12-29T12:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "239405daff3441333f74fc87ff2bfaddd77688a3",
    "doc_kind": "news",
@@ -310,19 +323,6 @@
    "url": "https://dailyadvance.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_bc068a94-db5b-5a9a-a86c-ac48ba9f7a49.html",
    "extra": "{\"domain\":\"dailyadvance.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T04:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "ece10225927c6ca2273b6e3b0eb3d3df33794fc7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says chips export control bill can become law , but he wont sign it",
-   "body": null,
-   "url": "https://cinaradio.com/2026/12/27/trump-says-chips-export-control-bill-can-become-law-but-he-wont-sign-it",
-   "extra": "{\"domain\":\"cinaradio.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T03:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
