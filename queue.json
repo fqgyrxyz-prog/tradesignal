@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:43:55Z",
+ "generated_at": "2026-12-29T19:12:38Z",
  "fr": [
   {
    "document_number": "2026-26497",
@@ -164,6 +164,19 @@
    "title_zh": "CSMS #70774246：农业销售处提供指引份销售订单,进口Kiwifruit文件",
    "abstract_zh": "农业部(USDA)农业营销服务处(AMS)正在通知这一贸易,由于对加利福尼亚kiwifruit的质量要求中止,在2026年12月31日年,进口kiwifruit将获准进入美国商业,但不符合USDA AMS营销令(MO)的进口要求。东部标准时间2026年12月31日,美国。",
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "a04d5a3752e3bcf19c8688d52b390c0301f870a9",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump Allows Export Controls Modernization Act to Advance as New AI Chip Export Restrictions Target China",
+   "body": null,
+   "url": "https://itechpost.com/articles/238171/20261229/trump-allows-export-controls-modernization-act-advance-new-ai-chip-export-restrictions-target.htm",
+   "extra": "{\"domain\":\"itechpost.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-29T18:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "d40dde1f6249b8e0c74b35ffbf1b4c4e50b5bc8f",
@@ -476,19 +489,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "b29bfc22dea02885dde49d61f9764018a5f3b309",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
-   "body": null,
-   "url": "https://163.com/news/article/LF7O0PGU00019K82.html",
-   "extra": "{\"domain\":\"163.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-28T05:00:00Z",
-   "title_zh": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
-   "abstract_zh": null,
-   "zh_method": "rule"
   }
  ]
 }

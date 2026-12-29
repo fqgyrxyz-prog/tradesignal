@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-29T18:43:56Z",
+ "generated_at": "2026-12-29T19:12:39Z",
  "recent_items_72h": [
+  {
+   "item_id": "a04d5a3752e3bcf19c8688d52b390c0301f870a9",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump Allows Export Controls Modernization Act to Advance as New AI Chip Export Restrictions Target China",
+   "url": "https://itechpost.com/articles/238171/20261229/trump-allows-export-controls-modernization-act-advance-new-ai-chip-export-restrictions-target.htm",
+   "published_at": "2026-12-29T18:30:00Z",
+   "first_seen_at": "2026-12-29T19:12:28Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "1d24ca7dd3e14f11d4c402231562566efed62a81",
    "source_id": "GL-GDELT",
@@ -3117,17 +3131,17 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T18:43:42Z",
-   "last_success_at": "2026-12-29T18:16:02Z",
-   "consecutive_failures": 1,
+   "last_checked_at": "2026-12-29T19:12:28Z",
+   "last_success_at": "2026-12-29T19:12:28Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T18:37:30Z",
-   "last_success_at": "2026-12-29T18:37:30Z",
+   "last_checked_at": "2026-12-29T19:06:54Z",
+   "last_success_at": "2026-12-29T19:06:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3144,8 +3158,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T18:37:27Z",
-   "last_success_at": "2026-12-29T18:37:27Z",
+   "last_checked_at": "2026-12-29T19:06:51Z",
+   "last_success_at": "2026-12-29T19:06:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3153,8 +3167,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T18:37:29Z",
-   "last_success_at": "2026-12-29T18:37:29Z",
+   "last_checked_at": "2026-12-29T19:06:53Z",
+   "last_success_at": "2026-12-29T19:06:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3162,8 +3176,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T18:37:19Z",
-   "last_success_at": "2026-12-29T18:37:19Z",
+   "last_checked_at": "2026-12-29T19:06:43Z",
+   "last_success_at": "2026-12-29T19:06:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3171,8 +3185,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T18:30:56Z",
-   "last_success_at": "2026-12-29T18:30:56Z",
+   "last_checked_at": "2026-12-29T19:00:55Z",
+   "last_success_at": "2026-12-29T19:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3180,8 +3194,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T18:43:43Z",
-   "last_success_at": "2026-12-29T18:43:43Z",
+   "last_checked_at": "2026-12-29T19:12:29Z",
+   "last_success_at": "2026-12-29T19:12:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3198,8 +3212,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T18:43:45Z",
-   "last_success_at": "2026-12-29T18:43:45Z",
+   "last_checked_at": "2026-12-29T19:12:31Z",
+   "last_success_at": "2026-12-29T19:12:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3207,8 +3221,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-29T18:43:44Z",
-   "last_success_at": "2026-12-29T18:43:44Z",
+   "last_checked_at": "2026-12-29T19:12:30Z",
+   "last_success_at": "2026-12-29T19:12:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -3248,31 +3262,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 70,
+   "runs": 69,
    "failed": 2,
-   "new_items": 95
+   "new_items": 92
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
-   "new_items": 4
+   "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 70,
+   "runs": 69,
    "failed": 3,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
@@ -3284,19 +3298,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 70,
+   "runs": 69,
    "failed": 0,
    "new_items": 0
   }
@@ -3304,11 +3318,11 @@
  "new_items_24h": [
   {
    "doc_kind": "csms",
-   "n": 4
+   "n": 3
   },
   {
    "doc_kind": "news",
-   "n": 95
+   "n": 92
   }
  ],
  "new_fr_24h": 10,
@@ -3316,7 +3330,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 50
+   "n": 51
   }
  ],
  "zh_fr_7d_by_method": [
