@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:12:04Z",
+ "generated_at": "2026-12-29T00:18:51Z",
  "fr": [
   {
    "document_number": "2026-26370",
@@ -170,6 +170,32 @@
    "title_zh": "CSMS #70767290：所需行动:电子CBP门户开放2027 报关行",
    "abstract_zh": null,
    "zh_method": "mt:opus-mt-en-zh"
+  },
+  {
+   "item_id": "36fc6a409c7cc0bf1779241dfd15d89abc08a315",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US Trade Policy Set to Reshape Shipping Outlook in Early 2027 | Hellenic Shipping News Worldwide",
+   "body": null,
+   "url": "https://hellenicshippingnews.com/us-trade-policy-set-to-reshape-shipping-outlook-in-early-2027",
+   "extra": "{\"domain\":\"hellenicshippingnews.com\",\"sourcecountry\":\"China\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-28T23:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b8e1b4c8f83e8e49a6cbed5bd87c158911e1c0e4",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "川普关税副作用浮现 欧洲筑贸易高墙挡美企财路",
+   "body": null,
+   "url": "https://wenxuecity.com/radio/post.php?act=post_view&postid=160294&userid=2638",
+   "extra": "{\"domain\":\"wenxuecity.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-28T23:00:00Z",
+   "title_zh": "川普关税副作用浮现 欧洲筑贸易高墙挡美企财路",
+   "abstract_zh": null,
+   "zh_method": "rule"
   },
   {
    "item_id": "57a24a7072dd0947db6698c76b048d4d763226e7",
@@ -466,32 +492,6 @@
    "url": "https://euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
    "extra": "{\"domain\":\"euronews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
    "seen": "2026-12-28T07:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "520cd5fdd99946486bfc2c60a789f0c6309236d0",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
-   "body": null,
-   "url": "https://russiaherald.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
-   "extra": "{\"domain\":\"russiaherald.com\",\"sourcecountry\":\"Russia\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\"]}",
-   "seen": "2026-12-28T07:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "872d4bee0770d41c91fabe7c0dc0eb7e4a03cc56",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump tariffs on Canadian and Mexican autos have failed to shift production to the U . S .",
-   "body": null,
-   "url": "https://theglobeandmail.com/business/commentary/article-trump-tariffs-canadian-mexican-autos-failed-to-shift-production-to-us",
-   "extra": "{\"domain\":\"theglobeandmail.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2026-12-28T06:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
