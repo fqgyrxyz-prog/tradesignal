@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:39:44Z",
+ "generated_at": "2026-12-30T01:02:04Z",
  "fr": [
   {
    "document_number": "2026-26497",
@@ -188,6 +188,19 @@
    "title_zh": "国际贸易法院判决 Slip Op. 26-159：JA Solar Vietnam Co. Ltd. 诉 美国",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "700ba2768be63720a9fa1d67bd6213689bc4fa95",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US - China Trade War : दवाओं और पावर ट्रांसफार्मर से अमेरिका को झटका दे सकता है चीन CGKhabar",
+   "body": null,
+   "url": "https://cgkhabar.com/news/battle-beyond-rare-earths-china-could-exert-pressure-on-us-via-medicines-and-power-transformers-20261230",
+   "extra": "{\"domain\":\"cgkhabar.com\",\"sourcecountry\":\"India\",\"language\":\"Hindi\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-30T00:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "d7480ad40afc52d81366194dbe0c9fc7d4ab2f20",
@@ -500,19 +513,6 @@
    "title_zh": "比亚迪呼吁美国加入竞争 ： 靠关税保护 、 玩政治把戏 ， 永远不会让你变得强大",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "5b525edeca6914256e2ace7aafae83e41ccb33a3",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it will become law without him",
-   "body": null,
-   "url": "https://newindianexpress.com/world/2026/Dec/28/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
-   "extra": "{\"domain\":\"newindianexpress.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T06:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ]
 }
