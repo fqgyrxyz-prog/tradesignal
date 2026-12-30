@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:11:57Z",
+ "generated_at": "2026-12-30T07:40:13Z",
  "fr": [],
  "items": [
   {
@@ -13,6 +13,19 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "9d14ac58ad70f8d420f1b67c8ea6b910b73d38fc",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "India - US trade deal : The fine print behind the opportunities",
+   "body": null,
+   "url": "https://livemint.com/opinion/online-views/india-us-trade-deal-17-percent-tariff-mission-500-11798603663803.html",
+   "extra": "{\"domain\":\"livemint.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-30T07:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "700ba2768be63720a9fa1d67bd6213689bc4fa95",
@@ -321,19 +334,6 @@
    "body": null,
    "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-ll-let-export-control-bill-become-law-without-his-signature",
    "extra": "{\"domain\":\"asia.nikkei.com\",\"sourcecountry\":\"Japan\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-27T23:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "a0d1d081c924e18db3355e81e600e55eaf0ea995",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump wont sign chips export control bill",
-   "body": null,
-   "url": "https://wbaltv.com/article/trump-chips-export-control-bill-china/74799377",
-   "extra": "{\"domain\":\"wbaltv.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-27T23:15:00Z",
    "title_zh": null,
    "abstract_zh": null,

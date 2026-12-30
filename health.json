@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-30T07:11:57Z",
+ "generated_at": "2026-12-30T07:40:14Z",
  "recent_items_72h": [
+  {
+   "item_id": "c5573e9b31bd2ca4807128f1582b897f628fe960",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利 ？_ 龙华网 _ 百万龙华人的网上家园",
+   "url": "https://ilonghua.sznews.com/content/2026-12/30/content_32243294.htm",
+   "published_at": "2026-12-30T07:00:00Z",
+   "first_seen_at": "2026-12-30T07:40:03Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "f829cc42db4f898dd715797113b02960b45a5160",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "HIPG refutes misleading tariff comparison in international media report – Lanka Business Online",
+   "url": "https://lankabusinessonline.com/2026/12/30/hipg-refutes-misleading-tariff-comparison-in-international-media-report",
+   "published_at": "2026-12-30T07:00:00Z",
+   "first_seen_at": "2026-12-30T07:40:03Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "7eb8232a43e7d3b39114012f3ddae384fee2f75c",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "我国将调整部分商品关税 ， 这些方面惠及产业和居民 _ 广州日报大洋网",
+   "url": "https://news.dayoo.com/finance/202612/30/171077_55037922.htm",
+   "published_at": "2026-12-30T06:45:00Z",
+   "first_seen_at": "2026-12-30T07:40:03Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "9d14ac58ad70f8d420f1b67c8ea6b910b73d38fc",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India - US trade deal : The fine print behind the opportunities",
+   "url": "https://livemint.com/opinion/online-views/india-us-trade-deal-17-percent-tariff-mission-500-11798603663803.html",
+   "published_at": "2026-12-30T07:15:00Z",
+   "first_seen_at": "2026-12-30T07:40:03Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "3dfeea99e09ee598a0aa0b91924041deafe13e90",
    "source_id": "GL-GDELT",
@@ -3579,8 +3635,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T07:11:45Z",
-   "last_success_at": "2026-12-30T07:11:45Z",
+   "last_checked_at": "2026-12-30T07:40:03Z",
+   "last_success_at": "2026-12-30T07:40:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3588,8 +3644,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T07:07:04Z",
-   "last_success_at": "2026-12-30T07:07:04Z",
+   "last_checked_at": "2026-12-30T07:37:03Z",
+   "last_success_at": "2026-12-30T07:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3606,8 +3662,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T07:07:02Z",
-   "last_success_at": "2026-12-30T07:07:02Z",
+   "last_checked_at": "2026-12-30T07:37:01Z",
+   "last_success_at": "2026-12-30T07:37:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3615,8 +3671,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T07:07:04Z",
-   "last_success_at": "2026-12-30T07:07:04Z",
+   "last_checked_at": "2026-12-30T07:37:02Z",
+   "last_success_at": "2026-12-30T07:37:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3624,8 +3680,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T07:06:53Z",
-   "last_success_at": "2026-12-30T07:06:53Z",
+   "last_checked_at": "2026-12-30T07:36:53Z",
+   "last_success_at": "2026-12-30T07:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3633,8 +3689,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T07:00:56Z",
-   "last_success_at": "2026-12-30T07:00:56Z",
+   "last_checked_at": "2026-12-30T07:30:56Z",
+   "last_success_at": "2026-12-30T07:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3642,8 +3698,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T07:11:46Z",
-   "last_success_at": "2026-12-30T07:11:46Z",
+   "last_checked_at": "2026-12-30T07:40:04Z",
+   "last_success_at": "2026-12-30T07:40:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3660,8 +3716,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T07:11:47Z",
-   "last_success_at": "2026-12-30T07:11:47Z",
+   "last_checked_at": "2026-12-30T07:40:05Z",
+   "last_success_at": "2026-12-30T07:40:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3669,8 +3725,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T07:11:47Z",
-   "last_success_at": "2026-12-30T07:11:47Z",
+   "last_checked_at": "2026-12-30T07:40:05Z",
+   "last_success_at": "2026-12-30T07:40:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -3699,42 +3755,36 @@
    "started_at": "2026-12-29T10:37:05Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "GL-GDELT",
-   "started_at": "2026-12-29T07:14:42Z",
-   "error_type": "ValueError",
-   "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 74,
-   "failed": 2,
-   "new_items": 77
+   "runs": 73,
+   "failed": 1,
+   "new_items": 81
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 74,
+   "runs": 73,
    "failed": 3,
    "new_items": 2
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
@@ -3746,19 +3796,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 75,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 75,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 75,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   }
@@ -3778,7 +3828,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 79
+   "n": 81
   }
  ],
  "new_fr_24h": 10,
@@ -3786,7 +3836,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 34
+   "n": 35
   }
  ],
  "zh_fr_7d_by_method": [
