@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:43:26Z",
+ "generated_at": "2026-12-30T11:49:35Z",
  "fr": [],
  "items": [
   {
@@ -13,6 +13,19 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "b8206124828c8e018b655dc0b0bdf60ae4bb9ca7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "American Cement Association lobbies for increased cement import tariffs - Cement Sector News",
+   "body": null,
+   "url": "https://globalcement.com/news/21645-american-cement-association-lobbies-for-increased-cement-import-tariffs",
+   "extra": "{\"domain\":\"globalcement.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-30T11:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "be63e8b3bd6885975dc8c05727d1ef6ebbff3a3c",
@@ -322,19 +335,6 @@
    "url": "https://therightscoop.com/breaking-trump-says-he-wont-sign-export-controls-act",
    "extra": "{\"domain\":\"therightscoop.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
    "seen": "2026-12-28T00:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "dfcbc21c50b4383b7380ef400bca4a006bc388bb",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill",
-   "body": null,
-   "url": "https://wdbo.com/news/politics/trump-says-he-wont/RIV6NGLWIA2MPKM4A5IIX7PPPI",
-   "extra": "{\"domain\":\"wdbo.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\"]}",
-   "seen": "2026-12-27T23:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
