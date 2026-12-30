@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-30T20:40:57Z",
+ "generated_at": "2026-12-30T20:47:41Z",
  "recent_items_72h": [
+  {
+   "item_id": "27d26cd05f207dab0310e972ea849d7d3ce07cf2",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Editorial : It time for lawmakers to reclaim their power over tariffs",
+   "url": "https://citizensvoice.com/2026/12/30/editorial-its-time-for-lawmakers-to-reclaim-their-power-over-tariffs",
+   "published_at": "2026-12-30T20:15:00Z",
+   "first_seen_at": "2026-12-30T20:47:30Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "1781635fcdbc92940c47005145f2e618b17d2f9d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Guatemala Allows Duty - Free Corn and Rice",
+   "url": "https://riotimesonline.com/guatemala-allows-duty-free-corn-and-rice-2027",
+   "published_at": "2026-12-30T20:00:00Z",
+   "first_seen_at": "2026-12-30T20:47:30Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "4972cdf8df09386343686722c27698c6faf2c6e8",
    "source_id": "GL-GDELT",
@@ -3768,20 +3796,6 @@
    "zh_method": "editor"
   },
   {
-   "item_id": "ac944cfb209bc5b6b14cbc7ace568cda499354d1",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "美联储研报 ： 仅16 % 企业将关税退税让利消费者 - CFi . CN 中财网",
-   "url": "https://cfi.net.cn/p20261228000017.html",
-   "published_at": "2026-12-27T20:30:00Z",
-   "first_seen_at": "2026-12-27T20:41:15Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
    "item_id": "d456605626726e44d37661e6fe1dd3e062e2e75b",
    "source_id": "US-ITC-FR",
    "doc_kind": "itc_case",
@@ -4165,8 +4179,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T20:40:45Z",
-   "last_success_at": "2026-12-30T20:40:45Z",
+   "last_checked_at": "2026-12-30T20:47:30Z",
+   "last_success_at": "2026-12-30T20:47:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4174,8 +4188,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T20:37:03Z",
-   "last_success_at": "2026-12-30T20:37:03Z",
+   "last_checked_at": "2026-12-30T20:42:26Z",
+   "last_success_at": "2026-12-30T20:42:26Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4192,8 +4206,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T20:37:00Z",
-   "last_success_at": "2026-12-30T20:37:00Z",
+   "last_checked_at": "2026-12-30T20:42:23Z",
+   "last_success_at": "2026-12-30T20:42:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4201,8 +4215,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T20:37:02Z",
-   "last_success_at": "2026-12-30T20:37:02Z",
+   "last_checked_at": "2026-12-30T20:42:25Z",
+   "last_success_at": "2026-12-30T20:42:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4210,8 +4224,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T20:36:52Z",
-   "last_success_at": "2026-12-30T20:36:52Z",
+   "last_checked_at": "2026-12-30T20:42:15Z",
+   "last_success_at": "2026-12-30T20:42:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4228,8 +4242,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T20:40:46Z",
-   "last_success_at": "2026-12-30T20:40:46Z",
+   "last_checked_at": "2026-12-30T20:47:30Z",
+   "last_success_at": "2026-12-30T20:47:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4246,8 +4260,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T20:40:48Z",
-   "last_success_at": "2026-12-30T20:40:48Z",
+   "last_checked_at": "2026-12-30T20:47:32Z",
+   "last_success_at": "2026-12-30T20:47:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4255,8 +4269,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T20:40:47Z",
-   "last_success_at": "2026-12-30T20:40:47Z",
+   "last_checked_at": "2026-12-30T20:47:31Z",
+   "last_success_at": "2026-12-30T20:47:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4290,31 +4304,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 73,
+   "runs": 74,
    "failed": 3,
-   "new_items": 64
+   "new_items": 66
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 7
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 73,
+   "runs": 74,
    "failed": 1,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
@@ -4354,7 +4368,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 69
+   "n": 66
   }
  ],
  "new_fr_24h": 3,
