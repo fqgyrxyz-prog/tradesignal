@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:11:43Z",
+ "generated_at": "2026-12-30T14:42:54Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -59,6 +59,19 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "6e0ec3e32279cb072be3a4d1ba47f6150b3f19ee",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Over 1 , 000 small businesses ask new Democrat - led Congress for tariff relief",
+   "body": null,
+   "url": "https://ypradio.org/2026-12-30/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
+   "extra": "{\"domain\":\"ypradio.org\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-30T14:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "6dde1aee6713f230dc580b3f9dd4fbfebc565401",
@@ -368,19 +381,6 @@
    "url": "https://wdsu.com/article/trump-chips-export-control-bill-china/74799377",
    "extra": "{\"domain\":\"wdsu.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T00:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "16f7fa50e15c393a54c72c3ac7f261c47703ee46",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it will become law without him",
-   "body": null,
-   "url": "https://idahostatejournal.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_71095872-932a-539c-8f48-bdb8ca57b2da.html",
-   "extra": "{\"domain\":\"idahostatejournal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T00:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
