@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:53:39Z",
+ "generated_at": "2026-12-30T03:11:50Z",
  "recent_items_72h": [
   {
    "item_id": "432759a888cba3830923f1ebd4cfea371f45e28d",
@@ -3222,20 +3222,6 @@
    "zh_method": null
   },
   {
-   "item_id": "df198e2ca1669cd4bf92c6115942687409d27bc3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "下周外盘看点丨美联储公布最新会议纪要 ， 美国加拿大贸易战要升级 ？",
-   "url": "https://yicai.com/news/103508267.html",
-   "published_at": "2026-12-27T03:00:00Z",
-   "first_seen_at": "2026-12-27T03:11:11Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "下周外盘看点丨美联储公布最新会议纪要 ， 美国加拿大贸易战要升级 ？",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
    "item_id": "d456605626726e44d37661e6fe1dd3e062e2e75b",
    "source_id": "US-ITC-FR",
    "doc_kind": "itc_case",
@@ -3523,8 +3509,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T02:53:26Z",
-   "last_success_at": "2026-12-30T02:53:26Z",
+   "last_checked_at": "2026-12-30T03:11:38Z",
+   "last_success_at": "2026-12-30T03:11:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3532,8 +3518,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T02:48:23Z",
-   "last_success_at": "2026-12-30T02:48:23Z",
+   "last_checked_at": "2026-12-30T03:07:09Z",
+   "last_success_at": "2026-12-30T03:07:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3550,8 +3536,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T02:48:20Z",
-   "last_success_at": "2026-12-30T02:48:20Z",
+   "last_checked_at": "2026-12-30T03:07:06Z",
+   "last_success_at": "2026-12-30T03:07:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3559,8 +3545,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T02:48:22Z",
-   "last_success_at": "2026-12-30T02:48:22Z",
+   "last_checked_at": "2026-12-30T03:07:08Z",
+   "last_success_at": "2026-12-30T03:07:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3568,8 +3554,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T02:48:13Z",
-   "last_success_at": "2026-12-30T02:48:13Z",
+   "last_checked_at": "2026-12-30T03:06:57Z",
+   "last_success_at": "2026-12-30T03:06:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3577,8 +3563,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T02:30:56Z",
-   "last_success_at": "2026-12-30T02:30:56Z",
+   "last_checked_at": "2026-12-30T03:00:56Z",
+   "last_success_at": "2026-12-30T03:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3586,8 +3572,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T02:53:27Z",
-   "last_success_at": "2026-12-30T02:53:27Z",
+   "last_checked_at": "2026-12-30T03:11:39Z",
+   "last_success_at": "2026-12-30T03:11:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3604,8 +3590,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T02:53:29Z",
-   "last_success_at": "2026-12-30T02:53:29Z",
+   "last_checked_at": "2026-12-30T03:11:40Z",
+   "last_success_at": "2026-12-30T03:11:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3613,8 +3599,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T02:53:28Z",
-   "last_success_at": "2026-12-30T02:53:28Z",
+   "last_checked_at": "2026-12-30T03:11:40Z",
+   "last_success_at": "2026-12-30T03:11:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -3684,19 +3670,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   }
