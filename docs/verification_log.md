@@ -1,4 +1,20 @@
-# 人工核对记录（解析结果 vs. 原文）
+# Manual verification log (parser results vs. originals) | 人工核对记录（解析结果 vs. 原文）
+
+[English](#english) · [中文](#中文)
+
+## English
+
+Used to judge how accurate the rules are. Each entry records the document, the system result, the conclusion of the check, and who checked it and when. When an entry is found to be wrong, the rule is corrected and the version that fixed it is noted here.
+
+| FR Doc. No. | Document | System result (parser version) | Conclusion | Checked by | Action |
+| --- | --- | --- | --- | --- | --- |
+| 2026-25318 | USITC 337, liquid crystal glass substrates | section_337:final (v1) | Correct | Victor, 2026-12-14 | — |
+| 2026-25398 | Forged steel fittings (India, Korea), USITC | sunset:order (v1) | Proceeding correct (sunset review); phase wrong, it is not an "order" | Victor, 2026-12-14 | v2: "order" is now tested last; added the phases "scheduling" and "continuation" |
+| 2026-25398 | Same as above | sunset:scheduling (v2) | Proceeding correct; phase still wrong. The original title is "…; Determinations" (sunset review determinations); USITC determination notices have no SUMMARY section, so v2 read into the BACKGROUND paragraph | Victor, 2026-12-14 | v3: added AGENCY/ACTION/BACKGROUND/"On the basis of the record" as points where the header ends; added the phase "determination"; "(Review)" is recognized as a sunset review; this header was added to the test samples |
+| 2026-25373 | Oil country tubular goods from Mexico, ITA | admin_review:amended (v2) | Correct: the title says Amended Final Results | Victor, 2026-12-14 | v3: the phase is now split into "amended final / amended preliminary"; added to the tests |
+| 2026-25277 | Plastic balloons (China), antidumping, ITA | investigation:initiation (v2) | Not checked | — | v1 failed to label it as an "investigation"; corrected in v2 |
+
+## 中文
 
 用于判断规则准确度。每条记录：文件、系统结果、核对结论、核对人与日期。核对出错的条目，修正规则后在此注明处理的版本。
 

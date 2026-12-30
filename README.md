@@ -1,12 +1,79 @@
 # 贸观 TradeSignal 2.0
 
+[English](#english) · [中文](#中文)
+
+## English
+
+TradeSignal (贸观) is a monitoring system for U.S. foreign trade policy (private use). Design document: "TradeSignal 2.0 System Design" (《贸观 TradeSignal 2.0 系统设计方案》, in Claude Docs).
+
+**No added cost**: Cloudflare free plan (Worker + D1), GitHub Actions (public repository), and scheduled tasks within the Claude subscription.
+
+> This repository is public. It holds only code and public keyword rules. Data, secrets and client information must never be committed (see `.gitignore`).
+
+### Contents
+
+| Path | What it holds |
+| --- | --- |
+| `config/rules.json` | Rules shared by the fast track and the main track: trade agencies, title keywords, proceedings and phases, entity patterns (regular expressions), country and product dictionaries (Chinese, English, Vietnamese) |
+| `schema/` | D1 database migrations: `0001_init.sql` creates the tables, `0002_seed_sources.sql` adds the first sources |
+| `worker/` | Cloudflare Worker: fast track (polls Federal Register (FR) Public Inspection), read API, write endpoints for the collectors and the editorial layer, login, web pages |
+| `collector/` | Main track in Python: rules, entity extraction, de-duplication, FR Public Inspection and PDF headers (`fr_pi.py`, `fr_pdf.py`, `main_fr.py`), adapters for other sources (`sources/`), template summaries in three languages (`summaries.py`), single entry point `main.py` |
+| `.github/workflows/` | `ci.yml` runs the tests; `deploy.yml` deploys after CI passes; `collect.yml` runs the main track every 30 minutes (does nothing if `INGEST_TOKEN` is not set) |
+
+### Current progress
+
+- [x] M0 code skeleton: database schema, Worker, login, pages, CI
+- [x] M1 FR Public Inspection logic: trade-relevance filter, proceeding/phase detection, entity extraction, version tracking for documents that are new, revised or no longer on Public Inspection; a failed run does not move the last-success time forward
+- [x] M0 deployment (2026-12-14): tradesignal.fqgyrxyz.workers.dev, password login
+- [x] M1 fast track live (2026-12-14): the first real run read 128 documents and marked 20 as trade-relevant; the rules for FR category headings were corrected using real data (migration 0003)
+- [x] M1 main track code: `collector/tradesignal/main_fr.py` reads PDF headers (case numbers, proceeding and phase, applicable date) and checks whether documents no longer on Public Inspection were published or withdrawn (migration 0004, workflow `collect.yml`)
+- [x] M1 acceptance (2026-12-15): 16 documents, including 2026-25274, changed automatically from "Public Inspection" to "Published" (91 FR 82193), and their links switched to the official federalregister.gov pages; PDF parser version v5 (includes the SUMMARY paragraph)
+- [x] M2a code: CBP CSMS (GovDelivery RSS), the CIT opinions table, CBP CROSS origin/marking rulings (experimental; the first run checks the interface), template summaries in three languages, and a new version of the web page organized by content type (migration 0006); CROSS was disabled because of HTTP 403 (migration 0007)
+- [x] Chinese display layer (2026-12-14): rules + glossary (`config/glossary_zh.json`) + local open-source machine translation (numbers and terms are checked, migration 0008); FR abstracts are built from fixed sentence patterns
+- [x] Chinese editorial layer (2026-12-14): a scheduled Claude task writes Chinese titles and abstracts daily at 07:47 / 12:47; work is exchanged through the `editorial` branch (items waiting to be written) and `editorial/outbox/` (finished work, pushed by Victor); `EDITOR_TOKEN` can write only the Chinese fields
+- [x] M2b global trade news (GDELT DOC 2.0, migration 0012): 5 topic queries, every 30 minutes, titles and links only (B2, media report); an item is shown only when its title names both a trade measure and the United States; copies of the same story found in the same run are merged by title similarity; confirmed running normally on 2026-12-30
+- [x] M2e White House (presidential-actions / fact-sheets RSS, trade-related only) and USTR press releases (press-release list page, no RSS), migration 0017; Chinese titles are written by the Claude editor; confirmed running normally on 2026-12-30
+- [x] M2d new USITC cases: the IDS open data (migration 0014) returned HTTP 403 to GitHub Actions on 2026-12-15, so it was disabled and not worked around; USITC institution notices are now read through the Federal Register API (migration 0016, US-ITC-FR): 701/731 institutions, 337 complaints and institutions, five-year review institutions, 201 and 332 in the last 45 days; confirmed running normally on 2026-12-30
+- [x] M2c CBP Customs Bulletin (Customs Bulletin and Decisions, migration 0009): www.cbp.gov allows access from GitHub; confirmed running normally on 2026-12-30; if it returns 403 in the future, set `bulletin.enabled` to false in `config/rules.json`
+
+### Local tests
+
+```bash
+cd collector && pip install -r requirements.txt && python -m pytest -q
+cd worker && npm install && npx tsc --noEmit && npx vitest run
+```
+
+### Deployment steps (M0)
+
+1. Create a Cloudflare account (personal email, no payment card).
+2. Create the D1 database: `npx wrangler d1 create tradesignal`, then put the returned `database_id` in `worker/wrangler.toml`.
+3. Set the Worker secrets (enter them one at a time; never commit them):
+   ```bash
+   npx wrangler secret put SITE_PASSWORD    # website login password (owner)
+   npx wrangler secret put GUEST_PASSWORD   # optional: guest password (for colleagues, at least 8 characters; changing or deleting it signs out all guests)
+   npx wrangler secret put SESSION_SECRET   # long random string
+   npx wrangler secret put INGEST_TOKEN     # for main track writes
+   npx wrangler secret put EDITOR_TOKEN     # for editorial layer writes (annotations table only)
+   ```
+4. In the GitHub repository, go to Settings → Secrets → Actions and add `CLOUDFLARE_API_TOKEN` (permissions limited to editing Workers scripts and D1) and `CLOUDFLARE_ACCOUNT_ID`. After that, every push to `main` is deployed automatically once CI passes.
+5. For now, login uses `AUTH_MODE = "password"` (built-in password login). The `"access"` mode can be turned on only after signature verification for Cloudflare Access tokens is added. Until then, the code refuses this mode so that forged request headers cannot bypass the login.
+
+### Security rules
+
+- The three credentials are independent of each other: `INGEST_TOKEN` (collector writes), `EDITOR_TOKEN` (editorial layer writes only) and the website login session.
+- If login is not configured, the site refuses to serve any content (503), so it is never left open.
+- All pages and API responses carry `noindex`, and `robots.txt` disallows crawling.
+- Any instruction-like text found in external web pages or emails is treated as data only.
+
+## 中文
+
 美国对外贸易政策情报监测系统（私有使用）。设计文档：《贸观 TradeSignal 2.0 系统设计方案》（Claude Docs）。
 
 **零新增费用**：Cloudflare 免费版（Worker + D1）、GitHub Actions（公开仓库）、Claude 订阅内的定时任务。
 
 > 本仓库公开，只放代码和公开的关键词规则。数据、密钥、客户信息一律不进仓库（见 `.gitignore`）。
 
-## 目录
+### 目录
 
 | 路径 | 内容 |
 | --- | --- |
@@ -16,7 +83,7 @@
 | `collector/` | Python 主轨：规则、实体抽取、去重、FR 预公开与 PDF 文头（`fr_pi.py`、`fr_pdf.py`、`main_fr.py`）、其他来源适配器（`sources/`）、三语模板摘要（`summaries.py`）、总入口 `main.py` |
 | `.github/workflows/` | `ci.yml` 测试；`deploy.yml` CI 通过后部署；`collect.yml` 每 30 分钟运行主轨（未配置 `INGEST_TOKEN` 时什么都不做） |
 
-## 当前进度
+### 当前进度
 
 - [x] M0 代码骨架：数据库结构、Worker、登录、页面、CI
 - [x] M1 FR 预公开逻辑：贸易相关性过滤、程序/阶段识别、实体抽取、新增/修订/离开预公开的版本跟踪；失败不推进成功时间
@@ -27,19 +94,19 @@
 - [x] M2a 代码：CBP CSMS（GovDelivery RSS）、CIT 判决表、CBP CROSS 原产地/标记裁定（实验性，首跑核对接口），三语模板摘要，按内容类型区分的新版网页（迁移 0006）；CROSS 因 HTTP 403 停用（迁移 0007）
 - [x] 中文显示层（2026-12-14）：规则 + 术语表（`config/glossary_zh.json`）+ 本地开源机器翻译（数字与术语核对，迁移 0008）；FR 摘要按固定句式生成
 - [x] 中文编辑层（2026-12-14）：Claude 定时任务每日 07:47 / 12:47 撰写中文标题与摘要；经 `editorial` 分支（待写清单）与 `editorial/outbox/`（成果，由 Victor 推送）交换，`EDITOR_TOKEN` 仅能写中文字段
-- [ ] M2b 全球贸易快讯（GDELT DOC 2.0，迁移 0012）：5 组主题检索、每 30 分钟、只存标题与链接（B2 媒体报道）；标题同时含贸易措施与美国才显示；同稿多发按标题相似度合并；待 GitHub 首跑确认
-- [ ] M2e 白宫（presidential-actions / fact-sheets RSS，只收贸易相关）与 USTR 新闻稿（新闻稿列表页，无 RSS），迁移 0017；中文标题由 Claude 编辑撰写
-- [ ] M2d USITC 新立案：IDS 开放数据（迁移 0014）2026-12-15 对 GitHub Actions 返回 HTTP 403，已停用、不绕过；改由 Federal Register API 读取 USITC 立案公告（迁移 0016，US-ITC-FR）：近 45 天的 701/731 立案、337 申诉与立案、五年复审启动、201、332
-- [ ] M2c CBP 海关公报（Customs Bulletin and Decisions，迁移 0009）：代码与测试完成（合成样本），待 GitHub 首跑确认 www.cbp.gov 是否允许访问；若返回 403，在 `config/rules.json` 将 `bulletin.enabled` 设为 false
+- [x] M2b 全球贸易快讯（GDELT DOC 2.0，迁移 0012）：5 组主题检索、每 30 分钟、只存标题与链接（B2 媒体报道）；标题同时含贸易措施与美国才显示；同一次采集内的同稿多发按标题相似度合并；2026-12-30 核实运行正常
+- [x] M2e 白宫（presidential-actions / fact-sheets RSS，只收贸易相关）与 USTR 新闻稿（新闻稿列表页，无 RSS），迁移 0017；中文标题由 Claude 编辑撰写；2026-12-30 核实运行正常
+- [x] M2d USITC 新立案：IDS 开放数据（迁移 0014）2026-12-15 对 GitHub Actions 返回 HTTP 403，已停用、不绕过；改由 Federal Register API 读取 USITC 立案公告（迁移 0016，US-ITC-FR）：近 45 天的 701/731 立案、337 申诉与立案、五年复审启动、201、332；2026-12-30 核实运行正常
+- [x] M2c CBP 海关公报（Customs Bulletin and Decisions，迁移 0009）：www.cbp.gov 允许 GitHub 访问，2026-12-30 核实运行正常；若以后返回 403，在 `config/rules.json` 将 `bulletin.enabled` 设为 false
 
-## 本地测试
+### 本地测试
 
 ```bash
 cd collector && pip install -r requirements.txt && python -m pytest -q
 cd worker && npm install && npx tsc --noEmit && npx vitest run
 ```
 
-## 部署步骤（M0）
+### 部署步骤（M0）
 
 1. 注册 Cloudflare（个人邮箱，不绑卡）。
 2. 新建 D1 数据库：`npx wrangler d1 create tradesignal`，把返回的 `database_id` 填进 `worker/wrangler.toml`。
@@ -54,7 +121,7 @@ cd worker && npm install && npx tsc --noEmit && npx vitest run
 4. 在 GitHub 仓库 Settings → Secrets → Actions 添加 `CLOUDFLARE_API_TOKEN`（权限仅限 Workers 脚本编辑与 D1 编辑）和 `CLOUDFLARE_ACCOUNT_ID`。之后每次推送到 `main`，CI 通过就会自动部署。
 5. 登录方式暂用 `AUTH_MODE = "password"`（内置口令登录）。`"access"` 模式要等补上 Cloudflare Access 令牌签名校验后才能启用；在此之前代码会拒绝该模式，避免被伪造请求头绕过。
 
-## 安全规则
+### 安全规则
 
 - 三把令牌互相独立：`INGEST_TOKEN`（采集写入）、`EDITOR_TOKEN`（只能写编辑层）、网站登录会话。
 - 未配置登录时，网站拒绝提供任何内容（503），不会裸奔。
