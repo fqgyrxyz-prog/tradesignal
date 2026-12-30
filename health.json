@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-30T00:14:22Z",
+ "generated_at": "2026-12-30T00:39:45Z",
  "recent_items_72h": [
+  {
+   "item_id": "dcfde03b5066535b38f88ddf1cda7d8f85dc9f18",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "2027年1月1日起我国调整部分商品关税税率税目 关税调整从哪些方面惠及产业和居民",
+   "url": "https://baijiahao.baidu.com/s?id=1885956324278791814",
+   "published_at": "2026-12-30T00:15:00Z",
+   "first_seen_at": "2026-12-30T00:39:35Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "9924977b151444b8d46892bfa342ea838b009366",
    "source_id": "GL-GDELT",
@@ -3411,8 +3425,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T00:14:11Z",
-   "last_success_at": "2026-12-30T00:14:11Z",
+   "last_checked_at": "2026-12-30T00:39:35Z",
+   "last_success_at": "2026-12-30T00:39:35Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3420,8 +3434,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T00:09:33Z",
-   "last_success_at": "2026-12-30T00:09:33Z",
+   "last_checked_at": "2026-12-30T00:36:52Z",
+   "last_success_at": "2026-12-30T00:36:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3438,8 +3452,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T00:09:31Z",
-   "last_success_at": "2026-12-30T00:09:31Z",
+   "last_checked_at": "2026-12-30T00:36:48Z",
+   "last_success_at": "2026-12-30T00:36:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3447,8 +3461,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T00:09:32Z",
-   "last_success_at": "2026-12-30T00:09:32Z",
+   "last_checked_at": "2026-12-30T00:36:51Z",
+   "last_success_at": "2026-12-30T00:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3456,8 +3470,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T00:09:22Z",
-   "last_success_at": "2026-12-30T00:09:22Z",
+   "last_checked_at": "2026-12-30T00:36:41Z",
+   "last_success_at": "2026-12-30T00:36:41Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3465,8 +3479,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T00:00:56Z",
-   "last_success_at": "2026-12-30T00:00:56Z",
+   "last_checked_at": "2026-12-30T00:30:55Z",
+   "last_success_at": "2026-12-30T00:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3474,8 +3488,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T00:14:12Z",
-   "last_success_at": "2026-12-30T00:14:12Z",
+   "last_checked_at": "2026-12-30T00:39:36Z",
+   "last_success_at": "2026-12-30T00:39:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3492,8 +3506,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T00:14:13Z",
-   "last_success_at": "2026-12-30T00:14:13Z",
+   "last_checked_at": "2026-12-30T00:39:37Z",
+   "last_success_at": "2026-12-30T00:39:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3501,8 +3515,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T00:14:13Z",
-   "last_success_at": "2026-12-30T00:14:13Z",
+   "last_checked_at": "2026-12-30T00:39:37Z",
+   "last_success_at": "2026-12-30T00:39:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -3600,7 +3614,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 101
+   "n": 100
   }
  ],
  "new_fr_24h": 10,
