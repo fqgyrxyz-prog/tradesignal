@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:11:37Z",
+ "generated_at": "2026-12-30T19:43:07Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -143,6 +143,19 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "06eb789ccf1db8292120dfea7f45a90ffee5071f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Fedeli plans U . S . tariff blitz as Trump auto deadline looms",
+   "body": null,
+   "url": "https://ottawasun.com/news/canada/fedeli-u-s-tariff-blitz-auto-deadline-looms",
+   "extra": "{\"domain\":\"ottawasun.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-30T18:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "45b60655a6e8ce3ff39ce06523d6a91257c856d9",
@@ -451,19 +464,6 @@
    "body": null,
    "url": "https://wtae.com/article/trump-chips-export-control-bill-china/74799377",
    "extra": "{\"domain\":\"wtae.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7f81d61257d403f17c3a335513c6d9f665e062b7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it can become law without him",
-   "body": null,
-   "url": "https://wptf.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
-   "extra": "{\"domain\":\"wptf.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T01:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
