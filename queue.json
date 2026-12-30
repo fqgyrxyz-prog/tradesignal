@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:42:09Z",
+ "generated_at": "2026-12-30T09:53:03Z",
  "fr": [],
  "items": [
   {
@@ -13,6 +13,19 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "b9bffcb2c6b830d52e41d92e6a1902803e2e6866",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US trade probe puts Australian lamb exports at risk",
+   "body": null,
+   "url": "https://thescottishfarmer.co.uk/news/26829318.us-trade-probe-puts-australian-lamb-exports-risk",
+   "extra": "{\"domain\":\"thescottishfarmer.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-30T09:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "9d14ac58ad70f8d420f1b67c8ea6b910b73d38fc",
@@ -321,19 +334,6 @@
    "body": null,
    "url": "https://nbcnewyork.com/news/national-international/trump-will-not-sign-export-control-bill/6588961",
    "extra": "{\"domain\":\"nbcnewyork.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-27T23:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "fdc7ccc620f65cfcc564565ab1f03c9b24d09aff",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says hell let export control bill become law without his signature",
-   "body": null,
-   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-ll-let-export-control-bill-become-law-without-his-signature",
-   "extra": "{\"domain\":\"asia.nikkei.com\",\"sourcecountry\":\"Japan\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-27T23:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
