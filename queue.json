@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:01:57Z",
+ "generated_at": "2026-12-30T14:11:43Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -59,6 +59,32 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "6dde1aee6713f230dc580b3f9dd4fbfebc565401",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Cautious optimism that Trump will hold off on threatened Jan . 1 hike to 50 % tariffs",
+   "body": null,
+   "url": "https://niagarafallsreview.ca/news/canada/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_0dbf10c2-df89-5f6a-8b04-562a49f11523.html",
+   "extra": "{\"domain\":\"niagarafallsreview.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-30T13:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "6d9c58b54be4f0e54abfed7e81f0b23f7f5503a7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Canada is still paying for Trump failed trade war",
+   "body": null,
+   "url": "https://niagarafallsreview.ca/opinion/contributors/canada-is-still-paying-the-price-for-a-trump-trade-war-that-has-failed-to-deliver/article_2fd86729-bea8-53d5-921a-9fa3b24ecc14.html",
+   "extra": "{\"domain\":\"niagarafallsreview.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-30T13:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "b8206124828c8e018b655dc0b0bdf60ae4bb9ca7",
@@ -354,32 +380,6 @@
    "body": null,
    "url": "https://idahostatejournal.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_71095872-932a-539c-8f48-bdb8ca57b2da.html",
    "extra": "{\"domain\":\"idahostatejournal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T00:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "411ca7ac9137ececbf03ae4836d220ce8406762c",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Arab News | Trump says he wont sign chips export control bill but it can become law without him",
-   "body": null,
-   "url": "https://arabnews.com/world/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-3017990",
-   "extra": "{\"domain\":\"arabnews.com\",\"sourcecountry\":\"Saudi Arabia\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T00:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "c795b5ee0113a174e5cee9b1318e4825a6fe6734",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "BREAKING : Trump says he WONT sign Export Controls Act",
-   "body": null,
-   "url": "https://therightscoop.com/breaking-trump-says-he-wont-sign-export-controls-act",
-   "extra": "{\"domain\":\"therightscoop.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
    "seen": "2026-12-28T00:00:00Z",
    "title_zh": null,
    "abstract_zh": null,

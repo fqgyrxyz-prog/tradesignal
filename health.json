@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-30T14:01:57Z",
+ "generated_at": "2026-12-30T14:11:44Z",
  "recent_items_72h": [
+  {
+   "item_id": "6dde1aee6713f230dc580b3f9dd4fbfebc565401",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Cautious optimism that Trump will hold off on threatened Jan . 1 hike to 50 % tariffs",
+   "url": "https://niagarafallsreview.ca/news/canada/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_0dbf10c2-df89-5f6a-8b04-562a49f11523.html",
+   "published_at": "2026-12-30T13:45:00Z",
+   "first_seen_at": "2026-12-30T14:11:32Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "60172435b225e9751a627e7bd8d67a4971d20f00",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "No penalty in trade deal with U . S . if India doesnt purchase $500 billion worth of goods : Commerce Ministry",
+   "url": "https://thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
+   "published_at": "2026-12-30T13:45:00Z",
+   "first_seen_at": "2026-12-30T14:11:32Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "6d9c58b54be4f0e54abfed7e81f0b23f7f5503a7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Canada is still paying for Trump failed trade war",
+   "url": "https://niagarafallsreview.ca/opinion/contributors/canada-is-still-paying-the-price-for-a-trump-trade-war-that-has-failed-to-deliver/article_2fd86729-bea8-53d5-921a-9fa3b24ecc14.html",
+   "published_at": "2026-12-30T13:45:00Z",
+   "first_seen_at": "2026-12-30T14:11:32Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "11f353509a634b7949d2b43b94b250fc1efcca99",
    "source_id": "GL-GDELT",
@@ -3530,20 +3572,6 @@
    "zh_method": null
   },
   {
-   "item_id": "961fe303ea822ebde846f47e74299b76196cc702",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "中国零关税政策为最不发达国家拓展出口新空间",
-   "url": "https://news.cyol.com/gb/news/articles/2026-12/27/content_OV9g0dfGeq.html",
-   "published_at": "2026-12-27T13:30:00Z",
-   "first_seen_at": "2026-12-27T14:11:17Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
    "item_id": "d456605626726e44d37661e6fe1dd3e062e2e75b",
    "source_id": "US-ITC-FR",
    "doc_kind": "itc_case",
@@ -3927,8 +3955,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T14:01:43Z",
-   "last_success_at": "2026-12-30T14:01:43Z",
+   "last_checked_at": "2026-12-30T14:11:32Z",
+   "last_success_at": "2026-12-30T14:11:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3936,8 +3964,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T13:56:56Z",
-   "last_success_at": "2026-12-30T13:56:56Z",
+   "last_checked_at": "2026-12-30T14:07:09Z",
+   "last_success_at": "2026-12-30T14:07:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3954,8 +3982,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T13:56:54Z",
-   "last_success_at": "2026-12-30T13:56:54Z",
+   "last_checked_at": "2026-12-30T14:07:06Z",
+   "last_success_at": "2026-12-30T14:07:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3963,8 +3991,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T13:56:56Z",
-   "last_success_at": "2026-12-30T13:56:56Z",
+   "last_checked_at": "2026-12-30T14:07:08Z",
+   "last_success_at": "2026-12-30T14:07:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3972,8 +4000,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T13:56:45Z",
-   "last_success_at": "2026-12-30T13:56:45Z",
+   "last_checked_at": "2026-12-30T14:06:58Z",
+   "last_success_at": "2026-12-30T14:06:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3981,8 +4009,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T14:00:56Z",
-   "last_success_at": "2026-12-30T14:00:56Z",
+   "last_checked_at": "2026-12-30T14:10:56Z",
+   "last_success_at": "2026-12-30T14:10:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3990,8 +4018,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T14:01:44Z",
-   "last_success_at": "2026-12-30T14:01:44Z",
+   "last_checked_at": "2026-12-30T14:11:33Z",
+   "last_success_at": "2026-12-30T14:11:33Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4008,8 +4036,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T14:01:46Z",
-   "last_success_at": "2026-12-30T14:01:46Z",
+   "last_checked_at": "2026-12-30T14:11:34Z",
+   "last_success_at": "2026-12-30T14:11:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4017,8 +4045,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T14:01:45Z",
-   "last_success_at": "2026-12-30T14:01:45Z",
+   "last_checked_at": "2026-12-30T14:11:34Z",
+   "last_success_at": "2026-12-30T14:11:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4054,7 +4082,7 @@
    "source_id": "GL-GDELT",
    "runs": 74,
    "failed": 3,
-   "new_items": 75
+   "new_items": 77
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4088,19 +4116,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   }
@@ -4120,7 +4148,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 75
+   "n": 78
   }
  ],
  "new_fr_24h": 3,
@@ -4128,7 +4156,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 38
+   "n": 40
   }
  ],
  "zh_fr_7d_by_method": [
