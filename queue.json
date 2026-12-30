@@ -1,6 +1,52 @@
 {
- "generated_at": "2026-12-30T13:42:53Z",
- "fr": [],
+ "generated_at": "2026-12-30T14:01:57Z",
+ "fr": [
+  {
+   "document_number": "2026-26590",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Aluminum Lithographic Printing Plates from the People's Republic of China",
+   "subject": "Aluminum Lithographic Printing Plates from the People's Republic of China",
+   "agencies": "[\"International Trade Administration\"]",
+   "stage_detail": "admin_review:preliminary",
+   "case_numbers": "[\"C-570-157\"]",
+   "countries": "[\"CN\"]",
+   "abstract_en": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to FUJIFILM Printing Plate (China) Co., Ltd (FFPS), a producer of aluminum lithographic printing plates (printing plates) from the People’s Republic of China (China). The period of review (POR) is March 1, 2024, through December 31, 2024. Interested parties are invited to comment on these preliminary results.",
+   "title_zh": "来自中国的铝制平版印刷版",
+   "abstract_zh": "美国商务部初步认定，来自中国的铝制平版印刷版的生产商和出口商获得了可抵消补贴，复审期为2024年3月1日至2024年12月31日。欢迎利害关系方就上述结果提交评论。",
+   "zh_method": "rule",
+   "url": "https://public-inspection.federalregister.gov/2026-26590.pdf",
+   "seen": "2026-12-30T13:45:56Z"
+  },
+  {
+   "document_number": "2026-26608",
+   "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
+   "subject": "Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
+   "agencies": "[\"International Trade Commission\"]",
+   "stage_detail": "section_337:initiation",
+   "case_numbers": "[\"337-TA-1535\"]",
+   "countries": null,
+   "abstract_en": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 24, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Tower Semiconductor Ltd. of Migdal Haemek, Israel; Tower U.S. Holdings, Inc. of Newport Beach, California; Newport Fab, LLC d/b/a Tower Semiconductor Newport Beach of Newport Beach, California; and Tower Semiconductor San Antonio, Inc. of San Antonio, Texas. A supplement was filed on December 15, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain semiconductor devices, products containing same, and components thereof by reason of the infringement of certain claims of U.S. Patent No. 9,105,681 (“the ’681 patent”); U.S. Patent No. 8,598,713 (“the ’713 patent”); U.S. Patent No. 10,686,486 (“the ’486 patent”); U.S. Patent No. 10,325,907 (“the ’907 patent”); and U.S. Patent No. 10,319,716 (“the ’716 patent”). The complaint further alleges that an industry in the United States exists as required by the applicable Federal Statute.",
+   "title_zh": "某些半导体设备、含有相同材料的产品及其组成部分",
+   "abstract_zh": null,
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-26608.pdf",
+   "seen": "2026-12-30T13:45:56Z"
+  },
+  {
+   "document_number": "2026-26658",
+   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Strontium Chromate from France",
+   "subject": "Strontium Chromate from France",
+   "agencies": "[\"International Trade Administration\"]",
+   "stage_detail": "admin_review:preliminary",
+   "case_numbers": "[\"A-427-830\"]",
+   "countries": null,
+   "abstract_en": "The U.S. Department of Commerce (Commerce) preliminarily determines that Société Nouvelle des Couleurs Zinciques (SNCZ) did not make sales of strontium chromate from France in the United States at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. Interested parties are invited to comment on these preliminary results of review.",
+   "title_zh": "来自法国的铬（Strontium Chromate）",
+   "abstract_zh": "欢迎利害关系方就上述结果提交评论。",
+   "zh_method": "mt:opus-mt-en-zh",
+   "url": "https://public-inspection.federalregister.gov/2026-26658.pdf",
+   "seen": "2026-12-30T13:45:56Z"
+  }
+ ],
  "items": [
   {
    "item_id": "fa562ce91196e02dfc179e7020fc4367b0467875",
