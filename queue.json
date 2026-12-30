@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:12:30Z",
+ "generated_at": "2026-12-30T10:41:19Z",
  "fr": [],
  "items": [
   {
@@ -11,6 +11,32 @@
    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26370/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
    "seen": "2026-12-29",
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "be63e8b3bd6885975dc8c05727d1ef6ebbff3a3c",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Over 1 , 000 small businesses ask new Democrat - led Congress for tariff relief",
+   "body": null,
+   "url": "https://wnmufm.org/2026-12-30/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
+   "extra": "{\"domain\":\"wnmufm.org\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2026-12-30T10:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "7dc22a6d8d6e5329d54dd9708074bfc6d1f1dfdc",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "輝達RTX 5090經南韓流入深圳華強北 首爾憂遭美國制裁報復 | 全球財經 | 全球",
+   "body": null,
+   "url": "https://udn.com/news/story/6811/9971430",
+   "extra": "{\"domain\":\"udn.com\",\"sourcecountry\":\"Taiwan\",\"language\":\"Chinese\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-30T10:15:00Z",
+   "title_zh": "輝達RTX 5090經南韓流入深圳華強北 首爾憂遭美國制裁報復 | 全球財經 | 全球",
    "abstract_zh": null,
    "zh_method": "rule"
   },
@@ -308,32 +334,6 @@
    "body": null,
    "url": "https://wdbo.com/news/politics/trump-says-he-wont/RIV6NGLWIA2MPKM4A5IIX7PPPI",
    "extra": "{\"domain\":\"wdbo.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\"]}",
-   "seen": "2026-12-27T23:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "920ec6b3e1470afcdc6710e8739b0636e692597f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it can become law without him",
-   "body": null,
-   "url": "https://bozemandailychronicle.com/wire/business/trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law/article_2082de5a-692c-5c7c-9d43-c48243aeb5bb.html",
-   "extra": "{\"domain\":\"bozemandailychronicle.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-27T23:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "0743ea1937f80b02143ef255364245e46c5bbb2f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he will not sign new export control bill – NBC New York",
-   "body": null,
-   "url": "https://nbcnewyork.com/news/national-international/trump-will-not-sign-export-control-bill/6588961",
-   "extra": "{\"domain\":\"nbcnewyork.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-27T23:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
