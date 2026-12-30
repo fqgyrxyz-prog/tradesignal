@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:11:46Z",
+ "generated_at": "2026-12-30T22:22:44Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -141,6 +141,19 @@
    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26370/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
    "seen": "2026-12-29",
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "0fa0715e8928c6f37939d258b6d3485a3ca262bf",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "一文看懂 ： 美国芯片出口管制法元旦生效后将如何影响中国和全球",
+   "body": null,
+   "url": "https://voachinese.com/a/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world-20261230/8241848.html",
+   "extra": "{\"domain\":\"voachinese.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-30T22:00:00Z",
+   "title_zh": "一文看懂 ： 美国芯片出口管制法元旦生效后将如何影响中国和全球",
    "abstract_zh": null,
    "zh_method": "rule"
   },
@@ -455,19 +468,6 @@
    "title_zh": "川普態度大轉彎 ， 宣布拒絕簽署國會剛通過的 《 2026 年出口管制現代化法案 》「 不簽署 ， 但也不動用否決權 」",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "d6df4d54636fdc76d978cb52ef56ec498d987fa4",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump wont sign chips export control bill",
-   "body": null,
-   "url": "https://wtae.com/article/trump-chips-export-control-bill-china/74799377",
-   "extra": "{\"domain\":\"wtae.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ]
 }
