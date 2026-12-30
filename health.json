@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-30T04:41:03Z",
+ "generated_at": "2026-12-30T04:57:48Z",
  "recent_items_72h": [
+  {
+   "item_id": "09473f86818f8796d2cea9d8840b820bbe1f29a9",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trade War : Fedeli heads to U . S . to lobby lawmakers on trade",
+   "url": "https://cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks",
+   "published_at": "2026-12-30T04:45:00Z",
+   "first_seen_at": "2026-12-30T04:57:36Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "395c0186c13d892bee745b8dcbb99ef98096a794",
    "source_id": "GL-GDELT",
@@ -3537,8 +3551,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T04:40:51Z",
-   "last_success_at": "2026-12-30T04:40:51Z",
+   "last_checked_at": "2026-12-30T04:57:36Z",
+   "last_success_at": "2026-12-30T04:57:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3546,8 +3560,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T04:37:05Z",
-   "last_success_at": "2026-12-30T04:37:05Z",
+   "last_checked_at": "2026-12-30T04:53:14Z",
+   "last_success_at": "2026-12-30T04:53:14Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3564,8 +3578,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T04:37:01Z",
-   "last_success_at": "2026-12-30T04:37:01Z",
+   "last_checked_at": "2026-12-30T04:53:11Z",
+   "last_success_at": "2026-12-30T04:53:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3573,8 +3587,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T04:37:03Z",
-   "last_success_at": "2026-12-30T04:37:03Z",
+   "last_checked_at": "2026-12-30T04:53:13Z",
+   "last_success_at": "2026-12-30T04:53:13Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3582,8 +3596,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T04:36:52Z",
-   "last_success_at": "2026-12-30T04:36:52Z",
+   "last_checked_at": "2026-12-30T04:53:02Z",
+   "last_success_at": "2026-12-30T04:53:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3600,8 +3614,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T04:40:52Z",
-   "last_success_at": "2026-12-30T04:40:52Z",
+   "last_checked_at": "2026-12-30T04:57:37Z",
+   "last_success_at": "2026-12-30T04:57:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3618,8 +3632,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T04:40:54Z",
-   "last_success_at": "2026-12-30T04:40:54Z",
+   "last_checked_at": "2026-12-30T04:57:39Z",
+   "last_success_at": "2026-12-30T04:57:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3627,8 +3641,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T04:40:53Z",
-   "last_success_at": "2026-12-30T04:40:53Z",
+   "last_checked_at": "2026-12-30T04:57:38Z",
+   "last_success_at": "2026-12-30T04:57:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -3662,31 +3676,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 72,
+   "runs": 73,
    "failed": 2,
-   "new_items": 89
+   "new_items": 90
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 72,
+   "runs": 73,
    "failed": 2,
    "new_items": 2
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
@@ -3730,7 +3744,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 92
+   "n": 90
   }
  ],
  "new_fr_24h": 10,
