@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:55:53Z",
+ "generated_at": "2026-12-30T15:10:45Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -59,6 +59,45 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "45b60655a6e8ce3ff39ce06523d6a91257c856d9",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Over 1 , 000 small businesses ask new Democrat - led Congress for tariff relief",
+   "body": null,
+   "url": "https://redriverradio.org/2026-12-30/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
+   "extra": "{\"domain\":\"redriverradio.org\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-30T14:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "a71a2438b109d7196750a7d5c00ea8f24ac055cd",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Cautious optimism that Trump will hold off on threatened Jan . 1 hike to 50 % tariffs",
+   "body": null,
+   "url": "https://wellandtribune.ca/news/canada/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_bf2fafd1-cf7f-572f-9a00-72f1b2b8871d.html",
+   "extra": "{\"domain\":\"wellandtribune.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-30T14:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "370de7a778d3d1ada860297f6de4de7d65e269c5",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Chhattisgarh tilapia exports to US may get a boost from trade deal",
+   "body": null,
+   "url": "https://thehindubusinessline.com/economy/agri-business/chhattisgarhs-tilapia-exports-to-us-may-get-a-boost-from-trade-deal/article71872239.ece",
+   "extra": "{\"domain\":\"thehindubusinessline.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-30T14:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "6e0ec3e32279cb072be3a4d1ba47f6150b3f19ee",
@@ -342,45 +381,6 @@
    "url": "https://wptf.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
    "extra": "{\"domain\":\"wptf.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "297af10220f503b4ec816bee991fe3760ca5bcb5",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill",
-   "body": null,
-   "url": "https://chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill",
-   "extra": "{\"domain\":\"chicagotribune.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "d22cc13c7dea769a52119af285a979e13603c0ec",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he will not sign new export control bill – NBC10 Philadelphia",
-   "body": null,
-   "url": "https://nbcphiladelphia.com/news/national-international/trump-will-not-sign-export-control-bill/4517940",
-   "extra": "{\"domain\":\"nbcphiladelphia.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "210172d6844b8a4c117578a3b6474ad0452446ec",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump wont sign chips export control bill",
-   "body": null,
-   "url": "https://wdsu.com/article/trump-chips-export-control-bill-china/74799377",
-   "extra": "{\"domain\":\"wdsu.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T00:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
