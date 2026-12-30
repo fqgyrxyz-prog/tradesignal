@@ -45,6 +45,8 @@ cd worker && npm install && npx tsc --noEmit && npx vitest run
 
 ### Deployment steps (M0)
 
+These steps cover the Cloudflare version only.
+
 1. Create a Cloudflare account (personal email, no payment card).
 2. Create the D1 database: `npx wrangler d1 create tradesignal`, then put the returned `database_id` in `worker/wrangler.toml`.
 3. Set the Worker secrets (enter them one at a time; never commit them):
@@ -57,6 +59,21 @@ cd worker && npm install && npx tsc --noEmit && npx vitest run
    ```
 4. In the GitHub repository, go to Settings → Secrets → Actions and add `CLOUDFLARE_API_TOKEN` (permissions limited to editing Workers scripts and D1) and `CLOUDFLARE_ACCOUNT_ID`. After that, every push to `main` is deployed automatically once CI passes.
 5. For now, login uses `AUTH_MODE = "password"` (built-in password login). The `"access"` mode can be turned on only after signature verification for Cloudflare Access tokens is added. Until then, the code refuses this mode so that forged request headers cannot bypass the login.
+
+### Extra steps for a new Cloudflare or GitHub account
+
+The steps above are not enough on their own: without steps 6 to 8, automatic collection does not run on the new site.
+
+6. In the GitHub repository, go to Settings → Secrets → Actions and also add `INGEST_TOKEN` and `EDITOR_TOKEN`. Each value must be exactly the same as the Worker secret of the same name set in step 3. Without `INGEST_TOKEN`, the main track does not run; without `EDITOR_TOKEN`, the Chinese titles and abstracts are not written to the site.
+7. In `.github/workflows/collect.yml`, change `TS_API_BASE` to the address of the new site. It is currently set to `https://tradesignal.fqgyrxyz.workers.dev`; if it is not changed, the collector still points to the old site.
+8. In `worker/src/index.ts`, change `COLLECT_REPO` to the new repository (`owner/name`), and make the same change to the address checked in `worker/test/frpi.test.ts`. If only the first file is changed, the test fails and CI blocks the deployment.
+9. Recommended: create a fine-grained GitHub token (this repository only, Actions: read and write) and set it with `npx wrangler secret put GH_DISPATCH_TOKEN`. The Worker then starts the Collect workflow twice an hour. Without it, collection relies on GitHub's own schedule, which ran only every 1.5 to 2 hours at busy times (seen 2026-12-15). Renew the token before it expires.
+10. Set up the Chinese editor (optional; without it, the site still works, and records without a Chinese title show the original title). It is a scheduled Claude task and is not part of this repository:
+    - it reads `queue.json` on the `editorial` branch, which lists the records that still need a Chinese title or abstract;
+    - it writes its work to `editorial/outbox/<UTC timestamp>.json` in the local copy of the repository (the file format is described in the README of the `editorial` branch);
+    - a person pushes that file to `main`, and the next Collect run writes it to the site.
+
+A new database starts empty. Records from the old site are not copied automatically.
 
 ### Security rules
 
@@ -108,6 +125,8 @@ cd worker && npm install && npx tsc --noEmit && npx vitest run
 
 ### 部署步骤（M0）
 
+以下步骤仅适用于 Cloudflare 版本。
+
 1. 注册 Cloudflare（个人邮箱，不绑卡）。
 2. 新建 D1 数据库：`npx wrangler d1 create tradesignal`，把返回的 `database_id` 填进 `worker/wrangler.toml`。
 3. 设置 Worker 密钥（逐条输入，不进仓库）：
@@ -120,6 +139,21 @@ cd worker && npm install && npx tsc --noEmit && npx vitest run
    ```
 4. 在 GitHub 仓库 Settings → Secrets → Actions 添加 `CLOUDFLARE_API_TOKEN`（权限仅限 Workers 脚本编辑与 D1 编辑）和 `CLOUDFLARE_ACCOUNT_ID`。之后每次推送到 `main`，CI 通过就会自动部署。
 5. 登录方式暂用 `AUTH_MODE = "password"`（内置口令登录）。`"access"` 模式要等补上 Cloudflare Access 令牌签名校验后才能启用；在此之前代码会拒绝该模式，避免被伪造请求头绕过。
+
+### 换用新的 Cloudflare 或 GitHub 账号时的补充步骤
+
+只做上面的步骤还不够：缺少第 6 至 8 步，新网站的自动采集不会运行。
+
+6. 在 GitHub 仓库 Settings → Secrets → Actions 再添加 `INGEST_TOKEN` 和 `EDITOR_TOKEN`，两者的值必须与第 3 步设置的同名 Worker 密钥完全相同。缺少 `INGEST_TOKEN`，主轨不运行；缺少 `EDITOR_TOKEN`，中文标题与摘要不会写入网站。
+7. 在 `.github/workflows/collect.yml` 中，把 `TS_API_BASE` 改为新网站的地址。目前写的是 `https://tradesignal.fqgyrxyz.workers.dev`，不改的话，采集程序仍会指向旧网站。
+8. 在 `worker/src/index.ts` 中，把 `COLLECT_REPO` 改为新仓库（`owner/name`），并同步修改 `worker/test/frpi.test.ts` 中核对的地址。只改前一个文件会导致测试失败，CI 会阻止部署。
+9. 建议：创建一个细粒度 GitHub 令牌（仅限本仓库，Actions 读写权限），用 `npx wrangler secret put GH_DISPATCH_TOKEN` 设置。之后 Worker 每小时启动两次 Collect 工作流。不设置时，采集只能依靠 GitHub 自带的定时，繁忙时段每 1.5 至 2 小时才运行一次（2026-12-15 实际观察）。令牌到期前需要更新。
+10. 设置中文编辑（可选；不设置时网站仍可使用，没有中文标题的记录显示原文标题）。它是一个 Claude 定时任务，不在本仓库内：
+    - 读取 `editorial` 分支的 `queue.json`，其中列出仍需撰写中文标题或摘要的记录；
+    - 把成果写入本地仓库文件夹的 `editorial/outbox/<UTC timestamp>.json`（文件格式见 `editorial` 分支的 README）；
+    - 由人工把该文件推送到 `main`，下一次 Collect 运行时写入网站。
+
+新数据库是空的，旧网站的记录不会自动复制过去。
 
 ### 安全规则
 
