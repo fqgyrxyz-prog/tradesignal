@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-31T22:18:35Z",
+ "generated_at": "2026-12-31T22:42:32Z",
  "recent_items_72h": [
+  {
+   "item_id": "e3c8e1eb78bc5b5684427aa6c5a73f622ccaa52d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump hits copper with a 15 % tariff , potentially adding to inflationary pressure in housing and tech",
+   "url": "https://komu.com/news/nationworld/trump-hits-copper-with-a-15-tariff-potentially-adding-to-inflationary-pressure-in-housing-and/article_828f35e5-751c-5e35-928e-5f0c9269e323.html",
+   "published_at": "2026-12-31T22:15:00Z",
+   "first_seen_at": "2026-12-31T22:42:20Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "d0be8eaa321777baa96a81e966f3d3c198c3c215",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "President Trump Copper Tariffs Rattle Markets On 2026 Final Trading Day",
+   "url": "https://600kcol.iheart.com/content/2026-12-31-president-trumps-copper-tariffs-rattle-markets-on-2026s-final-trading-day",
+   "published_at": "2026-12-31T22:15:00Z",
+   "first_seen_at": "2026-12-31T22:42:20Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "f7dfd6ced01e66f62456c4cd16d640811c1e2b71",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump hits copper with a 15 % tariff , potentially adding to costs",
+   "url": "https://broomfieldenterprise.com/2026/12/31/trump-copper-tariff",
+   "published_at": "2026-12-31T22:15:00Z",
+   "first_seen_at": "2026-12-31T22:42:20Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "964898febbd48f140ddc358dc73d54cab1542ee1",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump removes South Africa , Rwanda from Africa trade deal – Ghanamma . com",
+   "url": "https://ghanamma.com/2026/12/31/trump-removes-south-africa-rwanda-from-africa-trade-deal-9",
+   "published_at": "2026-12-31T22:15:00Z",
+   "first_seen_at": "2026-12-31T22:42:20Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "bef75b28a1c71eb18702bfb4bec2a4c10a47e9da",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump hits copper with a 15 % tariff",
+   "url": "https://wmur.com/article/trump-copper-tariff-inflationary-pressure-housing-tech/74824431",
+   "published_at": "2026-12-31T22:15:00Z",
+   "first_seen_at": "2026-12-31T22:42:20Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "927527bf973891417f34f154ac63cae0a30a329d",
    "source_id": "GL-GDELT",
@@ -5583,8 +5653,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T22:18:22Z",
-   "last_success_at": "2026-12-31T22:18:22Z",
+   "last_checked_at": "2026-12-31T22:42:20Z",
+   "last_success_at": "2026-12-31T22:42:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5592,8 +5662,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T22:13:43Z",
-   "last_success_at": "2026-12-31T22:13:43Z",
+   "last_checked_at": "2026-12-31T22:37:03Z",
+   "last_success_at": "2026-12-31T22:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5610,8 +5680,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T22:13:40Z",
-   "last_success_at": "2026-12-31T22:13:40Z",
+   "last_checked_at": "2026-12-31T22:37:01Z",
+   "last_success_at": "2026-12-31T22:37:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5619,8 +5689,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T22:13:42Z",
-   "last_success_at": "2026-12-31T22:13:42Z",
+   "last_checked_at": "2026-12-31T22:37:02Z",
+   "last_success_at": "2026-12-31T22:37:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5628,8 +5698,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T22:13:32Z",
-   "last_success_at": "2026-12-31T22:13:32Z",
+   "last_checked_at": "2026-12-31T22:36:51Z",
+   "last_success_at": "2026-12-31T22:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5637,8 +5707,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T22:00:56Z",
-   "last_success_at": "2026-12-31T22:00:56Z",
+   "last_checked_at": "2026-12-31T22:30:56Z",
+   "last_success_at": "2026-12-31T22:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5646,8 +5716,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T22:18:23Z",
-   "last_success_at": "2026-12-31T22:18:23Z",
+   "last_checked_at": "2026-12-31T22:42:21Z",
+   "last_success_at": "2026-12-31T22:42:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5664,8 +5734,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T22:18:25Z",
-   "last_success_at": "2026-12-31T22:18:25Z",
+   "last_checked_at": "2026-12-31T22:42:23Z",
+   "last_success_at": "2026-12-31T22:42:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5673,8 +5743,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T22:18:24Z",
-   "last_success_at": "2026-12-31T22:18:24Z",
+   "last_checked_at": "2026-12-31T22:42:22Z",
+   "last_success_at": "2026-12-31T22:42:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5728,7 +5798,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 3,
-   "new_items": 191
+   "new_items": 196
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -5762,19 +5832,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 8
   }
@@ -5790,7 +5860,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 192
+   "n": 196
   },
   {
    "doc_kind": "wh_action",
@@ -5807,7 +5877,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 152
+   "n": 157
   },
   {
    "doc_kind": "wh_action",
