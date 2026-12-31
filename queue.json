@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:42:26Z",
+ "generated_at": "2026-12-31T14:55:13Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -340,6 +340,97 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "e2b52d3133eef539704d071b3c4e450de654d012",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump Signs 15 % Copper Import Tariff as US Futures Jump 14 . 66 %, With Rate Doubling in 2028",
+   "body": null,
+   "url": "https://ibtimes.co.uk/trump-copper-tariff-refined-imports-2027-1842134",
+   "extra": "{\"domain\":\"ibtimes.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-31T14:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b2c2d8ffabca48ebc475dd23a50dd389df57256e",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "body": null,
+   "url": "https://newhamrecorder.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "extra": "{\"domain\":\"newhamrecorder.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T14:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "515003e4eed1f22149613390afc97d4fe18adaf7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mỹ áp thuế quan 15 % lên đồng tinh luyện từ ngày 1 / 1 / 2027",
+   "body": null,
+   "url": "https://vneconomy.vn/my-ap-thue-quan-15-len-dong-tinh-luyen-tu-ngay-112027.htm",
+   "extra": "{\"domain\":\"vneconomy.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T14:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "511d09bb758826c213ac24f1a5b77dfb3bc0dc35",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump hits refined copper imports with 15 % tariff",
+   "body": null,
+   "url": "https://channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
+   "extra": "{\"domain\":\"channelnewsasia.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T14:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "65a9b8988ee549708dbdd31b18c4b3f52a1a28ca",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump shocks markets with new copper tariffs",
+   "body": null,
+   "url": "https://nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+   "extra": "{\"domain\":\"nbcnews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T14:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "72652903fa3ffb368cfa369588388da2809b9290",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "How Trump Canada Auto Tariffs Could Backfire on US as Deadline Looms",
+   "body": null,
+   "url": "https://newsweek.com/donald-trump-canada-tariffs-auto-deadline-12900752",
+   "extra": "{\"domain\":\"newsweek.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T14:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "4e45abe89d65cf682fc788a9b3a89cf82d196361",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump jolts metal markets with 15 % tariff on refined copper",
+   "body": null,
+   "url": "https://financialpost.com/mining/trump-metal-markets-15-tariff-refined-copper",
+   "extra": "{\"domain\":\"financialpost.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T14:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "41f98f15a75d8d6e5005641127a6135c594cc0b7",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -572,97 +663,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "f4e616e9a6f08b1ad91c0dddce54a3bd6e8d539b",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump imposes 15 % import duty on refined copper from January 1",
-   "body": null,
-   "url": "https://taylorvilledailynews.com/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
-   "extra": "{\"domain\":\"taylorvilledailynews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T12:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "fcf1756ecfc5764dd1e8807d14ee80848e85311b",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Mining shares rally as Trump copper tariffs send prices rising | East London and West Essex Guardian Series",
-   "body": null,
-   "url": "https://guardian-series.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
-   "extra": "{\"domain\":\"guardian-series.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T12:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "35c827a340094aab211446394e5112e3293b7634",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "国际铜价狂飙17 %， 矿业巨头涨停 美国铜关税调整引发市场波动 _ 新闻频道 _ 中华网",
-   "body": null,
-   "url": "https://news.china.com/socialgd/10000169/20261231/50108958.html",
-   "extra": "{\"domain\":\"news.china.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2026-12-31T11:45:00Z",
-   "title_zh": "国际铜价狂飙17 %， 矿业巨头涨停 美国铜关税调整引发市场波动 _ 新闻频道 _ 中华网",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "16b844d5236020002c6411cce65805ee5f6cd09c",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Mining shares rally as Trump copper tariffs send prices rising",
-   "body": null,
-   "url": "https://irvinetimes.com/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
-   "extra": "{\"domain\":\"irvinetimes.com\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T11:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "bdaef1e73e7f6a3349333ebc8dea6bf9c5f11b94",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Mining shares rally as Trump copper tariffs send prices rising",
-   "body": null,
-   "url": "https://midweekherald.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
-   "extra": "{\"domain\":\"midweekherald.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2026-12-31T11:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "b9ce7fc25b2edc7a08d2eff3b185eff6d7cbecac",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Factbox - What do Trump new copper tariffs cover and who supplies the US ?",
-   "body": null,
-   "url": "https://whbl.com/2026/12/31/factbox-what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us",
-   "extra": "{\"domain\":\"whbl.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T11:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "61a32994e2d6984a530e65a7c26076e84c3dd57a",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "国际铜价狂飙原因 美国关税政策调整引发市场波动 _ 新闻频道 _ 中华网",
-   "body": null,
-   "url": "https://news.china.com/socialgd/10000169/20261231/50108933.html",
-   "extra": "{\"domain\":\"news.china.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T11:00:00Z",
-   "title_zh": "国际铜价狂飙原因 美国关税政策调整引发市场波动 _ 新闻频道 _ 中华网",
-   "abstract_zh": null,
-   "zh_method": "rule"
   }
  ]
 }

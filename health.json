@@ -1,6 +1,160 @@
 {
- "generated_at": "2026-12-31T14:42:26Z",
+ "generated_at": "2026-12-31T14:55:14Z",
  "recent_items_72h": [
+  {
+   "item_id": "e2b52d3133eef539704d071b3c4e450de654d012",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump Signs 15 % Copper Import Tariff as US Futures Jump 14 . 66 %, With Rate Doubling in 2028",
+   "url": "https://ibtimes.co.uk/trump-copper-tariff-refined-imports-2027-1842134",
+   "published_at": "2026-12-31T14:30:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b2c2d8ffabca48ebc475dd23a50dd389df57256e",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "url": "https://newhamrecorder.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "published_at": "2026-12-31T14:15:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "3a65b5496439f8600d0c1ff868240b3ec3cc0883",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India - EU FTA Benefits for Electronics : Tariff Concessions and Market Access",
+   "url": "https://india-briefing.com/news/india-eu-fta-electronics-sector-48403.html",
+   "published_at": "2026-12-31T14:15:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "515003e4eed1f22149613390afc97d4fe18adaf7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Mỹ áp thuế quan 15 % lên đồng tinh luyện từ ngày 1 / 1 / 2027",
+   "url": "https://vneconomy.vn/my-ap-thue-quan-15-len-dong-tinh-luyen-tu-ngay-112027.htm",
+   "published_at": "2026-12-31T14:15:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "511d09bb758826c213ac24f1a5b77dfb3bc0dc35",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump hits refined copper imports with 15 % tariff",
+   "url": "https://channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
+   "published_at": "2026-12-31T14:15:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "2a7233cf36a62d72d6f6714f718b49f98fb48af7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Revised taxi tariff now legally in effect | Virgin Islands News Online",
+   "url": "https://virginislandsnewsonline.com/en/news/revised-taxi-tariff-now-legally-in-effect",
+   "published_at": "2026-12-31T14:15:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "65a9b8988ee549708dbdd31b18c4b3f52a1a28ca",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump shocks markets with new copper tariffs",
+   "url": "https://nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+   "published_at": "2026-12-31T14:15:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "4a0cdec7d2f3b2e6dbd28fb16c07633a6905dc52",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India revises CETA duty rates on united kingdom imports ; food preparations , passenger cars among key items",
+   "url": "https://indiagazette.com/news/279535297/india-revises-ceta-duty-rates-on-uk-imports-food-preparations-passenger-cars-among-key-items",
+   "published_at": "2026-12-31T14:15:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "c75fef2a891a49cca148fce77d7c07b9d4e1a22a",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India notifies fresh duty concessions on wine , honey and fruits under New Zealand trade deal",
+   "url": "https://indiagazette.com/news/279535421/india-notifies-fresh-duty-concessions-on-wine-honey-and-fruits-under-new-zealand-trade-deal",
+   "published_at": "2026-12-31T14:15:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "72652903fa3ffb368cfa369588388da2809b9290",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "How Trump Canada Auto Tariffs Could Backfire on US as Deadline Looms",
+   "url": "https://newsweek.com/donald-trump-canada-tariffs-auto-deadline-12900752",
+   "published_at": "2026-12-31T14:00:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "4e45abe89d65cf682fc788a9b3a89cf82d196361",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump jolts metal markets with 15 % tariff on refined copper",
+   "url": "https://financialpost.com/mining/trump-metal-markets-15-tariff-refined-copper",
+   "published_at": "2026-12-31T14:00:00Z",
+   "first_seen_at": "2026-12-31T14:54:59Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "41f98f15a75d8d6e5005641127a6135c594cc0b7",
    "source_id": "GL-GDELT",
@@ -4701,8 +4855,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:42:15Z",
-   "last_success_at": "2026-12-31T14:42:15Z",
+   "last_checked_at": "2026-12-31T14:54:59Z",
+   "last_success_at": "2026-12-31T14:54:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4710,8 +4864,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:37:19Z",
-   "last_success_at": "2026-12-31T14:37:19Z",
+   "last_checked_at": "2026-12-31T14:50:29Z",
+   "last_success_at": "2026-12-31T14:50:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4728,8 +4882,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:37:17Z",
-   "last_success_at": "2026-12-31T14:37:17Z",
+   "last_checked_at": "2026-12-31T14:50:23Z",
+   "last_success_at": "2026-12-31T14:50:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4737,8 +4891,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:37:19Z",
-   "last_success_at": "2026-12-31T14:37:19Z",
+   "last_checked_at": "2026-12-31T14:50:28Z",
+   "last_success_at": "2026-12-31T14:50:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4746,8 +4900,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:37:09Z",
-   "last_success_at": "2026-12-31T14:37:09Z",
+   "last_checked_at": "2026-12-31T14:50:16Z",
+   "last_success_at": "2026-12-31T14:50:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4764,8 +4918,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:42:16Z",
-   "last_success_at": "2026-12-31T14:42:16Z",
+   "last_checked_at": "2026-12-31T14:55:00Z",
+   "last_success_at": "2026-12-31T14:55:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4782,8 +4936,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:42:17Z",
-   "last_success_at": "2026-12-31T14:42:17Z",
+   "last_checked_at": "2026-12-31T14:55:02Z",
+   "last_success_at": "2026-12-31T14:55:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4791,8 +4945,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:42:17Z",
-   "last_success_at": "2026-12-31T14:42:17Z",
+   "last_checked_at": "2026-12-31T14:55:02Z",
+   "last_success_at": "2026-12-31T14:55:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4846,7 +5000,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 4,
-   "new_items": 120
+   "new_items": 131
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4908,7 +5062,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 122
+   "n": 131
   },
   {
    "doc_kind": "wh_action",
@@ -4925,7 +5079,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 86
+   "n": 93
   },
   {
    "doc_kind": "wh_action",
