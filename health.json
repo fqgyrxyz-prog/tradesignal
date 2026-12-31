@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:40Z",
+ "generated_at": "2026-12-31T11:12:13Z",
  "recent_items_72h": [
   {
    "item_id": "a95797cca5c0c2b312ee7e7b6606540cbc2079d4",
@@ -3892,48 +3892,6 @@
    "title_zh": "印美临时贸易协议在关税之下仍为劳动密集型行业带来竞争优势：Jitan Ram Manjhi",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "ba68c8d3ab84d3a099803ff0c572543945060c3b",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump rejects Export Controls Modernisation Act targeting China – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-   "url": "https://thestatesmanonline.com/trump-rejects-export-controls-modernisation-act-targeting-china",
-   "published_at": "2026-12-28T10:15:00Z",
-   "first_seen_at": "2026-12-28T11:11:48Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普拒绝针对中国的《出口管制现代化法案》——The New Statesman（加纳）",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "c3614502450ac861b627e35efd1e4d1ab0c6c68d",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "明年起我国将调整部分商品关税税率税目",
-   "url": "https://news.southcn.com/node_812903b83a/e195bd27da.shtml",
-   "published_at": "2026-12-28T10:30:00Z",
-   "first_seen_at": "2026-12-28T10:55:10Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "26c79c042d56b6c4abf2a9dfab7f30734d0b1c71",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "India - US interim trade deal gives competitive edge to labour - intensive sectors despite tariff : Jitan Ram Manjhi",
-   "url": "https://bignewsnetwork.com/news/279529389/india-us-interim-trade-deal-gives-competitive-edge-to-labour-intensive-sectors-despite-tariff-jitan-ram-manjhi",
-   "published_at": "2026-12-28T10:15:00Z",
-   "first_seen_at": "2026-12-28T10:55:10Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "印美临时贸易协议在关税之下仍为劳动密集型行业带来竞争优势：Jitan Ram Manjhi",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -4291,8 +4249,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:52:29Z",
-   "last_success_at": "2026-12-31T10:52:29Z",
+   "last_checked_at": "2026-12-31T11:12:02Z",
+   "last_success_at": "2026-12-31T11:12:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4300,8 +4258,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:47:20Z",
-   "last_success_at": "2026-12-31T10:47:20Z",
+   "last_checked_at": "2026-12-31T11:06:49Z",
+   "last_success_at": "2026-12-31T11:06:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4318,8 +4276,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:47:17Z",
-   "last_success_at": "2026-12-31T10:47:17Z",
+   "last_checked_at": "2026-12-31T11:06:47Z",
+   "last_success_at": "2026-12-31T11:06:47Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4327,17 +4285,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:47:19Z",
+   "last_checked_at": "2026-12-31T11:06:48Z",
    "last_success_at": "2026-12-31T10:47:19Z",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:47:09Z",
-   "last_success_at": "2026-12-31T10:47:09Z",
+   "last_checked_at": "2026-12-31T11:06:40Z",
+   "last_success_at": "2026-12-31T11:06:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4345,8 +4303,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:30:56Z",
-   "last_success_at": "2026-12-31T10:30:56Z",
+   "last_checked_at": "2026-12-31T11:00:55Z",
+   "last_success_at": "2026-12-31T11:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4354,8 +4312,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:52:30Z",
-   "last_success_at": "2026-12-31T10:52:30Z",
+   "last_checked_at": "2026-12-31T11:12:03Z",
+   "last_success_at": "2026-12-31T11:12:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4372,8 +4330,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:52:32Z",
-   "last_success_at": "2026-12-31T10:52:32Z",
+   "last_checked_at": "2026-12-31T11:12:05Z",
+   "last_success_at": "2026-12-31T11:12:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4381,13 +4339,19 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:52:31Z",
-   "last_success_at": "2026-12-31T10:52:31Z",
+   "last_checked_at": "2026-12-31T11:12:04Z",
+   "last_success_at": "2026-12-31T11:12:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
  ],
  "errors_24h": [
+  {
+   "source_id": "US-CIT-SLIP",
+   "started_at": "2026-12-31T11:06:48Z",
+   "error_type": "RemoteDisconnected",
+   "error_detail": "Remote end closed connection without response"
+  },
   {
    "source_id": "US-CIT-SLIP",
    "started_at": "2026-12-31T10:37:01Z",
@@ -4447,7 +4411,7 @@
   {
    "source_id": "US-CIT-SLIP",
    "runs": 73,
-   "failed": 1,
+   "failed": 2,
    "new_items": 0
   },
   {
