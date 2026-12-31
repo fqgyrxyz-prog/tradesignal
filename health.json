@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:47:08Z",
+ "generated_at": "2026-12-31T21:11:42Z",
  "recent_items_72h": [
   {
    "item_id": "e9923fb9ceccec07e2cec602a20a7495028beb67",
@@ -4872,34 +4872,6 @@
    "title_zh": "CSMS #70770148：指引：对尼加拉瓜产品实施 301 条款加征关税",
    "abstract_zh": "CBP 就美国贸易代表办公室宣布的对尼加拉瓜某些产品加征关税发布实施指引。2025年12月29日，美国贸易代表办公室发布关于尼加拉瓜在劳工权利、人权与基本自由及法治方面的行为、政策和做法的行动实施通知，依据1974年《贸易法》301 条款对尼加拉瓜产品加征关税（90 FR 60850）。加征关税适用于美国东部时间2027年1月1日00:01或之后进口消费或出仓消费的货物，申报 HTSUS 税号 9903.89.01，从价加征 10%，2028年1月1日起提高至 15%。CAFTA-DR 相关规定见原文。",
    "zh_method": "claude"
-  },
-  {
-   "item_id": "49ad40a02ec97dcfc0dc30190ae5e85806621ffb",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "1st LD - Writethru - Economic Watch : China to adjust import tariff rates and tariff lines from 2027",
-   "url": "https://cambodiantimes.com/news/279530047/1st-ld-writethru-economic-watch-china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
-   "published_at": "2026-12-28T20:30:00Z",
-   "first_seen_at": "2026-12-28T21:09:57Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "8164738142acab76a9e9b4025e23006374cd5844",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
-   "url": "https://kxlf.com/politics/how-2026-reshaped-us-politics-maduros-capture-a-tariff-showdown-war-with-iran-and-a-blue-midterm-wave",
-   "published_at": "2026-12-28T20:30:00Z",
-   "first_seen_at": "2026-12-28T21:09:57Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5233,8 +5205,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T20:46:57Z",
-   "last_success_at": "2026-12-31T20:46:57Z",
+   "last_checked_at": "2026-12-31T21:11:31Z",
+   "last_success_at": "2026-12-31T21:11:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5242,8 +5214,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T20:41:21Z",
-   "last_success_at": "2026-12-31T20:41:21Z",
+   "last_checked_at": "2026-12-31T21:07:19Z",
+   "last_success_at": "2026-12-31T21:07:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5260,8 +5232,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T20:41:19Z",
-   "last_success_at": "2026-12-31T20:41:19Z",
+   "last_checked_at": "2026-12-31T21:07:17Z",
+   "last_success_at": "2026-12-31T21:07:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5269,8 +5241,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T20:41:20Z",
-   "last_success_at": "2026-12-31T20:41:20Z",
+   "last_checked_at": "2026-12-31T21:07:19Z",
+   "last_success_at": "2026-12-31T21:07:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5278,8 +5250,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T20:41:11Z",
-   "last_success_at": "2026-12-31T20:41:11Z",
+   "last_checked_at": "2026-12-31T21:07:09Z",
+   "last_success_at": "2026-12-31T21:07:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5287,8 +5259,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T20:30:55Z",
-   "last_success_at": "2026-12-31T20:30:55Z",
+   "last_checked_at": "2026-12-31T21:00:55Z",
+   "last_success_at": "2026-12-31T21:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5296,8 +5268,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T20:46:57Z",
-   "last_success_at": "2026-12-31T20:46:57Z",
+   "last_checked_at": "2026-12-31T21:11:32Z",
+   "last_success_at": "2026-12-31T21:11:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5314,8 +5286,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T20:46:59Z",
-   "last_success_at": "2026-12-31T20:46:59Z",
+   "last_checked_at": "2026-12-31T21:11:33Z",
+   "last_success_at": "2026-12-31T21:11:33Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5323,8 +5295,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T20:46:59Z",
-   "last_success_at": "2026-12-31T20:46:59Z",
+   "last_checked_at": "2026-12-31T21:11:33Z",
+   "last_success_at": "2026-12-31T21:11:33Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5412,19 +5384,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 4
   }
@@ -5440,7 +5412,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 172
+   "n": 170
   },
   {
    "doc_kind": "wh_action",
