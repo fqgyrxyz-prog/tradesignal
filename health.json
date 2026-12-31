@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-31T19:11:55Z",
+ "generated_at": "2026-12-31T19:40:44Z",
  "recent_items_72h": [
+  {
+   "item_id": "f9148058a4cfbaac63a372ffdc448870109d97aa",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "President Trump Copper Tariffs Rattle Markets On 2026 Final Trading Day",
+   "url": "https://newsradio540.iheart.com/content/2026-12-31-president-trumps-copper-tariffs-rattle-markets-on-2026s-final-trading-day",
+   "published_at": "2026-12-31T19:15:00Z",
+   "first_seen_at": "2026-12-31T19:40:32Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "3b55d4626e15d88502dd3598ecec0b843ee8e739",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Kast Ambassador to Trump Wishes Him a Long Life ; Next Day , U . S . Imposes 15 % Tariff on Imported Refined Copper",
+   "url": "https://elciudadano.com/actualidad/kasts-ambassador-to-trump-wishes-him-a-long-life-next-day-u-s-imposes-15-tariff-on-imported-refined-copper/12/31",
+   "published_at": "2026-12-31T19:00:00Z",
+   "first_seen_at": "2026-12-31T19:40:32Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "9f27198a1be821f246acd28ef4eddae1a86a693d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Copper Surges on Trump 15 % Refined Copper Tariff",
+   "url": "https://inferse.com/871229/copper-jumps-trump-15-percent-refined-tariff",
+   "published_at": "2026-12-31T19:00:00Z",
+   "first_seen_at": "2026-12-31T19:40:32Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b281f23593e7ebfbf7c1252d3f12bb63f5683fdf",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US sugar consumers worry about higher prices from proposed tariff increase",
+   "url": "https://ksevradio.com/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase",
+   "published_at": "2026-12-31T19:00:00Z",
+   "first_seen_at": "2026-12-31T19:40:32Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "bffe8f15550712c255e49891ad68d3c0eba03497",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump hits copper with a 15 % tariff , potentially adding to inflationary pressure in housing and tech",
+   "url": "https://thepeterboroughexaminer.com/business/trump-hits-copper-with-a-15-tariff-potentially-adding-to-inflationary-pressure-in-housing-and-tech/article_987f0083-cfa3-5b4f-acf5-21a92edccc77.html",
+   "published_at": "2026-12-31T19:00:00Z",
+   "first_seen_at": "2026-12-31T19:40:32Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "f6dd41e4ce324fe98aea837d2cfb6d2f7c9fdd8d",
    "source_id": "GL-GDELT",
@@ -4704,20 +4774,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "36952f68d68b9459257b62b1d5cee373e2ac5b27",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70769190 - ACE Certification Standard Invasive Maintenance Window on Tuesday, December 29, 2026",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437da26",
-   "published_at": "2026-12-28T19:07:37Z",
-   "first_seen_at": "2026-12-28T19:37:07Z",
-   "relevance": 0.2,
-   "status": "active",
-   "title_zh": "CSMS #70769190：ACE 认证环境标准侵入式维护窗口：2026年12月29日（星期二）",
-   "abstract_zh": "CBP 将于2026年12月29日（星期二）对 ACE 认证（Certification）环境进行标准侵入式维护。维护时段及影响范围见原文。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -5051,8 +5107,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T19:11:43Z",
-   "last_success_at": "2026-12-31T19:11:43Z",
+   "last_checked_at": "2026-12-31T19:40:32Z",
+   "last_success_at": "2026-12-31T19:40:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5060,8 +5116,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T19:07:22Z",
-   "last_success_at": "2026-12-31T19:07:22Z",
+   "last_checked_at": "2026-12-31T19:37:21Z",
+   "last_success_at": "2026-12-31T19:37:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5078,8 +5134,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T19:07:20Z",
-   "last_success_at": "2026-12-31T19:07:20Z",
+   "last_checked_at": "2026-12-31T19:37:19Z",
+   "last_success_at": "2026-12-31T19:37:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5087,8 +5143,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T19:07:22Z",
-   "last_success_at": "2026-12-31T19:07:22Z",
+   "last_checked_at": "2026-12-31T19:37:20Z",
+   "last_success_at": "2026-12-31T19:37:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5096,8 +5152,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T19:07:12Z",
-   "last_success_at": "2026-12-31T19:07:12Z",
+   "last_checked_at": "2026-12-31T19:37:11Z",
+   "last_success_at": "2026-12-31T19:37:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5105,8 +5161,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T19:00:55Z",
-   "last_success_at": "2026-12-31T19:00:55Z",
+   "last_checked_at": "2026-12-31T19:30:55Z",
+   "last_success_at": "2026-12-31T19:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5114,8 +5170,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T19:11:44Z",
-   "last_success_at": "2026-12-31T19:11:44Z",
+   "last_checked_at": "2026-12-31T19:40:33Z",
+   "last_success_at": "2026-12-31T19:40:33Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5132,8 +5188,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T19:11:46Z",
-   "last_success_at": "2026-12-31T19:11:46Z",
+   "last_checked_at": "2026-12-31T19:40:34Z",
+   "last_success_at": "2026-12-31T19:40:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5141,8 +5197,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T19:11:45Z",
-   "last_success_at": "2026-12-31T19:11:45Z",
+   "last_checked_at": "2026-12-31T19:40:34Z",
+   "last_success_at": "2026-12-31T19:40:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5196,7 +5252,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 3,
-   "new_items": 159
+   "new_items": 162
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -5230,19 +5286,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 4
   }
@@ -5258,7 +5314,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 159
+   "n": 164
   },
   {
    "doc_kind": "wh_action",
@@ -5275,7 +5331,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 115
+   "n": 120
   },
   {
    "doc_kind": "wh_action",
