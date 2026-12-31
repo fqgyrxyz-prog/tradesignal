@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:11:47Z",
+ "generated_at": "2026-12-31T20:40:15Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -352,6 +352,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "e9923fb9ceccec07e2cec602a20a7495028beb67",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump 50 % auto tariffs Jan . 1 : What Ontario Needs to Know",
+   "body": null,
+   "url": "https://insideottawavalley.com/news/trump-tariffs-canada-ontario-january/article_4f34d09e-dacb-5010-aab4-4aa0b77047c0.html",
+   "extra": "{\"domain\":\"insideottawavalley.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T20:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "dfc8569a958ef509b1eba46a1ab97730b376d822",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump hits copper with a 15 % tariff",
+   "body": null,
+   "url": "https://wdsu.com/article/trump-copper-tariff-inflationary-pressure-housing-tech/74824431",
+   "extra": "{\"domain\":\"wdsu.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T20:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "3d10018db36c56600b4d6055444ce93b56ddf88b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Piyush Goyal pitches India business potential to Wharton students amid progress on India - US trade pact",
+   "body": null,
+   "url": "https://floridastatesman.com/news/279535789/piyush-goyal-pitches-india-business-potential-to-wharton-students-amid-progress-on-india-us-trade-pact",
+   "extra": "{\"domain\":\"floridastatesman.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T20:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "398044b258939bd022c2bf413d31745be72f89e1",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -633,45 +672,6 @@
    "url": "https://calcuttanews.net/news/279535789/piyush-goyal-pitches-india-business-potential-to-wharton-students-amid-progress-on-india-us-trade-pact",
    "extra": "{\"domain\":\"calcuttanews.net\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
    "seen": "2026-12-31T18:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "c45a0b4115fb977c3ddb95d1415839f0e869663c",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1 – Brandon Sun",
-   "body": null,
-   "url": "https://brandonsun.com/business/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1",
-   "extra": "{\"domain\":\"brandonsun.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-31T16:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "e10e02fd649f57b105ba697bccebf02ca6b1c619",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
-   "body": null,
-   "url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
-   "extra": "{\"domain\":\"kotaku.com\",\"sourcecountry\":\"Japan\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T16:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "88c3dae5e332b7c1fc16a99b016e742fa7f5561a",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US Airlines Urge Trump Not To Impose 10 % Tariffs On Imports Of Brazilian Airplanes",
-   "body": null,
-   "url": "https://hospitalityireland.com/general-industry/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-218845",
-   "extra": "{\"domain\":\"hospitalityireland.com\",\"sourcecountry\":\"Ireland\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T16:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
