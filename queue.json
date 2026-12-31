@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:54:17Z",
+ "generated_at": "2026-12-31T13:11:31Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -203,6 +203,58 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "4609cf9e5e8bc005a9d607c9e30f1f70a96c34bc",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump tariffs : Canada auto industry braces for deadline",
+   "body": null,
+   "url": "https://bnnbloomberg.ca/tariffs/2026/12/31/nobody-can-pay-that-bill-trumps-tariff-deadline-looms-over-canadas-auto-industry",
+   "extra": "{\"domain\":\"bnnbloomberg.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-31T12:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "a7260c1b45c5594bb37b7dc19ca0d91d73303819",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "body": null,
+   "url": "https://northwalespioneer.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "extra": "{\"domain\":\"northwalespioneer.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T12:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "cc9a5257de8a8986abf79785c3c3cc493c0fca1a",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump hits refined copper imports with new year tariff",
+   "body": null,
+   "url": "https://westernadvocate.com.au/story/9415898/trump-hits-refined-copper-imports-with-new-year-tariff",
+   "extra": "{\"domain\":\"westernadvocate.com.au\",\"sourcecountry\":\"Australia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T12:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "16739bc0e5a883391859b19ed935f26c1fbca050",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "RR Kabel shares rally 5 % after Trump tariff order - Can copper rally revive the stock after 37 % slump in 3 months ?",
+   "body": null,
+   "url": "https://livemint.com/market/stock-market-news/rr-kabel-shares-rally-5-after-trump-s-tariff-order-can-copper-rally-revive-the-stock-after-37-slump-in-3-months-11798716510615.html",
+   "extra": "{\"domain\":\"livemint.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T12:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "753c0a6da603e184b470a570413b14f49267ade6",
@@ -473,58 +525,6 @@
    "url": "https://riotimesonline.com/brazil-says-jet-tariff-would-hurt-us-jobs-embraer",
    "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
    "seen": "2026-12-31T06:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "60f3aebacbd24dc66d6fe5b3b7e1bf4989913726",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Hindustan Copper shares surge 10 %, Hindalco jumps 5 % as Trump tariffs send copper prices soaring",
-   "body": null,
-   "url": "https://moneycontrol.com/news/business/markets/hindustan-copper-shares-surge-10-hindalco-jumps-5-as-trump-s-tariffs-send-copper-prices-soaring-14114285.html",
-   "extra": "{\"domain\":\"moneycontrol.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-31T06:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "e5cebee6636480766961fd41b96fdd8a5cbca3a9",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Copper Futures , Mining Stocks Surge On New Trump Tariff",
-   "body": null,
-   "url": "https://investors.com/news/copper-futures-mining-stocks-freeport-mcmoran-new-trump-tariff",
-   "extra": "{\"domain\":\"investors.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T06:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "6172e7cb9c4254d55c1c840992cdfdbb12193c5b",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "美国精炼铜关税正式落地 自明年1月1日起加征15 % 关税 ！ _ 东方财富网",
-   "body": null,
-   "url": "https://finance.eastmoney.com/a/202612313969067527.html",
-   "extra": "{\"domain\":\"finance.eastmoney.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T06:00:00Z",
-   "title_zh": "美国精炼铜关税正式落地 自明年1月1日起加征15 % 关税 ！ _ 东方财富网",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "5410909f70fbac3f86f1b5c9dfd384b571381341",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Copper surges over 9 % on Trump tariffs , wiping out annual losses",
-   "body": null,
-   "url": "https://thehindubusinessline.com/markets/commodities/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses/article71875406.ece",
-   "extra": "{\"domain\":\"thehindubusinessline.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T06:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
