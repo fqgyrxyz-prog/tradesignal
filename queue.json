@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:11:06Z",
+ "generated_at": "2026-12-31T17:42:45Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -183,6 +183,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "d88a6a7e7381b0ac3d7232b840afd0442ad09edb",
+   "doc_kind": "csms",
+   "source_id": "US-CBP-CSMS",
+   "title": "CSMS #70789752 - CBP Updates and Clarifies Applicability of Phased Enforcement Periods for the Interim Final Rule on Heightened Requirements for Foreign Importers of Record",
+   "body": "Cargo Systems Messaging Service CSMS # 70789752 - CBP Updates and Clarifies Applicability of Phased Enforcement Periods for the Interim Final Rule on Heightened Requirements for Foreign Importers of Record This message is to update and clarify to the trade the applicability of the two phased enforcement periods that U.S. Customs and Border Protection (CBP) previously announced in CSMS# 70652318 and CSMS# 70738275 , issued on December 11, 2026 and December 22, 2026, respectively. CBP will publish a Temporary Final Rule (TFR) in the Federal Register, no later than January 5, 2027, that will detail two phased enforcement periods: First, from January 5, 2027 through May 5, 2027, there will be an informed compliance period (ICP) pertaining to the following failed Automated Commercial Environment (ACE) validations: A failed ACE validation triggered when a non-Customs Trade Partnership Against Terrorism (CTPAT) validated or certified foreign IOR uses a non-CTPAT validated or certified broker to file an entry and/or entry summary. A failed ACE validation triggered when a non-CTPAT validated customs broker acts as the IOR and makes entry on behalf of a U.S. principal and fails to identify their client (i.e., the principal on the Power of Attorney who qualifies as a U.S. IOR under 19 C.F.R. 110.2) on the entry and/or entry summary. Second, from January 5, 2027 through July 5, 2028, there will be a limited exemption to the IFR’s CTPAT validation requirement, specifically a validation ex",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4382a78",
+   "seen": "2026-12-31T17:13:40Z",
+   "title_zh": "CSMS #70789752：CBP 更新和澄清关于境外登记进口商强化要求的临时最终规则（IFR）年分阶段执行期的适用性",
+   "abstract_zh": "这一信息旨在更新和澄清贸易中以前分别宣布的2026年12月11日年和2026年12月22日年的美国海关与边境保护局（CBP）年两个分阶段执行期的适用性。海关和边境保护局将在联邦登记册中公布临时最后规则,不迟于2027年1月5日年,其中将详细说明两个分期执行期:",
+   "zh_method": "mt:opus-mt-en-zh"
+  },
   {
    "item_id": "1b64516ac06fe15431fdbeb81cae77163c03b297",
    "doc_kind": "wh_action",
