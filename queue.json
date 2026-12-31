@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:11:56Z",
+ "generated_at": "2026-12-31T02:42:30Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -48,6 +48,30 @@
   }
  ],
  "items": [
+  {
+   "item_id": "e2ffb5969ed2693ae2356d82eceadeaa4405d0db",
+   "doc_kind": "wh_action",
+   "source_id": "US-WH",
+   "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+   "body": "Presidential Actions Search Select Category All News Briefings & Statements All Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research All Briefings & Statements Presidential Actions All Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. In Proclamation 10962 of July 30, 2025 (Adjusting Imports of Copper Into the United States), I found, under section 232 of the Trade Expansion Act of 1962, as amended (19 U.S.C. 1862) (section 232), that copper is being imported into the United States in such quantities or under such circumstances as to threaten to impair the national security of the United States and took action under section 232 to adjust imports of copper articles and its derivative articles so that such imports will not threaten to impair the national security of the United States. Specifically, to address the national security threat found in Proclamation 10962, I established a tariff regime, which included imposing ad valorem duties on certain imports of copper. In subsequent proclamations, including Proclamation 11021 of April 2, 2026 (Strengthening Actions Taken To Adjust Imports of Aluminum, Steel, and Copper Into the United States), and Proclamation 11032 of June 1, 2026 (Further Adjusting the Tariff Regimes for Imports of Aluminum, Steel, and Copper Into the United States), I modified the tariff regime for copper to more effectively address the national security threat found in Proclamation 10962. 2. In those proclamations, I directed the Secretary of Commerce (Secretary) to monitor imports of copper with respect to the national security, to update me on the status of that threat to the national security, and to provide me with recommendations if circumstances indicated the need for further Presidential action under section 232. In Proclamation 10962, I also directed the Secretary, by June 30, 2026, to provide me with an update on domestic copper markets, including refining capacity and the market for refined copper, which includes copper alloys, in the United States, so that I may determine whether imposing certain additional import duties on refined copper would be warranted to more effectively address the national security threa",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+   "seen": "2026-12-31T02:39:01Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "eaf5fc1dcce531105b4af9acb83e07d0e15343f3",
+   "doc_kind": "wh_action",
+   "source_id": "US-WH",
+   "title": "Addressing Threats to the United States Posed by the Situation in Somalia",
+   "body": "Presidential Actions Search Select Category All News Briefings & Statements All Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research All Briefings & Statements Presidential Actions All Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research By the authority vested in me as President by the Constitution and the laws of the United States of America, including the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq. ) (IEEPA), the National Emergencies Act (50 U.S.C. 1601 et seq. ), and section 301 of title 3, United States Code, it is hereby ordered: Section 1 . Background . Executive Order 13536 of April 12, 2010 (Blocking Property of Certain Persons Contributing to the Conflict in Somalia), found that the deterioration of the security situation in Somalia, the persistence of violence in Somalia, and acts of piracy and armed robbery at sea off the coast of Somalia constitute an unusual and extraordinary threat to the national security and foreign policy of the United States and declared a national emergency to deal with that threat. Executive Order 13620 of July 20, 2012 (Taking Additional Steps to Address the National Emergency With Respect to Somalia), further described the threat posed by the situation in Somalia and took additional steps to deal with the national emergency with respect to Somalia, including steps to address exports of charcoal from Somalia, which generate significant revenue for the designated Foreign Terrorist Organization al-Shabaab; the misappropriation of Somali public assets; and certain acts of violence committed against civilians in Somalia, all of which contribute to the deterioration of the security situation and the persistence of violence in Somalia. NOW, THEREFORE, I, DONALD J. TRUMP, President of the United States of America, find that the national emergency declared in Executive Order 13536 and further addressed in Executive Order 13620 continues and that the situation with respect to Somalia, as further described in this order, continues to pose an unusual and extraordinary threat, which has its source in whole or substantial part outside the United States, to the national security and foreign policy of the United States. I find that the pervasive presence of al-",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+   "seen": "2026-12-31T02:36:36Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "b449b743507b0ba2f880861251d62b1a60ce6af5",
    "doc_kind": "customs_bulletin",
@@ -439,32 +463,6 @@
    "url": "https://cinaradio.com/2026/12/27/trump-says-chips-export-control-bill-can-become-law-but-he-wont-sign-it",
    "extra": "{\"domain\":\"cinaradio.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T03:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "64b69d63b02f306aa22d2d76f29e798e5a9e375d",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump declines to sign unnecessary chip bill , citing tariffs and existing authority",
-   "body": null,
-   "url": "https://oann.com/newsroom/trump-declines-to-sign-unnecessary-chip-bill-citing-tariffs-and-existing-authority",
-   "extra": "{\"domain\":\"oann.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2026-12-28T02:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "6242b32446f3b8c5098a01dce8962bd02e8cd01c",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
-   "body": null,
-   "url": "https://asiabulletin.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
-   "extra": "{\"domain\":\"asiabulletin.com\",\"sourcecountry\":\"China\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-28T02:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
