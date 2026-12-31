@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:12:12Z",
+ "generated_at": "2026-12-31T11:42:47Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -97,6 +97,18 @@
    "zh_method": "editor"
   },
   {
+   "item_id": "db1305c8f0bfc96a874636f86e597520d9ab0f6b",
+   "doc_kind": "itc_case",
+   "source_id": "US-ITC-FR",
+   "title": "USITC 337-TA-1535 (Section 337): Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
+   "body": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 24, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Tower Semiconductor Ltd. of Migdal Haemek, Israel; Tower U.S. Holdings, Inc. of Newport Beach, California; Newport Fab, LLC d/b/a Tower Semiconductor Newport Beach of Newport Beach, California; and Tower Semiconductor San Antonio, Inc. of San Antonio, Texas. A supplement was filed on December 15, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain semiconductor devices, products containing same, and components thereof by reason of the infringement of certain claims of U.S. Patent No. 9,105,681 (\"the '681 patent\"); U.S. Patent No. 8,598,713 (\"the '713 patent\"); U.S. Patent No. 10,686,486 (\"the '486 patent\"); U.S. Patent No. 10,325,907 (\"the '907 patent\"); and U.S. Patent No. 10,319,716 (\"the '716 patent\"). The complaint further alleges that an industry in the United States exists as required by the applicable Federal Statute. The complainants request that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of",
+   "seen": "2026-12-31",
+   "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
    "item_id": "b449b743507b0ba2f880861251d62b1a60ce6af5",
    "doc_kind": "customs_bulletin",
    "source_id": "US-CBP-BULLETIN",
@@ -189,6 +201,45 @@
    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26370/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
    "seen": "2026-12-29",
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "bdaef1e73e7f6a3349333ebc8dea6bf9c5f11b94",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "body": null,
+   "url": "https://midweekherald.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "extra": "{\"domain\":\"midweekherald.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-31T11:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b9ce7fc25b2edc7a08d2eff3b185eff6d7cbecac",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Factbox - What do Trump new copper tariffs cover and who supplies the US ?",
+   "body": null,
+   "url": "https://whbl.com/2026/12/31/factbox-what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us",
+   "extra": "{\"domain\":\"whbl.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T11:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "61a32994e2d6984a530e65a7c26076e84c3dd57a",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "国际铜价狂飙原因 美国关税政策调整引发市场波动 _ 新闻频道 _ 中华网",
+   "body": null,
+   "url": "https://news.china.com/socialgd/10000169/20261231/50108933.html",
+   "extra": "{\"domain\":\"news.china.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T11:00:00Z",
+   "title_zh": "国际铜价狂飙原因 美国关税政策调整引发市场波动 _ 新闻频道 _ 中华网",
    "abstract_zh": null,
    "zh_method": "rule"
   },
@@ -477,45 +528,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "5c6e8617fc24cb6f019ac84efc2ae5a1e912d307",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "特朗普宣布对精炼铜征关税 禁中国车至2042年",
-   "body": null,
-   "url": "https://zaobao.com.sg/news/world/story20261231-10228878",
-   "extra": "{\"domain\":\"zaobao.com.sg\",\"sourcecountry\":\"Singapore\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2026-12-31T04:00:00Z",
-   "title_zh": "特朗普宣布对精炼铜征关税 禁中国车至2042年",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "c7f9ec71932c3dde7df107f0ea1bb18c3ffed3e4",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump imposes 15 % tariff on refined copper imports from January 1",
-   "body": null,
-   "url": "https://933thedrive.com/2026/12/30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1",
-   "extra": "{\"domain\":\"933thedrive.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T04:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "01a7f340443d801082bf58cfbe5a587f9c42e357",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "铜期货 ， 突然直线飙升 ！ 特朗普签署公告 ， 美国将对精炼铜征收15 % 关税",
-   "body": null,
-   "url": "https://nbd.com.cn/articles/2026-12-31/4692449.html",
-   "extra": "{\"domain\":\"nbd.com.cn\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T03:45:00Z",
-   "title_zh": "铜期货 ， 突然直线飙升 ！ 特朗普签署公告 ， 美国将对精炼铜征收15 % 关税",
-   "abstract_zh": null,
-   "zh_method": "rule"
   }
  ]
 }

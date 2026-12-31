@@ -1,6 +1,118 @@
 {
- "generated_at": "2026-12-31T11:12:13Z",
+ "generated_at": "2026-12-31T11:42:48Z",
  "recent_items_72h": [
+  {
+   "item_id": "db1305c8f0bfc96a874636f86e597520d9ab0f6b",
+   "source_id": "US-ITC-FR",
+   "doc_kind": "itc_case",
+   "title": "USITC 337-TA-1535 (Section 337): Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of",
+   "published_at": "2026-12-31",
+   "first_seen_at": "2026-12-31T11:42:37Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "bdaef1e73e7f6a3349333ebc8dea6bf9c5f11b94",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "url": "https://midweekherald.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "published_at": "2026-12-31T11:15:00Z",
+   "first_seen_at": "2026-12-31T11:42:36Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b9ce7fc25b2edc7a08d2eff3b185eff6d7cbecac",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Factbox - What do Trump new copper tariffs cover and who supplies the US ?",
+   "url": "https://whbl.com/2026/12/31/factbox-what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us",
+   "published_at": "2026-12-31T11:15:00Z",
+   "first_seen_at": "2026-12-31T11:42:36Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "61a32994e2d6984a530e65a7c26076e84c3dd57a",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "国际铜价狂飙原因 美国关税政策调整引发市场波动 _ 新闻频道 _ 中华网",
+   "url": "https://news.china.com/socialgd/10000169/20261231/50108933.html",
+   "published_at": "2026-12-31T11:00:00Z",
+   "first_seen_at": "2026-12-31T11:42:36Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "国际铜价狂飙原因 美国关税政策调整引发市场波动 _ 新闻频道 _ 中华网",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "9017f6bffae5e115649c4e8341b16b2a80fe499a",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India - UK trade pact : Lower duties on Scotch whisky and other spirits , higher quota for united kingdom - made cars from January 1",
+   "url": "https://thehindubusinessline.com/economy/policy/india-notifies-second-phase-of-uk-trade-pact-concessions-from-jan-1-cuts-import-duties-on-whisky-beer-gin/article71876203.ece",
+   "published_at": "2026-12-31T11:00:00Z",
+   "first_seen_at": "2026-12-31T11:42:36Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "f624bca53bbd6cc9e217dbb02d28c1d80d2f5c19",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Beyond room tariffs : Hotels turn to experiences to improve profitability",
+   "url": "https://thehindubusinessline.com/news/variety/beyond-room-tariffs-hotels-turn-to-experiences-to-improve-profitability/article71875714.ece",
+   "published_at": "2026-12-31T11:00:00Z",
+   "first_seen_at": "2026-12-31T11:42:36Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "efc603d9e2689d53509cde2662ed5524375626a6",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "China to adjust anti - discrimination measures against certain Canadian imports - Xinhua",
+   "url": "https://english.news.cn/northamerica/20261231/c29b887c9cee45eab15c6aa643804477/c.html",
+   "published_at": "2026-12-31T11:00:00Z",
+   "first_seen_at": "2026-12-31T11:42:36Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "d88e4f3ed182ef30a49b6f81800f573ff969691a",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Copper tariffs January 1 2027 : 15 % rate on refined copper imports",
+   "url": "https://el-balad.com/17081669",
+   "published_at": "2026-12-31T10:45:00Z",
+   "first_seen_at": "2026-12-31T11:42:36Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "a95797cca5c0c2b312ee7e7b6606540cbc2079d4",
    "source_id": "GL-GDELT",
@@ -4249,8 +4361,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:12:02Z",
-   "last_success_at": "2026-12-31T11:12:02Z",
+   "last_checked_at": "2026-12-31T11:42:36Z",
+   "last_success_at": "2026-12-31T11:42:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4258,8 +4370,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:06:49Z",
-   "last_success_at": "2026-12-31T11:06:49Z",
+   "last_checked_at": "2026-12-31T11:37:33Z",
+   "last_success_at": "2026-12-31T11:37:33Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4276,8 +4388,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:06:47Z",
-   "last_success_at": "2026-12-31T11:06:47Z",
+   "last_checked_at": "2026-12-31T11:37:31Z",
+   "last_success_at": "2026-12-31T11:37:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4285,17 +4397,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:06:48Z",
-   "last_success_at": "2026-12-31T10:47:19Z",
-   "consecutive_failures": 1,
+   "last_checked_at": "2026-12-31T11:37:32Z",
+   "last_success_at": "2026-12-31T11:37:32Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:06:40Z",
-   "last_success_at": "2026-12-31T11:06:40Z",
+   "last_checked_at": "2026-12-31T11:37:23Z",
+   "last_success_at": "2026-12-31T11:37:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4303,8 +4415,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:00:55Z",
-   "last_success_at": "2026-12-31T11:00:55Z",
+   "last_checked_at": "2026-12-31T11:30:56Z",
+   "last_success_at": "2026-12-31T11:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4312,8 +4424,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:12:03Z",
-   "last_success_at": "2026-12-31T11:12:03Z",
+   "last_checked_at": "2026-12-31T11:42:37Z",
+   "last_success_at": "2026-12-31T11:42:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4330,8 +4442,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:12:05Z",
-   "last_success_at": "2026-12-31T11:12:05Z",
+   "last_checked_at": "2026-12-31T11:42:39Z",
+   "last_success_at": "2026-12-31T11:42:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4339,8 +4451,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:12:04Z",
-   "last_success_at": "2026-12-31T11:12:04Z",
+   "last_checked_at": "2026-12-31T11:42:38Z",
+   "last_success_at": "2026-12-31T11:42:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4381,20 +4493,14 @@
    "started_at": "2026-12-30T12:49:25Z",
    "error_type": "ValueError",
    "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
-  },
-  {
-   "source_id": "GL-GDELT",
-   "started_at": "2026-12-30T11:37:12Z",
-   "error_type": "ValueError",
-   "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
    "runs": 73,
-   "failed": 5,
-   "new_items": 89
+   "failed": 4,
+   "new_items": 96
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4428,19 +4534,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
-   "new_items": 0
+   "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 4
   }
@@ -4451,8 +4557,12 @@
    "n": 7
   },
   {
+   "doc_kind": "itc_case",
+   "n": 1
+  },
+  {
    "doc_kind": "news",
-   "n": 89
+   "n": 96
   },
   {
    "doc_kind": "wh_action",
@@ -4469,7 +4579,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 63
+   "n": 65
   },
   {
    "doc_kind": "wh_action",
