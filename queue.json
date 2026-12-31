@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:48:42Z",
+ "generated_at": "2026-12-31T12:11:34Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -203,6 +203,32 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "35c827a340094aab211446394e5112e3293b7634",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "国际铜价狂飙17 %， 矿业巨头涨停 美国铜关税调整引发市场波动 _ 新闻频道 _ 中华网",
+   "body": null,
+   "url": "https://news.china.com/socialgd/10000169/20261231/50108958.html",
+   "extra": "{\"domain\":\"news.china.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-31T11:45:00Z",
+   "title_zh": "国际铜价狂飙17 %， 矿业巨头涨停 美国铜关税调整引发市场波动 _ 新闻频道 _ 中华网",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "16b844d5236020002c6411cce65805ee5f6cd09c",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "body": null,
+   "url": "https://irvinetimes.com/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "extra": "{\"domain\":\"irvinetimes.com\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T11:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "bdaef1e73e7f6a3349333ebc8dea6bf9c5f11b94",
@@ -502,32 +528,6 @@
    "title_zh": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 ： 美国祭出新关税 ， 沪铜狂飙近9 %！",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "2ad0a86323ed1ecf9781a9ef366c269a48f00fd9",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Hindustan Copper shares rally 10 % as red metal prices soar after Trump slaps 15 % tariff on refined copper imports",
-   "body": null,
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hindustan-copper-shares-rally-10-as-red-metal-prices-soar-after-trump-slaps-15-tariff-on-refined-copper-imports/articleshow/137187641.cms",
-   "extra": "{\"domain\":\"economictimes.indiatimes.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T05:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "09713d8f75d321aed64527774e900cd078288599",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Mỹ áp thuế 15 % đối với đồng tinh luyện nhập khẩu từ năm 2027",
-   "body": null,
-   "url": "https://baomoi.com/my-ap-thue-15-doi-voi-dong-tinh-luyen-nhap-khau-tu-nam-2027-c56891223.epi",
-   "extra": "{\"domain\":\"baomoi.com\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T05:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ]
 }

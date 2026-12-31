@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-31T11:48:42Z",
+ "generated_at": "2026-12-31T12:11:35Z",
  "recent_items_72h": [
+  {
+   "item_id": "35c827a340094aab211446394e5112e3293b7634",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "国际铜价狂飙17 %， 矿业巨头涨停 美国铜关税调整引发市场波动 _ 新闻频道 _ 中华网",
+   "url": "https://news.china.com/socialgd/10000169/20261231/50108958.html",
+   "published_at": "2026-12-31T11:45:00Z",
+   "first_seen_at": "2026-12-31T12:11:23Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "国际铜价狂飙17 %， 矿业巨头涨停 美国铜关税调整引发市场波动 _ 新闻频道 _ 中华网",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "16b844d5236020002c6411cce65805ee5f6cd09c",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "url": "https://irvinetimes.com/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "published_at": "2026-12-31T11:45:00Z",
+   "first_seen_at": "2026-12-31T12:11:23Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "db1305c8f0bfc96a874636f86e597520d9ab0f6b",
    "source_id": "US-ITC-FR",
@@ -3976,34 +4004,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "c6de7297b242549ade8e90bff83789cd2ec30f05",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "The Real Nvidia Chip Scandal Is Trump China Trade War",
-   "url": "https://washingtonmonthly.com/2026/12/28/nvidia-chip-scandal-trump-china-trade-war",
-   "published_at": "2026-12-28T11:00:00Z",
-   "first_seen_at": "2026-12-28T11:50:55Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "真正的英伟达芯片丑闻是特朗普的对华贸易战",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "94c497b82d3f84b359967218e5088f8cd7ef5cbc",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "India - US interim trade deal gives competitive edge to labour - intensive sectors despite tariff : Jitan Ram Manjhi",
-   "url": "https://russiaherald.com/news/279529389/india-us-interim-trade-deal-gives-competitive-edge-to-labour-intensive-sectors-despite-tariff-jitan-ram-manjhi",
-   "published_at": "2026-12-28T11:00:00Z",
-   "first_seen_at": "2026-12-28T11:50:55Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "印美临时贸易协议在关税之下仍为劳动密集型行业带来竞争优势：Jitan Ram Manjhi",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -4361,8 +4361,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:48:31Z",
-   "last_success_at": "2026-12-31T11:48:31Z",
+   "last_checked_at": "2026-12-31T12:11:23Z",
+   "last_success_at": "2026-12-31T12:11:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4370,8 +4370,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:43:40Z",
-   "last_success_at": "2026-12-31T11:43:40Z",
+   "last_checked_at": "2026-12-31T12:07:05Z",
+   "last_success_at": "2026-12-31T12:07:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4388,8 +4388,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:43:37Z",
-   "last_success_at": "2026-12-31T11:43:37Z",
+   "last_checked_at": "2026-12-31T12:07:04Z",
+   "last_success_at": "2026-12-31T12:07:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4397,8 +4397,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:43:39Z",
-   "last_success_at": "2026-12-31T11:43:39Z",
+   "last_checked_at": "2026-12-31T12:07:05Z",
+   "last_success_at": "2026-12-31T12:07:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4406,8 +4406,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:43:30Z",
-   "last_success_at": "2026-12-31T11:43:30Z",
+   "last_checked_at": "2026-12-31T12:06:56Z",
+   "last_success_at": "2026-12-31T12:06:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4415,8 +4415,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:30:56Z",
-   "last_success_at": "2026-12-31T11:30:56Z",
+   "last_checked_at": "2026-12-31T12:00:56Z",
+   "last_success_at": "2026-12-31T12:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4424,8 +4424,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:48:32Z",
-   "last_success_at": "2026-12-31T11:48:32Z",
+   "last_checked_at": "2026-12-31T12:11:24Z",
+   "last_success_at": "2026-12-31T12:11:24Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4442,8 +4442,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:48:34Z",
-   "last_success_at": "2026-12-31T11:48:34Z",
+   "last_checked_at": "2026-12-31T12:11:25Z",
+   "last_success_at": "2026-12-31T12:11:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4451,8 +4451,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T11:48:33Z",
-   "last_success_at": "2026-12-31T11:48:33Z",
+   "last_checked_at": "2026-12-31T12:11:25Z",
+   "last_success_at": "2026-12-31T12:11:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4500,7 +4500,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 4,
-   "new_items": 94
+   "new_items": 93
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4579,7 +4579,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 65
+   "n": 66
   },
   {
    "doc_kind": "wh_action",
