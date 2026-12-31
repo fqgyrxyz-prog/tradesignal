@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:54:55Z",
+ "generated_at": "2026-12-31T01:11:44Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -455,19 +455,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "2837416cf67f50e65c397a1b71b3132072df6cef",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "川普態度大轉彎 ， 宣布拒絕簽署國會剛通過的 《 2026 年出口管制現代化法案 》「 不簽署 ， 但也不動用否決權 」",
-   "body": null,
-   "url": "https://n.yam.com/Article/20261228643389",
-   "extra": "{\"domain\":\"n.yam.com\",\"sourcecountry\":\"Taiwan\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T01:00:00Z",
-   "title_zh": "川普態度大轉彎 ， 宣布拒絕簽署國會剛通過的 《 2026 年出口管制現代化法案 》「 不簽署 ， 但也不動用否決權 」",
-   "abstract_zh": null,
-   "zh_method": "rule"
   }
  ]
 }
