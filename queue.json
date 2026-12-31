@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:13:40Z",
+ "generated_at": "2026-12-31T04:41:59Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -191,6 +191,32 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "5c6e8617fc24cb6f019ac84efc2ae5a1e912d307",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "特朗普宣布对精炼铜征关税 禁中国车至2042年",
+   "body": null,
+   "url": "https://zaobao.com.sg/news/world/story20261231-10228878",
+   "extra": "{\"domain\":\"zaobao.com.sg\",\"sourcecountry\":\"Singapore\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2026-12-31T04:00:00Z",
+   "title_zh": "特朗普宣布对精炼铜征关税 禁中国车至2042年",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "c7f9ec71932c3dde7df107f0ea1bb18c3ffed3e4",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump imposes 15 % tariff on refined copper imports from January 1",
+   "body": null,
+   "url": "https://933thedrive.com/2026/12/30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1",
+   "extra": "{\"domain\":\"933thedrive.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T04:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "01a7f340443d801082bf58cfbe5a587f9c42e357",
@@ -461,32 +487,6 @@
    "url": "https://organiser.org/2026/12/28/434995/international/us-president-trump-refuses-to-sign-chip-export-controls-bill-defends-chinese-trade-ties-against-congressional-curbs",
    "extra": "{\"domain\":\"organiser.org\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T05:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "f05a803bf2cba84770e029f5ba164a41043f02e0",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
-   "body": null,
-   "url": "https://mexicostar.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
-   "extra": "{\"domain\":\"mexicostar.com\",\"sourcecountry\":\"Mexico\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-28T04:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "de410d9e885435eedc0df814f7fe05913e85169a",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it will become law without him | National & World",
-   "body": null,
-   "url": "https://dailyadvance.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_bc068a94-db5b-5a9a-a86c-ac48ba9f7a49.html",
-   "extra": "{\"domain\":\"dailyadvance.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T04:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
