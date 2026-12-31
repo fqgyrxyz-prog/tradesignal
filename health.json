@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:42:35Z",
+ "generated_at": "2026-12-31T00:09:17Z",
  "recent_items_72h": [
   {
    "item_id": "0fa0715e8928c6f37939d258b6d3485a3ca262bf",
@@ -3640,34 +3640,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "d456605626726e44d37661e6fe1dd3e062e2e75b",
-   "source_id": "US-ITC-FR",
-   "doc_kind": "itc_case",
-   "title": "USITC DN 3962 (Section 337 complaint): Certain LED Lighting Devices, Connected Lighting Systems, Products Containing the Same, and Components Thereof",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26364/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
-   "published_at": "2026-12-28",
-   "first_seen_at": "2026-12-24T16:40:03Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3962（尚未立案）：某些 LED 照明设备、互联照明系统、包含该等设备的产品及其组件",
-   "abstract_zh": "美国国际贸易委员会（USITC）宣布收到题为“某些 LED 照明设备、互联照明系统、包含该等设备的产品及其组件”的 337 申诉（DN 3962）。委员会依据其《业务与程序规则》，就该申诉或申诉方提交文件所涉及的公共利益问题征求意见。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "ddc03fbbbfc25701da0bda2e4f233051aa5de9b2",
-   "source_id": "US-ITC-FR",
-   "doc_kind": "itc_case",
-   "title": "USITC DN 3961 (Section 337 complaint): Certain Semaglutide Compounds and Products Containing Same",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26363/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
-   "published_at": "2026-12-28",
-   "first_seen_at": "2026-12-24T16:40:03Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3961（尚未立案）：某些司美格鲁肽化合物及含有该化合物的产品",
-   "abstract_zh": "美国国际贸易委员会（USITC）宣布收到题为“某些司美格鲁肽化合物及含有该化合物的产品”的 337 申诉（DN 3961）。委员会依据其《业务与程序规则》，就该申诉或申诉方提交文件所涉及的公共利益问题征求意见。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -4025,17 +3997,17 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T23:42:24Z",
+   "last_checked_at": "2026-12-31T00:09:06Z",
    "last_success_at": "2026-12-30T23:42:24Z",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "disabled_reason": null
   },
   {
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T23:36:59Z",
-   "last_success_at": "2026-12-30T23:36:59Z",
+   "last_checked_at": "2026-12-31T00:02:44Z",
+   "last_success_at": "2026-12-31T00:02:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4052,8 +4024,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T23:36:56Z",
-   "last_success_at": "2026-12-30T23:36:56Z",
+   "last_checked_at": "2026-12-31T00:02:42Z",
+   "last_success_at": "2026-12-31T00:02:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4061,8 +4033,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T23:36:58Z",
-   "last_success_at": "2026-12-30T23:36:58Z",
+   "last_checked_at": "2026-12-31T00:02:43Z",
+   "last_success_at": "2026-12-31T00:02:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4070,8 +4042,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T23:36:47Z",
-   "last_success_at": "2026-12-30T23:36:47Z",
+   "last_checked_at": "2026-12-31T00:02:34Z",
+   "last_success_at": "2026-12-31T00:02:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4079,8 +4051,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T23:30:55Z",
-   "last_success_at": "2026-12-30T23:30:55Z",
+   "last_checked_at": "2026-12-31T00:00:55Z",
+   "last_success_at": "2026-12-31T00:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4088,8 +4060,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T23:42:25Z",
-   "last_success_at": "2026-12-30T23:42:25Z",
+   "last_checked_at": "2026-12-31T00:09:06Z",
+   "last_success_at": "2026-12-31T00:09:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4106,8 +4078,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T23:42:26Z",
-   "last_success_at": "2026-12-30T23:42:26Z",
+   "last_checked_at": "2026-12-31T00:09:08Z",
+   "last_success_at": "2026-12-31T00:09:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4115,13 +4087,19 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-30T23:42:26Z",
-   "last_success_at": "2026-12-30T23:42:26Z",
+   "last_checked_at": "2026-12-31T00:09:07Z",
+   "last_success_at": "2026-12-31T00:09:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
  ],
  "errors_24h": [
+  {
+   "source_id": "GL-GDELT",
+   "started_at": "2026-12-31T00:02:44Z",
+   "error_type": "ValueError",
+   "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
+  },
   {
    "source_id": "GL-GDELT",
    "started_at": "2026-12-30T16:07:31Z",
@@ -4151,7 +4129,7 @@
   {
    "source_id": "GL-GDELT",
    "runs": 73,
-   "failed": 3,
+   "failed": 4,
    "new_items": 56
   },
   {
@@ -4186,19 +4164,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   }
