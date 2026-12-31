@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:42:31Z",
+ "generated_at": "2026-12-31T23:12:30Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -424,6 +424,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "5c8d2ff4b6139f359fc821891284b8cd49bd4b11",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump hits copper with a 15 % tariff",
+   "body": null,
+   "url": "https://wgal.com/article/trump-copper-tariff-inflationary-pressure-housing-tech/74824431",
+   "extra": "{\"domain\":\"wgal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-31T22:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "e1f6e5cae1372288e47dbaf8768f5e1ea051188a",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump 50 % auto tariffs Jan . 1 : What Ontario Needs to Know",
+   "body": null,
+   "url": "https://insidehalton.com/news/trump-tariffs-canada-ontario-january/article_93172a01-e478-5400-966d-521250ed5fcc.html",
+   "extra": "{\"domain\":\"insidehalton.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T22:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "c00f96f04d6dc92a3abcb47a98648b731d7786ea",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US raises tariff on Canadian passenger vehicles to 35 % from 25 %",
+   "body": null,
+   "url": "https://933thedrive.com/2026/12/31/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
+   "extra": "{\"domain\":\"933thedrive.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T22:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "e3c8e1eb78bc5b5684427aa6c5a73f622ccaa52d",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -704,45 +743,6 @@
    "body": null,
    "url": "https://akronnewsreporter.com/2026/12/31/trump-copper-tariff",
    "extra": "{\"domain\":\"akronnewsreporter.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T20:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "aaf3e30c72fa7c2a425c4e89f6d745e171e572fd",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
-   "body": null,
-   "url": "https://toronto.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1",
-   "extra": "{\"domain\":\"toronto.citynews.ca\",\"sourcecountry\":\"\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T20:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "4ed78e6f7102ca85e435ac6de22176faf02b4d8a",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hits copper with a 15 % tariff , potentially adding to inflationary pressure in housing and tech",
-   "body": null,
-   "url": "https://tribstar.com/region/trump-hits-copper-with-a-15-tariff-potentially-adding-to-inflationary-pressure-in-housing-and/article_0bb7af19-792e-5518-ad4e-d5c93cc28852.html",
-   "extra": "{\"domain\":\"tribstar.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T20:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "84d61ab88a3cdb310376d2b5a07b8efdd7a79796",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump removes South Africa , Rwanda from Africa trade deal – Ghanamma . com",
-   "body": null,
-   "url": "https://ghanamma.com/2026/12/31/trump-removes-south-africa-rwanda-from-africa-trade-deal",
-   "extra": "{\"domain\":\"ghanamma.com\",\"sourcecountry\":\"Ghana\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-31T20:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
