@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-31T10:11:26Z",
+ "generated_at": "2026-12-31T10:42:12Z",
  "recent_items_72h": [
+  {
+   "item_id": "a95797cca5c0c2b312ee7e7b6606540cbc2079d4",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026",
+   "url": "https://lethbridgeherald.com/news/national-news/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026",
+   "published_at": "2026-12-31T10:15:00Z",
+   "first_seen_at": "2026-12-31T10:41:59Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "a593578253dfaa6677cff696b35106968505ff88",
    "source_id": "GL-GDELT",
@@ -4291,8 +4305,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:11:16Z",
-   "last_success_at": "2026-12-31T10:11:16Z",
+   "last_checked_at": "2026-12-31T10:41:59Z",
+   "last_success_at": "2026-12-31T10:41:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4300,8 +4314,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:07:01Z",
-   "last_success_at": "2026-12-31T10:07:01Z",
+   "last_checked_at": "2026-12-31T10:37:02Z",
+   "last_success_at": "2026-12-31T10:37:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4318,8 +4332,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:06:59Z",
-   "last_success_at": "2026-12-31T10:06:59Z",
+   "last_checked_at": "2026-12-31T10:37:00Z",
+   "last_success_at": "2026-12-31T10:37:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4327,17 +4341,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:07:00Z",
+   "last_checked_at": "2026-12-31T10:37:01Z",
    "last_success_at": "2026-12-31T10:07:00Z",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:06:51Z",
-   "last_success_at": "2026-12-31T10:06:51Z",
+   "last_checked_at": "2026-12-31T10:36:51Z",
+   "last_success_at": "2026-12-31T10:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4345,8 +4359,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:00:56Z",
-   "last_success_at": "2026-12-31T10:00:56Z",
+   "last_checked_at": "2026-12-31T10:30:56Z",
+   "last_success_at": "2026-12-31T10:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4354,8 +4368,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:11:17Z",
-   "last_success_at": "2026-12-31T10:11:17Z",
+   "last_checked_at": "2026-12-31T10:42:00Z",
+   "last_success_at": "2026-12-31T10:42:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4372,8 +4386,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:11:19Z",
-   "last_success_at": "2026-12-31T10:11:19Z",
+   "last_checked_at": "2026-12-31T10:42:02Z",
+   "last_success_at": "2026-12-31T10:42:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4381,13 +4395,19 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:11:18Z",
-   "last_success_at": "2026-12-31T10:11:18Z",
+   "last_checked_at": "2026-12-31T10:42:01Z",
+   "last_success_at": "2026-12-31T10:42:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
  ],
  "errors_24h": [
+  {
+   "source_id": "US-CIT-SLIP",
+   "started_at": "2026-12-31T10:37:01Z",
+   "error_type": "RemoteDisconnected",
+   "error_detail": "Remote end closed connection without response"
+  },
   {
    "source_id": "GL-GDELT",
    "started_at": "2026-12-31T04:07:21Z",
@@ -4424,7 +4444,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 5,
-   "new_items": 92
+   "new_items": 89
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4441,7 +4461,7 @@
   {
    "source_id": "US-CIT-SLIP",
    "runs": 73,
-   "failed": 0,
+   "failed": 1,
    "new_items": 0
   },
   {
@@ -4458,19 +4478,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 4
   }
@@ -4482,7 +4502,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 94
+   "n": 89
   },
   {
    "doc_kind": "wh_action",
