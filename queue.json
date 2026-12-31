@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:50:36Z",
+ "generated_at": "2026-12-31T17:11:06Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -340,6 +340,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "c45a0b4115fb977c3ddb95d1415839f0e869663c",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1 – Brandon Sun",
+   "body": null,
+   "url": "https://brandonsun.com/business/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1",
+   "extra": "{\"domain\":\"brandonsun.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-31T16:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "e10e02fd649f57b105ba697bccebf02ca6b1c619",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+   "body": null,
+   "url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+   "extra": "{\"domain\":\"kotaku.com\",\"sourcecountry\":\"Japan\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T16:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "88c3dae5e332b7c1fc16a99b016e742fa7f5561a",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US Airlines Urge Trump Not To Impose 10 % Tariffs On Imports Of Brazilian Airplanes",
+   "body": null,
+   "url": "https://hospitalityireland.com/general-industry/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-218845",
+   "extra": "{\"domain\":\"hospitalityireland.com\",\"sourcecountry\":\"Ireland\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T16:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "d54553d9a8a8faad726797c4b785cd4f72c42491",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -620,45 +659,6 @@
    "body": null,
    "url": "https://ludlowadvertiser.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
    "extra": "{\"domain\":\"ludlowadvertiser.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2026-12-31T13:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "5071dbf9d7e8f267ceb4479e153d71c70f1ab6a9",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US Imposes 15 % Tariff On Imports Of Refined Copper",
-   "body": null,
-   "url": "https://rttnews.com/3726252/us-imposes-15-tariff-on-imports-of-refined-copper.aspx",
-   "extra": "{\"domain\":\"rttnews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T13:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "76828e8dbd8d0e505a19d7c28b712ae99bcd0d02",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hits refined copper imports with new year tariff",
-   "body": null,
-   "url": "https://perthnow.com.au/news/business/trump-hits-refined-copper-imports-with-new-year-tariff-c-23356776",
-   "extra": "{\"domain\":\"perthnow.com.au\",\"sourcecountry\":\"Australia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T13:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "70ef1e6711790ffff8056f66d38c1f0b675e2f9e",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Stocks : R . I . P . Santa Rally , killed by drama from Washington via copper tariffs , war , and the Fed",
-   "body": null,
-   "url": "https://fortune.com/2026/12/31/stocks-santa-rally-killed-by-geopolitical-drama-copper-tariffs-the-fed",
-   "extra": "{\"domain\":\"fortune.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-31T13:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
