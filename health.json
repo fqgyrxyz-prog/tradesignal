@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:11:16Z",
+ "generated_at": "2026-12-31T14:42:26Z",
  "recent_items_72h": [
   {
    "item_id": "41f98f15a75d8d6e5005641127a6135c594cc0b7",
@@ -4368,62 +4368,6 @@
    "title_zh": "特朗普称不会签署芯片出口管制法案，但该法案将成为法律",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "a2831ccea83ecd9de6808db86e6bf468c104357f",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Armenia keeps electricity tariffs unchanged",
-   "url": "https://panorama.am/en/news/2026/12/28/electricity-tariffs/3176706",
-   "published_at": "2026-12-28T14:15:00Z",
-   "first_seen_at": "2026-12-28T14:41:35Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "d93b8b419fb271725614a7cab59bde3cbe5c7fb3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Pork import ban extended to Feb . 25 - BusinessWorld Online",
-   "url": "https://bworldonline.com/economy/2026/12/28/803595/pork-import-ban-extended-to-feb-25",
-   "published_at": "2026-12-28T14:00:00Z",
-   "first_seen_at": "2026-12-28T14:41:35Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "2a5eba10a26d0f300685773f6a0608252e2cc8e1",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "AI , Tech Stocks Fall After Trump Says He Would Allow Export Controls Act to Pass",
-   "url": "https://morningstar.com/news/dow-jones/202612281514/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass",
-   "published_at": "2026-12-28T13:30:00Z",
-   "first_seen_at": "2026-12-28T14:41:35Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普称将允许《出口管制法》通过后，AI 与科技股下跌",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "5124aeabfc8aa98c16be55cd159aebe3532a3a6e",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "TIMELINE - Sanctions to strikes : How Trump escalated US pressure on Cuba",
-   "url": "https://aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497",
-   "published_at": "2026-12-28T13:30:00Z",
-   "first_seen_at": "2026-12-28T14:12:42Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "时间线——从制裁到打击：特朗普如何加大美国对古巴的施压",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -4757,8 +4701,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:11:04Z",
-   "last_success_at": "2026-12-31T14:11:04Z",
+   "last_checked_at": "2026-12-31T14:42:15Z",
+   "last_success_at": "2026-12-31T14:42:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4766,8 +4710,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:06:57Z",
-   "last_success_at": "2026-12-31T14:06:57Z",
+   "last_checked_at": "2026-12-31T14:37:19Z",
+   "last_success_at": "2026-12-31T14:37:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4784,8 +4728,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:06:54Z",
-   "last_success_at": "2026-12-31T14:06:54Z",
+   "last_checked_at": "2026-12-31T14:37:17Z",
+   "last_success_at": "2026-12-31T14:37:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4793,8 +4737,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:06:55Z",
-   "last_success_at": "2026-12-31T14:06:55Z",
+   "last_checked_at": "2026-12-31T14:37:19Z",
+   "last_success_at": "2026-12-31T14:37:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4802,8 +4746,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:06:46Z",
-   "last_success_at": "2026-12-31T14:06:46Z",
+   "last_checked_at": "2026-12-31T14:37:09Z",
+   "last_success_at": "2026-12-31T14:37:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4811,8 +4755,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:10:55Z",
-   "last_success_at": "2026-12-31T14:10:55Z",
+   "last_checked_at": "2026-12-31T14:30:55Z",
+   "last_success_at": "2026-12-31T14:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4820,8 +4764,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:11:05Z",
-   "last_success_at": "2026-12-31T14:11:05Z",
+   "last_checked_at": "2026-12-31T14:42:16Z",
+   "last_success_at": "2026-12-31T14:42:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4838,8 +4782,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:11:06Z",
-   "last_success_at": "2026-12-31T14:11:06Z",
+   "last_checked_at": "2026-12-31T14:42:17Z",
+   "last_success_at": "2026-12-31T14:42:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4847,8 +4791,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:11:06Z",
-   "last_success_at": "2026-12-31T14:11:06Z",
+   "last_checked_at": "2026-12-31T14:42:17Z",
+   "last_success_at": "2026-12-31T14:42:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4902,7 +4846,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 4,
-   "new_items": 122
+   "new_items": 120
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4964,7 +4908,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 125
+   "n": 122
   },
   {
    "doc_kind": "wh_action",
