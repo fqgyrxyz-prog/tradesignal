@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:42:12Z",
+ "generated_at": "2026-12-31T10:52:40Z",
  "recent_items_72h": [
   {
    "item_id": "a95797cca5c0c2b312ee7e7b6606540cbc2079d4",
@@ -3934,20 +3934,6 @@
    "title_zh": "印美临时贸易协议在关税之下仍为劳动密集型行业带来竞争优势：Jitan Ram Manjhi",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "3c997601f75c489b879db20b1f0ea9b419b1a5b8",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "高端进口床垫怎么选 ？ 实用选型指南参考",
-   "url": "https://cd.jiaju.sina.com.cn/news-ZG202612281637220001.html",
-   "published_at": "2026-12-28T10:15:00Z",
-   "first_seen_at": "2026-12-28T10:42:58Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -4305,8 +4291,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:41:59Z",
-   "last_success_at": "2026-12-31T10:41:59Z",
+   "last_checked_at": "2026-12-31T10:52:29Z",
+   "last_success_at": "2026-12-31T10:52:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4314,8 +4300,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:37:02Z",
-   "last_success_at": "2026-12-31T10:37:02Z",
+   "last_checked_at": "2026-12-31T10:47:20Z",
+   "last_success_at": "2026-12-31T10:47:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4332,8 +4318,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:37:00Z",
-   "last_success_at": "2026-12-31T10:37:00Z",
+   "last_checked_at": "2026-12-31T10:47:17Z",
+   "last_success_at": "2026-12-31T10:47:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4341,17 +4327,17 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:37:01Z",
-   "last_success_at": "2026-12-31T10:07:00Z",
-   "consecutive_failures": 1,
+   "last_checked_at": "2026-12-31T10:47:19Z",
+   "last_success_at": "2026-12-31T10:47:19Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:36:51Z",
-   "last_success_at": "2026-12-31T10:36:51Z",
+   "last_checked_at": "2026-12-31T10:47:09Z",
+   "last_success_at": "2026-12-31T10:47:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4368,8 +4354,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:42:00Z",
-   "last_success_at": "2026-12-31T10:42:00Z",
+   "last_checked_at": "2026-12-31T10:52:30Z",
+   "last_success_at": "2026-12-31T10:52:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4386,8 +4372,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:42:02Z",
-   "last_success_at": "2026-12-31T10:42:02Z",
+   "last_checked_at": "2026-12-31T10:52:32Z",
+   "last_success_at": "2026-12-31T10:52:32Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4395,8 +4381,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T10:42:01Z",
-   "last_success_at": "2026-12-31T10:42:01Z",
+   "last_checked_at": "2026-12-31T10:52:31Z",
+   "last_success_at": "2026-12-31T10:52:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
