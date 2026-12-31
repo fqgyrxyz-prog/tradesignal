@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-31T00:41:05Z",
+ "generated_at": "2026-12-31T00:54:55Z",
  "recent_items_72h": [
+  {
+   "item_id": "84bdc36f9d5b50feab1742f5b1d157d396e601d9",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Quyết toán thuế thu nhập cá nhân năm 2026 : 3 mốc thời gian cần lưu ý",
+   "url": "https://baomoi.com/quyet-toan-thue-thu-nhap-ca-nhan-nam-2026-3-moc-thoi-gian-can-luu-y-c56888556.epi",
+   "published_at": "2026-12-31T00:15:00Z",
+   "first_seen_at": "2026-12-31T00:54:43Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "0e41128ffc50d595df04447f6eddb192072bab5e",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Supreme Court rewind 2026 : Tariffs , voting , birthright citizenship",
+   "url": "https://elpasoinc.com/news/national/supreme-court-rewind-2026-tariffs-voting-birthright-citizenship/article_81796c40-f2a4-5978-968d-89b8a5f9ee4b.html",
+   "published_at": "2026-12-31T00:00:00Z",
+   "first_seen_at": "2026-12-31T00:54:43Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "1576c0c2ba6ac06d9eb3376360e9f106c9b20cb3",
    "source_id": "GL-GDELT",
@@ -4011,8 +4039,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:40:54Z",
-   "last_success_at": "2026-12-31T00:40:54Z",
+   "last_checked_at": "2026-12-31T00:54:43Z",
+   "last_success_at": "2026-12-31T00:54:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4020,8 +4048,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:36:57Z",
-   "last_success_at": "2026-12-31T00:36:57Z",
+   "last_checked_at": "2026-12-31T00:49:28Z",
+   "last_success_at": "2026-12-31T00:49:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4038,8 +4066,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:36:52Z",
-   "last_success_at": "2026-12-31T00:36:52Z",
+   "last_checked_at": "2026-12-31T00:49:25Z",
+   "last_success_at": "2026-12-31T00:49:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4047,8 +4075,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:36:56Z",
-   "last_success_at": "2026-12-31T00:36:56Z",
+   "last_checked_at": "2026-12-31T00:49:27Z",
+   "last_success_at": "2026-12-31T00:49:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4056,8 +4084,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:36:44Z",
-   "last_success_at": "2026-12-31T00:36:44Z",
+   "last_checked_at": "2026-12-31T00:49:15Z",
+   "last_success_at": "2026-12-31T00:49:15Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4074,8 +4102,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:40:55Z",
-   "last_success_at": "2026-12-31T00:40:55Z",
+   "last_checked_at": "2026-12-31T00:54:44Z",
+   "last_success_at": "2026-12-31T00:54:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4092,8 +4120,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:40:57Z",
-   "last_success_at": "2026-12-31T00:40:57Z",
+   "last_checked_at": "2026-12-31T00:54:45Z",
+   "last_success_at": "2026-12-31T00:54:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4101,8 +4129,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:40:56Z",
-   "last_success_at": "2026-12-31T00:40:56Z",
+   "last_checked_at": "2026-12-31T00:54:45Z",
+   "last_success_at": "2026-12-31T00:54:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4142,31 +4170,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 73,
+   "runs": 74,
    "failed": 4,
-   "new_items": 57
+   "new_items": 59
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 7
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 73,
+   "runs": 74,
    "failed": 1,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
@@ -4178,19 +4206,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   }
@@ -4206,7 +4234,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 57
+   "n": 59
   }
  ],
  "new_fr_24h": 3,
