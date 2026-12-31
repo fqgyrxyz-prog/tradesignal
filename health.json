@@ -1,6 +1,90 @@
 {
- "generated_at": "2026-12-31T12:43:05Z",
+ "generated_at": "2026-12-31T12:54:18Z",
  "recent_items_72h": [
+  {
+   "item_id": "753c0a6da603e184b470a570413b14f49267ade6",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "url": "https://islingtongazette.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "published_at": "2026-12-31T12:30:00Z",
+   "first_seen_at": "2026-12-31T12:54:05Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "943b5ddd0bf2345198b068d31cd7d0fcc3d3ca68",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Factbox - What do Trump new copper tariffs cover and who supplies the US ?",
+   "url": "https://kelo.com/2026/12/31/factbox-what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us",
+   "published_at": "2026-12-31T12:30:00Z",
+   "first_seen_at": "2026-12-31T12:54:05Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "8af1acb6bf5c0780cd3a9781b08d10ddddf0fe96",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026",
+   "url": "https://kelownadailycourier.ca/news/national_news/article_4038b1ef-c761-5577-abc5-15d428842a0e.html",
+   "published_at": "2026-12-31T12:30:00Z",
+   "first_seen_at": "2026-12-31T12:54:05Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "5022187153aa4495978fddfe62fd20be372e4165",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "CM Maryam welcomes approval for signing of Pakistan - GCC free trade agreement",
+   "url": "https://pakobserver.net/cm-maryam-welcomes-approval-for-signing-of-pakistan-gcc-free-trade-agreement",
+   "published_at": "2026-12-31T12:30:00Z",
+   "first_seen_at": "2026-12-31T12:54:05Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "f19b842e2c7a12875406640ac96b16c827714f56",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "New united kingdom import rules from Jan 1 , 2027 : Johnnie Walker , Cadbury & more - Which British goods are getting cheaper in India ?",
+   "url": "https://livemint.com/economy/new-uk-import-rules-from-jan-1-2027-johnnie-walker-cadbury-more-which-british-goods-are-getting-cheaper-in-ind-11798711003009.html",
+   "published_at": "2026-12-31T12:30:00Z",
+   "first_seen_at": "2026-12-31T12:54:05Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "c12146e652a4d0bcbe7529d300563c0408f12133",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India notifies 2nd phase of united kingdom trade pact concessions from Jan 1 ; cuts tariffs on whisky , beer , gin",
+   "url": "https://dailypioneer.com/business/india-notifies-2nd-phase-of-uk-trade-pact-concessions-from-jan-1-cuts-tariffs-on-whisky-beer-gin",
+   "published_at": "2026-12-31T12:30:00Z",
+   "first_seen_at": "2026-12-31T12:54:05Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "7f880d1cf0761bc6534471399aa3e0936ced8589",
    "source_id": "GL-GDELT",
@@ -4431,8 +4515,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T12:42:53Z",
-   "last_success_at": "2026-12-31T12:42:53Z",
+   "last_checked_at": "2026-12-31T12:54:05Z",
+   "last_success_at": "2026-12-31T12:54:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4440,8 +4524,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T12:37:14Z",
-   "last_success_at": "2026-12-31T12:37:14Z",
+   "last_checked_at": "2026-12-31T12:49:47Z",
+   "last_success_at": "2026-12-31T12:49:47Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4458,8 +4542,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T12:37:10Z",
-   "last_success_at": "2026-12-31T12:37:10Z",
+   "last_checked_at": "2026-12-31T12:49:45Z",
+   "last_success_at": "2026-12-31T12:49:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4467,8 +4551,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T12:37:13Z",
-   "last_success_at": "2026-12-31T12:37:13Z",
+   "last_checked_at": "2026-12-31T12:49:46Z",
+   "last_success_at": "2026-12-31T12:49:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4476,8 +4560,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T12:37:02Z",
-   "last_success_at": "2026-12-31T12:37:02Z",
+   "last_checked_at": "2026-12-31T12:49:38Z",
+   "last_success_at": "2026-12-31T12:49:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4494,8 +4578,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T12:42:53Z",
-   "last_success_at": "2026-12-31T12:42:53Z",
+   "last_checked_at": "2026-12-31T12:54:06Z",
+   "last_success_at": "2026-12-31T12:54:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4512,8 +4596,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T12:42:55Z",
-   "last_success_at": "2026-12-31T12:42:55Z",
+   "last_checked_at": "2026-12-31T12:54:08Z",
+   "last_success_at": "2026-12-31T12:54:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4521,8 +4605,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T12:42:54Z",
-   "last_success_at": "2026-12-31T12:42:54Z",
+   "last_checked_at": "2026-12-31T12:54:07Z",
+   "last_success_at": "2026-12-31T12:54:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4557,20 +4641,14 @@
    "started_at": "2026-12-30T16:07:31Z",
    "error_type": "ValueError",
    "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
-  },
-  {
-   "source_id": "GL-GDELT",
-   "started_at": "2026-12-30T12:49:25Z",
-   "error_type": "ValueError",
-   "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
    "runs": 73,
-   "failed": 4,
-   "new_items": 97
+   "failed": 3,
+   "new_items": 103
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4604,19 +4682,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 4
   }
@@ -4632,7 +4710,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 97
+   "n": 103
   },
   {
    "doc_kind": "wh_action",
@@ -4649,7 +4727,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 70
+   "n": 72
   },
   {
    "doc_kind": "wh_action",

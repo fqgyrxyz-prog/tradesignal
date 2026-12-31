@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:43:05Z",
+ "generated_at": "2026-12-31T12:54:17Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -203,6 +203,32 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "753c0a6da603e184b470a570413b14f49267ade6",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "body": null,
+   "url": "https://islingtongazette.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "extra": "{\"domain\":\"islingtongazette.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-31T12:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "943b5ddd0bf2345198b068d31cd7d0fcc3d3ca68",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Factbox - What do Trump new copper tariffs cover and who supplies the US ?",
+   "body": null,
+   "url": "https://kelo.com/2026/12/31/factbox-what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us",
+   "extra": "{\"domain\":\"kelo.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T12:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "7f880d1cf0761bc6534471399aa3e0936ced8589",
@@ -498,32 +524,6 @@
    "body": null,
    "url": "https://thehindubusinessline.com/markets/commodities/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses/article71875406.ece",
    "extra": "{\"domain\":\"thehindubusinessline.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T06:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "b1890228be0cf3d557282488da63a55b69f434e9",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US to impose 15 % tariff on refined copper imports in January",
-   "body": null,
-   "url": "https://moneycontrol.com/news/business/commodities/us-to-impose-15-tariff-on-refined-copper-imports-in-january-14114298.html",
-   "extra": "{\"domain\":\"moneycontrol.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T06:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "96fae2e280c1bef79737f13e8ec2a6876cb0682b",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Mỹ áp thuế 15 % đối với đồng tinh luyện nhập khẩu từ năm 2027",
-   "body": null,
-   "url": "https://baotintuc.vn/my-ap-thue-15-doi-voi-dong-tinh-luyen-nhap-khau-tu-nam-2027-post1415305.html",
-   "extra": "{\"domain\":\"baotintuc.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-31T06:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
