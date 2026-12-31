@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:12:06Z",
+ "generated_at": "2026-12-31T16:39:58Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -353,6 +353,32 @@
    "zh_method": "editor"
   },
   {
+   "item_id": "9248399cadf5b2fabb85a0f790b946e2cb3a95cb",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US Copper Tariff Tests Argentina Plans",
+   "body": null,
+   "url": "https://riotimesonline.com/us-copper-tariff-tests-argentina-plans",
+   "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T15:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "fa58b51004fac1de2953c588fdb5e57ea72abdb2",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US Copper Tariff Hits Top Supplier Chile",
+   "body": null,
+   "url": "https://riotimesonline.com/us-copper-tariff-hits-chile-top-supplier",
+   "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T15:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "b2a5b7546df5e7dbeac27b8b295e0692553b1c3a",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -634,32 +660,6 @@
    "url": "https://fortune.com/2026/12/31/stocks-santa-rally-killed-by-geopolitical-drama-copper-tariffs-the-fed",
    "extra": "{\"domain\":\"fortune.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-31T13:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "82563abc45eec466250734071f05be77c411e6b6",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "London Mining Shares Rise as US Announces Copper Import Tariffs",
-   "body": null,
-   "url": "https://econotimes.com/London-Mining-Shares-Rise-as-US-Announces-Copper-Import-Tariffs-1791086",
-   "extra": "{\"domain\":\"econotimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T13:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "30caf2f19e48667b1b78e13bdff7d2bab2cf3565",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hits refined copper imports with 15 % tariff",
-   "body": null,
-   "url": "https://rte.ie/news/business/2026/1231/1604403-trump-hits-refined-copper-imports-with-15-tariff",
-   "extra": "{\"domain\":\"rte.ie\",\"sourcecountry\":\"Ireland\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T13:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
