@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:04:26Z",
+ "generated_at": "2026-12-31T14:11:15Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -340,6 +340,58 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "41f98f15a75d8d6e5005641127a6135c594cc0b7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "body": null,
+   "url": "https://cravenherald.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "extra": "{\"domain\":\"cravenherald.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-31T13:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "19620d5ba4d2ee2ebd28f4fcf9c3bb8b2b781ce0",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Copper prices jump on Trump 15 % refined copper tariff",
+   "body": null,
+   "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "extra": "{\"domain\":\"cnbc.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T13:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "aaa9792fe84954b55e520cf25bd0dd821762f22b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US farmers seek trade certainty as tariffs disrupt exports",
+   "body": null,
+   "url": "https://thescottishfarmer.co.uk/news/26830367.us-farmers-seek-trade-certainty-tariffs-disrupt-exports",
+   "extra": "{\"domain\":\"thescottishfarmer.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T13:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "28271a2936b77efbc12dda9e6f9eb42d1a3a67c3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Copper prices surge worldwide as Trump imposes 15 % import tariff , raising fears of supply shortages",
+   "body": null,
+   "url": "https://euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
+   "extra": "{\"domain\":\"euronews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T13:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "2e966ef9e5bf25820de13df6f0bfc4327a5cb0f9",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -611,58 +663,6 @@
    "title_zh": "国际铜价狂飙原因 美国关税政策调整引发市场波动 _ 新闻频道 _ 中华网",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "5def58498c5778ff3fb8d18c06fda7b7456d09c3",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump imposes 15 % import duty on refined copper from January 1",
-   "body": null,
-   "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/31/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
-   "extra": "{\"domain\":\"internazionale.it\",\"sourcecountry\":\"Italy\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T09:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "98725e6a1eff472b594738a7969338ca1570dea7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Swiss president defends approach to US trade talks amid criticism",
-   "body": null,
-   "url": "https://swissinfo.ch/eng/trade-policy/parmelin-takes-charge-of-the-customs-negotiations/92617515",
-   "extra": "{\"domain\":\"swissinfo.ch\",\"sourcecountry\":\"Switzerland\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2026-12-31T09:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7df4713b322915f41c49ec0cf067861f9978f619",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump slaps 15 % tariff on refined copper starting tomorrow in New Year Eve ambush",
-   "body": null,
-   "url": "https://independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html",
-   "extra": "{\"domain\":\"independent.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T09:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7c037c6f626f08c0ef9950aca50d755ee832d8fe",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump expels South Africa , Rwanda from US - Africa trade deal - Blueprint Newspapers Limited",
-   "body": null,
-   "url": "https://blueprint.ng/trump-expels-south-africa-rwanda-from-us-africa-trade-deal",
-   "extra": "{\"domain\":\"blueprint.ng\",\"sourcecountry\":\"Nigeria\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2026-12-31T09:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ]
 }

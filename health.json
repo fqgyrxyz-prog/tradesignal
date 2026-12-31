@@ -1,6 +1,146 @@
 {
- "generated_at": "2026-12-31T14:04:27Z",
+ "generated_at": "2026-12-31T14:11:16Z",
  "recent_items_72h": [
+  {
+   "item_id": "41f98f15a75d8d6e5005641127a6135c594cc0b7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "url": "https://cravenherald.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "published_at": "2026-12-31T13:45:00Z",
+   "first_seen_at": "2026-12-31T14:11:04Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "19620d5ba4d2ee2ebd28f4fcf9c3bb8b2b781ce0",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Copper prices jump on Trump 15 % refined copper tariff",
+   "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "published_at": "2026-12-31T13:45:00Z",
+   "first_seen_at": "2026-12-31T14:11:04Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "6874a59ce0f6e52ccf2c790938c5d7425ddee612",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026",
+   "url": "https://stcatharinesstandard.ca/business/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_6e6e4c41-3183-5f41-b7e3-2e09b897fa61.html",
+   "published_at": "2026-12-31T13:45:00Z",
+   "first_seen_at": "2026-12-31T14:11:04Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "6b07adc892748b0b307d2553be0261cc10248d26",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "10 % additional charge imposed on vehicle excise duties from January 1 - Breaking News",
+   "url": "https://dailymirror.lk/recomended-news/10-additional-charge-imposed-on-vehicle-excise-duties-from-January-1/277-358442",
+   "published_at": "2026-12-31T13:45:00Z",
+   "first_seen_at": "2026-12-31T14:11:04Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "376cc3b323316ccddcbcc075ed7f14206e5db50d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "称遭机场关税局官员种族歧视 砂男报警促开档调查 | 社会",
+   "url": "https://orientaldaily.com.my/news/society/2026/12/31/874171",
+   "published_at": "2026-12-31T13:45:00Z",
+   "first_seen_at": "2026-12-31T14:11:04Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "ccc83d46b57607aff4aca2baae410d5281ba7751",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "FTA - linked customs duty cut on imports from Australia , New Zealand , Switzerland and Norway , effective January 1",
+   "url": "https://moneycontrol.com/news/business/india-rolls-out-fta-linked-customs-duty-cuts-on-australia-nz-and-efta-imports-from-january-1-14114658.html",
+   "published_at": "2026-12-31T13:45:00Z",
+   "first_seen_at": "2026-12-31T14:11:04Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "bd39ce08244f696cf8bb2de42e575154cd5811df",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Copper Is Next . Here What Tariffs Did to Steel and Aluminum Stocks",
+   "url": "https://247wallst.com/investing/2026/12/31/copper-is-next-heres-what-tariffs-did-to-steel-and-aluminum-stocks",
+   "published_at": "2026-12-31T13:45:00Z",
+   "first_seen_at": "2026-12-31T14:11:04Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "aaa9792fe84954b55e520cf25bd0dd821762f22b",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US farmers seek trade certainty as tariffs disrupt exports",
+   "url": "https://thescottishfarmer.co.uk/news/26830367.us-farmers-seek-trade-certainty-tariffs-disrupt-exports",
+   "published_at": "2026-12-31T13:30:00Z",
+   "first_seen_at": "2026-12-31T14:11:04Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "28271a2936b77efbc12dda9e6f9eb42d1a3a67c3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Copper prices surge worldwide as Trump imposes 15 % import tariff , raising fears of supply shortages",
+   "url": "https://euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
+   "published_at": "2026-12-31T13:30:00Z",
+   "first_seen_at": "2026-12-31T14:11:04Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "5687bce7358a5a7e09c832040202cd1464826631",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "智邦獲確認不適用美出口管制 感謝台美協助釐清 | 產經",
+   "url": "https://cna.com.tw:443/news/afe/202612310287.aspx",
+   "published_at": "2026-12-31T13:00:00Z",
+   "first_seen_at": "2026-12-31T14:11:04Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "2e966ef9e5bf25820de13df6f0bfc4327a5cb0f9",
    "source_id": "GL-GDELT",
@@ -4284,20 +4424,6 @@
    "title_zh": "时间线——从制裁到打击：特朗普如何加大美国对古巴的施压",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "7b8c917ed299c92edc85445addbe269cb1abf3e7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump could hike tariffs on Canadian vehicles and auto parts Jan . 1",
-   "url": "https://cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-   "published_at": "2026-12-28T13:45:00Z",
-   "first_seen_at": "2026-12-28T14:07:27Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普或于1月1日上调对加拿大汽车及汽车零部件的关税",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -4631,17 +4757,17 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:04:10Z",
-   "last_success_at": "2026-12-31T13:41:38Z",
-   "consecutive_failures": 1,
+   "last_checked_at": "2026-12-31T14:11:04Z",
+   "last_success_at": "2026-12-31T14:11:04Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T13:57:25Z",
-   "last_success_at": "2026-12-31T13:57:25Z",
+   "last_checked_at": "2026-12-31T14:06:57Z",
+   "last_success_at": "2026-12-31T14:06:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4658,8 +4784,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T13:57:23Z",
-   "last_success_at": "2026-12-31T13:57:23Z",
+   "last_checked_at": "2026-12-31T14:06:54Z",
+   "last_success_at": "2026-12-31T14:06:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4667,8 +4793,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T13:57:24Z",
-   "last_success_at": "2026-12-31T13:57:24Z",
+   "last_checked_at": "2026-12-31T14:06:55Z",
+   "last_success_at": "2026-12-31T14:06:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4676,8 +4802,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T13:57:15Z",
-   "last_success_at": "2026-12-31T13:57:15Z",
+   "last_checked_at": "2026-12-31T14:06:46Z",
+   "last_success_at": "2026-12-31T14:06:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4685,8 +4811,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:00:56Z",
-   "last_success_at": "2026-12-31T14:00:56Z",
+   "last_checked_at": "2026-12-31T14:10:55Z",
+   "last_success_at": "2026-12-31T14:10:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4694,8 +4820,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:04:10Z",
-   "last_success_at": "2026-12-31T14:04:10Z",
+   "last_checked_at": "2026-12-31T14:11:05Z",
+   "last_success_at": "2026-12-31T14:11:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4712,8 +4838,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:04:12Z",
-   "last_success_at": "2026-12-31T14:04:12Z",
+   "last_checked_at": "2026-12-31T14:11:06Z",
+   "last_success_at": "2026-12-31T14:11:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4721,8 +4847,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T14:04:11Z",
-   "last_success_at": "2026-12-31T14:04:11Z",
+   "last_checked_at": "2026-12-31T14:11:06Z",
+   "last_success_at": "2026-12-31T14:11:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4776,7 +4902,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 4,
-   "new_items": 115
+   "new_items": 122
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4810,19 +4936,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 4
   }
@@ -4838,7 +4964,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 115
+   "n": 125
   },
   {
    "doc_kind": "wh_action",
@@ -4855,7 +4981,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 82
+   "n": 86
   },
   {
    "doc_kind": "wh_action",
