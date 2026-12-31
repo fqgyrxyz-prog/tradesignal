@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-31T00:09:17Z",
+ "generated_at": "2026-12-31T00:14:01Z",
  "recent_items_72h": [
+  {
+   "item_id": "1576c0c2ba6ac06d9eb3376360e9f106c9b20cb3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "印度 反倾销 对中国手机壳下手 ， 被认为不利于其国内市场良性运转",
+   "url": "https://hqtime.huanqiu.com/share/article/4Ue0QKrdVm3",
+   "published_at": "2026-12-31T00:00:00Z",
+   "first_seen_at": "2026-12-31T00:13:51Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "3e203d0d7eb6a861f5a19b035047e1ef5984ffb5",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Drop in India Effective Tariff Rate Could Provide a Boost to Textiles and Apparel",
+   "url": "https://wwd.com/sourcing-journal/trade/india-effective-tariff-rate-textiles-apparel-trade-agreement-exports-1239515609",
+   "published_at": "2026-12-30T23:30:00Z",
+   "first_seen_at": "2026-12-31T00:13:51Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "0fa0715e8928c6f37939d258b6d3485a3ca262bf",
    "source_id": "GL-GDELT",
@@ -3626,20 +3654,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "c795b5ee0113a174e5cee9b1318e4825a6fe6734",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "BREAKING : Trump says he WONT sign Export Controls Act",
-   "url": "https://therightscoop.com/breaking-trump-says-he-wont-sign-export-controls-act",
-   "published_at": "2026-12-28T00:00:00Z",
-   "first_seen_at": "2026-12-28T00:12:52Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ],
  "recent_fr_72h": [
@@ -3997,17 +4011,17 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:09:06Z",
-   "last_success_at": "2026-12-30T23:42:24Z",
-   "consecutive_failures": 1,
+   "last_checked_at": "2026-12-31T00:13:51Z",
+   "last_success_at": "2026-12-31T00:13:51Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:02:44Z",
-   "last_success_at": "2026-12-31T00:02:44Z",
+   "last_checked_at": "2026-12-31T00:10:21Z",
+   "last_success_at": "2026-12-31T00:10:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4024,8 +4038,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:02:42Z",
-   "last_success_at": "2026-12-31T00:02:42Z",
+   "last_checked_at": "2026-12-31T00:10:17Z",
+   "last_success_at": "2026-12-31T00:10:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4033,8 +4047,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:02:43Z",
-   "last_success_at": "2026-12-31T00:02:43Z",
+   "last_checked_at": "2026-12-31T00:10:20Z",
+   "last_success_at": "2026-12-31T00:10:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4042,8 +4056,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:02:34Z",
-   "last_success_at": "2026-12-31T00:02:34Z",
+   "last_checked_at": "2026-12-31T00:10:08Z",
+   "last_success_at": "2026-12-31T00:10:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4060,8 +4074,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:09:06Z",
-   "last_success_at": "2026-12-31T00:09:06Z",
+   "last_checked_at": "2026-12-31T00:13:52Z",
+   "last_success_at": "2026-12-31T00:13:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4078,8 +4092,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:09:08Z",
-   "last_success_at": "2026-12-31T00:09:08Z",
+   "last_checked_at": "2026-12-31T00:13:54Z",
+   "last_success_at": "2026-12-31T00:13:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4087,8 +4101,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T00:09:07Z",
-   "last_success_at": "2026-12-31T00:09:07Z",
+   "last_checked_at": "2026-12-31T00:13:53Z",
+   "last_success_at": "2026-12-31T00:13:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4130,7 +4144,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 4,
-   "new_items": 56
+   "new_items": 58
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4164,19 +4178,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   }
@@ -4192,7 +4206,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 56
+   "n": 58
   }
  ],
  "new_fr_24h": 3,
