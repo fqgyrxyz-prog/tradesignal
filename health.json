@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:54:37Z",
+ "generated_at": "2026-12-31T04:13:41Z",
  "recent_items_72h": [
   {
    "item_id": "c1478f815041da82cc903fef44cde29368280593",
@@ -3668,20 +3668,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "cd074fc22cb50e0e7c4d5edb2ea7485d001ffd6a",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "温岭政企携手应对欧盟 碳关税 高墙绕不过 破壁寻新机",
-   "url": "https://news.hangzhou.com.cn/zjnews/content/2026-12/28/content_9443864.htm",
-   "published_at": "2026-12-28T03:30:00Z",
-   "first_seen_at": "2026-12-28T03:59:33Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -4039,17 +4025,17 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:54:24Z",
+   "last_checked_at": "2026-12-31T04:13:26Z",
    "last_success_at": "2026-12-31T03:54:24Z",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "disabled_reason": null
   },
   {
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:49:22Z",
-   "last_success_at": "2026-12-31T03:49:22Z",
+   "last_checked_at": "2026-12-31T04:07:21Z",
+   "last_success_at": "2026-12-31T04:07:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4066,8 +4052,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:49:19Z",
-   "last_success_at": "2026-12-31T03:49:19Z",
+   "last_checked_at": "2026-12-31T04:07:18Z",
+   "last_success_at": "2026-12-31T04:07:18Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4075,8 +4061,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:49:21Z",
-   "last_success_at": "2026-12-31T03:49:21Z",
+   "last_checked_at": "2026-12-31T04:07:20Z",
+   "last_success_at": "2026-12-31T04:07:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4084,8 +4070,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:49:11Z",
-   "last_success_at": "2026-12-31T03:49:11Z",
+   "last_checked_at": "2026-12-31T04:07:10Z",
+   "last_success_at": "2026-12-31T04:07:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4093,8 +4079,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:30:55Z",
-   "last_success_at": "2026-12-31T03:30:55Z",
+   "last_checked_at": "2026-12-31T04:00:55Z",
+   "last_success_at": "2026-12-31T04:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4102,8 +4088,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:54:25Z",
-   "last_success_at": "2026-12-31T03:54:25Z",
+   "last_checked_at": "2026-12-31T04:13:27Z",
+   "last_success_at": "2026-12-31T04:13:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4120,8 +4106,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:54:27Z",
-   "last_success_at": "2026-12-31T03:54:27Z",
+   "last_checked_at": "2026-12-31T04:13:30Z",
+   "last_success_at": "2026-12-31T04:13:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4129,13 +4115,19 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:54:26Z",
-   "last_success_at": "2026-12-31T03:54:26Z",
+   "last_checked_at": "2026-12-31T04:13:29Z",
+   "last_success_at": "2026-12-31T04:13:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
  ],
  "errors_24h": [
+  {
+   "source_id": "GL-GDELT",
+   "started_at": "2026-12-31T04:07:21Z",
+   "error_type": "ValueError",
+   "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
+  },
   {
    "source_id": "GL-GDELT",
    "started_at": "2026-12-31T00:02:44Z",
@@ -4171,7 +4163,7 @@
   {
    "source_id": "GL-GDELT",
    "runs": 73,
-   "failed": 4,
+   "failed": 5,
    "new_items": 59
   },
   {
@@ -4206,19 +4198,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 4
   }
