@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:42:07Z",
+ "generated_at": "2026-12-31T02:00:09Z",
  "recent_items_72h": [
   {
    "item_id": "272798d74f35f7887fc5688f9fb75ddb1db8aa9d",
@@ -3584,62 +3584,6 @@
    "title_zh": "川普態度大轉彎 ， 宣布拒絕簽署國會剛通過的 《 2026 年出口管制現代化法案 》「 不簽署 ， 但也不動用否決權 」",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "d6df4d54636fdc76d978cb52ef56ec498d987fa4",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump wont sign chips export control bill",
-   "url": "https://wtae.com/article/trump-chips-export-control-bill-china/74799377",
-   "published_at": "2026-12-28T01:00:00Z",
-   "first_seen_at": "2026-12-28T01:42:18Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7f81d61257d403f17c3a335513c6d9f665e062b7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump says he wont sign chips export control bill but it can become law without him",
-   "url": "https://wptf.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
-   "published_at": "2026-12-28T01:00:00Z",
-   "first_seen_at": "2026-12-28T01:42:18Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "297af10220f503b4ec816bee991fe3760ca5bcb5",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump says he wont sign chips export control bill",
-   "url": "https://chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill",
-   "published_at": "2026-12-28T01:00:00Z",
-   "first_seen_at": "2026-12-28T01:42:18Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "d22cc13c7dea769a52119af285a979e13603c0ec",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump says he will not sign new export control bill – NBC10 Philadelphia",
-   "url": "https://nbcphiladelphia.com/news/national-international/trump-will-not-sign-export-control-bill/4517940",
-   "published_at": "2026-12-28T01:00:00Z",
-   "first_seen_at": "2026-12-28T01:42:18Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ],
  "recent_fr_72h": [
@@ -3997,8 +3941,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T01:41:57Z",
-   "last_success_at": "2026-12-31T01:41:57Z",
+   "last_checked_at": "2026-12-31T01:59:56Z",
+   "last_success_at": "2026-12-31T01:59:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4006,8 +3950,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T01:37:01Z",
-   "last_success_at": "2026-12-31T01:37:01Z",
+   "last_checked_at": "2026-12-31T01:55:58Z",
+   "last_success_at": "2026-12-31T01:55:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4024,8 +3968,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T01:36:58Z",
-   "last_success_at": "2026-12-31T01:36:58Z",
+   "last_checked_at": "2026-12-31T01:55:54Z",
+   "last_success_at": "2026-12-31T01:55:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4033,8 +3977,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T01:37:00Z",
-   "last_success_at": "2026-12-31T01:37:00Z",
+   "last_checked_at": "2026-12-31T01:55:57Z",
+   "last_success_at": "2026-12-31T01:55:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4042,8 +3986,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T01:36:51Z",
-   "last_success_at": "2026-12-31T01:36:51Z",
+   "last_checked_at": "2026-12-31T01:55:46Z",
+   "last_success_at": "2026-12-31T01:55:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4060,8 +4004,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T01:41:57Z",
-   "last_success_at": "2026-12-31T01:41:57Z",
+   "last_checked_at": "2026-12-31T01:59:57Z",
+   "last_success_at": "2026-12-31T01:59:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4078,8 +4022,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T01:41:59Z",
-   "last_success_at": "2026-12-31T01:41:59Z",
+   "last_checked_at": "2026-12-31T01:59:58Z",
+   "last_success_at": "2026-12-31T01:59:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4087,8 +4031,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T01:41:58Z",
-   "last_success_at": "2026-12-31T01:41:58Z",
+   "last_checked_at": "2026-12-31T01:59:58Z",
+   "last_success_at": "2026-12-31T01:59:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4164,19 +4108,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   }
