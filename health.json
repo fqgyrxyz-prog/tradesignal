@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-31T07:42:18Z",
+ "generated_at": "2026-12-31T08:11:55Z",
  "recent_items_72h": [
+  {
+   "item_id": "cdc93bde42113c30ceb50b913d997075ea953722",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Türkiye , Ukraine eye $10 bln trade target as free trade pact tariff cuts take effect Jan 1",
+   "url": "https://hurriyetdailynews.com/turkiye-ukraine-eye-10-bln-trade-target-as-free-trade-pact-tariff-cuts-take-effect-jan-1-231231",
+   "published_at": "2026-12-31T07:30:00Z",
+   "first_seen_at": "2026-12-31T08:11:43Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "d1f61007eff754dfbb79c4a2138ec937827876ab",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India - UK trade pact : Fresh duty cuts on British spirits from Jan 1",
+   "url": "https://prokerala.com/news/articles/a1855604.html",
+   "published_at": "2026-12-31T07:00:00Z",
+   "first_seen_at": "2026-12-31T08:11:43Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "312274620acd0f4247d4ca4d19552894d63ee8bd",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Copper price soars more than 18 % in New York as Trump imposes tariff on refined metal",
+   "url": "https://mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal",
+   "published_at": "2026-12-31T07:00:00Z",
+   "first_seen_at": "2026-12-31T08:11:43Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "954f0e7ba84c4704ca769bbb229adbda839193f6",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "United Spirits shares rise as govt slashes import duties on united kingdom alcohol from Jan 1",
+   "url": "https://moneycontrol.com/news/business/markets/united-spirits-piccadily-agro-shares-gain-as-govt-slashes-import-duties-on-uk-alcohol-from-jan-1-14114340.html",
+   "published_at": "2026-12-31T06:45:00Z",
+   "first_seen_at": "2026-12-31T08:11:43Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "e8f8518628c3674fc1e10609f544aa80aec5f3b3",
    "source_id": "GL-GDELT",
@@ -3738,20 +3794,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "79cc591976b5e9903945417720db66e8ee3bc34f",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump refuses to sign chip export controls but lets them become law",
-   "url": "https://euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
-   "published_at": "2026-12-28T07:45:00Z",
-   "first_seen_at": "2026-12-28T08:11:48Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普拒绝签署芯片出口管制法案，但允许其成为法律",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -4109,8 +4151,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T07:42:06Z",
-   "last_success_at": "2026-12-31T07:42:06Z",
+   "last_checked_at": "2026-12-31T08:11:43Z",
+   "last_success_at": "2026-12-31T08:11:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4118,8 +4160,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T07:36:56Z",
-   "last_success_at": "2026-12-31T07:36:56Z",
+   "last_checked_at": "2026-12-31T08:07:30Z",
+   "last_success_at": "2026-12-31T08:07:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4136,8 +4178,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T07:36:53Z",
-   "last_success_at": "2026-12-31T07:36:53Z",
+   "last_checked_at": "2026-12-31T08:07:28Z",
+   "last_success_at": "2026-12-31T08:07:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4145,8 +4187,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T07:36:55Z",
-   "last_success_at": "2026-12-31T07:36:55Z",
+   "last_checked_at": "2026-12-31T08:07:29Z",
+   "last_success_at": "2026-12-31T08:07:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4154,8 +4196,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T07:36:46Z",
-   "last_success_at": "2026-12-31T07:36:46Z",
+   "last_checked_at": "2026-12-31T08:07:20Z",
+   "last_success_at": "2026-12-31T08:07:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4163,8 +4205,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T07:30:55Z",
-   "last_success_at": "2026-12-31T07:30:55Z",
+   "last_checked_at": "2026-12-31T08:00:56Z",
+   "last_success_at": "2026-12-31T08:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4172,8 +4214,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T07:42:07Z",
-   "last_success_at": "2026-12-31T07:42:07Z",
+   "last_checked_at": "2026-12-31T08:11:44Z",
+   "last_success_at": "2026-12-31T08:11:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4190,8 +4232,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T07:42:09Z",
-   "last_success_at": "2026-12-31T07:42:09Z",
+   "last_checked_at": "2026-12-31T08:11:45Z",
+   "last_success_at": "2026-12-31T08:11:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4199,8 +4241,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T07:42:08Z",
-   "last_success_at": "2026-12-31T07:42:08Z",
+   "last_checked_at": "2026-12-31T08:11:45Z",
+   "last_success_at": "2026-12-31T08:11:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4240,31 +4282,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 73,
+   "runs": 72,
    "failed": 5,
-   "new_items": 74
+   "new_items": 78
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 7
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 73,
+   "runs": 72,
    "failed": 0,
    "new_items": 0
   },
@@ -4300,7 +4342,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 74
+   "n": 78
   },
   {
    "doc_kind": "wh_action",
@@ -4317,7 +4359,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 55
+   "n": 56
   },
   {
    "doc_kind": "wh_action",

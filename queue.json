@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:42:17Z",
+ "generated_at": "2026-12-31T08:11:54Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -191,6 +191,19 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "312274620acd0f4247d4ca4d19552894d63ee8bd",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Copper price soars more than 18 % in New York as Trump imposes tariff on refined metal",
+   "body": null,
+   "url": "https://mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal",
+   "extra": "{\"domain\":\"mining.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T07:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "5deedf8467cbc1c25e3299bc3fb3876df217e12b",
@@ -499,19 +512,6 @@
    "body": null,
    "url": "https://niagarafallsreview.ca/news/canada/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_0dbf10c2-df89-5f6a-8b04-562a49f11523.html",
    "extra": "{\"domain\":\"niagarafallsreview.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-30T13:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "6d9c58b54be4f0e54abfed7e81f0b23f7f5503a7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Canada is still paying for Trump failed trade war",
-   "body": null,
-   "url": "https://niagarafallsreview.ca/opinion/contributors/canada-is-still-paying-the-price-for-a-trump-trade-war-that-has-failed-to-deliver/article_2fd86729-bea8-53d5-921a-9fa3b24ecc14.html",
-   "extra": "{\"domain\":\"niagarafallsreview.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-30T13:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
