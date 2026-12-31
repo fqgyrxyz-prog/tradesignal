@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:11:59Z",
+ "generated_at": "2026-12-31T03:41:56Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -48,6 +48,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "1b64516ac06fe15431fdbeb81cae77163c03b297",
+   "doc_kind": "wh_action",
+   "source_id": "US-WH",
+   "title": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+   "body": "Presidential Actions Search Select Category All News Briefings & Statements All Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research All Briefings & Statements Presidential Actions All Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Section 2008(a) of the Continuing Appropriations and Extensions Act, 2027 (Public Law 119-103), amended section 506B of the Trade Act of 1974 (the “ Trade Act”) (19 U.S.C. 2466b), as amended, and section 2008(b)(1) of the Continuing Appropriations and Extensions Act, 2027, amended section 112(g) of the African Growth and Opportunity Act (the “AGOA”) (19 U.S.C. 3721(g)), to provide that in the case of a beneficiary sub-Saharan African country, duty-free treatment provided under title V of the Trade Act shall remain in effect through December 31, 2028. 2. Section 2008(b)(2) of the Continuing Appropriations and Extensions Act, 2027, amended section 112(b)(3)(A) of the AGOA (19 U.S.C. 3721(b)(3)(A)) to extend the regional apparel article program through December 31, 2028. Section 2008(b)(3) of the Continuing Appropriations and Extensions Act, 2027, amended section 112(c)(1) of the AGOA (19 U.S.C. 3721(c)(1)) to extend the third-country fabric program through December 31, 2028. 3. Section 506A(a)(1) of the Trade Act, as added by section 111(a) of the AGOA (title I of Public Law 106-200, 114 Stat. 251, 257-58) (19 U.S.C. 2466a(a)(1)), authorizes the President to designate a country listed in section 107 of the AGOA (19 U.S.C. 3706) as a “beneficiary sub-Saharan African country” if the President determines that the country meets the eligibility requirements set forth in section 104 of the AGOA (19 U.S.C. 3703), as well as the eligibility criteria set forth in section 502 of the Trade Act (19 U.S.C. 2462). Section 506A(a)(3) of the Trade Act authorizes the President to terminate the designation of a country as a “beneficiary sub‑Saharan African country” if the country is not making continual progress in meeting the eligibility requirements set forth in section 104 of the AGOA (19 U.S.C. 3703), as well as the eligibility criteria set forth in section 502 of the Trade Act (19 U.S.C. 2462). 4. In Proclamation 7350 of Oc",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+   "seen": "2026-12-31T03:16:33Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "3db39ca906c6f71f1f3723502e8fa8e5d5935a12",
    "doc_kind": "wh_action",
@@ -462,19 +474,6 @@
    "url": "https://dailyadvance.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_bc068a94-db5b-5a9a-a86c-ac48ba9f7a49.html",
    "extra": "{\"domain\":\"dailyadvance.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T04:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "ece10225927c6ca2273b6e3b0eb3d3df33794fc7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says chips export control bill can become law , but he wont sign it",
-   "body": null,
-   "url": "https://cinaradio.com/2026/12/27/trump-says-chips-export-control-bill-can-become-law-but-he-wont-sign-it",
-   "extra": "{\"domain\":\"cinaradio.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T03:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
