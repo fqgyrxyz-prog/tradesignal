@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-31T05:12:34Z",
+ "generated_at": "2026-12-31T05:42:10Z",
  "recent_items_72h": [
+  {
+   "item_id": "9282b71da0b8595a4b4762b6104070cbad57e80e",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "临近年节茶礼消费回归实用本位 ： 原产地溯源与便携分装成福鼎白茶新看点 _ 中华网",
+   "url": "https://hea.china.com/articles/20261231/202612312004899.html",
+   "published_at": "2026-12-31T05:15:00Z",
+   "first_seen_at": "2026-12-31T05:42:00Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "5c6e8617fc24cb6f019ac84efc2ae5a1e912d307",
    "source_id": "GL-GDELT",
@@ -3612,76 +3626,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "b800dd81a0eac798bad7b1928258c1aa3ce29358",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Quick Overview : 301 Tariffs Unlikely to Affect Asia - Pacific Growth Projections – Thailand Business News",
-   "url": "https://thailand-business-news.com/united-states/345225-quick-overview-301-tariffs-unlikely-to-affect-asia-pacific-growth-projections",
-   "published_at": "2026-12-28T05:15:00Z",
-   "first_seen_at": "2026-12-28T05:40:09Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "ecb13844ecee8453f51ef8b82fc374d5e1afaac7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "AI攻击席卷全球 ！ 韩国海关86万旅客信息外泄 多股获融资净买入 ( 名单 )_ 基金动态 _ 基金 _ 中金在线",
-   "url": "https://fund.cnfol.com/jijindongtai/20261228/32455240.shtml",
-   "published_at": "2026-12-28T05:15:00Z",
-   "first_seen_at": "2026-12-28T05:40:09Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "b29bfc22dea02885dde49d61f9764018a5f3b309",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
-   "url": "https://163.com/news/article/LF7O0PGU00019K82.html",
-   "published_at": "2026-12-28T05:00:00Z",
-   "first_seen_at": "2026-12-28T05:40:09Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "2d6013a8b627a806c105576b741324446c54c2f8",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Asian equities open week cautiously as US chip - export controls move toward law – Thailand Business News",
-   "url": "https://thailand-business-news.com/markets/347969-asian-equities-open-week-cautiously-as-us-chip-export-controls-move-toward-law",
-   "published_at": "2026-12-28T05:15:00Z",
-   "first_seen_at": "2026-12-28T05:40:09Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "af4af7eb8855df13cac71fe31b07057bd7ffbf06",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US President Trump refuses to sign chip export controls bill",
-   "url": "https://organiser.org/2026/12/28/434995/international/us-president-trump-refuses-to-sign-chip-export-controls-bill-defends-chinese-trade-ties-against-congressional-curbs",
-   "published_at": "2026-12-28T05:00:00Z",
-   "first_seen_at": "2026-12-28T05:40:09Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ],
  "recent_fr_72h": [
@@ -4039,8 +3983,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:12:22Z",
-   "last_success_at": "2026-12-31T05:12:22Z",
+   "last_checked_at": "2026-12-31T05:42:00Z",
+   "last_success_at": "2026-12-31T05:42:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4048,8 +3992,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:07:05Z",
-   "last_success_at": "2026-12-31T05:07:05Z",
+   "last_checked_at": "2026-12-31T05:36:58Z",
+   "last_success_at": "2026-12-31T05:36:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4066,8 +4010,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:07:02Z",
-   "last_success_at": "2026-12-31T05:07:02Z",
+   "last_checked_at": "2026-12-31T05:36:56Z",
+   "last_success_at": "2026-12-31T05:36:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4075,8 +4019,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:07:04Z",
-   "last_success_at": "2026-12-31T05:07:04Z",
+   "last_checked_at": "2026-12-31T05:36:57Z",
+   "last_success_at": "2026-12-31T05:36:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4084,8 +4028,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:06:54Z",
-   "last_success_at": "2026-12-31T05:06:54Z",
+   "last_checked_at": "2026-12-31T05:36:49Z",
+   "last_success_at": "2026-12-31T05:36:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4093,8 +4037,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:00:55Z",
-   "last_success_at": "2026-12-31T05:00:55Z",
+   "last_checked_at": "2026-12-31T05:30:56Z",
+   "last_success_at": "2026-12-31T05:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4102,8 +4046,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:12:22Z",
-   "last_success_at": "2026-12-31T05:12:22Z",
+   "last_checked_at": "2026-12-31T05:42:00Z",
+   "last_success_at": "2026-12-31T05:42:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4120,8 +4064,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:12:24Z",
-   "last_success_at": "2026-12-31T05:12:24Z",
+   "last_checked_at": "2026-12-31T05:42:02Z",
+   "last_success_at": "2026-12-31T05:42:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4129,8 +4073,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:12:23Z",
-   "last_success_at": "2026-12-31T05:12:23Z",
+   "last_checked_at": "2026-12-31T05:42:01Z",
+   "last_success_at": "2026-12-31T05:42:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4178,7 +4122,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 5,
-   "new_items": 60
+   "new_items": 61
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4236,7 +4180,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 60
+   "n": 61
   },
   {
    "doc_kind": "wh_action",

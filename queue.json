@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:12:33Z",
+ "generated_at": "2026-12-31T05:42:10Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -448,19 +448,6 @@
    "url": "https://sentinelandenterprise.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
    "extra": "{\"domain\":\"sentinelandenterprise.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T05:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "2d6013a8b627a806c105576b741324446c54c2f8",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Asian equities open week cautiously as US chip - export controls move toward law – Thailand Business News",
-   "body": null,
-   "url": "https://thailand-business-news.com/markets/347969-asian-equities-open-week-cautiously-as-us-chip-export-controls-move-toward-law",
-   "extra": "{\"domain\":\"thailand-business-news.com\",\"sourcecountry\":\"Thailand\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T05:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
