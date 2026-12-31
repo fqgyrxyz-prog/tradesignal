@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:55:48Z",
+ "generated_at": "2026-12-31T06:12:21Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -474,19 +474,6 @@
    "url": "https://cgkhabar.com/news/battle-beyond-rare-earths-china-could-exert-pressure-on-us-via-medicines-and-power-transformers-20261230",
    "extra": "{\"domain\":\"cgkhabar.com\",\"sourcecountry\":\"India\",\"language\":\"Hindi\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-30T00:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "21ef4c896dd515c0882c9aea225db84789e464b7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Citing pressure of damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
-   "body": null,
-   "url": "https://milwaukeesun.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
-   "extra": "{\"domain\":\"milwaukeesun.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2026-12-28T06:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
