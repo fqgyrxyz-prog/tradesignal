@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-31T15:50:09Z",
+ "generated_at": "2026-12-31T16:12:06Z",
  "recent_items_72h": [
+  {
+   "item_id": "d54553d9a8a8faad726797c4b785cd4f72c42491",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump slaps 15 % tariff on copper imports starting New Year Day here what could get more expensive",
+   "url": "https://nypost.com/2026/12/31/business/trump-slaps-15-tariff-on-copper-imports-starting-new-years-day-heres-what-could-get-more-expensive",
+   "published_at": "2026-12-31T15:45:00Z",
+   "first_seen_at": "2026-12-31T16:11:54Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b2a5b7546df5e7dbeac27b8b295e0692553b1c3a",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US Airlines Fight Tariff on Brazil Jets",
+   "url": "https://riotimesonline.com/us-airlines-urge-trump-drop-brazil-jet-tariff-embraer",
+   "published_at": "2026-12-31T15:30:00Z",
+   "first_seen_at": "2026-12-31T16:11:54Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "4a1384b7b647f5adc3af2aebf0b9de4ccb8b4e5f",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "New US tariffs on Canadian autos , steel set to take effect on New Year Day : what to know",
+   "url": "https://thenews.com.pk/latest/1429799-new-us-tariffs-on-canadian-autos-steel-set-to-take-effect-on-new-years-day-what-to-know",
+   "published_at": "2026-12-31T15:30:00Z",
+   "first_seen_at": "2026-12-31T16:11:54Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "4c1a6b41d7d7ffc43991ee751153e9b93666ebac",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump to slap 15 % tariff on all refined copper imports starting Jan . 1 - National",
+   "url": "https://globalnews.ca/news/12210966/donald-trump-tariffs-copper",
+   "published_at": "2026-12-31T15:30:00Z",
+   "first_seen_at": "2026-12-31T16:11:54Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "c8acefffaca1cf6f01cff8946fdaed423821bd12",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump signs bill banning Chinese car imports",
+   "url": "https://news24.com/business/companies/trump-signs-bill-banning-chinese-car-imports-20261231",
+   "published_at": "2026-12-31T15:30:00Z",
+   "first_seen_at": "2026-12-31T16:11:54Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "fa1a2b6704914eb7e5331cb9e271086af3c3ecfc",
    "source_id": "GL-GDELT",
@@ -4480,146 +4550,6 @@
    "title_zh": "特朗普让芯片出口管制法案在未经其签署的情况下成为法律",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "4bbda5a56389d06558ea1f0280f5054c205c842d",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "德语媒体 ： 面对中国科技竞争 欧洲不能只靠关税",
-   "url": "https://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%85%89%E9%9D%A0%E5%85%B3%E7%A8%8E%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%AD%E5%9B%BD%E7%AB%9E%E4%BA%89/a-80308050",
-   "published_at": "2026-12-28T15:45:00Z",
-   "first_seen_at": "2026-12-28T16:11:23Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "c9c6ea6ac91a10405f86e61f52c1303fd3928151",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Freeport Stock Is 36 % Off Its High With a 15 % Copper Tariff Hanging Over New Year",
-   "url": "https://aol.com/articles/freeport-stock-36-off-high-151249000.html",
-   "published_at": "2026-12-28T15:45:00Z",
-   "first_seen_at": "2026-12-28T16:11:23Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "9d9d1f241923cc86c7a4eccb06d24769980923f3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "China to cut import tariffs on 936 items benefiting medical products , key minerals and fuel - cell components",
-   "url": "https://globaltimes.cn/page/202612/1377047.shtml",
-   "published_at": "2026-12-28T15:45:00Z",
-   "first_seen_at": "2026-12-28T16:11:23Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "3ea4a119ac81a2a61c5c3117838f1eda31966803",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "新华解码｜促发展 、 惠民生 ， 解读2027年关税调整方案",
-   "url": "https://baijiahao.baidu.com/s?id=1885823187078995576",
-   "published_at": "2026-12-28T15:45:00Z",
-   "first_seen_at": "2026-12-28T16:11:23Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "c6ac3144d63496e673cbff9fcd25f80a46dc9982",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "China to adjust import tariff rates and tariff lines from 2027",
-   "url": "https://cambodiantimes.com/news/279529683/china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
-   "published_at": "2026-12-28T15:30:00Z",
-   "first_seen_at": "2026-12-28T16:11:23Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "4a87e64bc0c125897f3b545c304e36d5aee7b773",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "明年起我国将调整部分商品关税税率税目 - 广西新闻网",
-   "url": "https://gxnews.com.cn/staticpages/20261228/newgx6b324f4c-22030797.shtml",
-   "published_at": "2026-12-28T15:30:00Z",
-   "first_seen_at": "2026-12-28T16:11:23Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "c1ca6dbbb6d8538a11060ec3466b2456736e2320",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "$162 . 7 Billion In One Month : AI Import Bill Sends US Goods Deficit To Record High",
-   "url": "https://zerohedge.com/economics/1627-billion-one-month-ais-import-bill-sends-us-goods-deficit-record-high",
-   "published_at": "2026-12-28T15:30:00Z",
-   "first_seen_at": "2026-12-28T16:11:23Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "单月 162.7 亿美元？不，单月 $162.7 billion：AI 进口支出推动美国商品贸易逆差创历史新高",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "1a32904700b7adc5e06a3ec09fa5b2630f04c763",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70767395 - Harmonized System Update (HSU) 2630",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437d323",
-   "published_at": "2026-12-28T16:00:17Z",
-   "first_seen_at": "2026-12-28T16:06:55Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "CSMS #70767395：协调制度更新（HSU）2630",
-   "abstract_zh": "协调制度更新（HSU）2630 于2026年12月4日创建，包含 13 条协调关税记录和 40 条 ABI 记录，内容涉及 232 条款多晶硅更新，详见 CSMS # 70580692。232 条款多晶硅更新的问题可发送至 traderemedy@cbp.dhs.gov，本次 HSU 的问题可联系 HTS 管理员 HTSadmin@cbp.dhs.gov。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "5e6363a84250d87f17669509daabcc715a166e90",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70767290 - ACTION REQUIRED: eCBP Portal Open for 2027 Customs Broker Compliance Requirements",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437d2ba",
-   "published_at": "2026-12-28T15:54:57Z",
-   "first_seen_at": "2026-12-28T16:06:55Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "CSMS #70767290：需采取行动：eCBP 门户已开放办理 2027 年报关行合规要求",
-   "abstract_zh": "CBP 提醒所有持证报关行通过 eCBP 门户提交三年期状态报告（TSR）、认证继续教育（CE）完成情况并缴纳年度许可使用费。年度许可使用费截止日期为2027年1月29日，CE 截止日期为2027年1月31日，TSR 截止日期为2027年2月28日。依据 19 CFR 111.30(d)、19 CFR 111.102 和 19 CFR 111.96(c)，未满足相应要求的报关行，其执照或许可将依法撤销。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "8ade43e8d5dc09e6b1766293ad2384f3877f52af",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "China to adjust import tariff rates and tariff lines from 2027",
-   "url": "https://myanmarnews.net/news/279529683/china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
-   "published_at": "2026-12-28T15:00:00Z",
-   "first_seen_at": "2026-12-28T15:52:38Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -4953,8 +4883,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:49:57Z",
-   "last_success_at": "2026-12-31T15:49:57Z",
+   "last_checked_at": "2026-12-31T16:11:54Z",
+   "last_success_at": "2026-12-31T16:11:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4962,8 +4892,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:44:53Z",
-   "last_success_at": "2026-12-31T15:44:53Z",
+   "last_checked_at": "2026-12-31T16:07:04Z",
+   "last_success_at": "2026-12-31T16:07:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4980,8 +4910,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:44:50Z",
-   "last_success_at": "2026-12-31T15:44:50Z",
+   "last_checked_at": "2026-12-31T16:07:02Z",
+   "last_success_at": "2026-12-31T16:07:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4989,8 +4919,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:44:52Z",
-   "last_success_at": "2026-12-31T15:44:52Z",
+   "last_checked_at": "2026-12-31T16:07:03Z",
+   "last_success_at": "2026-12-31T16:07:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4998,8 +4928,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:44:44Z",
-   "last_success_at": "2026-12-31T15:44:44Z",
+   "last_checked_at": "2026-12-31T16:06:54Z",
+   "last_success_at": "2026-12-31T16:06:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5007,8 +4937,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:30:55Z",
-   "last_success_at": "2026-12-31T15:30:55Z",
+   "last_checked_at": "2026-12-31T16:00:56Z",
+   "last_success_at": "2026-12-31T16:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5016,8 +4946,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:49:58Z",
-   "last_success_at": "2026-12-31T15:49:58Z",
+   "last_checked_at": "2026-12-31T16:11:55Z",
+   "last_success_at": "2026-12-31T16:11:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5034,8 +4964,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:50:00Z",
-   "last_success_at": "2026-12-31T15:50:00Z",
+   "last_checked_at": "2026-12-31T16:11:57Z",
+   "last_success_at": "2026-12-31T16:11:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5043,8 +4973,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:49:59Z",
-   "last_success_at": "2026-12-31T15:49:59Z",
+   "last_checked_at": "2026-12-31T16:11:56Z",
+   "last_success_at": "2026-12-31T16:11:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5085,20 +5015,14 @@
    "started_at": "2026-12-31T00:02:44Z",
    "error_type": "ValueError",
    "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
-  },
-  {
-   "source_id": "GL-GDELT",
-   "started_at": "2026-12-30T16:07:31Z",
-   "error_type": "ValueError",
-   "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
    "runs": 73,
-   "failed": 4,
-   "new_items": 135
+   "failed": 3,
+   "new_items": 140
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -5132,19 +5056,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 4
   }
@@ -5160,7 +5084,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 135
+   "n": 140
   },
   {
    "doc_kind": "wh_action",
@@ -5177,7 +5101,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 96
+   "n": 101
   },
   {
    "doc_kind": "wh_action",
