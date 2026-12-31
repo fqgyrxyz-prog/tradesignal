@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:42:30Z",
+ "generated_at": "2026-12-31T02:52:21Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -48,6 +48,18 @@
   }
  ],
  "items": [
+  {
+   "item_id": "3db39ca906c6f71f1f3723502e8fa8e5d5935a12",
+   "doc_kind": "wh_action",
+   "source_id": "US-WH",
+   "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+   "body": "Fact Sheets Search Select Category All News Briefings & Statements All Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research All Briefings & Statements Presidential Actions All Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Fact Sheets Releases Remarks Research STRENGTHENING AMERICA’S COPPER REFINING INDUSTRY: Today, President Donald J. Trump signed a Proclamation pursuant to Section 232 of the Trade Expansion Act of 1962 to address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States. The Proclamation imposes a 15% ad valorem tariff on imports of refined copper, including copper alloys, effective January 1, 2027. The Proclamation also imposes a 30% ad valorem tariff on imports of refined copper, including copper alloys, effective January 1, 2028. The Commerce Department will propose additional inclusions to the tariffs on copper derivatives in the coming weeks. ADDRESSING THE THREAT TO NATIONAL SECURITY: Over decades, the United States off-shored our domestic copper refining industry to subsidized foreign competition, leaving the United States vulnerable to disruption in this critical commodity. While the United States once dominated the global market for refined copper, today foreign countries have displaced U.S. production while the number of U.S. smelters has collapsed. President Trump recognizes that copper is an essential material for U.S. defense capabilities, infrastructure development, and technological innovation, including as one of the most important commodities for the buildout of SI infrastructure and the electric power grid. This Proclamation follows the Secretary of Commerce’s report providing an update on domestic copper markets, which found the following: President Trump’s existing duties on imports of raw copper and other non-refined copper products are strengthening the American copper industry, encouraging the growth of domestic production, and addressing the national security threat posed by imports of copper. Notwithstanding the benefits of the current copper tariffs and increased investment in the domestic copper industry, the national security threat identified in Proclamation 10962 persists with respect to refined copp",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+   "seen": "2026-12-31T02:42:47Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "e2ffb5969ed2693ae2356d82eceadeaa4405d0db",
    "doc_kind": "wh_action",

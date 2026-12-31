@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-31T02:42:31Z",
+ "generated_at": "2026-12-31T02:52:21Z",
  "recent_items_72h": [
+  {
+   "item_id": "3db39ca906c6f71f1f3723502e8fa8e5d5935a12",
+   "source_id": "US-WH",
+   "doc_kind": "wh_action",
+   "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+   "published_at": "2026-12-31T02:42:47Z",
+   "first_seen_at": "2026-12-31T02:52:10Z",
+   "relevance": 0.6,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "e2ffb5969ed2693ae2356d82eceadeaa4405d0db",
    "source_id": "US-WH",
@@ -3941,8 +3955,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T02:42:19Z",
-   "last_success_at": "2026-12-31T02:42:19Z",
+   "last_checked_at": "2026-12-31T02:52:08Z",
+   "last_success_at": "2026-12-31T02:52:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3950,8 +3964,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T02:37:04Z",
-   "last_success_at": "2026-12-31T02:37:04Z",
+   "last_checked_at": "2026-12-31T02:48:22Z",
+   "last_success_at": "2026-12-31T02:48:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3968,8 +3982,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T02:37:02Z",
-   "last_success_at": "2026-12-31T02:37:02Z",
+   "last_checked_at": "2026-12-31T02:48:19Z",
+   "last_success_at": "2026-12-31T02:48:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3977,8 +3991,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T02:37:03Z",
-   "last_success_at": "2026-12-31T02:37:03Z",
+   "last_checked_at": "2026-12-31T02:48:21Z",
+   "last_success_at": "2026-12-31T02:48:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3986,8 +4000,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T02:36:55Z",
-   "last_success_at": "2026-12-31T02:36:55Z",
+   "last_checked_at": "2026-12-31T02:48:11Z",
+   "last_success_at": "2026-12-31T02:48:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4004,8 +4018,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T02:42:20Z",
-   "last_success_at": "2026-12-31T02:42:20Z",
+   "last_checked_at": "2026-12-31T02:52:09Z",
+   "last_success_at": "2026-12-31T02:52:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4022,8 +4036,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T02:42:21Z",
-   "last_success_at": "2026-12-31T02:42:21Z",
+   "last_checked_at": "2026-12-31T02:52:10Z",
+   "last_success_at": "2026-12-31T02:52:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4031,8 +4045,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T02:42:21Z",
-   "last_success_at": "2026-12-31T02:42:21Z",
+   "last_checked_at": "2026-12-31T02:52:10Z",
+   "last_success_at": "2026-12-31T02:52:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4074,7 +4088,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 4,
-   "new_items": 55
+   "new_items": 54
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4108,21 +4122,21 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
-   "new_items": 2
+   "new_items": 3
   }
  ],
  "new_items_24h": [
@@ -4136,7 +4150,7 @@
   },
   {
    "doc_kind": "wh_action",
-   "n": 2
+   "n": 3
   }
  ],
  "new_fr_24h": 3,
@@ -4154,7 +4168,7 @@
   {
    "doc_kind": "wh_action",
    "zh_method": "editor",
-   "n": 2
+   "n": 3
   }
  ],
  "zh_fr_7d_by_method": [
