@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-31T03:41:56Z",
+ "generated_at": "2026-12-31T03:54:37Z",
  "recent_items_72h": [
+  {
+   "item_id": "c1478f815041da82cc903fef44cde29368280593",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Loạt chính sách thuế , ưu đãi ôtô , xe máy sắp thay đổi từ ngày 1 / 1 / 2027",
+   "url": "https://tienphong.vn/loat-chinh-sach-thue-uu-dai-oto-xe-may-sap-thay-doi-tu-ngay-112027-post1907905.tpo",
+   "published_at": "2026-12-31T03:45:00Z",
+   "first_seen_at": "2026-12-31T03:54:24Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "01a7f340443d801082bf58cfbe5a587f9c42e357",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "铜期货 ， 突然直线飙升 ！ 特朗普签署公告 ， 美国将对精炼铜征收15 % 关税",
+   "url": "https://nbd.com.cn/articles/2026-12-31/4692449.html",
+   "published_at": "2026-12-31T03:45:00Z",
+   "first_seen_at": "2026-12-31T03:54:24Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "铜期货 ， 突然直线飙升 ！ 特朗普签署公告 ， 美国将对精炼铜征收15 % 关税",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "868002114de2432baf6f8a940029dab4fa3ecb13",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "印度 反倾销 ， 对中国手机壳下手了 _ 凤凰网",
+   "url": "https://news.ifeng.com/c/8zIdOrkIfYr",
+   "published_at": "2026-12-31T03:45:00Z",
+   "first_seen_at": "2026-12-31T03:54:24Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "1b64516ac06fe15431fdbeb81cae77163c03b297",
    "source_id": "US-WH",
@@ -3997,8 +4039,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:41:44Z",
-   "last_success_at": "2026-12-31T03:41:44Z",
+   "last_checked_at": "2026-12-31T03:54:24Z",
+   "last_success_at": "2026-12-31T03:54:24Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4006,8 +4048,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:37:05Z",
-   "last_success_at": "2026-12-31T03:37:05Z",
+   "last_checked_at": "2026-12-31T03:49:22Z",
+   "last_success_at": "2026-12-31T03:49:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4024,8 +4066,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:37:03Z",
-   "last_success_at": "2026-12-31T03:37:03Z",
+   "last_checked_at": "2026-12-31T03:49:19Z",
+   "last_success_at": "2026-12-31T03:49:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4033,8 +4075,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:37:04Z",
-   "last_success_at": "2026-12-31T03:37:04Z",
+   "last_checked_at": "2026-12-31T03:49:21Z",
+   "last_success_at": "2026-12-31T03:49:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4042,8 +4084,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:36:55Z",
-   "last_success_at": "2026-12-31T03:36:55Z",
+   "last_checked_at": "2026-12-31T03:49:11Z",
+   "last_success_at": "2026-12-31T03:49:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4060,8 +4102,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:41:45Z",
-   "last_success_at": "2026-12-31T03:41:45Z",
+   "last_checked_at": "2026-12-31T03:54:25Z",
+   "last_success_at": "2026-12-31T03:54:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4078,8 +4120,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:41:47Z",
-   "last_success_at": "2026-12-31T03:41:47Z",
+   "last_checked_at": "2026-12-31T03:54:27Z",
+   "last_success_at": "2026-12-31T03:54:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4087,8 +4129,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T03:41:46Z",
-   "last_success_at": "2026-12-31T03:41:46Z",
+   "last_checked_at": "2026-12-31T03:54:26Z",
+   "last_success_at": "2026-12-31T03:54:26Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4130,7 +4172,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 4,
-   "new_items": 56
+   "new_items": 59
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4188,7 +4230,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 56
+   "n": 59
   },
   {
    "doc_kind": "wh_action",

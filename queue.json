@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:41:56Z",
+ "generated_at": "2026-12-31T03:54:36Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -189,6 +189,19 @@
    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26370/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
    "seen": "2026-12-29",
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "01a7f340443d801082bf58cfbe5a587f9c42e357",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "铜期货 ， 突然直线飙升 ！ 特朗普签署公告 ， 美国将对精炼铜征收15 % 关税",
+   "body": null,
+   "url": "https://nbd.com.cn/articles/2026-12-31/4692449.html",
+   "extra": "{\"domain\":\"nbd.com.cn\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T03:45:00Z",
+   "title_zh": "铜期货 ， 突然直线飙升 ！ 特朗普签署公告 ， 美国将对精炼铜征收15 % 关税",
    "abstract_zh": null,
    "zh_method": "rule"
   },
