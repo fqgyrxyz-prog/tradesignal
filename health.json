@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-31T09:54:36Z",
+ "generated_at": "2026-12-31T10:11:26Z",
  "recent_items_72h": [
+  {
+   "item_id": "a593578253dfaa6677cff696b35106968505ff88",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India - UK Trade Deal : న్యూ ఇయర్ గుడ్ న్యూస్ : తగ్గనున్న విదేశీ మద్యం , కార్ల ధరలు",
+   "url": "https://vaartha.com/business/india-uk-free-trade-agreement-customs-duty-cut-scotch-whisky-cars-jan-1/828438",
+   "published_at": "2026-12-31T09:45:00Z",
+   "first_seen_at": "2026-12-31T10:11:16Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "5def58498c5778ff3fb8d18c06fda7b7456d09c3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump imposes 15 % import duty on refined copper from January 1",
+   "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/31/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+   "published_at": "2026-12-31T09:45:00Z",
+   "first_seen_at": "2026-12-31T10:11:16Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "3d8a23e26d472144144721f4d41b44dc31a36493",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026 – Winnipeg Free Press",
+   "url": "https://winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026",
+   "published_at": "2026-12-31T09:30:00Z",
+   "first_seen_at": "2026-12-31T10:11:16Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "7e994d40e9f7f3f1245c6a13ba93298b16adf005",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India - UK trade pact : Fresh duty cuts on British spirits from Jan 1",
+   "url": "https://theshillongtimes.com/2026/12/31/india-uk-trade-pact-fresh-duty-cuts-on-british-spirits-from-jan-1",
+   "published_at": "2026-12-31T09:30:00Z",
+   "first_seen_at": "2026-12-31T10:11:16Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "98725e6a1eff472b594738a7969338ca1570dea7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Swiss president defends approach to US trade talks amid criticism",
+   "url": "https://swissinfo.ch/eng/trade-policy/parmelin-takes-charge-of-the-customs-negotiations/92617515",
+   "published_at": "2026-12-31T09:30:00Z",
+   "first_seen_at": "2026-12-31T10:11:16Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "4ca625e0175c3a9672998c7ee0bcc13ea1e65fa8",
    "source_id": "GL-GDELT",
@@ -3864,34 +3934,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "099db63a09f5256f8dbc784aa0a8db3bbe1eda3e",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "2027年1月1日起我国调整部分商品关税税率税目",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfssvz4549456.shtml",
-   "published_at": "2026-12-28T09:30:00Z",
-   "first_seen_at": "2026-12-28T09:59:46Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "a2ca094f72d4a9d53b16a14461c01e913f5e453a",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trade topping on a turbulent year marked by US tariff threats , anti - India rhetoric",
-   "url": "https://dailyexcelsior.com/trade-topping-on-a-turbulent-year-marked-by-us-tariff-threats-anti-india-rhetoric",
-   "published_at": "2026-12-28T09:30:00Z",
-   "first_seen_at": "2026-12-28T09:59:46Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "贸易为动荡的一年收尾：这一年以美国关税威胁和反印度言论为标志",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -4249,8 +4291,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:54:24Z",
-   "last_success_at": "2026-12-31T09:54:24Z",
+   "last_checked_at": "2026-12-31T10:11:16Z",
+   "last_success_at": "2026-12-31T10:11:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4258,8 +4300,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:48:40Z",
-   "last_success_at": "2026-12-31T09:48:40Z",
+   "last_checked_at": "2026-12-31T10:07:01Z",
+   "last_success_at": "2026-12-31T10:07:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4276,8 +4318,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:48:38Z",
-   "last_success_at": "2026-12-31T09:48:38Z",
+   "last_checked_at": "2026-12-31T10:06:59Z",
+   "last_success_at": "2026-12-31T10:06:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4285,8 +4327,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:48:40Z",
-   "last_success_at": "2026-12-31T09:48:40Z",
+   "last_checked_at": "2026-12-31T10:07:00Z",
+   "last_success_at": "2026-12-31T10:07:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4294,8 +4336,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:48:30Z",
-   "last_success_at": "2026-12-31T09:48:30Z",
+   "last_checked_at": "2026-12-31T10:06:51Z",
+   "last_success_at": "2026-12-31T10:06:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4303,8 +4345,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:30:55Z",
-   "last_success_at": "2026-12-31T09:30:55Z",
+   "last_checked_at": "2026-12-31T10:00:56Z",
+   "last_success_at": "2026-12-31T10:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4312,8 +4354,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:54:25Z",
-   "last_success_at": "2026-12-31T09:54:25Z",
+   "last_checked_at": "2026-12-31T10:11:17Z",
+   "last_success_at": "2026-12-31T10:11:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4330,8 +4372,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:54:26Z",
-   "last_success_at": "2026-12-31T09:54:26Z",
+   "last_checked_at": "2026-12-31T10:11:19Z",
+   "last_success_at": "2026-12-31T10:11:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4339,8 +4381,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:54:26Z",
-   "last_success_at": "2026-12-31T09:54:26Z",
+   "last_checked_at": "2026-12-31T10:11:18Z",
+   "last_success_at": "2026-12-31T10:11:18Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4382,7 +4424,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 5,
-   "new_items": 89
+   "new_items": 92
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4416,19 +4458,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 4
   }
@@ -4440,7 +4482,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 89
+   "n": 94
   },
   {
    "doc_kind": "wh_action",
@@ -4457,7 +4499,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 61
+   "n": 63
   },
   {
    "doc_kind": "wh_action",

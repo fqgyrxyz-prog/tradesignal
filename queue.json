@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:54:35Z",
+ "generated_at": "2026-12-31T10:11:25Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -191,6 +191,32 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "5def58498c5778ff3fb8d18c06fda7b7456d09c3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump imposes 15 % import duty on refined copper from January 1",
+   "body": null,
+   "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/31/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+   "extra": "{\"domain\":\"internazionale.it\",\"sourcecountry\":\"Italy\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T09:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "98725e6a1eff472b594738a7969338ca1570dea7",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Swiss president defends approach to US trade talks amid criticism",
+   "body": null,
+   "url": "https://swissinfo.ch/eng/trade-policy/parmelin-takes-charge-of-the-customs-negotiations/92617515",
+   "extra": "{\"domain\":\"swissinfo.ch\",\"sourcecountry\":\"Switzerland\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T09:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "7df4713b322915f41c49ec0cf067861f9978f619",
@@ -488,32 +514,6 @@
    "extra": "{\"domain\":\"nbd.com.cn\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-31T03:45:00Z",
    "title_zh": "铜期货 ， 突然直线飙升 ！ 特朗普签署公告 ， 美国将对精炼铜征收15 % 关税",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "ae1ed8e12bbbe784012fa90e9934fb8a849ec15d",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "智邦出口管制風波落幕 ， 美國 BIS 確認誤列",
-   "body": null,
-   "url": "https://technews.tw/2026/12/31/accton-export-control-controversy-ends-us-bis-confirms-error",
-   "extra": "{\"domain\":\"technews.tw\",\"sourcecountry\":\"Taiwan\",\"language\":\"Chinese\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2026-12-31T02:00:00Z",
-   "title_zh": "智邦出口管制風波落幕 ， 美國 BIS 確認誤列",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "0fa0715e8928c6f37939d258b6d3485a3ca262bf",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "一文看懂 ： 美国芯片出口管制法元旦生效后将如何影响中国和全球",
-   "body": null,
-   "url": "https://voachinese.com/a/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world-20261230/8241848.html",
-   "extra": "{\"domain\":\"voachinese.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2026-12-30T22:00:00Z",
-   "title_zh": "一文看懂 ： 美国芯片出口管制法元旦生效后将如何影响中国和全球",
    "abstract_zh": null,
    "zh_method": "rule"
   }
