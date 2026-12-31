@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:42:10Z",
+ "generated_at": "2026-12-31T05:55:48Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -191,6 +191,58 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "fee7ec0fdd4da51f8175c43d9c49a299a98cf33d",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "美国再挥 关税大棒 铜资产全线爆发 中加则是另一番风景 _ 东方财富网",
+   "body": null,
+   "url": "https://finance.eastmoney.com/a/202612313969054610.html",
+   "extra": "{\"domain\":\"finance.eastmoney.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-31T05:30:00Z",
+   "title_zh": "美国再挥 关税大棒 铜资产全线爆发 中加则是另一番风景 _ 东方财富网",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "860221a06b1a146c96879300530f06eacb74e7e3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 ： 美国祭出新关税 ， 沪铜狂飙近9 %！",
+   "body": null,
+   "url": "https://futures.jrj.com.cn/2026/12/31130759727116.shtml",
+   "extra": "{\"domain\":\"futures.jrj.com.cn\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T05:30:00Z",
+   "title_zh": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 ： 美国祭出新关税 ， 沪铜狂飙近9 %！",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "2ad0a86323ed1ecf9781a9ef366c269a48f00fd9",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Hindustan Copper shares rally 10 % as red metal prices soar after Trump slaps 15 % tariff on refined copper imports",
+   "body": null,
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hindustan-copper-shares-rally-10-as-red-metal-prices-soar-after-trump-slaps-15-tariff-on-refined-copper-imports/articleshow/137187641.cms",
+   "extra": "{\"domain\":\"economictimes.indiatimes.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T05:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "09713d8f75d321aed64527774e900cd078288599",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mỹ áp thuế 15 % đối với đồng tinh luyện nhập khẩu từ năm 2027",
+   "body": null,
+   "url": "https://baomoi.com/my-ap-thue-15-doi-voi-dong-tinh-luyen-nhap-khau-tu-nam-2027-c56891223.epi",
+   "extra": "{\"domain\":\"baomoi.com\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T05:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "5c6e8617fc24cb6f019ac84efc2ae5a1e912d307",
@@ -435,19 +487,6 @@
    "url": "https://milwaukeesun.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
    "extra": "{\"domain\":\"milwaukeesun.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
    "seen": "2026-12-28T06:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "bfe574d19ac2e31ff419574d84b37d418161d606",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump says he wont sign chips export control bill but it will become law without him – Sentinel and Enterprise",
-   "body": null,
-   "url": "https://sentinelandenterprise.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
-   "extra": "{\"domain\":\"sentinelandenterprise.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T05:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"

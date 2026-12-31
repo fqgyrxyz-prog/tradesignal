@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-31T05:42:10Z",
+ "generated_at": "2026-12-31T05:55:49Z",
  "recent_items_72h": [
+  {
+   "item_id": "fee7ec0fdd4da51f8175c43d9c49a299a98cf33d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "美国再挥 关税大棒 铜资产全线爆发 中加则是另一番风景 _ 东方财富网",
+   "url": "https://finance.eastmoney.com/a/202612313969054610.html",
+   "published_at": "2026-12-31T05:30:00Z",
+   "first_seen_at": "2026-12-31T05:55:37Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "美国再挥 关税大棒 铜资产全线爆发 中加则是另一番风景 _ 东方财富网",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "860221a06b1a146c96879300530f06eacb74e7e3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 ： 美国祭出新关税 ， 沪铜狂飙近9 %！",
+   "url": "https://futures.jrj.com.cn/2026/12/31130759727116.shtml",
+   "published_at": "2026-12-31T05:30:00Z",
+   "first_seen_at": "2026-12-31T05:55:37Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 ： 美国祭出新关税 ， 沪铜狂飙近9 %！",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "2ad0a86323ed1ecf9781a9ef366c269a48f00fd9",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Hindustan Copper shares rally 10 % as red metal prices soar after Trump slaps 15 % tariff on refined copper imports",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hindustan-copper-shares-rally-10-as-red-metal-prices-soar-after-trump-slaps-15-tariff-on-refined-copper-imports/articleshow/137187641.cms",
+   "published_at": "2026-12-31T05:30:00Z",
+   "first_seen_at": "2026-12-31T05:55:37Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "09713d8f75d321aed64527774e900cd078288599",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Mỹ áp thuế 15 % đối với đồng tinh luyện nhập khẩu từ năm 2027",
+   "url": "https://baomoi.com/my-ap-thue-15-doi-voi-dong-tinh-luyen-nhap-khau-tu-nam-2027-c56891223.epi",
+   "published_at": "2026-12-31T05:30:00Z",
+   "first_seen_at": "2026-12-31T05:55:37Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "9282b71da0b8595a4b4762b6104070cbad57e80e",
    "source_id": "GL-GDELT",
@@ -3983,8 +4039,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:42:00Z",
-   "last_success_at": "2026-12-31T05:42:00Z",
+   "last_checked_at": "2026-12-31T05:55:37Z",
+   "last_success_at": "2026-12-31T05:55:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -3992,8 +4048,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:36:58Z",
-   "last_success_at": "2026-12-31T05:36:58Z",
+   "last_checked_at": "2026-12-31T05:50:44Z",
+   "last_success_at": "2026-12-31T05:50:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4010,8 +4066,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:36:56Z",
-   "last_success_at": "2026-12-31T05:36:56Z",
+   "last_checked_at": "2026-12-31T05:50:42Z",
+   "last_success_at": "2026-12-31T05:50:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4019,8 +4075,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:36:57Z",
-   "last_success_at": "2026-12-31T05:36:57Z",
+   "last_checked_at": "2026-12-31T05:50:44Z",
+   "last_success_at": "2026-12-31T05:50:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4028,8 +4084,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:36:49Z",
-   "last_success_at": "2026-12-31T05:36:49Z",
+   "last_checked_at": "2026-12-31T05:50:34Z",
+   "last_success_at": "2026-12-31T05:50:34Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4046,8 +4102,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:42:00Z",
-   "last_success_at": "2026-12-31T05:42:00Z",
+   "last_checked_at": "2026-12-31T05:55:38Z",
+   "last_success_at": "2026-12-31T05:55:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4064,8 +4120,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:42:02Z",
-   "last_success_at": "2026-12-31T05:42:02Z",
+   "last_checked_at": "2026-12-31T05:55:40Z",
+   "last_success_at": "2026-12-31T05:55:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4073,8 +4129,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T05:42:01Z",
-   "last_success_at": "2026-12-31T05:42:01Z",
+   "last_checked_at": "2026-12-31T05:55:39Z",
+   "last_success_at": "2026-12-31T05:55:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4122,7 +4178,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 5,
-   "new_items": 61
+   "new_items": 65
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4180,7 +4236,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 61
+   "n": 65
   },
   {
    "doc_kind": "wh_action",
@@ -4197,7 +4253,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 46
+   "n": 48
   },
   {
    "doc_kind": "wh_action",
