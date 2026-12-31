@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:11:34Z",
+ "generated_at": "2026-12-31T12:43:05Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -203,6 +203,58 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "7f880d1cf0761bc6534471399aa3e0936ced8589",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising",
+   "body": null,
+   "url": "https://glasgowtimes.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "extra": "{\"domain\":\"glasgowtimes.co.uk\",\"sourcecountry\":\"\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2026-12-31T12:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "da3be8a5e1da73ea4105b5d71687d3c88d713b88",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump hits refined copper imports with new year tariff",
+   "body": null,
+   "url": "https://bordermail.com.au/story/9415898/trump-hits-refined-copper-imports-with-new-year-tariff",
+   "extra": "{\"domain\":\"bordermail.com.au\",\"sourcecountry\":\"Australia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T12:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "f4e616e9a6f08b1ad91c0dddce54a3bd6e8d539b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump imposes 15 % import duty on refined copper from January 1",
+   "body": null,
+   "url": "https://taylorvilledailynews.com/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+   "extra": "{\"domain\":\"taylorvilledailynews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T12:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "fcf1756ecfc5764dd1e8807d14ee80848e85311b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mining shares rally as Trump copper tariffs send prices rising | East London and West Essex Guardian Series",
+   "body": null,
+   "url": "https://guardian-series.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
+   "extra": "{\"domain\":\"guardian-series.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T12:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "35c827a340094aab211446394e5112e3293b7634",
@@ -476,58 +528,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "131d0ded73030829b7d936838cbf7fad5224dd54",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Mối lo về thuế quan đẩy lượng hàng hóa từ châu Á qua cảng trọng điểm của Mỹ lên mức kỷ lục",
-   "body": null,
-   "url": "https://vneconomy.vn/moi-lo-ve-thue-quan-day-luong-hang-hoa-tu-chau-a-qua-cang-trong-diem-cua-my-len-muc-ky-luc.htm",
-   "extra": "{\"domain\":\"vneconomy.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T05:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "c8c55069405e1b44bc9f679ed9e1292082caeccf",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "美国2027年1月1日起对精炼铜征收15 % 关税 ， 有色金属ETF天弘标的指数盘中大涨3 . 50 %， 估值低于近十年超99 % 的时间 _ 东方财富网",
-   "body": null,
-   "url": "https://finance.eastmoney.com/a/202612313969067719.html",
-   "extra": "{\"domain\":\"finance.eastmoney.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T05:45:00Z",
-   "title_zh": "美国2027年1月1日起对精炼铜征收15 % 关税 ， 有色金属ETF天弘标的指数盘中大涨3 . 50 %， 估值低于近十年超99 % 的时间 _ 东方财富网",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "fee7ec0fdd4da51f8175c43d9c49a299a98cf33d",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "美国再挥 关税大棒 铜资产全线爆发 中加则是另一番风景 _ 东方财富网",
-   "body": null,
-   "url": "https://finance.eastmoney.com/a/202612313969054610.html",
-   "extra": "{\"domain\":\"finance.eastmoney.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-31T05:30:00Z",
-   "title_zh": "美国再挥 关税大棒 铜资产全线爆发 中加则是另一番风景 _ 东方财富网",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "860221a06b1a146c96879300530f06eacb74e7e3",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 ： 美国祭出新关税 ， 沪铜狂飙近9 %！",
-   "body": null,
-   "url": "https://futures.jrj.com.cn/2026/12/31130759727116.shtml",
-   "extra": "{\"domain\":\"futures.jrj.com.cn\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T05:30:00Z",
-   "title_zh": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 ： 美国祭出新关税 ， 沪铜狂飙近9 %！",
-   "abstract_zh": null,
-   "zh_method": "rule"
   }
  ]
 }
