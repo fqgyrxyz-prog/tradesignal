@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:41:28Z",
+ "generated_at": "2026-12-31T07:05:02Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -191,6 +191,19 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "5deedf8467cbc1c25e3299bc3fb3876df217e12b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Brazil Says Jet Tariff Would Hurt US Jobs",
+   "body": null,
+   "url": "https://riotimesonline.com/brazil-says-jet-tariff-would-hurt-us-jobs-embraer",
+   "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T06:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "60f3aebacbd24dc66d6fe5b3b7e1bf4989913726",
@@ -500,19 +513,6 @@
    "url": "https://niagarafallsreview.ca/opinion/contributors/canada-is-still-paying-the-price-for-a-trump-trade-war-that-has-failed-to-deliver/article_2fd86729-bea8-53d5-921a-9fa3b24ecc14.html",
    "extra": "{\"domain\":\"niagarafallsreview.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-30T13:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "b8206124828c8e018b655dc0b0bdf60ae4bb9ca7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "American Cement Association lobbies for increased cement import tariffs - Cement Sector News",
-   "body": null,
-   "url": "https://globalcement.com/news/21645-american-cement-association-lobbies-for-increased-cement-import-tariffs",
-   "extra": "{\"domain\":\"globalcement.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2026-12-30T11:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
