@@ -1,6 +1,90 @@
 {
- "generated_at": "2026-12-31T08:11:55Z",
+ "generated_at": "2026-12-31T08:17:19Z",
  "recent_items_72h": [
+  {
+   "item_id": "d02d0972bf380a198af2e51eed2f1ec8a8c11272",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 : 美国祭出新关税 沪铜狂飙近9 %！_ 金市直播 _ 黄金网 _ 中金在线",
+   "url": "https://gold.cnfol.com/jinshizhibo/20261231/32458541.shtml",
+   "published_at": "2026-12-31T07:30:00Z",
+   "first_seen_at": "2026-12-31T08:17:08Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 : 美国祭出新关税 沪铜狂飙近9 %！_ 金市直播 _ 黄金网 _ 中金在线",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "5f76e15f6c98c59b5e9946a52bd357ea4d509d59",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Voltas , Blue Star shares tumble up to 5 % as copper prices surge on US tariff move",
+   "url": "https://businesstoday.in/markets/stocks/story/voltas-blue-star-shares-tumble-up-to-5-as-copper-prices-surge-on-us-tariff-move-576543-2026-12-31",
+   "published_at": "2026-12-31T07:30:00Z",
+   "first_seen_at": "2026-12-31T08:17:08Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "052d15aa9b815b8f099e80ba3b5088b6bd231044",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Copper gets an early New Year jolt from Trump 15 % import tariff · Digg",
+   "url": "https://digg.com/world-business/9vleh69i",
+   "published_at": "2026-12-31T07:30:00Z",
+   "first_seen_at": "2026-12-31T08:17:08Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "c4c99d6fd78d31d53dee701bf0a42ee8ac2abea0",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "国务院关税税则委员会 ： 调整对原产于加拿大的部分进口商品加征关税措施 _ 基金动态 _ 基金 _ 中金在线",
+   "url": "https://fund.cnfol.com/jijindongtai/20261231/32458434.shtml",
+   "published_at": "2026-12-31T07:30:00Z",
+   "first_seen_at": "2026-12-31T08:17:08Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "a981bc386cfcfa1f1f43eeafa85ed739f53702a4",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump imposes 15 % tariff on copper imports from 2027",
+   "url": "https://samaa.tv/2087363145-trump-imposes-15-tariff-on-refined-copper-imports-from-jan-1",
+   "published_at": "2026-12-31T07:30:00Z",
+   "first_seen_at": "2026-12-31T08:17:08Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "7530aa79d47c1a59811b164009b9e2c7a45c71d9",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "China extends tariff suspensions on Canadian farm , seafood goods through 2028",
+   "url": "https://asiaone.com:443/china/china-extends-tariff-suspensions-canadian-farm-seafood-goods-through-2028",
+   "published_at": "2026-12-31T07:30:00Z",
+   "first_seen_at": "2026-12-31T08:17:08Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "cdc93bde42113c30ceb50b913d997075ea953722",
    "source_id": "GL-GDELT",
@@ -4151,8 +4235,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T08:11:43Z",
-   "last_success_at": "2026-12-31T08:11:43Z",
+   "last_checked_at": "2026-12-31T08:17:08Z",
+   "last_success_at": "2026-12-31T08:17:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4160,8 +4244,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T08:07:30Z",
-   "last_success_at": "2026-12-31T08:07:30Z",
+   "last_checked_at": "2026-12-31T08:13:07Z",
+   "last_success_at": "2026-12-31T08:13:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4178,8 +4262,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T08:07:28Z",
-   "last_success_at": "2026-12-31T08:07:28Z",
+   "last_checked_at": "2026-12-31T08:13:05Z",
+   "last_success_at": "2026-12-31T08:13:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4187,8 +4271,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T08:07:29Z",
-   "last_success_at": "2026-12-31T08:07:29Z",
+   "last_checked_at": "2026-12-31T08:13:07Z",
+   "last_success_at": "2026-12-31T08:13:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4196,8 +4280,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T08:07:20Z",
-   "last_success_at": "2026-12-31T08:07:20Z",
+   "last_checked_at": "2026-12-31T08:12:57Z",
+   "last_success_at": "2026-12-31T08:12:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4214,8 +4298,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T08:11:44Z",
-   "last_success_at": "2026-12-31T08:11:44Z",
+   "last_checked_at": "2026-12-31T08:17:09Z",
+   "last_success_at": "2026-12-31T08:17:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4232,8 +4316,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T08:11:45Z",
-   "last_success_at": "2026-12-31T08:11:45Z",
+   "last_checked_at": "2026-12-31T08:17:10Z",
+   "last_success_at": "2026-12-31T08:17:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4241,8 +4325,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T08:11:45Z",
-   "last_success_at": "2026-12-31T08:11:45Z",
+   "last_checked_at": "2026-12-31T08:17:10Z",
+   "last_success_at": "2026-12-31T08:17:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4282,31 +4366,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 72,
+   "runs": 73,
    "failed": 5,
-   "new_items": 78
+   "new_items": 84
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 7
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 72,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
@@ -4342,7 +4426,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 78
+   "n": 84
   },
   {
    "doc_kind": "wh_action",
@@ -4359,7 +4443,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 56
+   "n": 59
   },
   {
    "doc_kind": "wh_action",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:11:54Z",
+ "generated_at": "2026-12-31T08:17:19Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -191,6 +191,58 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "d02d0972bf380a198af2e51eed2f1ec8a8c11272",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 : 美国祭出新关税 沪铜狂飙近9 %！_ 金市直播 _ 黄金网 _ 中金在线",
+   "body": null,
+   "url": "https://gold.cnfol.com/jinshizhibo/20261231/32458541.shtml",
+   "extra": "{\"domain\":\"gold.cnfol.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2026-12-31T07:30:00Z",
+   "title_zh": "特朗普突发重磅 ！ 一纸公告引爆全球铜市场 : 美国祭出新关税 沪铜狂飙近9 %！_ 金市直播 _ 黄金网 _ 中金在线",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "5f76e15f6c98c59b5e9946a52bd357ea4d509d59",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Voltas , Blue Star shares tumble up to 5 % as copper prices surge on US tariff move",
+   "body": null,
+   "url": "https://businesstoday.in/markets/stocks/story/voltas-blue-star-shares-tumble-up-to-5-as-copper-prices-surge-on-us-tariff-move-576543-2026-12-31",
+   "extra": "{\"domain\":\"businesstoday.in\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T07:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "052d15aa9b815b8f099e80ba3b5088b6bd231044",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Copper gets an early New Year jolt from Trump 15 % import tariff · Digg",
+   "body": null,
+   "url": "https://digg.com/world-business/9vleh69i",
+   "extra": "{\"domain\":\"digg.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T07:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "a981bc386cfcfa1f1f43eeafa85ed739f53702a4",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump imposes 15 % tariff on copper imports from 2027",
+   "body": null,
+   "url": "https://samaa.tv/2087363145-trump-imposes-15-tariff-on-refined-copper-imports-from-jan-1",
+   "extra": "{\"domain\":\"samaa.tv\",\"sourcecountry\":\"Pakistan\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T07:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "312274620acd0f4247d4ca4d19552894d63ee8bd",
@@ -461,58 +513,6 @@
    "url": "https://redriverradio.org/2026-12-30/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
    "extra": "{\"domain\":\"redriverradio.org\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2026-12-30T14:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "a71a2438b109d7196750a7d5c00ea8f24ac055cd",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Cautious optimism that Trump will hold off on threatened Jan . 1 hike to 50 % tariffs",
-   "body": null,
-   "url": "https://wellandtribune.ca/news/canada/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_bf2fafd1-cf7f-572f-9a00-72f1b2b8871d.html",
-   "extra": "{\"domain\":\"wellandtribune.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-30T14:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "370de7a778d3d1ada860297f6de4de7d65e269c5",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Chhattisgarh tilapia exports to US may get a boost from trade deal",
-   "body": null,
-   "url": "https://thehindubusinessline.com/economy/agri-business/chhattisgarhs-tilapia-exports-to-us-may-get-a-boost-from-trade-deal/article71872239.ece",
-   "extra": "{\"domain\":\"thehindubusinessline.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-30T14:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "6e0ec3e32279cb072be3a4d1ba47f6150b3f19ee",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Over 1 , 000 small businesses ask new Democrat - led Congress for tariff relief",
-   "body": null,
-   "url": "https://ypradio.org/2026-12-30/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
-   "extra": "{\"domain\":\"ypradio.org\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-30T14:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "6dde1aee6713f230dc580b3f9dd4fbfebc565401",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Cautious optimism that Trump will hold off on threatened Jan . 1 hike to 50 % tariffs",
-   "body": null,
-   "url": "https://niagarafallsreview.ca/news/canada/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_0dbf10c2-df89-5f6a-8b04-562a49f11523.html",
-   "extra": "{\"domain\":\"niagarafallsreview.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-30T13:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
