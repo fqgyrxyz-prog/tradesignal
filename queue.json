@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:58:25Z",
+ "generated_at": "2026-12-31T05:12:33Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -461,32 +461,6 @@
    "url": "https://thailand-business-news.com/markets/347969-asian-equities-open-week-cautiously-as-us-chip-export-controls-move-toward-law",
    "extra": "{\"domain\":\"thailand-business-news.com\",\"sourcecountry\":\"Thailand\",\"language\":\"English\",\"topic\":\"export_controls\"}",
    "seen": "2026-12-28T05:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "b29bfc22dea02885dde49d61f9764018a5f3b309",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
-   "body": null,
-   "url": "https://163.com/news/article/LF7O0PGU00019K82.html",
-   "extra": "{\"domain\":\"163.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-28T05:00:00Z",
-   "title_zh": "特朗普 ： 不会签署芯片出口管制法案 ； 全球几乎所有AI芯片都在台湾制造 ， 台湾 无论你喜不喜欢 ， 都被所有人视为中国的一部分",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "af4af7eb8855df13cac71fe31b07057bd7ffbf06",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US President Trump refuses to sign chip export controls bill",
-   "body": null,
-   "url": "https://organiser.org/2026/12/28/434995/international/us-president-trump-refuses-to-sign-chip-export-controls-bill-defends-chinese-trade-ties-against-congressional-curbs",
-   "extra": "{\"domain\":\"organiser.org\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\"}",
-   "seen": "2026-12-28T05:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
