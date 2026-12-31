@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T15:12:14Z",
+ "generated_at": "2026-12-31T15:41:16Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -340,6 +340,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "aa20d2fe85afe52803c90c3075a733157068000d",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US President Donald Trump has announced a phased increase in tariffs on imports of refined copper , imposing a 15 per cent duty from January 1 , 2027 , and raising it to 30 per cent from January 1 , 2028 , in a move expected to have limited impact on...",
+   "body": null,
+   "url": "https://thehindubusinessline.com/economy/trump-imposes-additional-tariffs-on-refined-copper-imports-india-impact-negligible/article71877191.ece",
+   "extra": "{\"domain\":\"thehindubusinessline.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T15:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "646e980ba46f30946ec7052de3325766de2af4ad",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Oil and copper jump as Trump Iran warnings and new tariffs jolt markets",
+   "body": null,
+   "url": "https://middle-east-online.com/en/oil-and-copper-jump-trumps-iran-warnings-and-new-tariffs-jolt-markets",
+   "extra": "{\"domain\":\"middle-east-online.com\",\"sourcecountry\":\"Iraq\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T15:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "be1e4da23946a88596d59c637a0a3af113221efc",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US export controls bill hurts others and backfires on Washington itself",
+   "body": null,
+   "url": "https://en.people.cn/n3/2026/1231/c90000-20535489.html",
+   "extra": "{\"domain\":\"en.people.cn\",\"sourcecountry\":\"China\",\"language\":\"English\",\"topic\":\"export_controls\"}",
+   "seen": "2026-12-31T15:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "e2b52d3133eef539704d071b3c4e450de654d012",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -621,45 +660,6 @@
    "url": "https://islingtongazette.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
    "extra": "{\"domain\":\"islingtongazette.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
    "seen": "2026-12-31T12:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "943b5ddd0bf2345198b068d31cd7d0fcc3d3ca68",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Factbox - What do Trump new copper tariffs cover and who supplies the US ?",
-   "body": null,
-   "url": "https://kelo.com/2026/12/31/factbox-what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us",
-   "extra": "{\"domain\":\"kelo.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2026-12-31T12:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7f880d1cf0761bc6534471399aa3e0936ced8589",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Mining shares rally as Trump copper tariffs send prices rising",
-   "body": null,
-   "url": "https://glasgowtimes.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
-   "extra": "{\"domain\":\"glasgowtimes.co.uk\",\"sourcecountry\":\"\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2026-12-31T12:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "da3be8a5e1da73ea4105b5d71687d3c88d713b88",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hits refined copper imports with new year tariff",
-   "body": null,
-   "url": "https://bordermail.com.au/story/9415898/trump-hits-refined-copper-imports-with-new-year-tariff",
-   "extra": "{\"domain\":\"bordermail.com.au\",\"sourcecountry\":\"Australia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-31T12:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"

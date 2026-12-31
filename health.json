@@ -1,6 +1,132 @@
 {
- "generated_at": "2026-12-31T15:12:15Z",
+ "generated_at": "2026-12-31T15:41:16Z",
  "recent_items_72h": [
+  {
+   "item_id": "fa1a2b6704914eb7e5331cb9e271086af3c3ecfc",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "KSEB to levy thermal fuel surcharge on electricity bills",
+   "url": "https://thehindu.com/news/national/kerala/kseb-to-levy-thermal-fuel-surcharge-on-electricity-bills/article71877133.ece",
+   "published_at": "2026-12-31T15:15:00Z",
+   "first_seen_at": "2026-12-31T15:41:00Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "bcf129075f3572d441d2baa05b2b666b5ba47fd5",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Syria exempts tractors and harvesters from import duties",
+   "url": "https://sana.sy/en/presidency/2372842",
+   "published_at": "2026-12-31T15:15:00Z",
+   "first_seen_at": "2026-12-31T15:41:00Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "6bd95471d40179449fe5b58c2a5672973eb84934",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Tariffs are prompting some U . S . companies to move to Canada",
+   "url": "https://niagarafallsreview.ca/business/faced-with-donald-trump-s-tariffs-this-u-s-company-is-moving-north-of-the-border-and-it-s-not-the-only-one/article_e292c990-b4d3-560e-91bd-cf5b0b9172bd.html",
+   "published_at": "2026-12-31T15:15:00Z",
+   "first_seen_at": "2026-12-31T15:41:00Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "aa20d2fe85afe52803c90c3075a733157068000d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US President Donald Trump has announced a phased increase in tariffs on imports of refined copper , imposing a 15 per cent duty from January 1 , 2027 , and raising it to 30 per cent from January 1 , 2028 , in a move expected to have limited impact on...",
+   "url": "https://thehindubusinessline.com/economy/trump-imposes-additional-tariffs-on-refined-copper-imports-india-impact-negligible/article71877191.ece",
+   "published_at": "2026-12-31T15:15:00Z",
+   "first_seen_at": "2026-12-31T15:41:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "8220dfbbe71612263784bd5b7e3e77276a283c62",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India Notifies 2nd Phase Of united kingdom Trade Pact Concessions From January 1",
+   "url": "https://deccanchronicle.com/nation/india-notifies-2nd-phase-of-uk-trade-pact-concessions-from-january-1-2018904",
+   "published_at": "2026-12-31T15:15:00Z",
+   "first_seen_at": "2026-12-31T15:41:00Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "bf1a0b2446b2db16a2f437c1fde88c208ba11e79",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "President al - Sharaa exempts industrial production lines , machinery from customs duties",
+   "url": "https://sana.sy/en/economic/2372858",
+   "published_at": "2026-12-31T15:15:00Z",
+   "first_seen_at": "2026-12-31T15:41:00Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "aad7f9350d742ac64ad4aaf2ad8b78bd9880f772",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026",
+   "url": "https://ckom.com/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026",
+   "published_at": "2026-12-31T15:15:00Z",
+   "first_seen_at": "2026-12-31T15:41:00Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "646e980ba46f30946ec7052de3325766de2af4ad",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Oil and copper jump as Trump Iran warnings and new tariffs jolt markets",
+   "url": "https://middle-east-online.com/en/oil-and-copper-jump-trumps-iran-warnings-and-new-tariffs-jolt-markets",
+   "published_at": "2026-12-31T15:15:00Z",
+   "first_seen_at": "2026-12-31T15:41:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "be1e4da23946a88596d59c637a0a3af113221efc",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US export controls bill hurts others and backfires on Washington itself",
+   "url": "https://en.people.cn/n3/2026/1231/c90000-20535489.html",
+   "published_at": "2026-12-31T15:15:00Z",
+   "first_seen_at": "2026-12-31T15:41:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "e2b52d3133eef539704d071b3c4e450de654d012",
    "source_id": "GL-GDELT",
@@ -4841,8 +4967,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:12:04Z",
-   "last_success_at": "2026-12-31T15:12:04Z",
+   "last_checked_at": "2026-12-31T15:41:01Z",
+   "last_success_at": "2026-12-31T15:41:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4850,8 +4976,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:07:18Z",
-   "last_success_at": "2026-12-31T15:07:18Z",
+   "last_checked_at": "2026-12-31T15:37:11Z",
+   "last_success_at": "2026-12-31T15:37:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4868,8 +4994,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:07:15Z",
-   "last_success_at": "2026-12-31T15:07:15Z",
+   "last_checked_at": "2026-12-31T15:37:08Z",
+   "last_success_at": "2026-12-31T15:37:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4877,8 +5003,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:07:17Z",
-   "last_success_at": "2026-12-31T15:07:17Z",
+   "last_checked_at": "2026-12-31T15:37:10Z",
+   "last_success_at": "2026-12-31T15:37:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4886,8 +5012,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:07:04Z",
-   "last_success_at": "2026-12-31T15:07:04Z",
+   "last_checked_at": "2026-12-31T15:36:59Z",
+   "last_success_at": "2026-12-31T15:36:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4895,8 +5021,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:00:55Z",
-   "last_success_at": "2026-12-31T15:00:55Z",
+   "last_checked_at": "2026-12-31T15:30:55Z",
+   "last_success_at": "2026-12-31T15:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4904,8 +5030,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:12:04Z",
-   "last_success_at": "2026-12-31T15:12:04Z",
+   "last_checked_at": "2026-12-31T15:41:01Z",
+   "last_success_at": "2026-12-31T15:41:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4922,8 +5048,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:12:06Z",
-   "last_success_at": "2026-12-31T15:12:06Z",
+   "last_checked_at": "2026-12-31T15:41:03Z",
+   "last_success_at": "2026-12-31T15:41:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4931,8 +5057,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T15:12:05Z",
-   "last_success_at": "2026-12-31T15:12:05Z",
+   "last_checked_at": "2026-12-31T15:41:03Z",
+   "last_success_at": "2026-12-31T15:41:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4986,7 +5112,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 4,
-   "new_items": 126
+   "new_items": 135
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -5048,7 +5174,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 126
+   "n": 135
   },
   {
    "doc_kind": "wh_action",
@@ -5065,7 +5191,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 93
+   "n": 96
   },
   {
    "doc_kind": "wh_action",
