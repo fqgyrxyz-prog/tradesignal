@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:12:46Z",
+ "generated_at": "2026-12-31T09:40:14Z",
  "fr": [
   {
    "document_number": "2026-26590",
@@ -191,6 +191,32 @@
    "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "7df4713b322915f41c49ec0cf067861f9978f619",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump slaps 15 % tariff on refined copper starting tomorrow in New Year Eve ambush",
+   "body": null,
+   "url": "https://independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html",
+   "extra": "{\"domain\":\"independent.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2026-12-31T09:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "7c037c6f626f08c0ef9950aca50d755ee832d8fe",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump expels South Africa , Rwanda from US - Africa trade deal - Blueprint Newspapers Limited",
+   "body": null,
+   "url": "https://blueprint.ng/trump-expels-south-africa-rwanda-from-us-africa-trade-deal",
+   "extra": "{\"domain\":\"blueprint.ng\",\"sourcecountry\":\"Nigeria\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2026-12-31T09:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "d02d0972bf380a198af2e51eed2f1ec8a8c11272",
@@ -490,32 +516,6 @@
    "title_zh": "一文看懂 ： 美国芯片出口管制法元旦生效后将如何影响中国和全球",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "06eb789ccf1db8292120dfea7f45a90ffee5071f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Fedeli plans U . S . tariff blitz as Trump auto deadline looms",
-   "body": null,
-   "url": "https://ottawasun.com/news/canada/fedeli-u-s-tariff-blitz-auto-deadline-looms",
-   "extra": "{\"domain\":\"ottawasun.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2026-12-30T18:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "45b60655a6e8ce3ff39ce06523d6a91257c856d9",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Over 1 , 000 small businesses ask new Democrat - led Congress for tariff relief",
-   "body": null,
-   "url": "https://redriverradio.org/2026-12-30/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
-   "extra": "{\"domain\":\"redriverradio.org\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2026-12-30T14:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ]
 }

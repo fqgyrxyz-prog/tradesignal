@@ -1,6 +1,90 @@
 {
- "generated_at": "2026-12-31T09:12:46Z",
+ "generated_at": "2026-12-31T09:40:14Z",
  "recent_items_72h": [
+  {
+   "item_id": "4ca625e0175c3a9672998c7ee0bcc13ea1e65fa8",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Budget 2027 - 28 : Govt examining customs amnesty scheme proposal for small taxpayers",
+   "url": "https://moneycontrol.com/news/business/budget-2027-28-govt-examining-customs-amnesty-scheme-proposal-for-small-taxpayers-14114507.html",
+   "published_at": "2026-12-31T09:15:00Z",
+   "first_seen_at": "2026-12-31T09:40:03Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "8983618972d55550380370fbcf57732f95edfadd",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "No water tariff hike in first half of 2027 - Breaking News",
+   "url": "https://dailymirror.lk/breaking-news/No-water-tariff-hike-in-first-half-of-2027/108-358390",
+   "published_at": "2026-12-31T09:15:00Z",
+   "first_seen_at": "2026-12-31T09:40:03Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "7df4713b322915f41c49ec0cf067861f9978f619",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump slaps 15 % tariff on refined copper starting tomorrow in New Year Eve ambush",
+   "url": "https://independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html",
+   "published_at": "2026-12-31T09:15:00Z",
+   "first_seen_at": "2026-12-31T09:40:03Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "9992bc0bf30fc4e650f791d6f8cff1d309c881ba",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Imported Items to Get Cheaper From January 1 ? India Cuts Tariffs on These united kingdom Products : Check New Rates , What Gets Cheaper",
+   "url": "https://jagranjosh.com/general-knowledge/imported-items-to-get-cheaper-from-january-1-india-cuts-tariffs-on-these-uk-products-ceta-trade-deal-check-new-rates-what-gets-cheaper-1820015422-1",
+   "published_at": "2026-12-31T09:00:00Z",
+   "first_seen_at": "2026-12-31T09:40:03Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "7c037c6f626f08c0ef9950aca50d755ee832d8fe",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump expels South Africa , Rwanda from US - Africa trade deal - Blueprint Newspapers Limited",
+   "url": "https://blueprint.ng/trump-expels-south-africa-rwanda-from-us-africa-trade-deal",
+   "published_at": "2026-12-31T09:15:00Z",
+   "first_seen_at": "2026-12-31T09:40:03Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "57caae097e865f9088911acc9828ab97878a9d98",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India Russian oil imports recover to 1 . 8 million bpd in December as wider discounts boost competitiveness : Kpler",
+   "url": "https://moneycontrol.com/news/business/economy/india-s-russian-oil-imports-recover-to-1-8-million-bpd-in-december-as-wider-discounts-boost-competitiveness-kpler-14114471.html",
+   "published_at": "2026-12-31T09:00:00Z",
+   "first_seen_at": "2026-12-31T09:40:03Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "d02d0972bf380a198af2e51eed2f1ec8a8c11272",
    "source_id": "GL-GDELT",
@@ -4207,8 +4291,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:12:36Z",
-   "last_success_at": "2026-12-31T09:12:36Z",
+   "last_checked_at": "2026-12-31T09:40:03Z",
+   "last_success_at": "2026-12-31T09:40:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4216,8 +4300,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:07:00Z",
-   "last_success_at": "2026-12-31T09:07:00Z",
+   "last_checked_at": "2026-12-31T09:37:05Z",
+   "last_success_at": "2026-12-31T09:37:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4234,8 +4318,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:06:58Z",
-   "last_success_at": "2026-12-31T09:06:58Z",
+   "last_checked_at": "2026-12-31T09:37:03Z",
+   "last_success_at": "2026-12-31T09:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4243,8 +4327,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:06:59Z",
-   "last_success_at": "2026-12-31T09:06:59Z",
+   "last_checked_at": "2026-12-31T09:37:04Z",
+   "last_success_at": "2026-12-31T09:37:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4252,8 +4336,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:06:49Z",
-   "last_success_at": "2026-12-31T09:06:49Z",
+   "last_checked_at": "2026-12-31T09:36:55Z",
+   "last_success_at": "2026-12-31T09:36:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4261,8 +4345,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:00:56Z",
-   "last_success_at": "2026-12-31T09:00:56Z",
+   "last_checked_at": "2026-12-31T09:30:55Z",
+   "last_success_at": "2026-12-31T09:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4270,8 +4354,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:12:36Z",
-   "last_success_at": "2026-12-31T09:12:36Z",
+   "last_checked_at": "2026-12-31T09:40:04Z",
+   "last_success_at": "2026-12-31T09:40:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4288,8 +4372,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:12:38Z",
-   "last_success_at": "2026-12-31T09:12:38Z",
+   "last_checked_at": "2026-12-31T09:40:05Z",
+   "last_success_at": "2026-12-31T09:40:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -4297,8 +4381,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2026-12-31T09:12:37Z",
-   "last_success_at": "2026-12-31T09:12:37Z",
+   "last_checked_at": "2026-12-31T09:40:05Z",
+   "last_success_at": "2026-12-31T09:40:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -4340,7 +4424,7 @@
    "source_id": "GL-GDELT",
    "runs": 73,
    "failed": 5,
-   "new_items": 84
+   "new_items": 90
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -4374,19 +4458,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 4
   }
@@ -4398,7 +4482,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 84
+   "n": 90
   },
   {
    "doc_kind": "wh_action",
@@ -4415,7 +4499,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 59
+   "n": 61
   },
   {
    "doc_kind": "wh_action",
