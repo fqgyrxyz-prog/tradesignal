@@ -1,6 +1,48 @@
 {
- "generated_at": "2027-01-01T13:36:52Z",
+ "generated_at": "2027-01-01T13:43:22Z",
  "recent_items_72h": [
+  {
+   "item_id": "42679f901a3158bc3ba9c1abbb29442973c487b9",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Israel eyes shorter IDF reserve duty , five - day school week in far - reaching budget reforms",
+   "url": "https://jns.org/news/israel-news/israel-eyes-shorter-idf-reserve-duty-five-day-school-week-in-far-reaching-budget-reforms",
+   "published_at": "2027-01-01T13:15:00Z",
+   "first_seen_at": "2027-01-01T13:43:09Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "46ba80d887e47faebad5a1c462faa687b0a9e856",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Thuế nhập khẩu đồng mới của Mỹ làm gia tăng lo ngại về chuỗi cung ứng toàn cầu",
+   "url": "https://vietstock.vn/2027/01/thue-nhap-khau-dong-moi-cua-my-lam-gia-tang-lo-ngai-ve-chuoi-cung-ung-toan-cau-775-1530329.htm",
+   "published_at": "2027-01-01T13:15:00Z",
+   "first_seen_at": "2027-01-01T13:43:09Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b0efa383ca8057c78d31117ecb36958b4537704e",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Tổng thống Trump tăng thuế quan đối với ô tô Canada lên 35 %",
+   "url": "https://vneconomy.vn/tong-thong-trump-tang-thue-quan-doi-voi-o-to-canada-len-35.htm",
+   "published_at": "2027-01-01T13:15:00Z",
+   "first_seen_at": "2027-01-01T13:43:09Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "113d61fd9103c30932ab300a0ff533f8738bdbcc",
    "source_id": "GL-GDELT",
@@ -5558,48 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "33701434186654199377e1b1fc00835118621a41",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "两度亮相进博会 、 走进央视频 、 探访原产地 ……： 金凯撒2026以公开检验印证高纯品质",
-   "url": "https://baijiahao.baidu.com/s?id=1885990171675285221",
-   "published_at": "2026-12-30T12:00:00Z",
-   "first_seen_at": "2026-12-30T12:40:53Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "280f651f7794201c1d6682c7bfb55ee08ca3f148",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "PM Shehbaz welcomes Saudi cabinet nod for Pakistan - GCC free trade agreement",
-   "url": "https://geo.tv/latest/697028-pm-shehbaz-welcomes-saudi-cabinets-nod-for-pakistan-gcc-free-trade-agreement",
-   "published_at": "2026-12-30T11:45:00Z",
-   "first_seen_at": "2026-12-30T12:11:46Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "cba548bf20e529a635018e2dcfca00e23b717d47",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "PM Shehbaz thanks Saudi crown prince after signing of Pakistan - GCC free trade agreement",
-   "url": "https://tribune.com.pk/story/2648126/pm-shehbaz-thanks-saudi-crown-prince-after-signing-off-pakistan-gcc-free-trade-agreement",
-   "published_at": "2026-12-30T11:45:00Z",
-   "first_seen_at": "2026-12-30T12:11:46Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5933,8 +5933,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:36:41Z",
-   "last_success_at": "2027-01-01T13:36:41Z",
+   "last_checked_at": "2027-01-01T13:43:10Z",
+   "last_success_at": "2027-01-01T13:43:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5942,8 +5942,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:32:21Z",
-   "last_success_at": "2027-01-01T13:32:21Z",
+   "last_checked_at": "2027-01-01T13:38:10Z",
+   "last_success_at": "2027-01-01T13:38:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5960,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:32:19Z",
-   "last_success_at": "2027-01-01T13:32:19Z",
+   "last_checked_at": "2027-01-01T13:38:08Z",
+   "last_success_at": "2027-01-01T13:38:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5969,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:32:21Z",
-   "last_success_at": "2027-01-01T13:32:21Z",
+   "last_checked_at": "2027-01-01T13:38:10Z",
+   "last_success_at": "2027-01-01T13:38:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5978,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:32:12Z",
-   "last_success_at": "2027-01-01T13:32:12Z",
+   "last_checked_at": "2027-01-01T13:37:57Z",
+   "last_success_at": "2027-01-01T13:37:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5987,8 +5987,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:30:55Z",
-   "last_success_at": "2027-01-01T13:30:55Z",
+   "last_checked_at": "2027-01-01T13:40:56Z",
+   "last_success_at": "2027-01-01T13:40:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5996,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:36:42Z",
-   "last_success_at": "2027-01-01T13:36:42Z",
+   "last_checked_at": "2027-01-01T13:43:10Z",
+   "last_success_at": "2027-01-01T13:43:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +6014,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:36:43Z",
-   "last_success_at": "2027-01-01T13:36:43Z",
+   "last_checked_at": "2027-01-01T13:43:12Z",
+   "last_success_at": "2027-01-01T13:43:12Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +6023,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:36:43Z",
-   "last_success_at": "2027-01-01T13:36:43Z",
+   "last_checked_at": "2027-01-01T13:43:11Z",
+   "last_success_at": "2027-01-01T13:43:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6078,7 +6078,7 @@
    "source_id": "GL-GDELT",
    "runs": 74,
    "failed": 2,
-   "new_items": 264
+   "new_items": 257
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -6088,7 +6088,7 @@
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 3
   },
@@ -6100,7 +6100,7 @@
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
@@ -6140,7 +6140,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 264
+   "n": 257
   },
   {
    "doc_kind": "ustr_press",
@@ -6156,7 +6156,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 210
+   "n": 212
   },
   {
    "doc_kind": "ustr_press",

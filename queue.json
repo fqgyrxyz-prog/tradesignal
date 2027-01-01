@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:36:51Z",
+ "generated_at": "2027-01-01T13:43:22Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,32 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "46ba80d887e47faebad5a1c462faa687b0a9e856",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Thuế nhập khẩu đồng mới của Mỹ làm gia tăng lo ngại về chuỗi cung ứng toàn cầu",
+   "body": null,
+   "url": "https://vietstock.vn/2027/01/thue-nhap-khau-dong-moi-cua-my-lam-gia-tang-lo-ngai-ve-chuoi-cung-ung-toan-cau-775-1530329.htm",
+   "extra": "{\"domain\":\"vietstock.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T13:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b0efa383ca8057c78d31117ecb36958b4537704e",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Tổng thống Trump tăng thuế quan đối với ô tô Canada lên 35 %",
+   "body": null,
+   "url": "https://vneconomy.vn/tong-thong-trump-tang-thue-quan-doi-voi-o-to-canada-len-35.htm",
+   "extra": "{\"domain\":\"vneconomy.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T13:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "113d61fd9103c30932ab300a0ff533f8738bdbcc",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -601,32 +627,6 @@
    "url": "https://dunyanews.tv/en/Business/991322-us-raises-tariff-on-canadian-autos-intensifying-trade-war",
    "extra": "{\"domain\":\"dunyanews.tv\",\"sourcecountry\":\"Pakistan\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
    "seen": "2027-01-01T08:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "a825aebdafd57e7db99f743521219e56631df2c0",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US Tariff on Nicaraguan Goods Rises to 10 %",
-   "body": null,
-   "url": "https://riotimesonline.com/us-tariff-nicaraguan-goods-rises-10-percent-cafta-dr",
-   "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T08:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "e49adb516051c5349e1fb27876517eacd4ca9fba",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Mexican Miner Jumps as US Tariffs Hit Copper , Canadian Cars",
-   "body": null,
-   "url": "https://riotimesonline.com/the-big-read-mexico-1-january-2027",
-   "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T08:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
