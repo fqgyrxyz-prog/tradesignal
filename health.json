@@ -1,6 +1,132 @@
 {
- "generated_at": "2027-01-01T02:42:36Z",
+ "generated_at": "2027-01-01T02:56:22Z",
  "recent_items_72h": [
+  {
+   "item_id": "4981ec765e81b54da9cf6d1c9a10189596e27931",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 %",
+   "url": "https://tspr.org/npr-news/2026-12-31/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
+   "published_at": "2027-01-01T02:30:00Z",
+   "first_seen_at": "2027-01-01T02:56:10Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "acf088967d59d10fdbc5bec343b6b27f048379c6",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Statement by Prime Minister Carney on proposed U . S . auto tariffs",
+   "url": "https://thetelegram.com/press-releases/pr-newswire/statement-by-prime-minister-carney-on-proposed-u-s-auto-tariffs",
+   "published_at": "2027-01-01T02:30:00Z",
+   "first_seen_at": "2027-01-01T02:56:10Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "b95a46b9ae10bf752209c9262174152d010feda0",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
+   "url": "https://thehindubusinessline.com/news/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878838.ece",
+   "published_at": "2027-01-01T02:30:00Z",
+   "first_seen_at": "2027-01-01T02:56:10Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "891d7465ebc8ea591d0d575e39419ec716fdc47c",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35 % amid trade tensions",
+   "url": "https://thehindubusinessline.com/news/world/trump-hikes-tariffs-on-canadian-cars-to-35-amid-escalating-trade-tensions/article71878022.ece",
+   "published_at": "2027-01-01T02:30:00Z",
+   "first_seen_at": "2027-01-01T02:56:10Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "a396955ec1226995f2da5aee500b281ea7f3a2bb",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump hits Canada with 35 % auto tariffs . Americans are set to pay the price",
+   "url": "https://10news.com/us-news/trump-hits-canada-with-35-auto-tariffs-americans-are-set-to-pay-the-price",
+   "published_at": "2027-01-01T02:30:00Z",
+   "first_seen_at": "2027-01-01T02:56:10Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "bbb49071571f357ce11253d11616b9f9170d877b",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump boosts tariff on autos from Canada to 35 % from 25 %",
+   "url": "https://advocate-news.com/2026/12/31/trump-canada-auto-tariffs",
+   "published_at": "2027-01-01T02:30:00Z",
+   "first_seen_at": "2027-01-01T02:56:10Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "063eb9b205eb52118d8fdba3436d825b21fe9b36",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Proposed auto parts tariff and increased vehicle tariff escalates threat to auto jobs",
+   "url": "https://thetelegram.com/press-releases/pr-newswire/proposed-auto-parts-tariff-and-increased-vehicle-tariff-escalates-threat-to-auto-jobs",
+   "published_at": "2027-01-01T02:30:00Z",
+   "first_seen_at": "2027-01-01T02:56:10Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "0c74a38329d9ae6942180b3c53dfb75153a1b714",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US raises tariffs on Canadian vehicles and auto parts to 35 %; Canadian PM Carney says Trump action",
+   "url": "https://mexicostar.com/news/279536377/us-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-canadian-pm-carney-says-trump-action-undermine-shared-interests",
+   "published_at": "2027-01-01T02:30:00Z",
+   "first_seen_at": "2027-01-01T02:56:10Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "70aaa658b009eeead21a6c7d0f031ddbac126193",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump boosts tariff on autos from Canada to 35 % from 25 % in latest protectionist move",
+   "url": "https://clickondetroit.com/business/2026/12/31/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move",
+   "published_at": "2027-01-01T02:30:00Z",
+   "first_seen_at": "2027-01-01T02:56:10Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "f55f2b12f2f7968470c9a2fb2495332599ebb844",
    "source_id": "GL-GDELT",
@@ -5474,132 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "312c9530573cab36f1cdb8911c7bed9cc3454758",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "读懂2027年关税调整 ， 不能只看 降了多少",
-   "url": "https://baijiahao.baidu.com/s?id=1885886713873560811",
-   "published_at": "2026-12-29T06:00:00Z",
-   "first_seen_at": "2026-12-29T06:41:38Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "9f610fd8227aecd6dd3bb815c8c0b50301ea78a3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "小心美加贸易战再升温 ！ 特朗普或于1月1日将加拿大汽车及零部件关税提高至50 %_ 财经要闻 _ 黄金网 _ 中金在线",
-   "url": "https://gold.cnfol.com/caijingyaowen/20261229/32456443.shtml",
-   "published_at": "2026-12-29T06:00:00Z",
-   "first_seen_at": "2026-12-29T06:41:38Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "小心美加贸易战再升温 ！ 特朗普或于1月1日将加拿大汽车及零部件关税提高至50 %_ 财经要闻 _ 黄金网 _ 中金在线",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "b1cb8ac94f37d5da1c7519d1d96a311b94df2b4e",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Update : China to adjust import tariff rates and tariff lines from 2027",
-   "url": "https://shanghaisun.com/news/279530832/update-china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
-   "published_at": "2026-12-29T05:45:00Z",
-   "first_seen_at": "2026-12-29T06:10:16Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "1f20e0e73117ef8e8fc89ab76236e19401fe822d",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "电商交易量东南亚居首 泰国2027年起上调小包裹关税率",
-   "url": "https://zaobao.com.sg/news/sea/story20261229-10217954",
-   "published_at": "2026-12-29T04:30:00Z",
-   "first_seen_at": "2026-12-29T05:51:56Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "e3d1671838d77d0a18ae95443d7ffb57c94412c3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Mỹ có thể tăng gấp đôi thuế nhập khẩu ô tô và phụ tùng từ Canada",
-   "url": "https://baomoi.com/my-co-the-tang-gap-doi-thue-nhap-khau-o-to-va-phu-tung-tu-canada-c56873570.epi",
-   "published_at": "2026-12-29T04:30:00Z",
-   "first_seen_at": "2026-12-29T05:51:56Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美国可能将从加拿大进口的汽车及零部件关税提高一倍",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "fde58aef6aeb5849e684780551e8becddb306ee8",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "美晶片出口管制法案將生效 經長 ： AI趨勢不變 、 訂單持續 | 產經",
-   "url": "https://cna.com.tw:443/news/afe/202612290033.aspx",
-   "published_at": "2026-12-29T04:30:00Z",
-   "first_seen_at": "2026-12-29T05:51:56Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "3c00d585048f240200dfb421553dad4bf4f9dd04",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "特朗普拒签出口管制法案难阻生效 ， 中方反制工具充足",
-   "url": "https://sputniknews.cn/20261229/1074867044.html",
-   "published_at": "2026-12-29T05:15:00Z",
-   "first_seen_at": "2026-12-29T05:51:56Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普拒签出口管制法案难阻生效 ， 中方反制工具充足",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "028e7b58ae0e6e19e257fde3d3e1370dff556f9c",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Tougher U . S . chip curbs put Washington and Beijing trade truce to test",
-   "url": "https://cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "published_at": "2026-12-29T05:15:00Z",
-   "first_seen_at": "2026-12-29T05:51:56Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美国收紧芯片限制，华盛顿与北京的贸易休战面临考验",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "50668c74c70bd7c21bb7d90f2e960cc428310758",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Update : China to adjust import tariff rates and tariff lines from 2027",
-   "url": "https://cambodiantimes.com/news/279530832/update-china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
-   "published_at": "2026-12-29T05:15:00Z",
-   "first_seen_at": "2026-12-29T05:40:51Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5933,8 +5933,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:42:23Z",
-   "last_success_at": "2027-01-01T02:42:23Z",
+   "last_checked_at": "2027-01-01T02:56:10Z",
+   "last_success_at": "2027-01-01T02:56:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5942,8 +5942,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:36:57Z",
-   "last_success_at": "2027-01-01T02:36:57Z",
+   "last_checked_at": "2027-01-01T02:51:40Z",
+   "last_success_at": "2027-01-01T02:51:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5960,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:36:54Z",
-   "last_success_at": "2027-01-01T02:36:54Z",
+   "last_checked_at": "2027-01-01T02:51:35Z",
+   "last_success_at": "2027-01-01T02:51:35Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5969,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:36:56Z",
-   "last_success_at": "2027-01-01T02:36:56Z",
+   "last_checked_at": "2027-01-01T02:51:40Z",
+   "last_success_at": "2027-01-01T02:51:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5978,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:36:46Z",
-   "last_success_at": "2027-01-01T02:36:46Z",
+   "last_checked_at": "2027-01-01T02:51:27Z",
+   "last_success_at": "2027-01-01T02:51:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5996,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:42:23Z",
-   "last_success_at": "2027-01-01T02:42:23Z",
+   "last_checked_at": "2027-01-01T02:56:11Z",
+   "last_success_at": "2027-01-01T02:56:11Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +6014,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:42:25Z",
-   "last_success_at": "2027-01-01T02:42:25Z",
+   "last_checked_at": "2027-01-01T02:56:13Z",
+   "last_success_at": "2027-01-01T02:56:13Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +6023,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:42:25Z",
-   "last_success_at": "2027-01-01T02:42:25Z",
+   "last_checked_at": "2027-01-01T02:56:12Z",
+   "last_success_at": "2027-01-01T02:56:12Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6078,7 +6078,7 @@
    "source_id": "GL-GDELT",
    "runs": 74,
    "failed": 3,
-   "new_items": 236
+   "new_items": 245
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -6126,7 +6126,7 @@
    "source_id": "US-WH",
    "runs": 74,
    "failed": 0,
-   "new_items": 6
+   "new_items": 5
   }
  ],
  "new_items_24h": [
@@ -6140,7 +6140,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 236
+   "n": 245
   },
   {
    "doc_kind": "ustr_press",
@@ -6148,7 +6148,7 @@
   },
   {
    "doc_kind": "wh_action",
-   "n": 6
+   "n": 5
   }
  ],
  "new_fr_24h": 9,
@@ -6156,7 +6156,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 157
+   "n": 163
   },
   {
    "doc_kind": "ustr_press",
