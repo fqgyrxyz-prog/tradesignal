@@ -1,6 +1,62 @@
 {
- "generated_at": "2027-01-01T14:12:32Z",
+ "generated_at": "2027-01-01T14:26:53Z",
  "recent_items_72h": [
+  {
+   "item_id": "6e99422324a9c219bc706912ec0b8fc33897b44b",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Azerbaijan overhauls natural gas tariffs without changing consumer prices",
+   "url": "https://azernews.az/oil_and_gas/270253.html",
+   "published_at": "2027-01-01T14:00:00Z",
+   "first_seen_at": "2027-01-01T14:26:41Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "4aa00399ea4803dfb8cb573517241822424290db",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Azerbaijan updates AI - 92 petrol and diesel tariffs",
+   "url": "https://azernews.az/oil_and_gas/270251.html",
+   "published_at": "2027-01-01T14:00:00Z",
+   "first_seen_at": "2027-01-01T14:26:41Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "d66223fd9d70d7174554669491414c2f18651571",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Azerbaijan revises drinking water and wastewater tariffs",
+   "url": "https://azernews.az/business/270250.html",
+   "published_at": "2027-01-01T14:00:00Z",
+   "first_seen_at": "2027-01-01T14:26:41Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "97cfa17b67149e304dd22c40ea57514dee779d46",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Doug Ford Calls for 35 % Tariffs on US Cars to Fight Back Against Trump",
+   "url": "https://newsweek.com/doug-ford-35-tariffs-us-cars-fight-back-trump-12908326",
+   "published_at": "2027-01-01T13:30:00Z",
+   "first_seen_at": "2027-01-01T14:26:41Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "2335d23544bd83aed94313847c14b9bbc1e48bad",
    "source_id": "GL-GDELT",
@@ -5544,62 +5600,6 @@
    "title_zh": "贸易协议或将提振恰蒂斯加尔邦对美罗非鱼出口",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "47a1b78656ca496c741c86ade2441969044b8033",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "16 changes , including bans and tariff hikes , taking effect in Ghana from January 2027 – Ghanamma . com",
-   "url": "https://ghanamma.com/2026/12/30/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027",
-   "published_at": "2026-12-30T14:15:00Z",
-   "first_seen_at": "2026-12-30T14:42:41Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "6e0ec3e32279cb072be3a4d1ba47f6150b3f19ee",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Over 1 , 000 small businesses ask new Democrat - led Congress for tariff relief",
-   "url": "https://ypradio.org/2026-12-30/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
-   "published_at": "2026-12-30T14:15:00Z",
-   "first_seen_at": "2026-12-30T14:42:41Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "逾1,000家小企业要求民主党领导的新一届国会提供关税减免",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "6dde1aee6713f230dc580b3f9dd4fbfebc565401",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Cautious optimism that Trump will hold off on threatened Jan . 1 hike to 50 % tariffs",
-   "url": "https://niagarafallsreview.ca/news/canada/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_0dbf10c2-df89-5f6a-8b04-562a49f11523.html",
-   "published_at": "2026-12-30T13:45:00Z",
-   "first_seen_at": "2026-12-30T14:11:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "谨慎乐观：特朗普可能暂缓此前威胁的1月1日将关税提高至50%",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "60172435b225e9751a627e7bd8d67a4971d20f00",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "No penalty in trade deal with U . S . if India doesnt purchase $500 billion worth of goods : Commerce Ministry",
-   "url": "https://thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
-   "published_at": "2026-12-30T13:45:00Z",
-   "first_seen_at": "2026-12-30T14:11:32Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5813,8 +5813,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T14:12:20Z",
-   "last_success_at": "2027-01-01T14:12:20Z",
+   "last_checked_at": "2027-01-01T14:26:41Z",
+   "last_success_at": "2027-01-01T14:26:41Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5822,8 +5822,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T14:06:53Z",
-   "last_success_at": "2027-01-01T14:06:53Z",
+   "last_checked_at": "2027-01-01T14:22:50Z",
+   "last_success_at": "2027-01-01T14:22:50Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5840,8 +5840,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T14:06:51Z",
-   "last_success_at": "2027-01-01T14:06:51Z",
+   "last_checked_at": "2027-01-01T14:22:48Z",
+   "last_success_at": "2027-01-01T14:22:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5849,8 +5849,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T14:06:52Z",
-   "last_success_at": "2027-01-01T14:06:52Z",
+   "last_checked_at": "2027-01-01T14:22:50Z",
+   "last_success_at": "2027-01-01T14:22:50Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5858,8 +5858,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T14:06:43Z",
-   "last_success_at": "2027-01-01T14:06:43Z",
+   "last_checked_at": "2027-01-01T14:22:41Z",
+   "last_success_at": "2027-01-01T14:22:41Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5867,8 +5867,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T14:10:55Z",
-   "last_success_at": "2027-01-01T14:10:55Z",
+   "last_checked_at": "2027-01-01T14:20:56Z",
+   "last_success_at": "2027-01-01T14:20:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5876,8 +5876,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T14:12:21Z",
-   "last_success_at": "2027-01-01T14:12:21Z",
+   "last_checked_at": "2027-01-01T14:26:42Z",
+   "last_success_at": "2027-01-01T14:26:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5894,8 +5894,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T14:12:22Z",
-   "last_success_at": "2027-01-01T14:12:22Z",
+   "last_checked_at": "2027-01-01T14:26:43Z",
+   "last_success_at": "2027-01-01T14:26:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5903,8 +5903,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T14:12:22Z",
-   "last_success_at": "2027-01-01T14:12:22Z",
+   "last_checked_at": "2027-01-01T14:26:43Z",
+   "last_success_at": "2027-01-01T14:26:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5950,31 +5950,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 73,
+   "runs": 74,
    "failed": 1,
-   "new_items": 251
+   "new_items": 255
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 73,
+   "runs": 74,
    "failed": 5,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
@@ -5986,19 +5986,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 4
   }
@@ -6014,7 +6014,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 251
+   "n": 255
   },
   {
    "doc_kind": "ustr_press",
@@ -6030,7 +6030,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 215
+   "n": 216
   },
   {
    "doc_kind": "ustr_press",
