@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:41:38Z",
+ "generated_at": "2027-01-01T22:46:38Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "7b80f082b4ff0bcb86f38a714fdeef82f2b8216e",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump says America is stronger , safer , wealthier in New Year message ; highlights India - US trade deal",
+   "body": null,
+   "url": "https://newsindiatimes.com/trump-says-america-is-stronger-safer-wealthier-in-new-year-message-highlights-india-us-trade-deal",
+   "extra": "{\"domain\":\"newsindiatimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2027-01-01T22:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "6ae472142737c4189967c99b768a74c767261fd2",
@@ -613,19 +626,6 @@
    "body": null,
    "url": "https://breitbart.com/politics/2027/01/01/trump-boosts-tariffs-on-canadian-vehicle-imports-to-35-from-25",
    "extra": "{\"domain\":\"breitbart.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2027-01-01T17:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "79e9b5e228688badc2034069e3288258ff510963",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US raises tariff on Canadian autos , intensifying trade war",
-   "body": null,
-   "url": "https://mvariety.com/business/business_news/us-raises-tariff-on-canadian-autos-intensifying-trade-war/article_29218e61-c9f4-427d-a162-5667abb08717.html",
-   "extra": "{\"domain\":\"mvariety.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
    "seen": "2027-01-01T17:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
