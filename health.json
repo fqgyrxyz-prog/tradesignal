@@ -1,6 +1,48 @@
 {
- "generated_at": "2027-01-01T22:46:38Z",
+ "generated_at": "2027-01-01T23:11:04Z",
  "recent_items_72h": [
+  {
+   "item_id": "7553622c97f10c73c9c0aae94e66f8eba482f485",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump auto tariff boost has no upside for U . S .: industry expert",
+   "url": "https://cp24.com/news/world/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe",
+   "published_at": "2027-01-01T22:45:00Z",
+   "first_seen_at": "2027-01-01T23:10:53Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "f9e428242a95c3f2a36e3a25919059c4a978ea55",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Democrats to combat tariffs in Congress , but have limited sway over Trump auto rate hikes",
+   "url": "https://cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037",
+   "published_at": "2027-01-01T22:45:00Z",
+   "first_seen_at": "2027-01-01T23:10:53Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "d44a003093ffff80b6f8750d55418ca65179c4da",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump reignites trade war with Canada",
+   "url": "https://torontotelegraph.com/news/279537848/trump-reignites-trade-war-with-canada",
+   "published_at": "2027-01-01T22:45:00Z",
+   "first_seen_at": "2027-01-01T23:10:53Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "7b80f082b4ff0bcb86f38a714fdeef82f2b8216e",
    "source_id": "GL-GDELT",
@@ -5558,48 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "e5cebee6636480766961fd41b96fdd8a5cbca3a9",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Copper Futures , Mining Stocks Surge On New Trump Tariff",
-   "url": "https://investors.com/news/copper-futures-mining-stocks-freeport-mcmoran-new-trump-tariff",
-   "published_at": "2026-12-31T06:00:00Z",
-   "first_seen_at": "2026-12-31T06:41:19Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "6172e7cb9c4254d55c1c840992cdfdbb12193c5b",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "美国精炼铜关税正式落地 自明年1月1日起加征15 % 关税 ！ _ 东方财富网",
-   "url": "https://finance.eastmoney.com/a/202612313969067527.html",
-   "published_at": "2026-12-31T06:00:00Z",
-   "first_seen_at": "2026-12-31T06:41:19Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美国精炼铜关税正式落地 自明年1月1日起加征15 % 关税 ！ _ 东方财富网",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "5410909f70fbac3f86f1b5c9dfd384b571381341",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Copper surges over 9 % on Trump tariffs , wiping out annual losses",
-   "url": "https://thehindubusinessline.com/markets/commodities/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses/article71875406.ece",
-   "published_at": "2026-12-31T06:00:00Z",
-   "first_seen_at": "2026-12-31T06:41:19Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ],
  "recent_fr_72h": [
@@ -5813,8 +5813,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:46:28Z",
-   "last_success_at": "2027-01-01T22:46:28Z",
+   "last_checked_at": "2027-01-01T23:10:53Z",
+   "last_success_at": "2027-01-01T23:10:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5822,8 +5822,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:42:45Z",
-   "last_success_at": "2027-01-01T22:42:45Z",
+   "last_checked_at": "2027-01-01T23:06:46Z",
+   "last_success_at": "2027-01-01T23:06:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5840,8 +5840,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:42:43Z",
-   "last_success_at": "2027-01-01T22:42:43Z",
+   "last_checked_at": "2027-01-01T23:06:44Z",
+   "last_success_at": "2027-01-01T23:06:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5849,8 +5849,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:42:44Z",
-   "last_success_at": "2027-01-01T22:42:44Z",
+   "last_checked_at": "2027-01-01T23:06:45Z",
+   "last_success_at": "2027-01-01T23:06:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5858,8 +5858,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:42:36Z",
-   "last_success_at": "2027-01-01T22:42:36Z",
+   "last_checked_at": "2027-01-01T23:06:37Z",
+   "last_success_at": "2027-01-01T23:06:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5867,8 +5867,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:30:56Z",
-   "last_success_at": "2027-01-01T22:30:56Z",
+   "last_checked_at": "2027-01-01T23:00:56Z",
+   "last_success_at": "2027-01-01T23:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5876,8 +5876,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:46:29Z",
-   "last_success_at": "2027-01-01T22:46:29Z",
+   "last_checked_at": "2027-01-01T23:10:54Z",
+   "last_success_at": "2027-01-01T23:10:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5894,8 +5894,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:46:30Z",
-   "last_success_at": "2027-01-01T22:46:30Z",
+   "last_checked_at": "2027-01-01T23:10:56Z",
+   "last_success_at": "2027-01-01T23:10:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5903,8 +5903,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:46:29Z",
-   "last_success_at": "2027-01-01T22:46:29Z",
+   "last_checked_at": "2027-01-01T23:10:55Z",
+   "last_success_at": "2027-01-01T23:10:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5958,7 +5958,7 @@
    "source_id": "GL-GDELT",
    "runs": 75,
    "failed": 1,
-   "new_items": 217
+   "new_items": 216
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -5992,19 +5992,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-WH",
-   "runs": 75,
+   "runs": 76,
    "failed": 0,
    "new_items": 0
   }
@@ -6016,7 +6016,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 217
+   "n": 220
   },
   {
    "doc_kind": "ustr_press",
@@ -6028,7 +6028,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 257
+   "n": 260
   },
   {
    "doc_kind": "ustr_press",

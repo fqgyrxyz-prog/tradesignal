@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:46:38Z",
+ "generated_at": "2027-01-01T23:11:04Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "7553622c97f10c73c9c0aae94e66f8eba482f485",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump auto tariff boost has no upside for U . S .: industry expert",
+   "body": null,
+   "url": "https://cp24.com/news/world/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe",
+   "extra": "{\"domain\":\"cp24.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2027-01-01T22:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "f9e428242a95c3f2a36e3a25919059c4a978ea55",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Democrats to combat tariffs in Congress , but have limited sway over Trump auto rate hikes",
+   "body": null,
+   "url": "https://cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037",
+   "extra": "{\"domain\":\"cbc.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T22:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "d44a003093ffff80b6f8750d55418ca65179c4da",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump reignites trade war with Canada",
+   "body": null,
+   "url": "https://torontotelegraph.com/news/279537848/trump-reignites-trade-war-with-canada",
+   "extra": "{\"domain\":\"torontotelegraph.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T22:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "7b80f082b4ff0bcb86f38a714fdeef82f2b8216e",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -588,45 +627,6 @@
    "url": "https://ibtimes.co.uk/us-stocks-worst-year-end-session-oil-copper-tariff-1842319",
    "extra": "{\"domain\":\"ibtimes.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T18:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "1b5daefd19d66eed2eaf58fec46314f00f97fe9b",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump Hits Canadian Cars With 35 % Tariffs . Carney Warns Nearly 2 Million Auto Workers Are Caught In The Crossfire .",
-   "body": null,
-   "url": "https://ibtimes.com/trump-raises-canadian-vehicle-tariffs-35-percent-3811498",
-   "extra": "{\"domain\":\"ibtimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T18:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "3517b39fb587d4c8295f1ff57a13f0ab64796099",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "ਟਰੰਪ ਨੇ ਕੈਨੇਡਾ ਦੀਆਂ ਕਾਰਾਂ ਤੇ ਵਧਾਇਆ ਟੈਰਿਫ , ਮਾਰਕ ਕਾਰਨੀ ਨੇ ਕੀਤਾ ਸਖ਼ਤ ਵਿਰੋਧ - Trump Raises Tariffs on Canadian Cars Mark Carney Strongly Opposes Move",
-   "body": null,
-   "url": "https://punjabijagran.com/world/usa-trump-raises-tariffs-on-canadian-cars-mark-carney-strongly-opposes-move-9737841.html",
-   "extra": "{\"domain\":\"punjabijagran.com\",\"sourcecountry\":\"\",\"language\":\"Punjabi\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T17:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "bf609814e42b33f680fe9c734a67ea0e69a4c84b",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump Boosts Tariffs on Canadian Vehicle Imports to 35 % from 25 %",
-   "body": null,
-   "url": "https://breitbart.com/politics/2027/01/01/trump-boosts-tariffs-on-canadian-vehicle-imports-to-35-from-25",
-   "extra": "{\"domain\":\"breitbart.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2027-01-01T17:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
