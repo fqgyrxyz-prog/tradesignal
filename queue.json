@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:26:52Z",
+ "generated_at": "2027-01-01T14:41:26Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "9d115eeb46b14d1f34462785c4369132cfe8c9a5",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Copper tariff offers first step toward rebuilding US industry",
+   "body": null,
+   "url": "https://econotimes.com/Copper-tariff-offers-first-step-toward-rebuilding-US-industry-1791346",
+   "extra": "{\"domain\":\"econotimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2027-01-01T14:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "2335d23544bd83aed94313847c14b9bbc1e48bad",
@@ -614,19 +627,6 @@
    "url": "https://soha.vn/dung-ngay-1-1-2027-tong-thong-my-donald-trump-ap-thue-15-voi-mot-mat-hang-kim-loai-gia-lap-tuc-dung-dung-198270101111004889.htm",
    "extra": "{\"domain\":\"soha.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T10:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "cffb85d9f5b2cb3694dd319b0f8c9af5c4f84dae",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "USTR lists India trade deal among 2026 wins - News Today",
-   "body": null,
-   "url": "https://newstodaynet.com/2027/01/01/ustr-lists-india-trade-deal-among-2026-wins",
-   "extra": "{\"domain\":\"newstodaynet.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2027-01-01T09:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
