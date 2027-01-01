@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:43:00Z",
+ "generated_at": "2027-01-01T16:13:02Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,32 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "cd2a55b4888333ffb3b085f59ea9c12403132216",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump to hit Canada with 35 per cent tariff on vehicles , auto parts",
+   "body": null,
+   "url": "https://stcatharinesstandard.ca/thestar/politics/federal/auto-sector-braces-for-impact-as-u-s-tariff-deadline-approaches/article_446af8e0-d2f5-56a8-b76f-bc9961a9590e.html",
+   "extra": "{\"domain\":\"stcatharinesstandard.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2027-01-01T15:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "4f77052b7fba99ae4b406660a1961386503880ef",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
+   "body": null,
+   "url": "https://abc7chicago.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220",
+   "extra": "{\"domain\":\"abc7chicago.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2027-01-01T15:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "93623e0df5d82ec3a5c329f3e1e58879799fdc59",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -601,32 +627,6 @@
    "url": "https://ilsole24ore.com/art/trump-rialzo-dazi-import-automotive-canada-bando-auto-cinesi-pechino-reagisce-AJoNc81C",
    "extra": "{\"domain\":\"ilsole24ore.com\",\"sourcecountry\":\"Italy\",\"language\":\"Italian\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T11:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "b57207980567ed4677353ca307f8af0557ea9a64",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "சீன கார்களுக்கு 15 ஆண்டுகள் தடை .. கனடா கார்களுக்கு 35 % வரி - டிரம்ப் அதிரடி / 15 - year ban on Chinese cars , 35 % tariff on Canadian cars – Trump bold move",
-   "body": null,
-   "url": "https://vikatan.com/government-and-politics/governance/15-year-ban-on-chinese-cars-35-tariff-on-canadian-cars-trumps-bold-move",
-   "extra": "{\"domain\":\"vikatan.com\",\"sourcecountry\":\"India\",\"language\":\"French\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2027-01-01T10:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "8c89d4ffa0c1299ba9dfca49a49f6c5ceedfcd2e",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US to impose 15 % tariff on copper | The Arkansas Democrat - Gazette - Arkansa Best News Source",
-   "body": null,
-   "url": "https://arkansasonline.com/news/2027/jan/01/us-to-impose-15-tariff-on-copper",
-   "extra": "{\"domain\":\"arkansasonline.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T10:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
