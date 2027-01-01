@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:17:51Z",
+ "generated_at": "2027-01-01T12:42:18Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,32 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "c5b89b561a7c1691d602fbb34a85f69ce3368e26",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US AI Chip Export Controls : ECMA 2026 & China Rare Earth Ban",
+   "body": null,
+   "url": "https://outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade",
+   "extra": "{\"domain\":\"outlookindia.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2027-01-01T12:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "45959cc4dad1eb086c58defaf995d7b82852f9cf",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump hikes tariffs on Canadian vehicles and parts to 35 % in trade war escalation",
+   "body": null,
+   "url": "https://thejournal.ie/trump-hikes-tariffs-canada-vehicles-auto-parts-trade-war-7272261-Jan2027",
+   "extra": "{\"domain\":\"thejournal.ie\",\"sourcecountry\":\"Ireland\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2027-01-01T12:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "b09febedd2ecbebabfa18c720ec64ed8f7f0720f",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -601,32 +627,6 @@
    "url": "https://siliconindia.com/news/general/us-imposes-15-copper-tariff-india-faces-minimal-export-impact-nid-243656-cid-1.html",
    "extra": "{\"domain\":\"siliconindia.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T05:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "1149c406954f3c960ac7da83bc20f9f930fcbf24",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US raises tariffs on Canadian autos in new trade spat",
-   "body": null,
-   "url": "https://dailyliberal.com.au/story/9415954/us-raises-tariffs-on-canadian-autos-in-new-trade-spat",
-   "extra": "{\"domain\":\"dailyliberal.com.au\",\"sourcecountry\":\"Australia\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2027-01-01T04:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "5b14410a55311c98ece60ac7c3c25bb1ea877779",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump boosts tariff on autos from Canada to 35 % from 25 % in latest protectionist move",
-   "body": null,
-   "url": "https://isp.netscape.com:443/pf/story/0001/20270101/19cc3ebc5afa68049d39ff267957380b",
-   "extra": "{\"domain\":\"isp.netscape.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T04:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"

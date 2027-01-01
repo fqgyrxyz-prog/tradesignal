@@ -1,6 +1,34 @@
 {
- "generated_at": "2027-01-01T12:17:52Z",
+ "generated_at": "2027-01-01T12:42:19Z",
  "recent_items_72h": [
+  {
+   "item_id": "c5b89b561a7c1691d602fbb34a85f69ce3368e26",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US AI Chip Export Controls : ECMA 2026 & China Rare Earth Ban",
+   "url": "https://outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade",
+   "published_at": "2027-01-01T12:00:00Z",
+   "first_seen_at": "2027-01-01T12:42:06Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "45959cc4dad1eb086c58defaf995d7b82852f9cf",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump hikes tariffs on Canadian vehicles and parts to 35 % in trade war escalation",
+   "url": "https://thejournal.ie/trump-hikes-tariffs-canada-vehicles-auto-parts-trade-war-7272261-Jan2027",
+   "published_at": "2027-01-01T12:00:00Z",
+   "first_seen_at": "2027-01-01T12:42:06Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "b09febedd2ecbebabfa18c720ec64ed8f7f0720f",
    "source_id": "GL-GDELT",
@@ -5572,34 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "f829cc42db4f898dd715797113b02960b45a5160",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "HIPG refutes misleading tariff comparison in international media report – Lanka Business Online",
-   "url": "https://lankabusinessonline.com/2026/12/30/hipg-refutes-misleading-tariff-comparison-in-international-media-report",
-   "published_at": "2026-12-30T07:00:00Z",
-   "first_seen_at": "2026-12-30T07:40:03Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "7eb8232a43e7d3b39114012f3ddae384fee2f75c",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "我国将调整部分商品关税 ， 这些方面惠及产业和居民 _ 广州日报大洋网",
-   "url": "https://news.dayoo.com/finance/202612/30/171077_55037922.htm",
-   "published_at": "2026-12-30T06:45:00Z",
-   "first_seen_at": "2026-12-30T07:40:03Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5933,8 +5933,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T12:17:41Z",
-   "last_success_at": "2027-01-01T12:17:41Z",
+   "last_checked_at": "2027-01-01T12:42:06Z",
+   "last_success_at": "2027-01-01T12:42:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5942,8 +5942,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T12:12:22Z",
-   "last_success_at": "2027-01-01T12:12:22Z",
+   "last_checked_at": "2027-01-01T12:37:04Z",
+   "last_success_at": "2027-01-01T12:37:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5960,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T12:12:19Z",
-   "last_success_at": "2027-01-01T12:12:19Z",
+   "last_checked_at": "2027-01-01T12:37:02Z",
+   "last_success_at": "2027-01-01T12:37:02Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5969,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T12:12:21Z",
-   "last_success_at": "2027-01-01T12:12:21Z",
+   "last_checked_at": "2027-01-01T12:37:03Z",
+   "last_success_at": "2027-01-01T12:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5978,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T12:12:11Z",
-   "last_success_at": "2027-01-01T12:12:11Z",
+   "last_checked_at": "2027-01-01T12:36:55Z",
+   "last_success_at": "2027-01-01T12:36:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5987,8 +5987,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T12:00:55Z",
-   "last_success_at": "2027-01-01T12:00:55Z",
+   "last_checked_at": "2027-01-01T12:30:55Z",
+   "last_success_at": "2027-01-01T12:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5996,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T12:17:42Z",
-   "last_success_at": "2027-01-01T12:17:42Z",
+   "last_checked_at": "2027-01-01T12:42:06Z",
+   "last_success_at": "2027-01-01T12:42:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +6014,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T12:17:43Z",
-   "last_success_at": "2027-01-01T12:17:43Z",
+   "last_checked_at": "2027-01-01T12:42:09Z",
+   "last_success_at": "2027-01-01T12:42:09Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +6023,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T12:17:43Z",
-   "last_success_at": "2027-01-01T12:17:43Z",
+   "last_checked_at": "2027-01-01T12:42:08Z",
+   "last_success_at": "2027-01-01T12:42:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6078,7 +6078,7 @@
    "source_id": "GL-GDELT",
    "runs": 74,
    "failed": 2,
-   "new_items": 267
+   "new_items": 263
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -6112,19 +6112,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 4
   }
@@ -6140,7 +6140,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 267
+   "n": 269
   },
   {
    "doc_kind": "ustr_press",
@@ -6156,7 +6156,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 199
+   "n": 201
   },
   {
    "doc_kind": "ustr_press",
