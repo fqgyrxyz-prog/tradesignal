@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:13:26Z",
+ "generated_at": "2027-01-01T15:27:22Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "93623e0df5d82ec3a5c329f3e1e58879799fdc59",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Canadian car tariff raised to 35 per cent by Trump",
+   "body": null,
+   "url": "https://newdelhitimes.com/trump-raises-canadian-car-tariff-35-per-cent-carney-unjustified",
+   "extra": "{\"domain\":\"newdelhitimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\"]}",
+   "seen": "2027-01-01T15:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "36ee19db14dd5c17b0266aaf11d1bd8ecd2de3e1",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump raises tariffs on Canadian cars and parts to 35 %",
+   "body": null,
+   "url": "https://kplctv.com/2026/12/31/trump-raises-tariffs-canadian-autos-25-35",
+   "extra": "{\"domain\":\"kplctv.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2027-01-01T15:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "6e4e770bf8d93d955db3c9d601c12d328ac97781",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Copper tariff of 15 per cent begins in US as prices soar",
+   "body": null,
+   "url": "https://newdelhitimes.com/us-refined-copper-tariff-15-per-cent-january-2027-prices-india",
+   "extra": "{\"domain\":\"newdelhitimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2027-01-01T15:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "9d115eeb46b14d1f34462785c4369132cfe8c9a5",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -588,45 +627,6 @@
    "url": "https://arkansasonline.com/news/2027/jan/01/us-to-impose-15-tariff-on-copper",
    "extra": "{\"domain\":\"arkansasonline.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T10:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "dd3826a5ec4413dd07d577a91632494f4ecfde3c",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US raises tariff on Canadian passenger vehicles , auto parts",
-   "body": null,
-   "url": "https://fremonttribune.com/article_d6507fb3-ee32-5a54-8e13-511e4dead9e7.html",
-   "extra": "{\"domain\":\"fremonttribune.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T10:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "453978f7116d33306fe9e41282afd52104d3b054",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "body": null,
-   "url": "https://aol.com/articles/trump-raises-us-auto-tariffs-232152000.html",
-   "extra": "{\"domain\":\"aol.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T10:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "1e79f23384ccb88c0eb9d0d59312dca0f6f30be3",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Đúng ngày 1 / 1 / 2027 , Tổng thống Mỹ Donald Trump áp thuế 15 % với một mặt hàng kim loại , giá lập tức dựng đứng",
-   "body": null,
-   "url": "https://soha.vn/dung-ngay-1-1-2027-tong-thong-my-donald-trump-ap-thue-15-voi-mot-mat-hang-kim-loai-gia-lap-tuc-dung-dung-198270101111004889.htm",
-   "extra": "{\"domain\":\"soha.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T10:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
