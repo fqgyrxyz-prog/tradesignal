@@ -1,6 +1,104 @@
 {
- "generated_at": "2027-01-01T03:58:09Z",
+ "generated_at": "2027-01-01T04:12:17Z",
  "recent_items_72h": [
+  {
+   "item_id": "9ef29972d46046ddd008c4403cc68b0b2eece788",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 %",
+   "url": "https://kawc.org/npr-news/2026-12-31/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
+   "published_at": "2027-01-01T03:45:00Z",
+   "first_seen_at": "2027-01-01T04:12:06Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "79fc145dabe8fe6240608ebd51d580c449f199f4",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Statement by Prime Minister Carney on proposed U . S . auto tariffs",
+   "url": "https://thesudburystar.com/press-releases/pr-newswire/statement-by-prime-minister-carney-on-proposed-u-s-auto-tariffs",
+   "published_at": "2027-01-01T03:45:00Z",
+   "first_seen_at": "2027-01-01T04:12:06Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "7ea30844c5d9ad7c922a7ead4463fe0a14551184",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Canada auto tariff 35 %: Civic , CR - V , RAV4 prices at risk",
+   "url": "https://el-balad.com/17081930",
+   "published_at": "2027-01-01T03:45:00Z",
+   "first_seen_at": "2027-01-01T04:12:06Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "f6e54ae2057c1b145f423bd5a610b7c682693b9f",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises Canada auto tariffs to 35 %",
+   "url": "https://wlwt.com/article/trump-raises-canada-auto-tariffs-to-35-percent/74825162",
+   "published_at": "2027-01-01T03:45:00Z",
+   "first_seen_at": "2027-01-01T04:12:06Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "e61bd52cc5d800466a0d969f07aa278f71667838",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Carney Says Canada Wont Hesitate to Take Appropriate Action After Latest US Auto Tariffs",
+   "url": "https://theepochtimes.com/world/carney-says-canada-wont-hesitate-to-take-appropriate-actions-after-latest-us-auto-tariffs-6143560",
+   "published_at": "2027-01-01T03:45:00Z",
+   "first_seen_at": "2027-01-01T04:12:06Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "88ceca6347989c5ec74f26e2805014bddf62d095",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "称进口量构 国安威胁 特朗普对精炼铜加征15 % 关税 | 国际 | 東方網 馬來西亞東方日報",
+   "url": "https://orientaldaily.com.my/news/international/2027/01/01/874244",
+   "published_at": "2027-01-01T03:45:00Z",
+   "first_seen_at": "2027-01-01T04:12:06Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "称进口量构 国安威胁 特朗普对精炼铜加征15 % 关税 | 国际 | 東方網 馬來西亞東方日報",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "1cf5d5bdb788d00ce53267fad661a012cfb5251a",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
+   "url": "https://kfoxtv.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+   "published_at": "2027-01-01T03:45:00Z",
+   "first_seen_at": "2027-01-01T04:12:06Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "d9cb10790803dcd23d9c8fbcdc7befbf9328fe38",
    "source_id": "GL-GDELT",
@@ -5502,104 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "d5920989df8df38ab03d70514c5b61ac96541f21",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Cuba Nickel Mine Halts After US Sanctions",
-   "url": "https://riotimesonline.com/cuba-cobalt-nickel-us-sanctions-minerals",
-   "published_at": "2026-12-29T10:45:00Z",
-   "first_seen_at": "2026-12-29T11:26:09Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美国制裁后古巴一镍矿停产",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "6d8403cdfc4bb45707668d4050fd48fd3a7552ec",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trung Quốc điều chỉnh thuế nhập khẩu đối với hơn 900 mặt hàng từ năm 2027",
-   "url": "https://baomoi.com/trung-quoc-dieu-chinh-thue-nhap-khau-doi-voi-hon-900-mat-hang-tu-nam-2027-c56876790.epi",
-   "published_at": "2026-12-29T10:45:00Z",
-   "first_seen_at": "2026-12-29T11:11:26Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "af4094be919526c974c587d9aa6b8c65a4e18f25",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "美晶片出口管制法案將生效 ， 經長 ： AI 趨勢不變 、 訂單持續",
-   "url": "https://technews.tw/2026/12/29/us-chip-export-controls-take-effect-ai-trend-orders-continue",
-   "published_at": "2026-12-29T10:45:00Z",
-   "first_seen_at": "2026-12-29T11:11:26Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "afca6908c40e949c055a362da09cccda5c7266a7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Australia áp thuế chống bán phá giá 45 % đối với lưới thép hàn Trung Quốc",
-   "url": "https://baomoi.com/australia-ap-thue-chong-ban-pha-gia-45-doi-voi-luoi-thep-han-trung-quoc-c56875249.epi",
-   "published_at": "2026-12-29T08:15:00Z",
-   "first_seen_at": "2026-12-29T09:41:50Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "87c2c37b59a47e80f4772eecbec79e19edeacacc",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "2027年关税调整 ： 进口烈酒主力税率未变 ， 仅日产烈酒税率微降 ， 终端价格或难撬动 ？",
-   "url": "https://nbd.com.cn/articles/2026-12-29/4690260.html",
-   "published_at": "2026-12-29T09:00:00Z",
-   "first_seen_at": "2026-12-29T09:29:02Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "a8a632b6c8f66f3a0038673a62797fc7b62deba9",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "读懂2027年关税调整 ， 不能只看 降了多少",
-   "url": "https://baijiahao.baidu.com/s?id=1885894405367664391",
-   "published_at": "2026-12-29T08:45:00Z",
-   "first_seen_at": "2026-12-29T09:29:02Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "6a6507ab3397fd51f96fad4f93a396463c5dff02",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "RIGHT SPEAK : Criminal Migrants Are Waiting In Mexico For Democrats To Open The Borders : Tariff Pressure has Kept Mexico Migrant Numbers in Check , but Migrants Waiting in the South are Betting on a Change in Washington",
-   "url": "https://rightspeak.net/2026/12/criminal-migrants-are-waiting-in-mexico.html",
-   "published_at": "2026-12-29T08:30:00Z",
-   "first_seen_at": "2026-12-29T09:29:02Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "RIGHT SPEAK：犯罪移民在墨西哥等待民主党开放边境：关税压力使墨西哥的移民人数受到控制，但在南方等待的移民押注华盛顿政局生变",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -5933,8 +5933,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T03:57:56Z",
-   "last_success_at": "2027-01-01T03:57:56Z",
+   "last_checked_at": "2027-01-01T04:12:06Z",
+   "last_success_at": "2027-01-01T04:12:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5942,8 +5942,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T03:52:44Z",
-   "last_success_at": "2027-01-01T03:52:44Z",
+   "last_checked_at": "2027-01-01T04:06:51Z",
+   "last_success_at": "2027-01-01T04:06:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5960,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T03:52:42Z",
-   "last_success_at": "2027-01-01T03:52:42Z",
+   "last_checked_at": "2027-01-01T04:06:49Z",
+   "last_success_at": "2027-01-01T04:06:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5969,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T03:52:43Z",
-   "last_success_at": "2027-01-01T03:52:43Z",
+   "last_checked_at": "2027-01-01T04:06:51Z",
+   "last_success_at": "2027-01-01T04:06:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5978,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T03:52:34Z",
-   "last_success_at": "2027-01-01T03:52:34Z",
+   "last_checked_at": "2027-01-01T04:06:37Z",
+   "last_success_at": "2027-01-01T04:06:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5987,8 +5987,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T03:30:56Z",
-   "last_success_at": "2027-01-01T03:30:56Z",
+   "last_checked_at": "2027-01-01T04:00:56Z",
+   "last_success_at": "2027-01-01T04:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5996,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T03:57:57Z",
-   "last_success_at": "2027-01-01T03:57:57Z",
+   "last_checked_at": "2027-01-01T04:12:06Z",
+   "last_success_at": "2027-01-01T04:12:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +6014,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T03:57:59Z",
-   "last_success_at": "2027-01-01T03:57:59Z",
+   "last_checked_at": "2027-01-01T04:12:08Z",
+   "last_success_at": "2027-01-01T04:12:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +6023,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T03:57:59Z",
-   "last_success_at": "2027-01-01T03:57:59Z",
+   "last_checked_at": "2027-01-01T04:12:07Z",
+   "last_success_at": "2027-01-01T04:12:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6065,20 +6065,14 @@
    "started_at": "2026-12-31T10:37:01Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "GL-GDELT",
-   "started_at": "2026-12-31T04:07:21Z",
-   "error_type": "ValueError",
-   "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
    "runs": 74,
-   "failed": 3,
-   "new_items": 252
+   "failed": 2,
+   "new_items": 259
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -6112,19 +6106,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 4
   }
@@ -6140,7 +6134,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 252
+   "n": 259
   },
   {
    "doc_kind": "ustr_press",
@@ -6156,7 +6150,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 171
+   "n": 174
   },
   {
    "doc_kind": "ustr_press",
