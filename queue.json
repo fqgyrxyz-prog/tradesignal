@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:17:01Z",
+ "generated_at": "2027-01-01T21:41:43Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "6c44eaddbfd4ff0c80f7b5c030ffd6da6cbd3471",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump New Year Present to Canada Is a Scaled - Back Auto Tariff Hike",
+   "body": null,
+   "url": "https://redstate.com/wardclark/2027/01/01/trump-gives-canada-a-35-percent-new-years-present-instead-of-a-50-percent-one-n2211133",
+   "extra": "{\"domain\":\"redstate.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T21:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "3757c32cd6f80ba8a60c019e6f46d44d1252d81b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump threat to boost auto tariffs on Canada has no upside for United States : Volpe",
+   "body": null,
+   "url": "https://toronto.citynews.ca/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe",
+   "extra": "{\"domain\":\"toronto.citynews.ca\",\"sourcecountry\":\"\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T21:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "2056b67afee7a06b71de242373b0a82329e8a140",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump raises tariffs on Canadian cars to 35 % one day after signing ban on vehicles from China",
+   "body": null,
+   "url": "https://aol.com/articles/trump-raises-tariffs-canadian-cars-162821000.html",
+   "extra": "{\"domain\":\"aol.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T21:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "3aa70e500188fc3765f302912f699e5c5b21aacf",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -588,45 +627,6 @@
    "url": "https://ibtimes.co.uk/carney-trump-unhinged-joke-canada-us-tariffs-1842349",
    "extra": "{\"domain\":\"ibtimes.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T16:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "5e6ca19fba47e789f6509dcf83ef48a2ed943545",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump raises tariff on Canadian autos",
-   "body": null,
-   "url": "https://taipeitimes.com/News/biz/archives/2027/01/02/2003870470",
-   "extra": "{\"domain\":\"taipeitimes.com\",\"sourcecountry\":\"Taiwan\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T16:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "525f0ada56d0864f8a9ac0010b8d9c814275ed70",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hikes tariffs on cars , auto parts from Canada - International",
-   "body": null,
-   "url": "https://dailymirror.lk/breaking-news/Trump-hikes-tariffs-on-cars-auto-parts-from-Canada/108-358509",
-   "extra": "{\"domain\":\"dailymirror.lk\",\"sourcecountry\":\"Sri Lanka\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T16:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "d094e76f3be6afbe12087aa6d94cf090ea5b33d0",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump Raises Canada Auto Tariffs to 35 %, Not 50 %: What Changes , When It Starts and How Carney May Respond",
-   "body": null,
-   "url": "https://ibtimes.com.au/trump-raises-tariffs-canadian-cars-auto-parts-1882667",
-   "extra": "{\"domain\":\"ibtimes.com.au\",\"sourcecountry\":\"Australia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T16:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
