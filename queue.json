@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:42:57Z",
+ "generated_at": "2027-01-01T18:10:33Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,32 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "bf609814e42b33f680fe9c734a67ea0e69a4c84b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump Boosts Tariffs on Canadian Vehicle Imports to 35 % from 25 %",
+   "body": null,
+   "url": "https://breitbart.com/politics/2027/01/01/trump-boosts-tariffs-on-canadian-vehicle-imports-to-35-from-25",
+   "extra": "{\"domain\":\"breitbart.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2027-01-01T17:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "79e9b5e228688badc2034069e3288258ff510963",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US raises tariff on Canadian autos , intensifying trade war",
+   "body": null,
+   "url": "https://mvariety.com/business/business_news/us-raises-tariff-on-canadian-autos-intensifying-trade-war/article_29218e61-c9f4-427d-a162-5667abb08717.html",
+   "extra": "{\"domain\":\"mvariety.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2027-01-01T17:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "5afa15020e9d7bb918d3c256c38a9b786eac8ec5",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -600,32 +626,6 @@
    "body": null,
    "url": "https://dailymirror.lk/international/Trump-hikes-tariffs-on-cars-auto-parts-from-Canada/107-358509",
    "extra": "{\"domain\":\"dailymirror.lk\",\"sourcecountry\":\"Sri Lanka\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T13:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "b2dd466bc08fd2fc9f994c3f0ca826f553e50848",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hikes tariffs on Canadian vehicles and parts to 35 % in trade war escalation",
-   "body": null,
-   "url": "https://thejournal.ie:443/trump-hikes-tariffs-canada-vehicles-auto-parts-trade-war-7272261-Jan2027",
-   "extra": "{\"domain\":\"thejournal.ie\",\"sourcecountry\":\"Ireland\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T13:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "c3ad9a705b70fd81e46a7e6e769ba5771ae486b8",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Sony Sues Trump Admin For Prompt Tariff Refund",
-   "body": null,
-   "url": "https://psxextreme.com/news/sony-sues-trump-admin-for-prompt-tariff-refund",
-   "extra": "{\"domain\":\"psxextreme.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T13:00:00Z",
    "title_zh": null,
    "abstract_zh": null,

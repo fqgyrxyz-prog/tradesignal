@@ -1,6 +1,62 @@
 {
- "generated_at": "2027-01-01T17:42:57Z",
+ "generated_at": "2027-01-01T18:10:33Z",
  "recent_items_72h": [
+  {
+   "item_id": "bbea85dd9a411dae563f4b7f5a9d2528d6f0a4a8",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "U . S . tariff hike moves auto sector in wrong direction , union says - National",
+   "url": "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction",
+   "published_at": "2027-01-01T17:45:00Z",
+   "first_seen_at": "2027-01-01T18:10:22Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "bf609814e42b33f680fe9c734a67ea0e69a4c84b",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump Boosts Tariffs on Canadian Vehicle Imports to 35 % from 25 %",
+   "url": "https://breitbart.com/politics/2027/01/01/trump-boosts-tariffs-on-canadian-vehicle-imports-to-35-from-25",
+   "published_at": "2027-01-01T17:30:00Z",
+   "first_seen_at": "2027-01-01T18:10:22Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "79e9b5e228688badc2034069e3288258ff510963",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US raises tariff on Canadian autos , intensifying trade war",
+   "url": "https://mvariety.com/business/business_news/us-raises-tariff-on-canadian-autos-intensifying-trade-war/article_29218e61-c9f4-427d-a162-5667abb08717.html",
+   "published_at": "2027-01-01T17:30:00Z",
+   "first_seen_at": "2027-01-01T18:10:22Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "2a8031e8aa7e936c6bc37de2c43a2cd647b09d60",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 %",
+   "url": "https://ideastream.org/npr-news/2026-12-31/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
+   "published_at": "2027-01-01T17:30:00Z",
+   "first_seen_at": "2027-01-01T18:10:22Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "5afa15020e9d7bb918d3c256c38a9b786eac8ec5",
    "source_id": "GL-GDELT",
@@ -5544,62 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "4972cdf8df09386343686722c27698c6faf2c6e8",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "How war upended Bangladesh oil and gas import calculations",
-   "url": "https://bdnews24.com/saltamami/saltamami2026/o5dvyufrol",
-   "published_at": "2026-12-30T19:45:00Z",
-   "first_seen_at": "2026-12-30T20:10:59Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "da949fab01374f471febc413d558792f7db9b41a",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "USITC recommends tariffs to protect domestic lamb",
-   "url": "https://wlj.net/usitc-recommends-tariffs-to-protect-domestic-lamb",
-   "published_at": "2026-12-30T19:15:00Z",
-   "first_seen_at": "2026-12-30T20:10:59Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "2d1df06d0176ad955673ce976fce67474c319249",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "India Revises Customs Duty Schedules for Australian Imports under ECTA",
-   "url": "https://india-briefing.com/news/india-australia-ecta-revised-customs-duty-rates-48378.html",
-   "published_at": "2026-12-30T19:00:00Z",
-   "first_seen_at": "2026-12-30T19:42:56Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "06eb789ccf1db8292120dfea7f45a90ffee5071f",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Fedeli plans U . S . tariff blitz as Trump auto deadline looms",
-   "url": "https://ottawasun.com/news/canada/fedeli-u-s-tariff-blitz-auto-deadline-looms",
-   "published_at": "2026-12-30T18:00:00Z",
-   "first_seen_at": "2026-12-30T19:42:56Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普汽车期限临近，Fedeli 计划在美国就关税展开密集攻势",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -5813,8 +5813,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:42:46Z",
-   "last_success_at": "2027-01-01T17:42:46Z",
+   "last_checked_at": "2027-01-01T18:10:22Z",
+   "last_success_at": "2027-01-01T18:10:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5822,8 +5822,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:37:19Z",
-   "last_success_at": "2027-01-01T17:37:19Z",
+   "last_checked_at": "2027-01-01T18:04:44Z",
+   "last_success_at": "2027-01-01T18:04:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5840,8 +5840,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:37:13Z",
-   "last_success_at": "2027-01-01T17:37:13Z",
+   "last_checked_at": "2027-01-01T18:04:42Z",
+   "last_success_at": "2027-01-01T18:04:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5849,8 +5849,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:37:18Z",
-   "last_success_at": "2027-01-01T17:37:18Z",
+   "last_checked_at": "2027-01-01T18:04:43Z",
+   "last_success_at": "2027-01-01T18:04:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5858,8 +5858,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:37:06Z",
-   "last_success_at": "2027-01-01T17:37:06Z",
+   "last_checked_at": "2027-01-01T18:04:31Z",
+   "last_success_at": "2027-01-01T18:04:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5867,8 +5867,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:30:56Z",
-   "last_success_at": "2027-01-01T17:30:56Z",
+   "last_checked_at": "2027-01-01T18:00:56Z",
+   "last_success_at": "2027-01-01T18:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5876,8 +5876,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:42:47Z",
-   "last_success_at": "2027-01-01T17:42:47Z",
+   "last_checked_at": "2027-01-01T18:10:23Z",
+   "last_success_at": "2027-01-01T18:10:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5894,8 +5894,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:42:48Z",
-   "last_success_at": "2027-01-01T17:42:48Z",
+   "last_checked_at": "2027-01-01T18:10:24Z",
+   "last_success_at": "2027-01-01T18:10:24Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5903,8 +5903,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:42:47Z",
-   "last_success_at": "2027-01-01T17:42:47Z",
+   "last_checked_at": "2027-01-01T18:10:23Z",
+   "last_success_at": "2027-01-01T18:10:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5950,31 +5950,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 74,
+   "runs": 73,
    "failed": 1,
-   "new_items": 237
+   "new_items": 241
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 2
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 74,
+   "runs": 73,
    "failed": 5,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
@@ -6014,7 +6014,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 237
+   "n": 241
   },
   {
    "doc_kind": "ustr_press",
@@ -6030,7 +6030,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 231
+   "n": 233
   },
   {
    "doc_kind": "ustr_press",
