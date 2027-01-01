@@ -1,6 +1,118 @@
 {
- "generated_at": "2027-01-01T17:11:59Z",
+ "generated_at": "2027-01-01T17:20:15Z",
  "recent_items_72h": [
+  {
+   "item_id": "5afa15020e9d7bb918d3c256c38a9b786eac8ec5",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises tariffs on Canadian cars and core auto parts",
+   "url": "https://econotimes.com/Trump-raises-tariffs-on-Canadian-cars-and-core-auto-parts-1791345",
+   "published_at": "2027-01-01T16:45:00Z",
+   "first_seen_at": "2027-01-01T17:20:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "1557793aa013027e87f665d909e3923ba37932e8",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US raises tariffs on Canadian vehicles and auto parts",
+   "url": "https://econotimes.com/US-raises-tariffs-on-Canadian-vehicles-and-auto-parts-1791373",
+   "published_at": "2027-01-01T16:45:00Z",
+   "first_seen_at": "2027-01-01T17:20:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "22ba4c82979a3f3d23ff66c452a102dbb1f0a946",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Mark Carney Five - Word Reply to Trump Unhinged Warning Emerges as Canada Faces 35 % Car Tariff",
+   "url": "https://ibtimes.co.uk/carney-trump-unhinged-joke-canada-us-tariffs-1842349",
+   "published_at": "2027-01-01T16:45:00Z",
+   "first_seen_at": "2027-01-01T17:20:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "5e6ca19fba47e789f6509dcf83ef48a2ed943545",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises tariff on Canadian autos",
+   "url": "https://taipeitimes.com/News/biz/archives/2027/01/02/2003870470",
+   "published_at": "2027-01-01T16:30:00Z",
+   "first_seen_at": "2027-01-01T17:20:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "525f0ada56d0864f8a9ac0010b8d9c814275ed70",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump hikes tariffs on cars , auto parts from Canada - International",
+   "url": "https://dailymirror.lk/breaking-news/Trump-hikes-tariffs-on-cars-auto-parts-from-Canada/108-358509",
+   "published_at": "2027-01-01T16:30:00Z",
+   "first_seen_at": "2027-01-01T17:20:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "e2e2cb328cda66ca69396380521c7d471751883e",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "U . S . tariff hike moves auto sector in wrong direction , union says",
+   "url": "https://cedarnews.net/newstasks/1388371/u-s-tariff-hike-moves-auto-sector",
+   "published_at": "2027-01-01T16:30:00Z",
+   "first_seen_at": "2027-01-01T17:20:00Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "d094e76f3be6afbe12087aa6d94cf090ea5b33d0",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump Raises Canada Auto Tariffs to 35 %, Not 50 %: What Changes , When It Starts and How Carney May Respond",
+   "url": "https://ibtimes.com.au/trump-raises-tariffs-canadian-cars-auto-parts-1882667",
+   "published_at": "2027-01-01T16:30:00Z",
+   "first_seen_at": "2027-01-01T17:20:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "319110b161f5b7491bd070129e2dd60c79d3c37b",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump puts 15 % tariff on refined copper , sending prices surging",
+   "url": "https://article.wn.com/view/2027/01/01/Trump_puts_15_tariff_on_refined_copper_sending_prices_surgin",
+   "published_at": "2027-01-01T16:30:00Z",
+   "first_seen_at": "2027-01-01T17:20:00Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "8f57e5c7ad708519e733913790673a6a84f224f5",
    "source_id": "GL-GDELT",
@@ -5488,118 +5600,6 @@
    "title_zh": "特朗普汽车期限临近，Fedeli 计划在美国就关税展开密集攻势",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "71ca0668373d0003035e69a1aca6e5618110c051",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Türkiye , Ukraine eye $10B trade target as free trade pact tariff cuts take effect Jan . 1",
-   "url": "https://aa.com.tr/en/turkiye/turkiye-ukraine-eye-10b-trade-target-as-free-trade-pact-tariff-cuts-take-effect-jan-1/4175925",
-   "published_at": "2026-12-30T17:15:00Z",
-   "first_seen_at": "2026-12-30T18:10:32Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "d6fbe1c5aaab0533df10e3436f572499b991008a",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Hakeem Jeffries Says GOP Prioritised Billionaire Donors : Those Days Are Over Ahead of Medicaid and Tariff Votes",
-   "url": "https://ibtimes.co.uk/hakeem-jeffries-democrats-reverse-medicaid-cuts-tariffs-1842010",
-   "published_at": "2026-12-30T17:00:00Z",
-   "first_seen_at": "2026-12-30T17:42:05Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "ded47632abab78ce1a3f41bd88d5dd5de9595e97",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "明年起实施 ！ 国务院关税税则委员会发布",
-   "url": "https://baijiahao.baidu.com/s?id=1885863259877751246",
-   "published_at": "2026-12-30T17:00:00Z",
-   "first_seen_at": "2026-12-30T17:42:05Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "5b23f6e71434243007b80c5011b8c6d519846b90",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "16 changes , including bans and tariff hikes , taking effect in Ghana from January 2027",
-   "url": "https://myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027",
-   "published_at": "2026-12-30T16:45:00Z",
-   "first_seen_at": "2026-12-30T17:10:35Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "650f69df103b18a1f49fd528565260d31e69974f",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Saudi Cabinet authorizes signing of draft Pakistan – GCC free trade agreement",
-   "url": "https://arynews.tv/saudi-cabinet-authorizes-signing-of-draft-pakistan-gcc-free-trade-agreement",
-   "published_at": "2026-12-30T16:30:00Z",
-   "first_seen_at": "2026-12-30T17:10:35Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "b449b743507b0ba2f880861251d62b1a60ce6af5",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "Customs Bulletin and Decisions Vol. 60, No. 43 (2026-12-30)",
-   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1230_bulletin_vol_60_no_43.pdf",
-   "published_at": "2026-12-30",
-   "first_seen_at": "2026-12-30T16:44:04Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "海关公报 第 60 卷第 43 期（2026年12月30日）",
-   "abstract_zh": "本期刊登 6 项 CBP 通知：拟修改 1 份关于 Endurium 电池模块原产国认定的裁定函并拟撤销相关待遇；拟修改 1 份关于塞拉菌素外用溶液税则归类的裁定函并拟撤销相关待遇；拟撤销 1 份关于可拆卸防洪挡板系统税则归类的裁定函并拟撤销相关待遇；公布 2027 年春季报关行执照考试新日期；批准 SGS North America, Inc.（路易斯安那州 Baton Rouge）为商业计量机构；认可并批准 SGS North America, Inc.（得克萨斯州 Corpus Christi）为商业计量机构和实验室。本期转载联邦巡回上诉法院判决 Appeal No. 2025-1674（PT. ZINUS GLOBAL INDONESIA v. United States）。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "c1994e54c40ebfe894a6bcdd000508a5c80f0588",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "CB 60-43: Proposed Modification of One Ruling Letter and Proposed Revocation of Treatment Relating to the Country of Origin of an Endurium Battery Module",
-   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1230_bulletin_vol_60_no_43.pdf#page=1",
-   "published_at": "2026-12-30",
-   "first_seen_at": "2026-12-30T16:44:04Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "海关公报 60-43：拟修改一份裁定函及拟撤销相关待遇（Endurium 电池模块的原产国认定）",
-   "abstract_zh": "CBP 依据1930年《关税法》第625(c)条（19 U.S.C. § 1625(c)）发布通知，拟修改一份关于 Endurium 电池模块（Endurium Battery Module）原产国认定的裁定函，并拟撤销此前对实质相同交易给予的任何相关待遇。CBP 就拟议行动的正确性征求意见。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "88fbd86570e1ed48bc873c4e4a74594b47a8a922",
-   "source_id": "US-CBP-BULLETIN",
-   "doc_kind": "customs_bulletin",
-   "title": "CB 60-43: Proposed Modification of One Ruling Letter and Proposed Revocation of Treatment Relating to the Tariff Classification of Selamectin Topical Solution",
-   "url": "https://www.cbp.gov/sites/default/files/2026-12/26_1230_bulletin_vol_60_no_43.pdf#page=14",
-   "published_at": "2026-12-30",
-   "first_seen_at": "2026-12-30T16:44:04Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "海关公报 60-43：拟修改一份裁定函及拟撤销相关待遇（塞拉菌素外用溶液的税则归类）",
-   "abstract_zh": "CBP 依据1930年《关税法》第625(c)条（19 U.S.C. § 1625(c)）发布通知，拟修改一份关于塞拉菌素外用溶液（Selamectin Topical Solution）在美国协调关税表（HTSUS）下税则归类的裁定函，并拟撤销此前对实质相同交易给予的任何相关待遇。CBP 就拟议行动的正确性征求意见。",
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -5813,8 +5813,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:11:44Z",
-   "last_success_at": "2027-01-01T17:11:44Z",
+   "last_checked_at": "2027-01-01T17:20:00Z",
+   "last_success_at": "2027-01-01T17:20:00Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5822,8 +5822,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:07:07Z",
-   "last_success_at": "2027-01-01T17:07:07Z",
+   "last_checked_at": "2027-01-01T17:14:48Z",
+   "last_success_at": "2027-01-01T17:14:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5840,8 +5840,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:07:04Z",
-   "last_success_at": "2027-01-01T17:07:04Z",
+   "last_checked_at": "2027-01-01T17:14:46Z",
+   "last_success_at": "2027-01-01T17:14:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5849,8 +5849,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:07:06Z",
-   "last_success_at": "2027-01-01T17:07:06Z",
+   "last_checked_at": "2027-01-01T17:14:47Z",
+   "last_success_at": "2027-01-01T17:14:47Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5858,8 +5858,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:06:56Z",
-   "last_success_at": "2027-01-01T17:06:56Z",
+   "last_checked_at": "2027-01-01T17:14:38Z",
+   "last_success_at": "2027-01-01T17:14:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5876,8 +5876,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:11:45Z",
-   "last_success_at": "2027-01-01T17:11:45Z",
+   "last_checked_at": "2027-01-01T17:20:01Z",
+   "last_success_at": "2027-01-01T17:20:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5894,8 +5894,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:11:48Z",
-   "last_success_at": "2027-01-01T17:11:48Z",
+   "last_checked_at": "2027-01-01T17:20:04Z",
+   "last_success_at": "2027-01-01T17:20:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5903,8 +5903,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T17:11:47Z",
-   "last_success_at": "2027-01-01T17:11:47Z",
+   "last_checked_at": "2027-01-01T17:20:03Z",
+   "last_success_at": "2027-01-01T17:20:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5950,31 +5950,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 73,
+   "runs": 74,
    "failed": 1,
-   "new_items": 229
+   "new_items": 237
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 73,
+   "runs": 74,
    "failed": 5,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
@@ -5986,19 +5986,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 4
   }
@@ -6014,7 +6014,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 229
+   "n": 237
   },
   {
    "doc_kind": "ustr_press",
@@ -6030,7 +6030,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 224
+   "n": 231
   },
   {
    "doc_kind": "ustr_press",
