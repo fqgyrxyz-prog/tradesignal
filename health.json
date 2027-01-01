@@ -1,6 +1,48 @@
 {
- "generated_at": "2027-01-01T22:16:15Z",
+ "generated_at": "2027-01-01T22:41:38Z",
  "recent_items_72h": [
+  {
+   "item_id": "6ae472142737c4189967c99b768a74c767261fd2",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US raises tariff on Canadian autos , intensifying trade war",
+   "url": "https://omanobserver.om/article/1201931/business/us-raises-tariff-on-canadian-autos-intensifying-trade-war",
+   "published_at": "2027-01-01T22:15:00Z",
+   "first_seen_at": "2027-01-01T22:41:27Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "7e8fa5451b7a1c3bce45ef0ad6955aed2950743f",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump reignites trade war with Canada",
+   "url": "https://bignewsnetwork.com/news/279537848/trump-reignites-trade-war-with-canada",
+   "published_at": "2027-01-01T22:15:00Z",
+   "first_seen_at": "2027-01-01T22:41:27Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "f8c7ca0b7815c3d85923c71f8bdc7ee6c568eb16",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump hits Canada with 35 % auto tariffs . Americans are set to pay the price",
+   "url": "https://kpax.com/us-news/trump-hits-canada-with-35-auto-tariffs-americans-are-set-to-pay-the-price",
+   "published_at": "2027-01-01T22:15:00Z",
+   "first_seen_at": "2027-01-01T22:41:27Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "4f56886b43caaba7cf442e601e3965b273bfc65b",
    "source_id": "GL-GDELT",
@@ -5558,48 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "b1890228be0cf3d557282488da63a55b69f434e9",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US to impose 15 % tariff on refined copper imports in January",
-   "url": "https://moneycontrol.com/news/business/commodities/us-to-impose-15-tariff-on-refined-copper-imports-in-january-14114298.html",
-   "published_at": "2026-12-31T06:00:00Z",
-   "first_seen_at": "2026-12-31T06:41:19Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "96fae2e280c1bef79737f13e8ec2a6876cb0682b",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Mỹ áp thuế 15 % đối với đồng tinh luyện nhập khẩu từ năm 2027",
-   "url": "https://baotintuc.vn/my-ap-thue-15-doi-voi-dong-tinh-luyen-nhap-khau-tu-nam-2027-post1415305.html",
-   "published_at": "2026-12-31T06:00:00Z",
-   "first_seen_at": "2026-12-31T06:41:19Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "131d0ded73030829b7d936838cbf7fad5224dd54",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Mối lo về thuế quan đẩy lượng hàng hóa từ châu Á qua cảng trọng điểm của Mỹ lên mức kỷ lục",
-   "url": "https://vneconomy.vn/moi-lo-ve-thue-quan-day-luong-hang-hoa-tu-chau-a-qua-cang-trong-diem-cua-my-len-muc-ky-luc.htm",
-   "published_at": "2026-12-31T05:45:00Z",
-   "first_seen_at": "2026-12-31T06:41:19Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ],
  "recent_fr_72h": [
@@ -5813,8 +5813,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:16:02Z",
-   "last_success_at": "2027-01-01T22:16:02Z",
+   "last_checked_at": "2027-01-01T22:41:27Z",
+   "last_success_at": "2027-01-01T22:41:27Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5822,8 +5822,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:11:43Z",
-   "last_success_at": "2027-01-01T22:11:43Z",
+   "last_checked_at": "2027-01-01T22:37:17Z",
+   "last_success_at": "2027-01-01T22:37:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5840,8 +5840,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:11:41Z",
-   "last_success_at": "2027-01-01T22:11:41Z",
+   "last_checked_at": "2027-01-01T22:37:14Z",
+   "last_success_at": "2027-01-01T22:37:14Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5849,8 +5849,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:11:43Z",
-   "last_success_at": "2027-01-01T22:11:43Z",
+   "last_checked_at": "2027-01-01T22:37:16Z",
+   "last_success_at": "2027-01-01T22:37:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5858,8 +5858,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:11:33Z",
-   "last_success_at": "2027-01-01T22:11:33Z",
+   "last_checked_at": "2027-01-01T22:37:06Z",
+   "last_success_at": "2027-01-01T22:37:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5867,8 +5867,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:00:56Z",
-   "last_success_at": "2027-01-01T22:00:56Z",
+   "last_checked_at": "2027-01-01T22:30:56Z",
+   "last_success_at": "2027-01-01T22:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5876,8 +5876,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:16:03Z",
-   "last_success_at": "2027-01-01T22:16:03Z",
+   "last_checked_at": "2027-01-01T22:41:28Z",
+   "last_success_at": "2027-01-01T22:41:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5894,8 +5894,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:16:05Z",
-   "last_success_at": "2027-01-01T22:16:05Z",
+   "last_checked_at": "2027-01-01T22:41:29Z",
+   "last_success_at": "2027-01-01T22:41:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5903,8 +5903,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T22:16:05Z",
-   "last_success_at": "2027-01-01T22:16:05Z",
+   "last_checked_at": "2027-01-01T22:41:29Z",
+   "last_success_at": "2027-01-01T22:41:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5958,7 +5958,7 @@
    "source_id": "GL-GDELT",
    "runs": 74,
    "failed": 1,
-   "new_items": 218
+   "new_items": 216
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -6016,7 +6016,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 218
+   "n": 221
   },
   {
    "doc_kind": "ustr_press",
@@ -6028,7 +6028,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 253
+   "n": 256
   },
   {
    "doc_kind": "ustr_press",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:16:14Z",
+ "generated_at": "2027-01-01T22:41:38Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "6ae472142737c4189967c99b768a74c767261fd2",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US raises tariff on Canadian autos , intensifying trade war",
+   "body": null,
+   "url": "https://omanobserver.om/article/1201931/business/us-raises-tariff-on-canadian-autos-intensifying-trade-war",
+   "extra": "{\"domain\":\"omanobserver.om\",\"sourcecountry\":\"Oman\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2027-01-01T22:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "7e8fa5451b7a1c3bce45ef0ad6955aed2950743f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump reignites trade war with Canada",
+   "body": null,
+   "url": "https://bignewsnetwork.com/news/279537848/trump-reignites-trade-war-with-canada",
+   "extra": "{\"domain\":\"bignewsnetwork.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T22:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "f8c7ca0b7815c3d85923c71f8bdc7ee6c568eb16",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump hits Canada with 35 % auto tariffs . Americans are set to pay the price",
+   "body": null,
+   "url": "https://kpax.com/us-news/trump-hits-canada-with-35-auto-tariffs-americans-are-set-to-pay-the-price",
+   "extra": "{\"domain\":\"kpax.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T22:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "6c44eaddbfd4ff0c80f7b5c030ffd6da6cbd3471",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -588,45 +627,6 @@
    "url": "https://mvariety.com/business/business_news/us-raises-tariff-on-canadian-autos-intensifying-trade-war/article_29218e61-c9f4-427d-a162-5667abb08717.html",
    "extra": "{\"domain\":\"mvariety.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
    "seen": "2027-01-01T17:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "5afa15020e9d7bb918d3c256c38a9b786eac8ec5",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump raises tariffs on Canadian cars and core auto parts",
-   "body": null,
-   "url": "https://econotimes.com/Trump-raises-tariffs-on-Canadian-cars-and-core-auto-parts-1791345",
-   "extra": "{\"domain\":\"econotimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2027-01-01T16:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "1557793aa013027e87f665d909e3923ba37932e8",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US raises tariffs on Canadian vehicles and auto parts",
-   "body": null,
-   "url": "https://econotimes.com/US-raises-tariffs-on-Canadian-vehicles-and-auto-parts-1791373",
-   "extra": "{\"domain\":\"econotimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T16:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "22ba4c82979a3f3d23ff66c452a102dbb1f0a946",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Mark Carney Five - Word Reply to Trump Unhinged Warning Emerges as Canada Faces 35 % Car Tariff",
-   "body": null,
-   "url": "https://ibtimes.co.uk/carney-trump-unhinged-joke-canada-us-tariffs-1842349",
-   "extra": "{\"domain\":\"ibtimes.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T16:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
