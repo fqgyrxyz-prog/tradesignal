@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:41:58Z",
+ "generated_at": "2027-01-01T10:11:43Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "cffb85d9f5b2cb3694dd319b0f8c9af5c4f84dae",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "USTR lists India trade deal among 2026 wins - News Today",
+   "body": null,
+   "url": "https://newstodaynet.com/2027/01/01/ustr-lists-india-trade-deal-among-2026-wins",
+   "extra": "{\"domain\":\"newstodaynet.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2027-01-01T09:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "724853eb444f7795911a3297636716dafbe5c835",
@@ -614,19 +627,6 @@
    "url": "https://kfoxtv.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
    "extra": "{\"domain\":\"kfoxtv.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T03:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "49e00dfe72f9feff8f18bccc6e1b0c426a2b0883",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump removes South Africa , Rwanda from Africa trade deal – Ghanamma . com",
-   "body": null,
-   "url": "https://ghanamma.com/2027/01/01/trump-removes-south-africa-rwanda-from-africa-trade-deal-28",
-   "extra": "{\"domain\":\"ghanamma.com\",\"sourcecountry\":\"Ghana\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T03:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
