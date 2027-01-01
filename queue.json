@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:11:43Z",
+ "generated_at": "2027-01-01T10:26:51Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "dd3826a5ec4413dd07d577a91632494f4ecfde3c",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US raises tariff on Canadian passenger vehicles , auto parts",
+   "body": null,
+   "url": "https://fremonttribune.com/article_d6507fb3-ee32-5a54-8e13-511e4dead9e7.html",
+   "extra": "{\"domain\":\"fremonttribune.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T10:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "453978f7116d33306fe9e41282afd52104d3b054",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "body": null,
+   "url": "https://aol.com/articles/trump-raises-us-auto-tariffs-232152000.html",
+   "extra": "{\"domain\":\"aol.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T10:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "1e79f23384ccb88c0eb9d0d59312dca0f6f30be3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Đúng ngày 1 / 1 / 2027 , Tổng thống Mỹ Donald Trump áp thuế 15 % với một mặt hàng kim loại , giá lập tức dựng đứng",
+   "body": null,
+   "url": "https://soha.vn/dung-ngay-1-1-2027-tong-thong-my-donald-trump-ap-thue-15-voi-mot-mat-hang-kim-loai-gia-lap-tuc-dung-dung-198270101111004889.htm",
+   "extra": "{\"domain\":\"soha.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T10:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "cffb85d9f5b2cb3694dd319b0f8c9af5c4f84dae",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -587,45 +626,6 @@
    "body": null,
    "url": "https://wlwt.com/article/trump-raises-canada-auto-tariffs-to-35-percent/74825162",
    "extra": "{\"domain\":\"wlwt.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T03:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "e61bd52cc5d800466a0d969f07aa278f71667838",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Carney Says Canada Wont Hesitate to Take Appropriate Action After Latest US Auto Tariffs",
-   "body": null,
-   "url": "https://theepochtimes.com/world/carney-says-canada-wont-hesitate-to-take-appropriate-actions-after-latest-us-auto-tariffs-6143560",
-   "extra": "{\"domain\":\"theepochtimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T03:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "88ceca6347989c5ec74f26e2805014bddf62d095",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "称进口量构 国安威胁 特朗普对精炼铜加征15 % 关税 | 国际 | 東方網 馬來西亞東方日報",
-   "body": null,
-   "url": "https://orientaldaily.com.my/news/international/2027/01/01/874244",
-   "extra": "{\"domain\":\"orientaldaily.com.my\",\"sourcecountry\":\"Malaysia\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T03:45:00Z",
-   "title_zh": "称进口量构 国安威胁 特朗普对精炼铜加征15 % 关税 | 国际 | 東方網 馬來西亞東方日報",
-   "abstract_zh": null,
-   "zh_method": "rule"
-  },
-  {
-   "item_id": "1cf5d5bdb788d00ce53267fad661a012cfb5251a",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
-   "body": null,
-   "url": "https://kfoxtv.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
-   "extra": "{\"domain\":\"kfoxtv.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T03:45:00Z",
    "title_zh": null,
    "abstract_zh": null,

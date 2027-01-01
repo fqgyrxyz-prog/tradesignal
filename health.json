@@ -1,6 +1,104 @@
 {
- "generated_at": "2027-01-01T10:11:44Z",
+ "generated_at": "2027-01-01T10:26:52Z",
  "recent_items_72h": [
+  {
+   "item_id": "499380a1fc17e888d017128417f4a4da5b98f548",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026",
+   "url": "https://wellandtribune.ca/business/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_3ff9820d-7538-5b2a-8c99-940febbeaf64.html",
+   "published_at": "2027-01-01T10:00:00Z",
+   "first_seen_at": "2027-01-01T10:26:41Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "dd3826a5ec4413dd07d577a91632494f4ecfde3c",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US raises tariff on Canadian passenger vehicles , auto parts",
+   "url": "https://fremonttribune.com/article_d6507fb3-ee32-5a54-8e13-511e4dead9e7.html",
+   "published_at": "2027-01-01T10:00:00Z",
+   "first_seen_at": "2027-01-01T10:26:41Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "065554393b0f15c2df04c5044c7a545dbb3bc7ea",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Canadian PM warns of action against U . S . auto tariffs",
+   "url": "https://mexicostar.com/news/279536580/canadian-pm-warns-of-action-against-us-auto-tariffs",
+   "published_at": "2027-01-01T10:00:00Z",
+   "first_seen_at": "2027-01-01T10:26:41Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "03372fb672a3a33cc4c680a6f917fb6495a6cfe8",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 % – Ghanamma . com",
+   "url": "https://ghanamma.com/2027/01/01/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35-22",
+   "published_at": "2027-01-01T10:00:00Z",
+   "first_seen_at": "2027-01-01T10:26:41Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "453978f7116d33306fe9e41282afd52104d3b054",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "url": "https://aol.com/articles/trump-raises-us-auto-tariffs-232152000.html",
+   "published_at": "2027-01-01T10:00:00Z",
+   "first_seen_at": "2027-01-01T10:26:41Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "7279d498d2aeb08fb786e43149b1e389ec509ab7",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "China to adjust anti - discrimination measures against certain Canadian imports",
+   "url": "https://en.people.cn/n3/2027/0101/c90000-20535742.html",
+   "published_at": "2027-01-01T10:00:00Z",
+   "first_seen_at": "2027-01-01T10:26:41Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "1e79f23384ccb88c0eb9d0d59312dca0f6f30be3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Đúng ngày 1 / 1 / 2027 , Tổng thống Mỹ Donald Trump áp thuế 15 % với một mặt hàng kim loại , giá lập tức dựng đứng",
+   "url": "https://soha.vn/dung-ngay-1-1-2027-tong-thong-my-donald-trump-ap-thue-15-voi-mot-mat-hang-kim-loai-gia-lap-tuc-dung-dung-198270101111004889.htm",
+   "published_at": "2027-01-01T10:00:00Z",
+   "first_seen_at": "2027-01-01T10:26:41Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "cffb85d9f5b2cb3694dd319b0f8c9af5c4f84dae",
    "source_id": "GL-GDELT",
@@ -5502,104 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "47d17fb83f142f1957a071a9859f4d4e4db29bca",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "五粮液1000多家专卖店入驻京东秒送 ， 月销增长超200 %； 2027年部分酒类进口关税下调丨酒业早参 _ 东方财富网",
-   "url": "https://finance.eastmoney.com/a/202612303967509680.html",
-   "published_at": "2026-12-30T00:30:00Z",
-   "first_seen_at": "2026-12-30T01:01:54Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "700ba2768be63720a9fa1d67bd6213689bc4fa95",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "US - China Trade War : दवाओं और पावर ट्रांसफार्मर से अमेरिका को झटका दे सकता है चीन CGKhabar",
-   "url": "https://cgkhabar.com/news/battle-beyond-rare-earths-china-could-exert-pressure-on-us-via-medicines-and-power-transformers-20261230",
-   "published_at": "2026-12-30T00:30:00Z",
-   "first_seen_at": "2026-12-30T01:01:54Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "美中贸易战：中国可能以药品和电力变压器打击美国 CGKhabar",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "dcfde03b5066535b38f88ddf1cda7d8f85dc9f18",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "2027年1月1日起我国调整部分商品关税税率税目 关税调整从哪些方面惠及产业和居民",
-   "url": "https://baijiahao.baidu.com/s?id=1885956324278791814",
-   "published_at": "2026-12-30T00:15:00Z",
-   "first_seen_at": "2026-12-30T00:39:35Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "9924977b151444b8d46892bfa342ea838b009366",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Tariff package a milestone , says Aurangzeb",
-   "url": "https://tribune.com.pk/story/2648036/tariff-package-a-milestone-says-aurangzeb",
-   "published_at": "2026-12-29T22:15:00Z",
-   "first_seen_at": "2026-12-29T22:40:28Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "bbded4a411f3330ef6212c20d095c50ba18e8ab7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "He spent 10 years helping firefighters in Mexico . Now , U . S . tariffs are getting in the way",
-   "url": "https://cbc.ca/news/canada/prince-edward-island/pei-us-tariffs-donating-firefighting-gear-mexico-9.7476458",
-   "published_at": "2026-12-29T22:00:00Z",
-   "first_seen_at": "2026-12-29T22:40:28Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "edde3bc1592c6f8919c422433f1f37933ec416b8",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Conservative MP bill strengthens Canada sanctions on those abusing human rights",
-   "url": "https://wellandtribune.ca/news/canada/conservative-mp-s-bill-strengthens-canada-s-sanctions-on-those-abusing-human-rights/article_a872da36-8d4a-5f88-8853-abf8dc21885c.html",
-   "published_at": "2026-12-29T22:15:00Z",
-   "first_seen_at": "2026-12-29T22:40:28Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "ef063912757d757d057c25b90110209954242ebf",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Sherritt soars after CEO says he hopes U . S . will lift Cuba sanctions",
-   "url": "https://bnnbloomberg.ca/business/company-news/2026/12/29/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon-shares-soar",
-   "published_at": "2026-12-29T21:45:00Z",
-   "first_seen_at": "2026-12-29T22:16:23Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5933,8 +5933,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T10:11:35Z",
-   "last_success_at": "2027-01-01T10:11:35Z",
+   "last_checked_at": "2027-01-01T10:26:41Z",
+   "last_success_at": "2027-01-01T10:26:41Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5942,8 +5942,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T10:06:59Z",
-   "last_success_at": "2027-01-01T10:06:59Z",
+   "last_checked_at": "2027-01-01T10:21:54Z",
+   "last_success_at": "2027-01-01T10:21:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5960,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T10:06:58Z",
-   "last_success_at": "2027-01-01T10:06:58Z",
+   "last_checked_at": "2027-01-01T10:21:52Z",
+   "last_success_at": "2027-01-01T10:21:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5969,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T10:06:59Z",
-   "last_success_at": "2027-01-01T10:06:59Z",
+   "last_checked_at": "2027-01-01T10:21:53Z",
+   "last_success_at": "2027-01-01T10:21:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5978,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T10:06:48Z",
-   "last_success_at": "2027-01-01T10:06:48Z",
+   "last_checked_at": "2027-01-01T10:21:43Z",
+   "last_success_at": "2027-01-01T10:21:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5996,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T10:11:35Z",
-   "last_success_at": "2027-01-01T10:11:35Z",
+   "last_checked_at": "2027-01-01T10:26:42Z",
+   "last_success_at": "2027-01-01T10:26:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +6014,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T10:11:37Z",
-   "last_success_at": "2027-01-01T10:11:37Z",
+   "last_checked_at": "2027-01-01T10:26:43Z",
+   "last_success_at": "2027-01-01T10:26:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +6023,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T10:11:36Z",
-   "last_success_at": "2027-01-01T10:11:36Z",
+   "last_checked_at": "2027-01-01T10:26:43Z",
+   "last_success_at": "2027-01-01T10:26:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6076,31 +6076,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 73,
+   "runs": 74,
    "failed": 2,
-   "new_items": 258
+   "new_items": 265
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 73,
+   "runs": 74,
    "failed": 5,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
@@ -6112,19 +6112,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 6
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-WH",
-   "runs": 73,
+   "runs": 74,
    "failed": 0,
    "new_items": 4
   }
@@ -6140,7 +6140,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 258
+   "n": 265
   },
   {
    "doc_kind": "ustr_press",
@@ -6156,7 +6156,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 194
+   "n": 196
   },
   {
    "doc_kind": "ustr_press",
