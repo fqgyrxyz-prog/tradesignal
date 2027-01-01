@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:23:23Z",
+ "generated_at": "2027-01-01T16:42:34Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "8f57e5c7ad708519e733913790673a6a84f224f5",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
+   "body": null,
+   "url": "https://abc30.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220",
+   "extra": "{\"domain\":\"abc30.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2027-01-01T16:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "c67a6c31487f2b0051bf132821919f4b6b3f5493",
@@ -614,19 +627,6 @@
    "url": "https://thejournal.ie/trump-hikes-tariffs-canada-vehicles-auto-parts-trade-war-7272261-Jan2027",
    "extra": "{\"domain\":\"thejournal.ie\",\"sourcecountry\":\"Ireland\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
    "seen": "2027-01-01T12:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "b09febedd2ecbebabfa18c720ec64ed8f7f0720f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Mexico will continue pushing for trade deal with US",
-   "body": null,
-   "url": "https://eptrail.com/2026/12/16/mexico-us-trade-deal-negotiations-continue",
-   "extra": "{\"domain\":\"eptrail.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2027-01-01T11:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
