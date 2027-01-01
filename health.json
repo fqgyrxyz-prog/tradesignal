@@ -1,6 +1,118 @@
 {
- "generated_at": "2027-01-01T08:18:10Z",
+ "generated_at": "2027-01-01T08:41:33Z",
  "recent_items_72h": [
+  {
+   "item_id": "84b8ed0bb2a23c2d325f701b63db4d47de063a63",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump Tariffs : ట్రంప్ టారిఫ్ అస్త్రం .. కెనడాపై 35 శాతం సుంకాలు !",
+   "url": "https://vaartha.com/international/trump-auto-decisions-ban-four-countries-cars-canada-35-percent-tariff/828888",
+   "published_at": "2027-01-01T08:15:00Z",
+   "first_seen_at": "2027-01-01T08:41:21Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "f2840239f600ed8a3bfd390838aeefba35333457",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "The couch , the tariffs and what happens Jan . 1",
+   "url": "https://santafenewmexican.com/opinion/commentary/the-couch-the-tariffs-and-what-happens-jan-1/article_52dc5ab5-7154-42dc-95f1-3e66fdeb50ff.html",
+   "published_at": "2027-01-01T08:15:00Z",
+   "first_seen_at": "2027-01-01T08:41:21Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "d2228de04a7f5bc720a8e63ad49c12c034a96c6c",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Airlines ask Trump not to set 10 % tariff | The Arkansas Democrat - Gazette",
+   "url": "https://arkansasonline.com/news/2027/jan/01/airlines-ask-trump-not-to-set-10-tariff",
+   "published_at": "2027-01-01T08:15:00Z",
+   "first_seen_at": "2027-01-01T08:41:21Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "5ff32fdac0cabfcdf98e5b959410ed77e79019d8",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises tariffs on Canadian vehicles , auto parts to 35pc",
+   "url": "https://pakobserver.net/trump-raises-tariffs-on-canadian-vehicles-auto-parts-to-35pc",
+   "published_at": "2027-01-01T08:15:00Z",
+   "first_seen_at": "2027-01-01T08:41:21Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "70ece11042ac1d4e7d5e0defe1e38aa6a1dd2032",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises Canada auto tariffs to 35 %",
+   "url": "https://wmur.com/article/trump-raises-canada-auto-tariffs-to-35-percent/74825162",
+   "published_at": "2027-01-01T08:00:00Z",
+   "first_seen_at": "2027-01-01T08:41:21Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "ac1f7cb3f3c67a2844d73107053f5bb6960cefb3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US to raise tariff on Canadian cars to 35pc , Canada warns of response",
+   "url": "https://pajhwok.com/2027/01/01/us-to-raise-tariff-on-canadian-cars-to-35pc-canada-warns-of-response",
+   "published_at": "2027-01-01T08:00:00Z",
+   "first_seen_at": "2027-01-01T08:41:21Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "85fee03ab83fbde6da999a15597dfe1e41ec95d3",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 % – Ghanamma . com",
+   "url": "https://ghanamma.com/2027/01/01/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35-18",
+   "published_at": "2027-01-01T08:00:00Z",
+   "first_seen_at": "2027-01-01T08:41:21Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "420761445c3cd77aa452db9da141a2fa495d77af",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Carney : There is no justifiable basis for the US tariff increase",
+   "url": "https://yeniasya.com/en/world/carney-there-is-no-justifiable-basis-for-the-us-tariff-increase_730693",
+   "published_at": "2027-01-01T08:00:00Z",
+   "first_seen_at": "2027-01-01T08:41:21Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "457af9279743e1b37fd0703c4c5fc84b650390a1",
    "source_id": "GL-GDELT",
@@ -5488,118 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "368d61930fe52357aa02ae39f1caea7920fd1333",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Philippine trade deficit balloons in November - BusinessWorld Online",
-   "url": "https://bworldonline.com/top-stories/2026/12/29/803853/philippine-trade-deficit-balloons-in-november",
-   "published_at": "2026-12-29T17:30:00Z",
-   "first_seen_at": "2026-12-29T18:10:44Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "9dbaf892fd29a1b7c7466e7984c5453fb8915b12",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Iceland Allocates 2027 Agricultural Import Quotas for EU Food",
-   "url": "https://icelandreview.com/news/iceland-agricultural-import-quotas-eu-food-january-2027",
-   "published_at": "2026-12-29T16:45:00Z",
-   "first_seen_at": "2026-12-29T17:10:34Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "cd1cf676bf883411756d72e93b94be75f5af654d",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Costco drops prices on popular products after tariff refunds – NBC Bay Area",
-   "url": "https://nbcbayarea.com/news/national-international/costco-drops-prices-products-tariff-refunds/4196712",
-   "published_at": "2026-12-29T16:30:00Z",
-   "first_seen_at": "2026-12-29T17:10:34Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "194b50973c0ec4619cbc4c363793dd9bd0e04bc3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Hải quan cải cách toàn diện , hướng tới quản lý hiệu quả dòng hàng hóa hơn 1 . 400 tỷ USD",
-   "url": "https://baodautu.vn/hai-quan-cai-cach-toan-dien-huong-toi-quan-ly-hieu-qua-dong-hang-hoa-hon-1400-ty-usd-d768754.html",
-   "published_at": "2026-12-29T16:30:00Z",
-   "first_seen_at": "2026-12-29T17:10:34Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "81210b4915dd86bf2882a6ec1949f7c80b464e4d",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Saudi Cabinet approves energy agreements with Qatar and Mongolia , Pakistan trade pact",
-   "url": "https://samaa.tv/2087363069-saudi-cabinet-approves-energy-agreements-with-qatar-and-mongolia-pakistan-trade-pact",
-   "published_at": "2026-12-29T15:30:00Z",
-   "first_seen_at": "2026-12-29T16:41:53Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "dd41bb09c5a3ed1bd19f434fc32448b7f8527011",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "PM Shehbaz Sets Industrial Power Tariff at Rs25 . 20 From January",
-   "url": "https://arynews.tv/pm-shehbaz-announces-cut-in-electricity-tariff-nationwide-from-january",
-   "published_at": "2026-12-29T16:00:00Z",
-   "first_seen_at": "2026-12-29T16:26:56Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "d40dde1f6249b8e0c74b35ffbf1b4c4e50b5bc8f",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trade deal to lift Himadri Speciality US export volumes by 15 - 20 % on tariff certainty , says CMD",
-   "url": "https://thehindubusinessline.com/companies/trade-deal-to-lift-himadri-specialitys-us-export-volumes-by-15-20-on-tariff-certainty-says-cmd/article71868227.ece",
-   "published_at": "2026-12-29T15:45:00Z",
-   "first_seen_at": "2026-12-29T16:26:56Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "董事长兼总经理称，贸易协议带来关税确定性，将推动 Himadri Speciality 对美出口量增长 15-20%",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "acdf3751e6853798478f7a9dc7fb734a39fb1a2e",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "LePage talks tariffs , immigration ahead of being sworn into Congress",
-   "url": "https://fox23maine.com/news/local/lepage-talks-tariffs-immigration-ahead-of-being-sworn-into-congress",
-   "published_at": "2026-12-29T15:45:00Z",
-   "first_seen_at": "2026-12-29T16:26:56Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "LePage 在宣誓就任国会议员前谈关税和移民问题",
-   "abstract_zh": null,
-   "zh_method": "claude"
   }
  ],
  "recent_fr_72h": [
@@ -5933,8 +5933,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T08:17:56Z",
-   "last_success_at": "2027-01-01T08:17:56Z",
+   "last_checked_at": "2027-01-01T08:41:21Z",
+   "last_success_at": "2027-01-01T08:41:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5942,8 +5942,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T08:13:51Z",
-   "last_success_at": "2027-01-01T08:13:51Z",
+   "last_checked_at": "2027-01-01T08:37:20Z",
+   "last_success_at": "2027-01-01T08:37:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5960,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T08:13:48Z",
-   "last_success_at": "2027-01-01T08:13:48Z",
+   "last_checked_at": "2027-01-01T08:37:17Z",
+   "last_success_at": "2027-01-01T08:37:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5969,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T08:13:50Z",
-   "last_success_at": "2027-01-01T08:13:50Z",
+   "last_checked_at": "2027-01-01T08:37:19Z",
+   "last_success_at": "2027-01-01T08:37:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5978,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T08:13:40Z",
-   "last_success_at": "2027-01-01T08:13:40Z",
+   "last_checked_at": "2027-01-01T08:37:10Z",
+   "last_success_at": "2027-01-01T08:37:10Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5987,8 +5987,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T08:00:55Z",
-   "last_success_at": "2027-01-01T08:00:55Z",
+   "last_checked_at": "2027-01-01T08:30:55Z",
+   "last_success_at": "2027-01-01T08:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5996,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T08:17:57Z",
-   "last_success_at": "2027-01-01T08:17:57Z",
+   "last_checked_at": "2027-01-01T08:41:22Z",
+   "last_success_at": "2027-01-01T08:41:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +6014,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T08:17:59Z",
-   "last_success_at": "2027-01-01T08:17:59Z",
+   "last_checked_at": "2027-01-01T08:41:23Z",
+   "last_success_at": "2027-01-01T08:41:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +6023,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T08:17:58Z",
-   "last_success_at": "2027-01-01T08:17:58Z",
+   "last_checked_at": "2027-01-01T08:41:23Z",
+   "last_success_at": "2027-01-01T08:41:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6078,7 +6078,7 @@
    "source_id": "GL-GDELT",
    "runs": 74,
    "failed": 2,
-   "new_items": 245
+   "new_items": 253
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -6112,19 +6112,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 4
   }
@@ -6140,7 +6140,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 245
+   "n": 253
   },
   {
    "doc_kind": "ustr_press",
@@ -6156,7 +6156,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 180
+   "n": 186
   },
   {
    "doc_kind": "ustr_press",
