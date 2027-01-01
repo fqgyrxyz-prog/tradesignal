@@ -1,6 +1,20 @@
 {
- "generated_at": "2027-01-01T06:41:51Z",
+ "generated_at": "2027-01-01T07:08:40Z",
  "recent_items_72h": [
+  {
+   "item_id": "457af9279743e1b37fd0703c4c5fc84b650390a1",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 % – Ghanamma . com",
+   "url": "https://ghanamma.com/2027/01/01/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35-15",
+   "published_at": "2027-01-01T06:30:00Z",
+   "first_seen_at": "2027-01-01T07:08:28Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "f68fa33ed53ce128ef9893d8d096420b466d75b8",
    "source_id": "GL-GDELT",
@@ -5586,20 +5600,6 @@
    "title_zh": "LePage 在宣誓就任国会议员前谈关税和移民问题",
    "abstract_zh": null,
    "zh_method": "claude"
-  },
-  {
-   "item_id": "aea314ae8e8e0069833c424277c343cb91f754c5",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Türkiye - UK trade ties set to hinge on updated Free Trade Agreement in 2027",
-   "url": "https://aa.com.tr/en/turkiye/turkiye-uk-trade-ties-set-to-hinge-on-updated-free-trade-agreement-in-2027/4174848",
-   "published_at": "2026-12-29T15:45:00Z",
-   "first_seen_at": "2026-12-29T16:26:56Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5933,8 +5933,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T06:41:37Z",
-   "last_success_at": "2027-01-01T06:41:37Z",
+   "last_checked_at": "2027-01-01T07:08:28Z",
+   "last_success_at": "2027-01-01T07:08:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5942,8 +5942,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T06:37:04Z",
-   "last_success_at": "2027-01-01T06:37:04Z",
+   "last_checked_at": "2027-01-01T07:03:59Z",
+   "last_success_at": "2027-01-01T07:03:59Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5960,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T06:37:01Z",
-   "last_success_at": "2027-01-01T06:37:01Z",
+   "last_checked_at": "2027-01-01T07:03:56Z",
+   "last_success_at": "2027-01-01T07:03:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5969,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T06:37:03Z",
-   "last_success_at": "2027-01-01T06:37:03Z",
+   "last_checked_at": "2027-01-01T07:03:58Z",
+   "last_success_at": "2027-01-01T07:03:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5978,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T06:36:54Z",
-   "last_success_at": "2027-01-01T06:36:54Z",
+   "last_checked_at": "2027-01-01T07:03:49Z",
+   "last_success_at": "2027-01-01T07:03:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5987,8 +5987,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T06:30:55Z",
-   "last_success_at": "2027-01-01T06:30:55Z",
+   "last_checked_at": "2027-01-01T07:00:56Z",
+   "last_success_at": "2027-01-01T07:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5996,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T06:41:38Z",
-   "last_success_at": "2027-01-01T06:41:38Z",
+   "last_checked_at": "2027-01-01T07:08:29Z",
+   "last_success_at": "2027-01-01T07:08:29Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +6014,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T06:41:40Z",
-   "last_success_at": "2027-01-01T06:41:40Z",
+   "last_checked_at": "2027-01-01T07:08:31Z",
+   "last_success_at": "2027-01-01T07:08:31Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +6023,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T06:41:39Z",
-   "last_success_at": "2027-01-01T06:41:39Z",
+   "last_checked_at": "2027-01-01T07:08:30Z",
+   "last_success_at": "2027-01-01T07:08:30Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6070,31 +6070,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 74,
+   "runs": 73,
    "failed": 2,
-   "new_items": 256
+   "new_items": 255
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 74,
+   "runs": 73,
    "failed": 4,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
@@ -6134,7 +6134,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 256
+   "n": 255
   },
   {
    "doc_kind": "ustr_press",
