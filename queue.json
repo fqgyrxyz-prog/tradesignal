@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:25:11Z",
+ "generated_at": "2027-01-01T09:41:58Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "724853eb444f7795911a3297636716dafbe5c835",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump First New Year Announcement : Slaps 35 % Tariffs On Canadian Cars And Auto Parts",
+   "body": null,
+   "url": "https://oneindia.com/international/trumps-first-new-year-announcement-slaps-35-tariffs-on-canadian-cars-and-auto-parts-8305681.html",
+   "extra": "{\"domain\":\"oneindia.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2027-01-01T09:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "91ca4974ecbf05c807f2f951faf2dd081dbd1f38",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US raises tariffs on Canadian vehicles , auto parts",
+   "body": null,
+   "url": "https://dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986",
+   "extra": "{\"domain\":\"dw.com\",\"sourcecountry\":\"Germany\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2027-01-01T09:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "135b14927162a724f83faaef9ab2158f29c69bf8",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "body": null,
+   "url": "https://irishtimes.com/business/economy/2027/01/01/trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation",
+   "extra": "{\"domain\":\"irishtimes.com\",\"sourcecountry\":\"Ireland\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
+   "seen": "2027-01-01T09:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "25be75bd8eb701a07fdff2551533fba7ef119d22",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -587,45 +626,6 @@
    "body": null,
    "url": "https://ghanamma.com/2027/01/01/trump-removes-south-africa-rwanda-from-africa-trade-deal-28",
    "extra": "{\"domain\":\"ghanamma.com\",\"sourcecountry\":\"Ghana\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T03:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "67cebb1a32364b8ff2eff3456c8bce95d41aa357",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hikes tariffs on Canadian cars and auto parts to 35 %",
-   "body": null,
-   "url": "https://foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
-   "extra": "{\"domain\":\"foxbusiness.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T03:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "fcf2dc19a25a9049e83acd595ba80e6ffd7121cb",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump boosts tariff on autos from Canada to 35 % from 25 % in latest protectionist move",
-   "body": null,
-   "url": "https://winchesterstar.com/associated_press/washington/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article_5680a7f3-5033-5043-b931-5eae97fb2863.html",
-   "extra": "{\"domain\":\"winchesterstar.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T03:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "a9718ef561c88a8c59d237237c74d7c19fba56f7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump boosts tariff on autos from Canada to 35 % from 25 %",
-   "body": null,
-   "url": "https://paradisepost.com/2026/12/31/trump-canada-auto-tariffs",
-   "extra": "{\"domain\":\"paradisepost.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T03:00:00Z",
    "title_zh": null,
    "abstract_zh": null,

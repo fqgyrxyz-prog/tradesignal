@@ -1,6 +1,76 @@
 {
- "generated_at": "2027-01-01T09:25:11Z",
+ "generated_at": "2027-01-01T09:41:59Z",
  "recent_items_72h": [
+  {
+   "item_id": "724853eb444f7795911a3297636716dafbe5c835",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump First New Year Announcement : Slaps 35 % Tariffs On Canadian Cars And Auto Parts",
+   "url": "https://oneindia.com/international/trumps-first-new-year-announcement-slaps-35-tariffs-on-canadian-cars-and-auto-parts-8305681.html",
+   "published_at": "2027-01-01T09:15:00Z",
+   "first_seen_at": "2027-01-01T09:41:47Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "7728909178c6c7dc3c2b3f9b01483cf2ba3379c9",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Philippines raises rice tariffs to 20 % amid weak farm incomes",
+   "url": "https://philstar.com/business/agriculture/2027/01/01/2580364/philippines-raises-rice-tariffs-20-amid-weak-farm-incomes",
+   "published_at": "2027-01-01T09:15:00Z",
+   "first_seen_at": "2027-01-01T09:41:47Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "e8a05df469c61e021c4527241d411b2e8abdbcbd",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 % – Ghanamma . com",
+   "url": "https://ghanamma.com/2027/01/01/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35-20",
+   "published_at": "2027-01-01T09:00:00Z",
+   "first_seen_at": "2027-01-01T09:41:47Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "91ca4974ecbf05c807f2f951faf2dd081dbd1f38",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US raises tariffs on Canadian vehicles , auto parts",
+   "url": "https://dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986",
+   "published_at": "2027-01-01T09:00:00Z",
+   "first_seen_at": "2027-01-01T09:41:47Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "135b14927162a724f83faaef9ab2158f29c69bf8",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "url": "https://irishtimes.com/business/economy/2027/01/01/trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation",
+   "published_at": "2027-01-01T09:00:00Z",
+   "first_seen_at": "2027-01-01T09:41:47Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "215550503d0d6376e9e248055f62d20aa7424678",
    "source_id": "US-ITC-FR",
@@ -5530,76 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "d7480ad40afc52d81366194dbe0c9fc7d4ab2f20",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "LePage talks tariffs , immigration ahead of being sworn into Congress",
-   "url": "https://fox23maine.com/news/beyond-the-podium/lepage-talks-tariffs-immigration-ahead-of-being-sworn-into-congress",
-   "published_at": "2026-12-29T20:15:00Z",
-   "first_seen_at": "2026-12-29T21:12:00Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "LePage 在宣誓就任国会议员前谈关税和移民问题",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "b0051a5212a1e82a2dcffe6a130f8257196d0922",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "China Exempts Africa from Customs Duties and Calls for a Multipolar World – الشروق أونلاين",
-   "url": "https://echoroukonline.com/china-exempts-africa-from-customs-duties-and-calls-for-a-multipolar-world",
-   "published_at": "2026-12-29T20:15:00Z",
-   "first_seen_at": "2026-12-29T21:12:00Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "baf25406704e3f86ce0b0ae59bb147db1394ce60",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "CBP confirms it : The United States will not charge duties on any of these products from Mexico or Canada when traveling , as long as they stay under the allowed dollar limit",
-   "url": "https://cronista.com/en/today/cbp-confirms-it-the-united-states-will-not-charge-duties-on-any-of-these-products-from-mexico-or-canada-when-traveling-as-long-as-they-stay-under-the-allowed-dollar-limit",
-   "published_at": "2026-12-29T20:15:00Z",
-   "first_seen_at": "2026-12-29T21:12:00Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "CBP 确认：旅行时从墨西哥或加拿大带入的以下产品，只要不超过允许的美元限额，美国均不征收关税",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "6ed9a9d4d13e139f1a95c00dd9c2a60a01af6a1f",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "San Francisco officials release autopsy of educator fatally shot by off - duty CBP officer",
-   "url": "https://aol.co.uk/articles/san-francisco-officials-release-autopsy-193341000.html",
-   "published_at": "2026-12-29T20:00:00Z",
-   "first_seen_at": "2026-12-29T21:12:00Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "旧金山官员公布一名遭休班 CBP 警员枪杀的教育工作者的尸检报告",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "b4dc648c3263f5d8f0f03662b76180c41d4a2870",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Costco drops prices on popular products after tariff refunds – NBC Chicago",
-   "url": "https://nbcchicago.com/news/national-international/costco-drops-prices-products-tariff-refunds/4033841",
-   "published_at": "2026-12-29T20:15:00Z",
-   "first_seen_at": "2026-12-29T20:41:43Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5933,8 +5933,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T09:24:58Z",
-   "last_success_at": "2027-01-01T09:24:58Z",
+   "last_checked_at": "2027-01-01T09:41:47Z",
+   "last_success_at": "2027-01-01T09:41:47Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5942,8 +5942,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T09:21:00Z",
-   "last_success_at": "2027-01-01T09:21:00Z",
+   "last_checked_at": "2027-01-01T09:36:52Z",
+   "last_success_at": "2027-01-01T09:36:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5960,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T09:20:57Z",
-   "last_success_at": "2027-01-01T09:20:57Z",
+   "last_checked_at": "2027-01-01T09:36:48Z",
+   "last_success_at": "2027-01-01T09:36:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5969,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T09:20:59Z",
-   "last_success_at": "2027-01-01T09:20:59Z",
+   "last_checked_at": "2027-01-01T09:36:51Z",
+   "last_success_at": "2027-01-01T09:36:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5978,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T09:20:50Z",
-   "last_success_at": "2027-01-01T09:20:50Z",
+   "last_checked_at": "2027-01-01T09:36:40Z",
+   "last_success_at": "2027-01-01T09:36:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5987,8 +5987,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T09:00:56Z",
-   "last_success_at": "2027-01-01T09:00:56Z",
+   "last_checked_at": "2027-01-01T09:30:55Z",
+   "last_success_at": "2027-01-01T09:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5996,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T09:24:59Z",
-   "last_success_at": "2027-01-01T09:24:59Z",
+   "last_checked_at": "2027-01-01T09:41:48Z",
+   "last_success_at": "2027-01-01T09:41:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +6014,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T09:25:01Z",
-   "last_success_at": "2027-01-01T09:25:01Z",
+   "last_checked_at": "2027-01-01T09:41:50Z",
+   "last_success_at": "2027-01-01T09:41:50Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +6023,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T09:25:01Z",
-   "last_success_at": "2027-01-01T09:25:01Z",
+   "last_checked_at": "2027-01-01T09:41:49Z",
+   "last_success_at": "2027-01-01T09:41:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6078,7 +6078,7 @@
    "source_id": "GL-GDELT",
    "runs": 74,
    "failed": 2,
-   "new_items": 260
+   "new_items": 259
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -6140,7 +6140,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 260
+   "n": 259
   },
   {
    "doc_kind": "ustr_press",
@@ -6156,7 +6156,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 190
+   "n": 193
   },
   {
    "doc_kind": "ustr_press",
