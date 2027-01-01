@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:18:23Z",
+ "generated_at": "2027-01-01T23:40:27Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,32 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "1693b53a171ee2d3915f4c556b323dddb4bb0891",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Escalating Foolish Trade War , Trump Jacks Up Tariffs on Canadian Cars , Auto Parts to 35 % – Alaska Native News",
+   "body": null,
+   "url": "https://alaska-native-news.com/escalating-foolish-trade-war-trump-jacks-up-tariffs-on-canadian-cars-auto-parts-to-35/87921",
+   "extra": "{\"domain\":\"alaska-native-news.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2027-01-01T23:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "4293b75744252c5d036a849c6f739c8037078987",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35 %",
+   "body": null,
+   "url": "https://digitaljournal.com/article/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35",
+   "extra": "{\"domain\":\"digitaljournal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T23:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "7553622c97f10c73c9c0aae94e66f8eba482f485",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -600,32 +626,6 @@
    "body": null,
    "url": "https://wxyz.com/us-news/trump-hits-canada-with-35-auto-tariffs-americans-are-set-to-pay-the-price",
    "extra": "{\"domain\":\"wxyz.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2027-01-01T18:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "5f2a07e9b5c2afb19c8f1c83cb9903d1dd88cf92",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "U . S . hikes Canadian auto tariffs to 35 % as Carney disputes Trump math",
-   "body": null,
-   "url": "https://ottawasun.com/news/canada/u-s-hikes-auto-tariffs-carney-disputes-trumps-math",
-   "extra": "{\"domain\":\"ottawasun.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T18:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "dc351749cb62ca36f01c47ce9d53475485f833c1",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US Stocks Log Worst Final Trading Day in Over a Decade as $81 Oil and 15 % Copper Tariff Hit Wall Street",
-   "body": null,
-   "url": "https://ibtimes.co.uk/us-stocks-worst-year-end-session-oil-copper-tariff-1842319",
-   "extra": "{\"domain\":\"ibtimes.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T18:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
