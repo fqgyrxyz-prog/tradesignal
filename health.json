@@ -1,6 +1,90 @@
 {
- "generated_at": "2027-01-01T19:48:27Z",
+ "generated_at": "2027-01-01T20:12:33Z",
  "recent_items_72h": [
+  {
+   "item_id": "c61c401d9af0e5083d8729e923f0f4b9dca50c6e",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump threat to boost auto tariffs on Canada has no upside for United States : Volpe",
+   "url": "https://niagarafallsreview.ca/business/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe/article_74167118-4571-53e6-80de-f9e971ac7a93.html",
+   "published_at": "2027-01-01T19:45:00Z",
+   "first_seen_at": "2027-01-01T20:12:16Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "22245d4564ea781b8fa805c4f401eff265bff297",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Canada braces for tariff fallout as U . S . Congress , Trump clash in 2027",
+   "url": "https://ckom.com/2027/01/01/canada-braces-for-tariff-fallout-as-u-s-congress-trump-clash-in-2027",
+   "published_at": "2027-01-01T19:45:00Z",
+   "first_seen_at": "2027-01-01T20:12:16Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "dd0f6843a7c334632424f5d748e9191bd954f2e4",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "U . S . Airlines Push Back Against Proposed Brazilian Aircraft Tariffs",
+   "url": "https://avweb.com/aviation-news/airlines-push-back-brazilian-tariffs",
+   "published_at": "2027-01-01T19:45:00Z",
+   "first_seen_at": "2027-01-01T20:12:16Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "7abb943ad3b15bf258566bd5e7fec75a6551d6bb",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Carney Warns Canada Wont Hesitate To Act As Trump Jacks Car Tariffs To 35 %",
+   "url": "https://zerohedge.com/markets/carney-warns-canada-wont-hesitate-act-trump-jacks-car-tariffs-35",
+   "published_at": "2027-01-01T19:45:00Z",
+   "first_seen_at": "2027-01-01T20:12:16Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "c798218597d88310536e0b3c4bf0fe004b659203",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump plans 35 % tariff on Canadian vehicles and parts",
+   "url": "https://courant.com/2027/01/01/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
+   "published_at": "2027-01-01T19:30:00Z",
+   "first_seen_at": "2027-01-01T20:12:16Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "cae5783539fa8f3fecfd4bf3459e2f77adc5100d",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises tariffs on Canadian cars and parts to 35 %",
+   "url": "https://fox8live.com/2026/12/31/trump-raises-tariffs-canadian-autos-25-35",
+   "published_at": "2027-01-01T19:30:00Z",
+   "first_seen_at": "2027-01-01T20:12:16Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "64d33adc3ce51439b7206a2b6ae3b9674c138d27",
    "source_id": "GL-GDELT",
@@ -5516,90 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "9282b71da0b8595a4b4762b6104070cbad57e80e",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "临近年节茶礼消费回归实用本位 ： 原产地溯源与便携分装成福鼎白茶新看点 _ 中华网",
-   "url": "https://hea.china.com/articles/20261231/202612312004899.html",
-   "published_at": "2026-12-31T05:15:00Z",
-   "first_seen_at": "2026-12-31T05:42:00Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "5c6e8617fc24cb6f019ac84efc2ae5a1e912d307",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "特朗普宣布对精炼铜征关税 禁中国车至2042年",
-   "url": "https://zaobao.com.sg/news/world/story20261231-10228878",
-   "published_at": "2026-12-31T04:00:00Z",
-   "first_seen_at": "2026-12-31T04:41:47Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普宣布对精炼铜征关税 禁中国车至2042年",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "c7f9ec71932c3dde7df107f0ea1bb18c3ffed3e4",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump imposes 15 % tariff on refined copper imports from January 1",
-   "url": "https://933thedrive.com/2026/12/30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1",
-   "published_at": "2026-12-31T04:00:00Z",
-   "first_seen_at": "2026-12-31T04:41:47Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普自1月1日起对精炼铜进口征收15%关税",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "980ad81c0fa18361d9fdcfd5046691ff6fe8f00a",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "中国扩大对加拿大农产品加征关税豁免范围",
-   "url": "https://zaobao.com.sg/news/china/story20261231-10228945",
-   "published_at": "2026-12-31T04:00:00Z",
-   "first_seen_at": "2026-12-31T04:41:47Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "fd7298de996c7f75d4dfff7d415b5180c4ee2900",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "国务院关税税则委员会发布公告 ： 调整对原产于加拿大的部分进口商品加征关税措施 ！ 商务部调整对加拿大反歧视措施",
-   "url": "https://nbd.com.cn/articles/2026-12-31/4692439.html",
-   "published_at": "2026-12-31T03:45:00Z",
-   "first_seen_at": "2026-12-31T04:41:47Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "c1478f815041da82cc903fef44cde29368280593",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Loạt chính sách thuế , ưu đãi ôtô , xe máy sắp thay đổi từ ngày 1 / 1 / 2027",
-   "url": "https://tienphong.vn/loat-chinh-sach-thue-uu-dai-oto-xe-may-sap-thay-doi-tu-ngay-112027-post1907905.tpo",
-   "published_at": "2026-12-31T03:45:00Z",
-   "first_seen_at": "2026-12-31T03:54:24Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5813,8 +5813,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T19:48:15Z",
-   "last_success_at": "2027-01-01T19:48:15Z",
+   "last_checked_at": "2027-01-01T20:12:16Z",
+   "last_success_at": "2027-01-01T20:12:16Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5822,8 +5822,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T19:42:38Z",
-   "last_success_at": "2027-01-01T19:42:38Z",
+   "last_checked_at": "2027-01-01T20:06:58Z",
+   "last_success_at": "2027-01-01T20:06:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5840,8 +5840,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T19:42:35Z",
-   "last_success_at": "2027-01-01T19:42:35Z",
+   "last_checked_at": "2027-01-01T20:06:57Z",
+   "last_success_at": "2027-01-01T20:06:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5849,8 +5849,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T19:42:37Z",
-   "last_success_at": "2027-01-01T19:42:37Z",
+   "last_checked_at": "2027-01-01T20:06:58Z",
+   "last_success_at": "2027-01-01T20:06:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5858,8 +5858,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T19:42:26Z",
-   "last_success_at": "2027-01-01T19:42:26Z",
+   "last_checked_at": "2027-01-01T20:06:49Z",
+   "last_success_at": "2027-01-01T20:06:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5867,8 +5867,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T19:30:56Z",
-   "last_success_at": "2027-01-01T19:30:56Z",
+   "last_checked_at": "2027-01-01T20:00:56Z",
+   "last_success_at": "2027-01-01T20:00:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5876,8 +5876,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T19:48:16Z",
-   "last_success_at": "2027-01-01T19:48:16Z",
+   "last_checked_at": "2027-01-01T20:12:17Z",
+   "last_success_at": "2027-01-01T20:12:17Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5894,8 +5894,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T19:48:18Z",
-   "last_success_at": "2027-01-01T19:48:18Z",
+   "last_checked_at": "2027-01-01T20:12:23Z",
+   "last_success_at": "2027-01-01T20:12:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5903,8 +5903,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T19:48:17Z",
-   "last_success_at": "2027-01-01T19:48:17Z",
+   "last_checked_at": "2027-01-01T20:12:20Z",
+   "last_success_at": "2027-01-01T20:12:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5952,7 +5952,7 @@
    "source_id": "GL-GDELT",
    "runs": 74,
    "failed": 1,
-   "new_items": 240
+   "new_items": 237
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -6014,7 +6014,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 240
+   "n": 237
   },
   {
    "doc_kind": "ustr_press",
@@ -6030,7 +6030,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 243
+   "n": 248
   },
   {
    "doc_kind": "ustr_press",
