@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:12:13Z",
+ "generated_at": "2027-01-01T11:20:34Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,32 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "b57207980567ed4677353ca307f8af0557ea9a64",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "சீன கார்களுக்கு 15 ஆண்டுகள் தடை .. கனடா கார்களுக்கு 35 % வரி - டிரம்ப் அதிரடி / 15 - year ban on Chinese cars , 35 % tariff on Canadian cars – Trump bold move",
+   "body": null,
+   "url": "https://vikatan.com/government-and-politics/governance/15-year-ban-on-chinese-cars-35-tariff-on-canadian-cars-trumps-bold-move",
+   "extra": "{\"domain\":\"vikatan.com\",\"sourcecountry\":\"India\",\"language\":\"French\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2027-01-01T10:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "8c89d4ffa0c1299ba9dfca49a49f6c5ceedfcd2e",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US to impose 15 % tariff on copper | The Arkansas Democrat - Gazette - Arkansa Best News Source",
+   "body": null,
+   "url": "https://arkansasonline.com/news/2027/jan/01/us-to-impose-15-tariff-on-copper",
+   "extra": "{\"domain\":\"arkansasonline.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T10:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "dd3826a5ec4413dd07d577a91632494f4ecfde3c",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -601,32 +627,6 @@
    "url": "https://prokerala.com/news/articles/a1855976.html",
    "extra": "{\"domain\":\"prokerala.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T04:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "badf29e3dcb3a3673a756c69e017d43da6bb2be0",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US raises tariff on Canadian autos , intensifying trade war",
-   "body": null,
-   "url": "https://dunyanews.tv/en/World/991295-us-raises-tariff-on-canadian-autos-intensifying-trade-war",
-   "extra": "{\"domain\":\"dunyanews.tv\",\"sourcecountry\":\"Pakistan\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T04:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "f6e54ae2057c1b145f423bd5a610b7c682693b9f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump raises Canada auto tariffs to 35 %",
-   "body": null,
-   "url": "https://wlwt.com/article/trump-raises-canada-auto-tariffs-to-35-percent/74825162",
-   "extra": "{\"domain\":\"wlwt.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T03:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
