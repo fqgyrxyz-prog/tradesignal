@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:12:33Z",
+ "generated_at": "2027-01-01T20:39:22Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,32 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "3aa70e500188fc3765f302912f699e5c5b21aacf",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump threat to boost auto tariffs on Canada has no upside for United States : Volpe",
+   "body": null,
+   "url": "https://panow.com/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe",
+   "extra": "{\"domain\":\"panow.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2027-01-01T20:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "59a12f75d4664eb256cba7dd8f251ab12bdd2917",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35pct",
+   "body": null,
+   "url": "https://article.wn.com/view/2027/01/01/US_says_tariffs_on_Canadian_vehicles_and_auto_parts_to_rise__w",
+   "extra": "{\"domain\":\"article.wn.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T20:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "c61c401d9af0e5083d8729e923f0f4b9dca50c6e",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -601,32 +627,6 @@
    "url": "https://ibtimes.com.au/trump-raises-tariffs-canadian-cars-auto-parts-1882667",
    "extra": "{\"domain\":\"ibtimes.com.au\",\"sourcecountry\":\"Australia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T16:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "319110b161f5b7491bd070129e2dd60c79d3c37b",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump puts 15 % tariff on refined copper , sending prices surging",
-   "body": null,
-   "url": "https://article.wn.com/view/2027/01/01/Trump_puts_15_tariff_on_refined_copper_sending_prices_surgin",
-   "extra": "{\"domain\":\"article.wn.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T16:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "8f57e5c7ad708519e733913790673a6a84f224f5",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
-   "body": null,
-   "url": "https://abc30.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220",
-   "extra": "{\"domain\":\"abc30.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2027-01-01T16:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
