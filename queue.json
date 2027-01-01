@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:10:44Z",
+ "generated_at": "2027-01-01T05:40:49Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -245,6 +245,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "57228ef1a3c3940cacb5135a6721a5d6ba028322",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US Imposes 15 % Copper Tariff , India Faces Minimal Export Impact",
+   "body": null,
+   "url": "https://siliconindia.com/news/general/us-imposes-15-copper-tariff-india-faces-minimal-export-impact-nid-243656-cid-1.html",
+   "extra": "{\"domain\":\"siliconindia.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T05:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "1149c406954f3c960ac7da83bc20f9f930fcbf24",
@@ -554,19 +567,6 @@
    "url": "https://clickondetroit.com/business/2026/12/31/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move",
    "extra": "{\"domain\":\"clickondetroit.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
    "seen": "2027-01-01T02:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "6c4255821af5d53e8b140ddc2f2b948d1ea49929",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump raises US tariffs on Canadian cars and auto parts",
-   "body": null,
-   "url": "https://northerndailyleader.com.au/story/9415954/trump-raises-us-tariffs-on-canadian-cars-and-auto-parts",
-   "extra": "{\"domain\":\"northerndailyleader.com.au\",\"sourcecountry\":\"Australia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T01:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"

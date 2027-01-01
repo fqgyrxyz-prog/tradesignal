@@ -1,6 +1,104 @@
 {
- "generated_at": "2027-01-01T05:10:45Z",
+ "generated_at": "2027-01-01T05:40:50Z",
  "recent_items_72h": [
+  {
+   "item_id": "f68fa33ed53ce128ef9893d8d096420b466d75b8",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Statement by Prime Minister Carney on proposed U . S . auto tariffs",
+   "url": "https://brantfordexpositor.ca/press-releases/pr-newswire/statement-by-prime-minister-carney-on-proposed-u-s-auto-tariffs",
+   "published_at": "2027-01-01T05:30:00Z",
+   "first_seen_at": "2027-01-01T05:40:37Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "a4322807c5f1919e3fc34671c331d416c8bfe038",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 % – Ghanamma . com",
+   "url": "https://ghanamma.com/2027/01/01/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35-13",
+   "published_at": "2027-01-01T05:30:00Z",
+   "first_seen_at": "2027-01-01T05:40:37Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "57228ef1a3c3940cacb5135a6721a5d6ba028322",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "US Imposes 15 % Copper Tariff , India Faces Minimal Export Impact",
+   "url": "https://siliconindia.com/news/general/us-imposes-15-copper-tariff-india-faces-minimal-export-impact-nid-243656-cid-1.html",
+   "published_at": "2027-01-01T05:30:00Z",
+   "first_seen_at": "2027-01-01T05:40:37Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "a047394e3aaddd727f548185a0b170f59f6eeb15",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Canadian PM warns of action against U . S . auto tariffs",
+   "url": "https://torontotelegraph.com/news/279536580/canadian-pm-warns-of-action-against-us-auto-tariffs",
+   "published_at": "2027-01-01T05:30:00Z",
+   "first_seen_at": "2027-01-01T05:40:37Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "d9b135c96f41349725c5544165693d678daa6e94",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Avi Lewis says 35 per cent tariffs will be cold comfort for Canadians",
+   "url": "https://therecord.com/politics/federal/avi-lewis-says-35-per-cent-tariffs-will-be-cold-comfort-for-canadians/article_d76088b5-4036-51c9-997c-a8b1de66e428.html",
+   "published_at": "2027-01-01T05:30:00Z",
+   "first_seen_at": "2027-01-01T05:40:37Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "1dce2d1805862c079cac6061d7591c2b442a3084",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Canada needs to fight back against auto levy , Doug Ford says",
+   "url": "https://thepeterboroughexaminer.com/politics/federal/canada-needs-to-fight-back-against-auto-levy-doug-ford-says/article_f247ae42-7f72-5cec-957f-f793c8e1da45.html",
+   "published_at": "2027-01-01T05:30:00Z",
+   "first_seen_at": "2027-01-01T05:40:37Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "a299d278fe83da74b99aafa7fa71cf1dc799eda9",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "U . S . raises tariff on Canadian cars , Canada warns of counter - measures",
+   "url": "https://torontotelegraph.com/news/279536469/us-raises-tariff-on-canadian-cars-canada-warns-of-counter-measures",
+   "published_at": "2027-01-01T05:30:00Z",
+   "first_seen_at": "2027-01-01T05:40:37Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "1149c406954f3c960ac7da83bc20f9f930fcbf24",
    "source_id": "GL-GDELT",
@@ -5502,104 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "01131d34853db4375308859cf9ee25bde9a8de25",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Einride raises $20M+ , LA imports surge , Hub Group faces risk",
-   "url": "https://fleetowner.com:443/news/news/55427306/einride-raises-20m-la-imports-surge-hub-group-faces-risk",
-   "published_at": "2026-12-29T15:45:00Z",
-   "first_seen_at": "2026-12-29T16:26:56Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "57ca87b980d6ebe52d63b814a6b45ef9ec5060dc",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Industrial inputs , capital goods dominate India imports from China as economy grows : Govt",
-   "url": "https://thehindubusinessline.com/economy/industrial-inputs-capital-goods-dominate-indias-imports-from-china-as-economy-grows-govt/article71869042.ece",
-   "published_at": "2026-12-29T15:45:00Z",
-   "first_seen_at": "2026-12-29T16:26:56Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "cb1069a9e71b582c4171bbe8f8b2b2930f73a65f",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Serial road rage driver Olivia Kim Quinn died of single gunshot wound to the chest , autopsy reveals , after threatening to kill off - duty fed who had child in his car",
-   "url": "https://dailymail.com/news/article-16399493/Serial-road-rage-driver-Olivia-Kim-Quinn-died-single-gunshot-wound-chest-autopsy-reveals-threatening-kill-duty-fed-child-car.html",
-   "published_at": "2026-12-29T16:00:00Z",
-   "first_seen_at": "2026-12-29T16:26:56Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "8a87c1f13b420d0042e2b9e4d312374c1541e2dc",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump snubs AI chip curbs , calls Taiwan part of China : What behind it ? | Trade War News",
-   "url": "https://aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
-   "published_at": "2026-12-29T15:30:00Z",
-   "first_seen_at": "2026-12-29T16:12:22Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "特朗普冷落 AI 芯片限制、称台湾是中国的一部分：背后原因是什么？| 贸易战新闻",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "7a92d32572d07df8c2317392b2d11a95d08ec0fd",
-   "source_id": "US-CBP-CSMS",
-   "doc_kind": "csms",
-   "title": "CSMS #70774246 - Agricultural Marketing Service (AMS) is providing guidance for Marketing Order Import Kiwifruit filings",
-   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437ede6",
-   "published_at": "2026-12-29T15:41:09Z",
-   "first_seen_at": "2026-12-29T16:07:05Z",
-   "relevance": 0.6,
-   "status": "active",
-   "title_zh": "CSMS #70774246：农业营销局（AMS）就营销令项下猕猴桃进口申报发布指引",
-   "abstract_zh": "美国农业部（USDA）农业营销局（AMS）通知业界，由于加利福尼亚州猕猴桃质量要求暂停实施，2026年12月31日，进口猕猴桃无需符合 USDA AMS 营销令（MO）进口要求即可进入美国商业流通。CBP 将于美国东部标准时间2026年12月31日17:00前移除税号 0810.50.0010 和 0810.50.0090 上的 AM4 税则标识，并在自动化商业环境（ACE）中更新六位税号 0810.50，取消对猕猴桃的 AMS 要求。此变更影响 MO 报文集 1、3、4、6、8 项下的猕猴桃进口报关。",
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "2b14be8ccbcc82ac659dc976d890c916dc7e9788",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "详解2027年关税调整 ： 一降一升 折射中国产业升级 _ 东方财富网",
-   "url": "https://finance.eastmoney.com/a/202612293967113094.html",
-   "published_at": "2026-12-29T14:15:00Z",
-   "first_seen_at": "2026-12-29T15:12:01Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "e824f647127993438ebfe2c4e4c8bad745be7176",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "一 卖 一 买 ， 读懂中国外贸的两个超级角色|海关|进出口",
-   "url": "https://163.com/news/article/LFBJ4UPR000189FH.html",
-   "published_at": "2026-12-29T14:00:00Z",
-   "first_seen_at": "2026-12-29T15:12:01Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5933,8 +5933,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T05:10:33Z",
-   "last_success_at": "2027-01-01T05:10:33Z",
+   "last_checked_at": "2027-01-01T05:40:37Z",
+   "last_success_at": "2027-01-01T05:40:37Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5942,8 +5942,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T05:06:57Z",
-   "last_success_at": "2027-01-01T05:06:57Z",
+   "last_checked_at": "2027-01-01T05:37:03Z",
+   "last_success_at": "2027-01-01T05:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5960,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T05:06:55Z",
-   "last_success_at": "2027-01-01T05:06:55Z",
+   "last_checked_at": "2027-01-01T05:37:01Z",
+   "last_success_at": "2027-01-01T05:37:01Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5969,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T05:06:56Z",
-   "last_success_at": "2027-01-01T05:06:56Z",
+   "last_checked_at": "2027-01-01T05:37:03Z",
+   "last_success_at": "2027-01-01T05:37:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5978,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T05:06:47Z",
-   "last_success_at": "2027-01-01T05:06:47Z",
+   "last_checked_at": "2027-01-01T05:36:54Z",
+   "last_success_at": "2027-01-01T05:36:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5987,8 +5987,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T05:00:55Z",
-   "last_success_at": "2027-01-01T05:00:55Z",
+   "last_checked_at": "2027-01-01T05:30:55Z",
+   "last_success_at": "2027-01-01T05:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5996,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T05:10:34Z",
-   "last_success_at": "2027-01-01T05:10:34Z",
+   "last_checked_at": "2027-01-01T05:40:38Z",
+   "last_success_at": "2027-01-01T05:40:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +6014,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T05:10:35Z",
-   "last_success_at": "2027-01-01T05:10:35Z",
+   "last_checked_at": "2027-01-01T05:40:40Z",
+   "last_success_at": "2027-01-01T05:40:40Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +6023,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T05:10:35Z",
-   "last_success_at": "2027-01-01T05:10:35Z",
+   "last_checked_at": "2027-01-01T05:40:39Z",
+   "last_success_at": "2027-01-01T05:40:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6072,7 +6072,7 @@
    "source_id": "GL-GDELT",
    "runs": 74,
    "failed": 2,
-   "new_items": 267
+   "new_items": 273
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -6134,7 +6134,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 267
+   "n": 274
   },
   {
    "doc_kind": "ustr_press",
@@ -6150,7 +6150,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 179
+   "n": 180
   },
   {
    "doc_kind": "ustr_press",
