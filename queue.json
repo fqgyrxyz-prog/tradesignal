@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:41:36Z",
+ "generated_at": "2027-01-01T12:11:26Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,32 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "b09febedd2ecbebabfa18c720ec64ed8f7f0720f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Mexico will continue pushing for trade deal with US",
+   "body": null,
+   "url": "https://eptrail.com/2026/12/16/mexico-us-trade-deal-negotiations-continue",
+   "extra": "{\"domain\":\"eptrail.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2027-01-01T11:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "ed58515a805b1e6f7ea3b3d23e77fa2e51e5f310",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump , rialzo dazi su import automotive dal Canada . Bando auto cinesi , Pechino reagisce",
+   "body": null,
+   "url": "https://ilsole24ore.com/art/trump-rialzo-dazi-import-automotive-canada-bando-auto-cinesi-pechino-reagisce-AJoNc81C",
+   "extra": "{\"domain\":\"ilsole24ore.com\",\"sourcecountry\":\"Italy\",\"language\":\"Italian\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T11:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "b57207980567ed4677353ca307f8af0557ea9a64",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -601,32 +627,6 @@
    "url": "https://isp.netscape.com:443/pf/story/0001/20270101/19cc3ebc5afa68049d39ff267957380b",
    "extra": "{\"domain\":\"isp.netscape.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T04:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "4e0d579a76808b4fe1bab3a124d7caa5c7f8d700",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump raises tariffs on Canadian cars and parts to 35 %",
-   "body": null,
-   "url": "https://azfamily.com/2026/12/31/trump-raises-tariffs-canadian-autos-25-35",
-   "extra": "{\"domain\":\"azfamily.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T04:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "9c416c2403407f6f867a25c53afd61266bf47fe3",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US raises tariff on Canadian cars , Canada warns of counter - measures",
-   "body": null,
-   "url": "https://prokerala.com/news/articles/a1855976.html",
-   "extra": "{\"domain\":\"prokerala.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T04:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
