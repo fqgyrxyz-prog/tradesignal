@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:17:01Z",
+ "generated_at": "2027-01-01T02:42:36Z",
  "recent_items_72h": [
   {
    "item_id": "f55f2b12f2f7968470c9a2fb2495332599ebb844",
@@ -3317,7 +3317,7 @@
    "status": "active",
    "title_zh": "特朗普宣布对精炼铜征关税 禁中国车至2042年",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "c7f9ec71932c3dde7df107f0ea1bb18c3ffed3e4",
@@ -3329,9 +3329,9 @@
    "first_seen_at": "2026-12-31T04:41:47Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普自1月1日起对精炼铜进口征收15%关税",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "980ad81c0fa18361d9fdcfd5046691ff6fe8f00a",
@@ -3387,7 +3387,7 @@
    "status": "active",
    "title_zh": "铜期货 ， 突然直线飙升 ！ 特朗普签署公告 ， 美国将对精炼铜征收15 % 关税",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "868002114de2432baf6f8a940029dab4fa3ecb13",
@@ -3413,9 +3413,9 @@
    "first_seen_at": "2026-12-31T03:41:46Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "根据《非洲增长与机遇法》采取若干行动及其他事项",
+   "abstract_zh": "特朗普总统发布总统公告。公告援引《2027 年持续拨款及延期法》（Public Law 119-103）第 2008 节对 1974 年《贸易法》第 506B 条（19 U.S.C. 2466b）及《非洲增长与机遇法》（AGOA）第 112 条的修订：受益撒哈拉以南非洲国家依《贸易法》第五篇享有的免税待遇延续至2028年12月31日，区域服装产品计划和第三国面料计划均延长至2028年12月31日。公告并援引《贸易法》第 506A 条关于总统指定和终止“受益撒哈拉以南非洲国家”资格的授权；具体措施见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "53bb4dec0ea69cd14bebd170c3b24415b73c2ce4",
@@ -3455,9 +3455,9 @@
    "first_seen_at": "2026-12-31T02:52:10Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "情况说明：特朗普总统通过保护美国精炼铜产业应对国家安全风险",
+   "abstract_zh": "白宫情况说明称，特朗普总统依据 1962 年《贸易扩展法》第 232 条签署总统公告，以应对精炼铜进口对美国构成的国家安全威胁。公告对精炼铜（含铜合金）进口自2027年1月1日起征收 15% 从价关税，自2028年1月1日起征收 30% 从价关税。商务部将在未来数周内提议在铜衍生品关税中增列产品。",
+   "zh_method": "claude"
   },
   {
    "item_id": "e2ffb5969ed2693ae2356d82eceadeaa4405d0db",
@@ -3469,9 +3469,9 @@
    "first_seen_at": "2026-12-31T02:42:21Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "进一步强化为调整铜进口而采取的行动",
+   "abstract_zh": "特朗普总统依据 1962 年《贸易扩展法》第 232 条（19 U.S.C. 1862）发布总统公告。公告回顾，第 10962 号公告（2025年7月30日）认定铜进口威胁损害美国国家安全并对部分铜进口征收从价关税，此后第 11021 号（2026年4月2日）和第 11032 号（2026年6月1日）公告调整了铜关税制度；第 10962 号公告还要求商务部长于2026年6月30日前提交国内铜市场（包括精炼能力和精炼铜市场）的最新情况。本公告的具体关税措施及生效日期见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "eaf5fc1dcce531105b4af9acb83e07d0e15343f3",
@@ -3483,9 +3483,9 @@
    "first_seen_at": "2026-12-31T02:42:21Z",
    "relevance": 0.6,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "应对索马里局势对美国构成的威胁",
+   "abstract_zh": "特朗普总统依据《国际紧急经济权力法》（IEEPA）、《国家紧急状态法》及《美国法典》第 3 编第 301 条签署行政命令。命令认定，第 13536 号行政命令（2010年4月12日）宣布、第 13620 号行政命令（2012年7月20日）进一步处理的涉索马里国家紧急状态仍在持续，索马里局势继续对美国国家安全和外交政策构成异常和特别的威胁。第 13620 号行政命令所处理的事项包括为外国恐怖组织青年党（al-Shabaab）带来大量收入的索马里木炭出口；本命令的具体措施见原文。",
+   "zh_method": "claude"
   },
   {
    "item_id": "ae1ed8e12bbbe784012fa90e9934fb8a849ec15d",
@@ -3499,7 +3499,7 @@
    "status": "active",
    "title_zh": "智邦出口管制風波落幕 ， 美國 BIS 確認誤列",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "272798d74f35f7887fc5688f9fb75ddb1db8aa9d",
@@ -3583,7 +3583,7 @@
    "status": "active",
    "title_zh": "一文看懂 ： 美国芯片出口管制法元旦生效后将如何影响中国和全球",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "d5d0dc810d50644fdffc75c69c92ea840be9d5c0",
@@ -3679,9 +3679,9 @@
    "first_seen_at": "2026-12-30T19:42:56Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "特朗普汽车期限临近，Fedeli 计划在美国就关税展开密集攻势",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "71ca0668373d0003035e69a1aca6e5618110c051",
@@ -3764,8 +3764,8 @@
    "relevance": 0.6,
    "status": "active",
    "title_zh": "海关公报 第 60 卷第 43 期（2026年12月30日）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "abstract_zh": "本期刊登 6 项 CBP 通知：拟修改 1 份关于 Endurium 电池模块原产国认定的裁定函并拟撤销相关待遇；拟修改 1 份关于塞拉菌素外用溶液税则归类的裁定函并拟撤销相关待遇；拟撤销 1 份关于可拆卸防洪挡板系统税则归类的裁定函并拟撤销相关待遇；公布 2027 年春季报关行执照考试新日期；批准 SGS North America, Inc.（路易斯安那州 Baton Rouge）为商业计量机构；认可并批准 SGS North America, Inc.（得克萨斯州 Corpus Christi）为商业计量机构和实验室。本期转载联邦巡回上诉法院判决 Appeal No. 2025-1674（PT. ZINUS GLOBAL INDONESIA v. United States）。",
+   "zh_method": "claude"
   },
   {
    "item_id": "c1994e54c40ebfe894a6bcdd000508a5c80f0588",
@@ -3777,9 +3777,9 @@
    "first_seen_at": "2026-12-30T16:44:04Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "海关公报 60-43：拟修改一份裁定函及拟撤销相关待遇（An Endurium Battery Module的原产国认定）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "海关公报 60-43：拟修改一份裁定函及拟撤销相关待遇（Endurium 电池模块的原产国认定）",
+   "abstract_zh": "CBP 依据1930年《关税法》第625(c)条（19 U.S.C. § 1625(c)）发布通知，拟修改一份关于 Endurium 电池模块（Endurium Battery Module）原产国认定的裁定函，并拟撤销此前对实质相同交易给予的任何相关待遇。CBP 就拟议行动的正确性征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "88fbd86570e1ed48bc873c4e4a74594b47a8a922",
@@ -3791,9 +3791,9 @@
    "first_seen_at": "2026-12-30T16:44:04Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "海关公报 60-43：拟修改一份裁定函及拟撤销相关待遇（Selamectin Topical Solution的税则归类）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "海关公报 60-43：拟修改一份裁定函及拟撤销相关待遇（塞拉菌素外用溶液的税则归类）",
+   "abstract_zh": "CBP 依据1930年《关税法》第625(c)条（19 U.S.C. § 1625(c)）发布通知，拟修改一份关于塞拉菌素外用溶液（Selamectin Topical Solution）在美国协调关税表（HTSUS）下税则归类的裁定函，并拟撤销此前对实质相同交易给予的任何相关待遇。CBP 就拟议行动的正确性征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "b8d7a6fb60c1dc5692c52c69e9e45d33575102fe",
@@ -3805,9 +3805,9 @@
    "first_seen_at": "2026-12-30T16:44:04Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "海关公报 60-43：拟撤销一份裁定函及拟撤销相关待遇（Removable Flood Barrier System的税则归类）",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "海关公报 60-43：拟撤销一份裁定函及相关待遇（可拆卸防洪挡板系统的税则归类）",
+   "abstract_zh": "CBP 依据1930年《关税法》第625(c)条（19 U.S.C. § 1625(c)）发布通知，拟撤销一份关于可拆卸防洪挡板系统（removable flood barrier system）在美国协调关税表（HTSUS）下税则归类的裁定函，并拟撤销此前对实质相同交易给予的任何相关待遇。CBP 就拟议行动的正确性征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "85605bbab07c2099ed54c36b7bf5552d73347cf3",
@@ -3819,9 +3819,9 @@
    "first_seen_at": "2026-12-30T16:44:04Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "海关公报 60-43：2027 年春季报关行执照考试新日期",
+   "abstract_zh": "CBP 发布一般通知，宣布个人报关行执照半年度考试的日期已更改为2027年5月5日（星期三）。",
+   "zh_method": "claude"
   },
   {
    "item_id": "f051f4a8e557bc4ab66c9324907310331d2af27c",
@@ -3833,9 +3833,9 @@
    "first_seen_at": "2026-12-30T16:44:04Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "海关公报 60-43：批准 SGS North America, Inc.（路易斯安那州 Baton Rouge）为商业计量机构",
+   "abstract_zh": "CBP 依据其法规发布通知，SGS North America, Inc.（路易斯安那州 Baton Rouge）已获批准，自2025年5月20日起三年内可为海关目的对石油及某些石油产品进行计量。",
+   "zh_method": "claude"
   },
   {
    "item_id": "8742dd31202b54ba9d6bdbdacaf428c3e307ba3e",
@@ -3847,9 +3847,9 @@
    "first_seen_at": "2026-12-30T16:44:04Z",
    "relevance": 0.7,
    "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
+   "title_zh": "海关公报 60-43：认可并批准 SGS North America, Inc.（得克萨斯州 Corpus Christi）为商业计量机构和实验室",
+   "abstract_zh": "CBP 依据其法规发布通知，SGS North America, Inc.（得克萨斯州 Corpus Christi）已获批准对石油及某些石油产品进行计量，并获认可对石油及某些石油产品进行检测，均为海关目的，自2025年8月27日起有效期三年。",
+   "zh_method": "claude"
   },
   {
    "item_id": "7ff1eb518d86e056b6bf6ed01d9241c814b446d6",
@@ -3889,9 +3889,9 @@
    "first_seen_at": "2026-12-30T15:10:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "逾1,000家小企业要求民主党领导的新一届国会提供关税减免",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "a71a2438b109d7196750a7d5c00ea8f24ac055cd",
@@ -3903,9 +3903,9 @@
    "first_seen_at": "2026-12-30T15:10:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "谨慎乐观：特朗普可能暂缓此前威胁的1月1日将关税提高至50%",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "370de7a778d3d1ada860297f6de4de7d65e269c5",
@@ -3917,9 +3917,9 @@
    "first_seen_at": "2026-12-30T15:10:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "贸易协议或将提振恰蒂斯加尔邦对美罗非鱼出口",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "47a1b78656ca496c741c86ade2441969044b8033",
@@ -3945,9 +3945,9 @@
    "first_seen_at": "2026-12-30T14:42:41Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "逾1,000家小企业要求民主党领导的新一届国会提供关税减免",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "6dde1aee6713f230dc580b3f9dd4fbfebc565401",
@@ -3959,9 +3959,9 @@
    "first_seen_at": "2026-12-30T14:11:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "谨慎乐观：特朗普可能暂缓此前威胁的1月1日将关税提高至50%",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "60172435b225e9751a627e7bd8d67a4971d20f00",
@@ -3987,9 +3987,9 @@
    "first_seen_at": "2026-12-30T14:11:32Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "加拿大仍在为特朗普失败的贸易战付出代价",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "11f353509a634b7949d2b43b94b250fc1efcca99",
@@ -4099,9 +4099,9 @@
    "first_seen_at": "2026-12-30T11:49:24Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国水泥协会游说提高水泥进口关税 - Cement Sector News",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "bf93455a5ed4a6244a8f3316bfea1f7750eccd40",
@@ -4127,9 +4127,9 @@
    "first_seen_at": "2026-12-30T10:41:08Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "逾1,000家小企业要求民主党领导的新一届国会提供关税减免",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "7dc22a6d8d6e5329d54dd9708074bfc6d1f1dfdc",
@@ -4143,7 +4143,7 @@
    "status": "active",
    "title_zh": "輝達RTX 5090經南韓流入深圳華強北 首爾憂遭美國制裁報復 | 全球財經 | 全球",
    "abstract_zh": null,
-   "zh_method": "rule"
+   "zh_method": "claude"
   },
   {
    "item_id": "0330341aaed69b9a2d94da7064756383b42098c3",
@@ -4211,9 +4211,9 @@
    "first_seen_at": "2026-12-30T09:52:50Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美国贸易调查使澳大利亚羊肉出口面临风险",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "c5573e9b31bd2ca4807128f1582b897f628fe960",
@@ -4267,9 +4267,9 @@
    "first_seen_at": "2026-12-30T07:40:03Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "印美贸易协议：机遇背后的细则",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "3dfeea99e09ee598a0aa0b91924041deafe13e90",
@@ -4365,9 +4365,9 @@
    "first_seen_at": "2026-12-30T02:40:48Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：Certain Low GWP Refrigerants, Components Thereof, and Products Containing the Same",
-   "abstract_zh": null,
-   "zh_method": "rule"
+   "title_zh": "USITC 收到 337 申诉 DN 3963（尚未立案）：某些低全球变暖潜能值（GWP）制冷剂、其组件及含有该制冷剂的产品",
+   "abstract_zh": "美国国际贸易委员会（USITC）宣布已收到题为“某些低 GWP 制冷剂、其组件及含有该制冷剂的产品”的 337 申诉（DN 3963），尚未立案。USITC 依据其《程序规则》，就该申诉或申诉方提交文件所涉及的公共利益问题征求意见。",
+   "zh_method": "claude"
   },
   {
    "item_id": "49dad9f1837931ba713121a1417164e114e18162",
@@ -4449,9 +4449,9 @@
    "first_seen_at": "2026-12-30T01:01:54Z",
    "relevance": 1,
    "status": "active",
-   "title_zh": null,
+   "title_zh": "美中贸易战：中国可能以药品和电力变压器打击美国 CGKhabar",
    "abstract_zh": null,
-   "zh_method": "editor"
+   "zh_method": "claude"
   },
   {
    "item_id": "dcfde03b5066535b38f88ddf1cda7d8f85dc9f18",
@@ -5718,9 +5718,9 @@
    "status": "published",
    "pi_first_seen_at": "2026-12-30T13:45:56Z",
    "published_at": "2026-12-31",
-   "title_zh": "来自中国的铝制平版印刷版",
-   "abstract_zh": "美国商务部初步认定，来自中国的铝制平版印刷版的生产商和出口商获得了可抵消补贴，复审期为2024年3月1日至2024年12月31日。欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "rule",
+   "title_zh": "来自中国的铝制平版印刷版（反补贴 C-570-157）",
+   "abstract_zh": "美国商务部公布来自中国的铝制平版印刷版反补贴行政复审初步结果（案号 C-570-157），初步认定铝制平版印刷版生产商 FUJIFILM Printing Plate (China) Co., Ltd（FFPS）获得了可抵消补贴。复审期为2024年3月1日至2024年12月31日。欢迎利害关系方就初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26590/aluminum-lithographic-printing-plates-from-the-peoples-republic-of-china-preliminary-results-of"
   },
   {
@@ -5730,9 +5730,9 @@
    "status": "published",
    "pi_first_seen_at": "2026-12-30T13:45:56Z",
    "published_at": "2026-12-31",
-   "title_zh": "某些半导体设备、含有相同材料的产品及其组成部分",
-   "abstract_zh": null,
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "某些半导体器件、含有该器件的产品及其组件（II）（337-TA-1535，立案）",
+   "abstract_zh": "美国国际贸易委员会（USITC）发布 337 调查立案通知（案号 337-TA-1535）。以色列 Migdal Haemek 的 Tower Semiconductor Ltd.、加利福尼亚州 Newport Beach 的 Tower U.S. Holdings, Inc. 和 Newport Fab, LLC d/b/a Tower Semiconductor Newport Beach，以及得克萨斯州 San Antonio 的 Tower Semiconductor San Antonio, Inc. 于2026年11月24日依据1930年《关税法》第337条提交申诉，并于2026年12月15日提交补充文件。申诉称，某些半导体器件、含有该器件的产品及其组件的进口、为进口而销售及进口后在美国境内销售，侵犯美国专利第 9,105,681、8,598,713、10,686,486、10,325,907 和 10,319,716 号的某些权利要求，并称美国存在相关国内产业。",
+   "zh_method": "claude",
    "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of"
   },
   {
@@ -5802,9 +5802,9 @@
    "status": "published",
    "pi_first_seen_at": "2026-12-30T13:45:56Z",
    "published_at": "2026-12-31",
-   "title_zh": "来自法国的铬（Strontium Chromate）",
-   "abstract_zh": "欢迎利害关系方就上述结果提交评论。",
-   "zh_method": "mt:opus-mt-en-zh",
+   "title_zh": "来自法国的铬酸锶（反倾销 A-427-830）",
+   "abstract_zh": "美国商务部公布来自法国的铬酸锶反倾销行政复审初步结果（案号 A-427-830），初步认定 Société Nouvelle des Couleurs Zinciques（SNCZ）在复审期内未以低于正常价值的价格在美国销售铬酸锶。复审期为2024年11月1日至2025年10月31日。欢迎利害关系方就复审初步结果提交评论。",
+   "zh_method": "claude",
    "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26658/strontium-chromate-from-france-preliminary-results-of-antidumping-duty-administrative-review"
   },
   {
@@ -5933,17 +5933,17 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:16:50Z",
-   "last_success_at": "2027-01-01T02:09:38Z",
-   "consecutive_failures": 1,
+   "last_checked_at": "2027-01-01T02:42:23Z",
+   "last_success_at": "2027-01-01T02:42:23Z",
+   "consecutive_failures": 0,
    "disabled_reason": null
   },
   {
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:10:55Z",
-   "last_success_at": "2027-01-01T02:10:55Z",
+   "last_checked_at": "2027-01-01T02:36:57Z",
+   "last_success_at": "2027-01-01T02:36:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5960,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:10:53Z",
-   "last_success_at": "2027-01-01T02:10:53Z",
+   "last_checked_at": "2027-01-01T02:36:54Z",
+   "last_success_at": "2027-01-01T02:36:54Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5969,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:10:54Z",
-   "last_success_at": "2027-01-01T02:10:54Z",
+   "last_checked_at": "2027-01-01T02:36:56Z",
+   "last_success_at": "2027-01-01T02:36:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5978,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:10:45Z",
-   "last_success_at": "2027-01-01T02:10:45Z",
+   "last_checked_at": "2027-01-01T02:36:46Z",
+   "last_success_at": "2027-01-01T02:36:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5987,8 +5987,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:00:55Z",
-   "last_success_at": "2027-01-01T02:00:55Z",
+   "last_checked_at": "2027-01-01T02:30:56Z",
+   "last_success_at": "2027-01-01T02:30:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5996,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:16:51Z",
-   "last_success_at": "2027-01-01T02:16:51Z",
+   "last_checked_at": "2027-01-01T02:42:23Z",
+   "last_success_at": "2027-01-01T02:42:23Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +6014,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:16:53Z",
-   "last_success_at": "2027-01-01T02:16:53Z",
+   "last_checked_at": "2027-01-01T02:42:25Z",
+   "last_success_at": "2027-01-01T02:42:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +6023,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T02:16:52Z",
-   "last_success_at": "2027-01-01T02:16:52Z",
+   "last_checked_at": "2027-01-01T02:42:25Z",
+   "last_success_at": "2027-01-01T02:42:25Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6126,7 +6126,7 @@
    "source_id": "US-WH",
    "runs": 74,
    "failed": 0,
-   "new_items": 8
+   "new_items": 6
   }
  ],
  "new_items_24h": [
@@ -6148,20 +6148,15 @@
   },
   {
    "doc_kind": "wh_action",
-   "n": 8
+   "n": 6
   }
  ],
  "new_fr_24h": 9,
  "zh_items_7d_untranslated": [
   {
-   "doc_kind": "customs_bulletin",
-   "zh_method": "editor",
-   "n": 3
-  },
-  {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 192
+   "n": 157
   },
   {
    "doc_kind": "ustr_press",
@@ -6171,21 +6166,17 @@
   {
    "doc_kind": "wh_action",
    "zh_method": "editor",
-   "n": 8
+   "n": 4
   }
  ],
  "zh_fr_7d_by_method": [
   {
    "zh_method": "claude",
-   "n": 18
+   "n": 21
   },
   {
    "zh_method": "mt:opus-mt-en-zh",
-   "n": 11
-  },
-  {
-   "zh_method": "rule",
-   "n": 1
+   "n": 9
   }
  ]
 }
