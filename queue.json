@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:43:22Z",
+ "generated_at": "2027-01-01T14:12:32Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "2335d23544bd83aed94313847c14b9bbc1e48bad",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Donald Trump Branded Insanely Stupid As He Hits Canada With Fresh Tariffs",
+   "body": null,
+   "url": "https://huffingtonpost.co.uk/entry/donald-trump-insanely-stupid-canada-tariffs_uk_6b3778f3e4b0871b5abf779b",
+   "extra": "{\"domain\":\"huffingtonpost.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2027-01-01T13:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "54b10dcbf40c33d7fbf0f77b798daa5920a4578b",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump raises tariffs on Canadian autos to 35 percent",
+   "body": null,
+   "url": "https://winnipegsun.com/national-news/trump-raises-tariffs-on-canadian-autos-to-35-percent/article_986ec40b-c544-4432-8d41-51e338772cba.html",
+   "extra": "{\"domain\":\"winnipegsun.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T13:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "d5fd30c51c7cf0c1feed8dbf225201f269e6ea11",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
+   "body": null,
+   "url": "https://abc13.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220",
+   "extra": "{\"domain\":\"abc13.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-01T13:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "46ba80d887e47faebad5a1c462faa687b0a9e856",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -588,45 +627,6 @@
    "url": "https://oneindia.com/international/trumps-first-new-year-announcement-slaps-35-tariffs-on-canadian-cars-and-auto-parts-8305681.html",
    "extra": "{\"domain\":\"oneindia.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
    "seen": "2027-01-01T09:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "91ca4974ecbf05c807f2f951faf2dd081dbd1f38",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US raises tariffs on Canadian vehicles , auto parts",
-   "body": null,
-   "url": "https://dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986",
-   "extra": "{\"domain\":\"dw.com\",\"sourcecountry\":\"Germany\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2027-01-01T09:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "135b14927162a724f83faaef9ab2158f29c69bf8",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "body": null,
-   "url": "https://irishtimes.com/business/economy/2027/01/01/trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation",
-   "extra": "{\"domain\":\"irishtimes.com\",\"sourcecountry\":\"Ireland\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2027-01-01T09:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "25be75bd8eb701a07fdff2551533fba7ef119d22",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US raises tariff on Canadian autos , intensifying trade war",
-   "body": null,
-   "url": "https://dunyanews.tv/en/Business/991322-us-raises-tariff-on-canadian-autos-intensifying-trade-war",
-   "extra": "{\"domain\":\"dunyanews.tv\",\"sourcecountry\":\"Pakistan\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2027-01-01T08:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"

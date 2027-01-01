@@ -1,6 +1,62 @@
 {
- "generated_at": "2027-01-01T13:43:22Z",
+ "generated_at": "2027-01-01T14:12:32Z",
  "recent_items_72h": [
+  {
+   "item_id": "2335d23544bd83aed94313847c14b9bbc1e48bad",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Donald Trump Branded Insanely Stupid As He Hits Canada With Fresh Tariffs",
+   "url": "https://huffingtonpost.co.uk/entry/donald-trump-insanely-stupid-canada-tariffs_uk_6b3778f3e4b0871b5abf779b",
+   "published_at": "2027-01-01T13:45:00Z",
+   "first_seen_at": "2027-01-01T14:12:20Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "54b10dcbf40c33d7fbf0f77b798daa5920a4578b",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises tariffs on Canadian autos to 35 percent",
+   "url": "https://winnipegsun.com/national-news/trump-raises-tariffs-on-canadian-autos-to-35-percent/article_986ec40b-c544-4432-8d41-51e338772cba.html",
+   "published_at": "2027-01-01T13:45:00Z",
+   "first_seen_at": "2027-01-01T14:12:20Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b7c3f354ef67d64792996f26a5b992741fa4b459",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "ਸਵਿਸ ਘੜੀਆਂ , ਚਾਕਲੇਟ ਤੋਂ ਬ੍ਰਿਟਿਸ਼ ਕਾਰਾਂ ਤੱਕ ... 1 ਜਨਵਰੀ ਤੋਂ ਇਨ੍ਹਾਂ ਵਿਦੇਸ਼ੀ ਚੀਜ਼ਾਂ ਤੇ ਘਟੀ ਕਸਟਮ ਡਿਊਟੀ , ਹੁਣ ਕਿੰਨੀ ਮਿਲੇਗੀ ਰਾਹਤ ? - Import Duty Cut from January 1 : Swiss Watches , Chocolates , Scotch and British Cars May Get Cheaper",
+   "url": "https://punjabijagran.com/business/general-import-duty-cut-from-january-1-swiss-watches-chocolates-scotch-and-british-cars-may-get-cheaper-9737632.html",
+   "published_at": "2027-01-01T13:45:00Z",
+   "first_seen_at": "2027-01-01T14:12:20Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "d5fd30c51c7cf0c1feed8dbf225201f269e6ea11",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
+   "url": "https://abc13.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220",
+   "published_at": "2027-01-01T13:30:00Z",
+   "first_seen_at": "2027-01-01T14:12:20Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "42679f901a3158bc3ba9c1abbb29442973c487b9",
    "source_id": "GL-GDELT",
@@ -5544,62 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "6d9c58b54be4f0e54abfed7e81f0b23f7f5503a7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Canada is still paying for Trump failed trade war",
-   "url": "https://niagarafallsreview.ca/opinion/contributors/canada-is-still-paying-the-price-for-a-trump-trade-war-that-has-failed-to-deliver/article_2fd86729-bea8-53d5-921a-9fa3b24ecc14.html",
-   "published_at": "2026-12-30T13:45:00Z",
-   "first_seen_at": "2026-12-30T14:11:32Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "加拿大仍在为特朗普失败的贸易战付出代价",
-   "abstract_zh": null,
-   "zh_method": "claude"
-  },
-  {
-   "item_id": "11f353509a634b7949d2b43b94b250fc1efcca99",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow Arctic Gas Exports",
-   "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports",
-   "published_at": "2026-12-30T13:15:00Z",
-   "first_seen_at": "2026-12-30T14:01:43Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "7aa99bcd8e660a7c2dbc1b759403c5be1e149b00",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Huge and proud step : Pakistan , GCC set for signing free trade agreement",
-   "url": "https://pakobserver.net/huge-and-proud-step-pakistan-gcc-set-for-signing-free-trade-agreement",
-   "published_at": "2026-12-30T12:30:00Z",
-   "first_seen_at": "2026-12-30T13:10:35Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "a9c57ea848fb4fdf46b7a19924af0dad455303c3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "2027年新西兰 、 澳大利亚羊毛进口国别关税配额细则公布",
-   "url": "https://baijiahao.baidu.com/s?id=1885990480722472169",
-   "published_at": "2026-12-30T12:00:00Z",
-   "first_seen_at": "2026-12-30T12:40:53Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5806,126 +5806,6 @@
    "abstract_zh": "美国商务部公布来自法国的铬酸锶反倾销行政复审初步结果（案号 A-427-830），初步认定 Société Nouvelle des Couleurs Zinciques（SNCZ）在复审期内未以低于正常价值的价格在美国销售铬酸锶。复审期为2024年11月1日至2025年10月31日。欢迎利害关系方就复审初步结果提交评论。",
    "zh_method": "claude",
    "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26658/strontium-chromate-from-france-preliminary-results-of-antidumping-duty-administrative-review"
-  },
-  {
-   "document_number": "2026-26497",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Chlorinated Isocyanurates from the People's Republic of China",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-29T13:45:55Z",
-   "published_at": "2026-12-30",
-   "title_zh": "来自中国的氯化异氰尿酸盐（反补贴 C-570-991）",
-   "abstract_zh": "美国商务部公布对来自中国的氯化异氰尿酸盐反补贴行政复审的初步结果（案号 C-570-991），初步认定生产商和出口商 Heze Huayi Chemical Co. Ltd.（Heze Huayi）和 Juancheng Kangtai Chemical Co., Ltd（Kangtai）获得了可抵消补贴。复审期为2024年1月1日至2024年12月31日。商务部同时就 32 家公司部分撤销本次复审。欢迎利害关系方就初步结果提交评论。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26497/chlorinated-isocyanurates-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in"
-  },
-  {
-   "document_number": "2026-26498",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Frozen Warmwater Shrimp from Indonesia",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-29T13:45:55Z",
-   "published_at": "2026-12-30",
-   "title_zh": "来自印度尼西亚的冷冻暖水虾（反倾销 A-560-842）",
-   "abstract_zh": "美国商务部公布对来自印度尼西亚的冷冻暖水虾反倾销行政复审的初步结果（案号 A-560-842），初步认定 PT Bumi Menara Internusa（BMI）和 PT First Marine Seafoods（First Marine）在复审期内未以低于正常价值（NV）的价格销售涉案产品。复审期为2024年5月30日至2025年11月30日。商务部同时撤销对 15 家公司的复审。欢迎利害关系方就初步结果提交评论。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26498/frozen-warmwater-shrimp-from-indonesia-preliminary-results-and-rescission-in-part-of-antidumping"
-  },
-  {
-   "document_number": "2026-26499",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain New Pneumatic Off-The-Road Tires from India",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-29T13:45:55Z",
-   "published_at": "2026-12-30",
-   "title_zh": "来自印度的某些新充气非公路用轮胎（反补贴 C-533-870）",
-   "abstract_zh": "美国商务部公布对来自印度的某些新充气非公路用轮胎（OTR 轮胎）反补贴行政复审的最终结果（案号 C-533-870），认定涉案产品的生产商和／或出口商在复审期内获得了可抵消补贴。复审期为2024年1月1日至2024年12月31日。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26499/certain-new-pneumatic-off-the-road-tires-from-india-final-results-of-countervailing-duty"
-  },
-  {
-   "document_number": "2026-26496",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Common Alloy Aluminum Sheet from Bahrain; Correction",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-29T13:45:55Z",
-   "published_at": "2026-12-30",
-   "title_zh": "来自巴林的普通合金铝板；更正（反补贴 C-525-002）",
-   "abstract_zh": "美国商务部更正其于2026年12月15日在联邦公报发布的通知；该通知公布了对来自巴林的铝板 2024 年度反补贴行政复审的最终结果（案号 C-525-002）。原通知在“Changes Since the Preliminary Results”部分及“Final Results of Administrative Review”部分的表格中，将 Gulf Aluminium Rolling Mill B.S.C 误拼为“Gulf Aluminum Rolling Mill B.S.C”。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26496/common-alloy-aluminum-sheet-from-bahrain-final-results-of-countervailing-duty-administrative-review"
-  },
-  {
-   "document_number": "2026-26500",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Paper File Folders from India",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-29T13:45:55Z",
-   "published_at": "2026-12-30",
-   "title_zh": "来自印度的纸质文件夹（反倾销 A-533-910）",
-   "abstract_zh": "美国商务部公布对来自印度的纸质文件夹反倾销行政复审的初步结果（案号 A-533-910），初步认定受复审的生产商／出口商 Navneet Education Limited（Navneet）在复审期内以低于正常价值（NV）的价格销售涉案产品。复审期为2024年11月1日至2025年10月31日。欢迎利害关系方就初步结果提交评论。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26500/paper-file-folders-from-india-preliminary-results-of-antidumping-duty-administrative-review"
-  },
-  {
-   "document_number": "2026-26501",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Thermal Paper from Germany",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-29T13:45:55Z",
-   "published_at": "2026-12-30",
-   "title_zh": "来自德国的热敏纸（反倾销 A-428-850）",
-   "abstract_zh": "美国商务部公布对来自德国的热敏纸反倾销行政复审的初步结果（案号 A-428-850），初步认定受复审的生产商／出口商在复审期内以低于正常价值（NV）的价格销售涉案产品。复审期为2024年11月1日至2025年10月31日。欢迎利害关系方就初步结果提交评论。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26501/thermal-paper-from-germany-preliminary-results-of-antidumping-duty-administrative-review-2024-2025"
-  },
-  {
-   "document_number": "2026-26502",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Certain Pasta from Italy",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-29T13:45:55Z",
-   "published_at": "2026-12-30",
-   "title_zh": "来自意大利的某些意大利面（反倾销 A-475-818）",
-   "abstract_zh": "美国国际贸易法院（CIT）于2026年12月16日就 La Molisana S.p.A. v. United States 案（Consol. Court no. 21-00291）作出最终判决，维持美国商务部就来自意大利的某些意大利面反倾销税令行政复审（复审期为2018年7月1日至2019年6月30日）作出的发回重审结果。商务部公告，CIT 的最终判决与商务部的行政复审最终结果不一致，商务部据此就 La Molisana S.p.A.（La Molisana）和 Valdigrano di Flavio Pagani S.r.L. 适用的倾销幅度修正最终结果（案号 A-475-818）。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26502/certain-pasta-from-italy-notice-of-court-decision-not-in-harmony-with-the-results-of-antidumping"
-  },
-  {
-   "document_number": "2026-26503",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Rescission of Administrative Reviews",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-29T13:45:55Z",
-   "published_at": "2026-12-30",
-   "title_zh": "撤销行政复审",
-   "abstract_zh": "由于所有复审申请均已按时撤回，美国商务部撤销原文表格所列反倾销和反补贴税令在相应复审期内的行政复审。涉及的产品、国家、案号和复审期见原文表格。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26503/rescission-of-antidumping-and-countervailing-duty-administrative-reviews"
-  },
-  {
-   "document_number": "2026-26505",
-   "title": "Antidumping or Countervailing Duty Investigations, Orders, or Reviews: Welded Line Pipe from the Republic of Korea",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-29T13:45:55Z",
-   "published_at": "2026-12-30",
-   "title_zh": "来自韩国的焊接管线管（反倾销 A-580-876）",
-   "abstract_zh": "美国商务部公布对来自韩国的焊接管线管反倾销行政复审的初步结果（案号 A-580-876），初步认定受复审的生产商／出口商在复审期内以低于正常价值（NV）的价格销售涉案产品。复审期为2024年12月1日至2025年11月30日。商务部同时撤销对 26 家公司的复审。欢迎利害关系方就初步结果提交评论。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26505/welded-line-pipe-from-the-republic-of-korea-preliminary-results-and-rescission-in-part-of"
-  },
-  {
-   "document_number": "2026-26557",
-   "title": "Investigations; Determinations, Modifications, and Rulings, etc.: Certain Vaporizer Devices, Cartridges Used Therewith, and Components Thereof II",
-   "trade_relevant": 1,
-   "status": "published",
-   "pi_first_seen_at": "2026-12-29T13:45:55Z",
-   "published_at": "2026-12-30",
-   "title_zh": "某些雾化设备、配套使用的雾化弹及其部件 II（337-TA-1469，初裁）",
-   "abstract_zh": "美国国际贸易委员会（USITC）公告，主审行政法官（ALJ）于2026年12月23日在 337 调查（案号 337-TA-1469）中作出关于是否违反 337 条款的初裁（Initial Determination），并就如认定存在违反时的救济措施和保证金发布建议裁定（Recommended Determination）。委员会现就建议救济措施所涉公共利益问题征求公众及相关政府机构的意见。",
-   "zh_method": "claude",
-   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26557/certain-vaporizer-devices-cartridges-used-therewith-and-components-thereof-ii-notice-of-request-for"
   }
  ],
  "sources": [
@@ -5933,8 +5813,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:43:10Z",
-   "last_success_at": "2027-01-01T13:43:10Z",
+   "last_checked_at": "2027-01-01T14:12:20Z",
+   "last_success_at": "2027-01-01T14:12:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5942,8 +5822,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:38:10Z",
-   "last_success_at": "2027-01-01T13:38:10Z",
+   "last_checked_at": "2027-01-01T14:06:53Z",
+   "last_success_at": "2027-01-01T14:06:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5960,8 +5840,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:38:08Z",
-   "last_success_at": "2027-01-01T13:38:08Z",
+   "last_checked_at": "2027-01-01T14:06:51Z",
+   "last_success_at": "2027-01-01T14:06:51Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5969,8 +5849,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:38:10Z",
-   "last_success_at": "2027-01-01T13:38:10Z",
+   "last_checked_at": "2027-01-01T14:06:52Z",
+   "last_success_at": "2027-01-01T14:06:52Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5978,8 +5858,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:37:57Z",
-   "last_success_at": "2027-01-01T13:37:57Z",
+   "last_checked_at": "2027-01-01T14:06:43Z",
+   "last_success_at": "2027-01-01T14:06:43Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5987,8 +5867,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:40:56Z",
-   "last_success_at": "2027-01-01T13:40:56Z",
+   "last_checked_at": "2027-01-01T14:10:55Z",
+   "last_success_at": "2027-01-01T14:10:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5996,8 +5876,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:43:10Z",
-   "last_success_at": "2027-01-01T13:43:10Z",
+   "last_checked_at": "2027-01-01T14:12:21Z",
+   "last_success_at": "2027-01-01T14:12:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6014,8 +5894,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:43:12Z",
-   "last_success_at": "2027-01-01T13:43:12Z",
+   "last_checked_at": "2027-01-01T14:12:22Z",
+   "last_success_at": "2027-01-01T14:12:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -6023,8 +5903,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-01T13:43:11Z",
-   "last_success_at": "2027-01-01T13:43:11Z",
+   "last_checked_at": "2027-01-01T14:12:22Z",
+   "last_success_at": "2027-01-01T14:12:22Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -6065,42 +5945,36 @@
    "started_at": "2026-12-31T16:36:57Z",
    "error_type": "RemoteDisconnected",
    "error_detail": "Remote end closed connection without response"
-  },
-  {
-   "source_id": "GL-GDELT",
-   "started_at": "2026-12-31T13:57:25Z",
-   "error_type": "ValueError",
-   "error_detail": "GDELT: all topic queries failed; tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art | trade_remedies: RuntimeError: request failed: https://api.gdeltp"
   }
  ],
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 74,
-   "failed": 2,
-   "new_items": 257
+   "runs": 73,
+   "failed": 1,
+   "new_items": 251
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 3
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 74,
+   "runs": 73,
    "failed": 5,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 0
   },
@@ -6108,23 +5982,23 @@
    "source_id": "US-FR-PI",
    "runs": 56,
    "failed": 0,
-   "new_items": 9
+   "new_items": 0
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 1
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 73,
    "failed": 0,
    "new_items": 4
   }
@@ -6140,7 +6014,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 257
+   "n": 251
   },
   {
    "doc_kind": "ustr_press",
@@ -6151,12 +6025,12 @@
    "n": 4
   }
  ],
- "new_fr_24h": 9,
+ "new_fr_24h": 0,
  "zh_items_7d_untranslated": [
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 212
+   "n": 215
   },
   {
    "doc_kind": "ustr_press",
