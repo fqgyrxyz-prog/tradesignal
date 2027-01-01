@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:13:02Z",
+ "generated_at": "2027-01-01T16:23:23Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "c67a6c31487f2b0051bf132821919f4b6b3f5493",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Carney Says Trump 35 % Auto Tariffs Are Based on Erroneous Facts",
+   "body": null,
+   "url": "https://2paragraphs.com/2027/01/carney-says-trumps-35-auto-tariffs-are-based-on-erroneous-facts",
+   "extra": "{\"domain\":\"2paragraphs.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\"]}",
+   "seen": "2027-01-01T16:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "cd2a55b4888333ffb3b085f59ea9c12403132216",
@@ -613,19 +626,6 @@
    "body": null,
    "url": "https://eptrail.com/2026/12/16/mexico-us-trade-deal-negotiations-continue",
    "extra": "{\"domain\":\"eptrail.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2027-01-01T11:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "ed58515a805b1e6f7ea3b3d23e77fa2e51e5f310",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump , rialzo dazi su import automotive dal Canada . Bando auto cinesi , Pechino reagisce",
-   "body": null,
-   "url": "https://ilsole24ore.com/art/trump-rialzo-dazi-import-automotive-canada-bando-auto-cinesi-pechino-reagisce-AJoNc81C",
-   "extra": "{\"domain\":\"ilsole24ore.com\",\"sourcecountry\":\"Italy\",\"language\":\"Italian\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T11:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
