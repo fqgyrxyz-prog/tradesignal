@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:12:16Z",
+ "generated_at": "2027-01-02T05:42:49Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,32 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "bac12fbb99b1a9a43de06b5b2104d1aefb457592",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump Signs Order Raising Tariffs on Canadian Vehicles and Auto Parts to 35 %",
+   "body": null,
+   "url": "https://latintimes.com/trump-raises-tariffs-canadian-vehicles-auto-parts-603786",
+   "extra": "{\"domain\":\"latintimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2027-01-02T05:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "d960ad45f3a179833289819f6736027a656ffe19",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "特朗普提高汽车关税 ， 卡尼面临新的贸易困境",
+   "body": null,
+   "url": "https://usstock.jrj.com.cn/2027/01/02103059736535.shtml",
+   "extra": "{\"domain\":\"usstock.jrj.com.cn\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"trade_deals\"}",
+   "seen": "2027-01-02T05:15:00Z",
+   "title_zh": "特朗普提高汽车关税 ， 卡尼面临新的贸易困境",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
    "item_id": "0900f50db3b79f227b83fff2ff7908a4c4b12783",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -600,32 +626,6 @@
    "body": null,
    "url": "https://niagarafallsreview.ca/business/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe/article_74167118-4571-53e6-80de-f9e971ac7a93.html",
    "extra": "{\"domain\":\"niagarafallsreview.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2027-01-01T19:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "22245d4564ea781b8fa805c4f401eff265bff297",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Canada braces for tariff fallout as U . S . Congress , Trump clash in 2027",
-   "body": null,
-   "url": "https://ckom.com/2027/01/01/canada-braces-for-tariff-fallout-as-u-s-congress-trump-clash-in-2027",
-   "extra": "{\"domain\":\"ckom.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T19:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7abb943ad3b15bf258566bd5e7fec75a6551d6bb",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Carney Warns Canada Wont Hesitate To Act As Trump Jacks Car Tariffs To 35 %",
-   "body": null,
-   "url": "https://zerohedge.com/markets/carney-warns-canada-wont-hesitate-act-trump-jacks-car-tariffs-35",
-   "extra": "{\"domain\":\"zerohedge.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T19:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
