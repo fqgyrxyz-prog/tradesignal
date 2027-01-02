@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:40:27Z",
+ "generated_at": "2027-01-02T00:08:57Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "fbbe5f5f2ee73e1e25ab97a28697fc397c25066d",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump New Canadian Tariffs Raise a Question : How American Is an American Part ? – PJ Media",
+   "body": null,
+   "url": "https://pjmedia.com/david-manney/2027/01/01/trumps-new-canadian-tariffs-raise-a-question-how-american-is-an-american-part-n4961002",
+   "extra": "{\"domain\":\"pjmedia.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"customs_origin\"}",
+   "seen": "2027-01-02T00:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "1693b53a171ee2d3915f4c556b323dddb4bb0891",
@@ -614,19 +627,6 @@
    "url": "https://columbian.com/news/2027/jan/01/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
    "extra": "{\"domain\":\"columbian.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
    "seen": "2027-01-01T18:30:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "850f4c469d31c7d8fc443d6f7ca93a76df56df16",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hits Canada with 35 % auto tariffs . Americans are set to pay the price",
-   "body": null,
-   "url": "https://wxyz.com/us-news/trump-hits-canada-with-35-auto-tariffs-americans-are-set-to-pay-the-price",
-   "extra": "{\"domain\":\"wxyz.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2027-01-01T18:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
