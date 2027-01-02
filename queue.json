@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:11:15Z",
+ "generated_at": "2027-01-02T06:42:38Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "afbfa7b828bfd03ecd392258045f0a89d18054ed",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump Highlights India Trade Deal Among US Achievements in 2026",
+   "body": null,
+   "url": "https://siliconindia.com/news/general/trump-highlights-india-trade-deal-among-us-achievements-in-2026-nid-243659-cid-1.html",
+   "extra": "{\"domain\":\"siliconindia.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T06:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "bac12fbb99b1a9a43de06b5b2104d1aefb457592",
@@ -614,19 +627,6 @@
    "url": "https://article.wn.com/view/2027/01/01/US_says_tariffs_on_Canadian_vehicles_and_auto_parts_to_rise__w",
    "extra": "{\"domain\":\"article.wn.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T20:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "c61c401d9af0e5083d8729e923f0f4b9dca50c6e",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump threat to boost auto tariffs on Canada has no upside for United States : Volpe",
-   "body": null,
-   "url": "https://niagarafallsreview.ca/business/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe/article_74167118-4571-53e6-80de-f9e971ac7a93.html",
-   "extra": "{\"domain\":\"niagarafallsreview.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2027-01-01T19:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
