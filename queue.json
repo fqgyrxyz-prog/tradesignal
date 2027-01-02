@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:43:14Z",
+ "generated_at": "2027-01-02T15:08:45Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -303,6 +303,19 @@
    "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of",
    "seen": "2026-12-31",
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "a9fb50a39f3374ceaebb7eebe3051e6537098ade",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "美国宣布对加拿大乘用车加征关税 ， 加官员发声",
+   "body": null,
+   "url": "https://baijiahao.baidu.com/s?id=1886187752721423195",
+   "extra": "{\"domain\":\"baijiahao.baidu.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2027-01-02T14:30:00Z",
+   "title_zh": "美国宣布对加拿大乘用车加征关税 ， 加官员发声",
    "abstract_zh": null,
    "zh_method": "rule"
   },
@@ -613,19 +626,6 @@
    "body": null,
    "url": "https://cp24.com/news/world/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe",
    "extra": "{\"domain\":\"cp24.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2027-01-01T22:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "f9e428242a95c3f2a36e3a25919059c4a978ea55",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Democrats to combat tariffs in Congress , but have limited sway over Trump auto rate hikes",
-   "body": null,
-   "url": "https://cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037",
-   "extra": "{\"domain\":\"cbc.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T22:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
