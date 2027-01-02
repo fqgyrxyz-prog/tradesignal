@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:06:31Z",
+ "generated_at": "2027-01-02T16:12:26Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "c4b30fcf6cd96d5bf8130b433daf083de385d2fd",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Week in Politics : Democratic - led Congress ; Iran strikes ; Trump tariffs ; high costs",
+   "body": null,
+   "url": "https://wwno.org/npr-news/2027-01-02/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs",
+   "extra": "{\"domain\":\"wwno.org\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2027-01-02T15:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "bf0cd746796fd31fb74db3d6ef59d2e94c46a68d",
@@ -613,19 +626,6 @@
    "body": null,
    "url": "https://alaska-native-news.com/escalating-foolish-trade-war-trump-jacks-up-tariffs-on-canadian-cars-auto-parts-to-35/87921",
    "extra": "{\"domain\":\"alaska-native-news.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
-   "seen": "2027-01-01T23:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "4293b75744252c5d036a849c6f739c8037078987",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35 %",
-   "body": null,
-   "url": "https://digitaljournal.com/article/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35",
-   "extra": "{\"domain\":\"digitaljournal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T23:00:00Z",
    "title_zh": null,
    "abstract_zh": null,
