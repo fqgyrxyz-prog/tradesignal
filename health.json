@@ -1,6 +1,34 @@
 {
- "generated_at": "2027-01-02T16:12:26Z",
+ "generated_at": "2027-01-02T16:37:19Z",
  "recent_items_72h": [
+  {
+   "item_id": "6f7d329d2b111e532dfe553380e23aba96873da2",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35 % | News",
+   "url": "https://winknews.com/news/trump-raises-u-s-tariffs-on-canadian-cars-and-auto-parts-to-35/article_83d6784b-c370-49da-a11c-564acf569388.html",
+   "published_at": "2027-01-02T16:00:00Z",
+   "first_seen_at": "2027-01-02T16:37:05Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "854104f66a68237b21499f15c4fd8c8e65644a8c",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "India - UK trade deal to intensify liquor , luxury car competition but steep price cuts unlikely immediately : Economist",
+   "url": "https://cambodiantimes.com/news/279539385/india-uk-trade-deal-to-intensify-liquor-luxury-car-competition-but-steep-price-cuts-unlikely-immediately-economist",
+   "published_at": "2027-01-02T16:00:00Z",
+   "first_seen_at": "2027-01-02T16:37:05Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "c4b30fcf6cd96d5bf8130b433daf083de385d2fd",
    "source_id": "GL-GDELT",
@@ -5572,34 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "7f880d1cf0761bc6534471399aa3e0936ced8589",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Mining shares rally as Trump copper tariffs send prices rising",
-   "url": "https://glasgowtimes.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising",
-   "published_at": "2026-12-31T12:15:00Z",
-   "first_seen_at": "2026-12-31T12:42:53Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "b8925ff156cef7d62eb18ececab830b813eaf719",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "India revises CETA duty rates on united kingdom imports ; food preparations , passenger cars among key items",
-   "url": "https://hindustantimes.com/india-news/india-revises-ceta-duty-rates-on-uk-imports-food-preparations-passenger-cars-among-key-items-101798713551095.html",
-   "published_at": "2026-12-31T12:15:00Z",
-   "first_seen_at": "2026-12-31T12:42:53Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5717,8 +5717,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T16:12:15Z",
-   "last_success_at": "2027-01-02T16:12:15Z",
+   "last_checked_at": "2027-01-02T16:37:05Z",
+   "last_success_at": "2027-01-02T16:37:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5726,8 +5726,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T16:07:37Z",
-   "last_success_at": "2027-01-02T16:07:37Z",
+   "last_checked_at": "2027-01-02T16:32:47Z",
+   "last_success_at": "2027-01-02T16:32:47Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5744,8 +5744,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T16:07:34Z",
-   "last_success_at": "2027-01-02T16:07:34Z",
+   "last_checked_at": "2027-01-02T16:32:44Z",
+   "last_success_at": "2027-01-02T16:32:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5753,8 +5753,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T16:07:36Z",
-   "last_success_at": "2027-01-02T16:07:36Z",
+   "last_checked_at": "2027-01-02T16:32:45Z",
+   "last_success_at": "2027-01-02T16:32:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5762,8 +5762,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T16:07:26Z",
-   "last_success_at": "2027-01-02T16:07:26Z",
+   "last_checked_at": "2027-01-02T16:32:36Z",
+   "last_success_at": "2027-01-02T16:32:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5771,8 +5771,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T16:00:56Z",
-   "last_success_at": "2027-01-02T16:00:56Z",
+   "last_checked_at": "2027-01-02T16:30:55Z",
+   "last_success_at": "2027-01-02T16:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5780,8 +5780,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T16:12:16Z",
-   "last_success_at": "2027-01-02T16:12:16Z",
+   "last_checked_at": "2027-01-02T16:37:06Z",
+   "last_success_at": "2027-01-02T16:37:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5798,8 +5798,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T16:12:17Z",
-   "last_success_at": "2027-01-02T16:12:17Z",
+   "last_checked_at": "2027-01-02T16:37:08Z",
+   "last_success_at": "2027-01-02T16:37:08Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5807,8 +5807,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T16:12:17Z",
-   "last_success_at": "2027-01-02T16:12:17Z",
+   "last_checked_at": "2027-01-02T16:37:07Z",
+   "last_success_at": "2027-01-02T16:37:07Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5854,31 +5854,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 79,
+   "runs": 78,
    "failed": 2,
    "new_items": 93
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 79,
+   "runs": 78,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 79,
+   "runs": 78,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 79,
+   "runs": 78,
    "failed": 4,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 79,
+   "runs": 78,
    "failed": 0,
    "new_items": 0
   },
@@ -5890,19 +5890,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 80,
+   "runs": 79,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 80,
+   "runs": 79,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 80,
+   "runs": 79,
    "failed": 0,
    "new_items": 0
   }
@@ -5910,7 +5910,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 96
+   "n": 94
   }
  ],
  "new_fr_24h": 0,
@@ -5918,7 +5918,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 281
+   "n": 282
   },
   {
    "doc_kind": "ustr_press",
