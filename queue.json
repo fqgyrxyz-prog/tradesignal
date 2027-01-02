@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:37:19Z",
+ "generated_at": "2027-01-02T16:43:34Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "4766efb8375811691ec97654e391c647297359d9",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Week in Politics : Democratic - led Congress ; Iran strikes ; Trump tariffs ; high costs",
+   "body": null,
+   "url": "https://klcc.org/npr-politics/2027-01-02/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs",
+   "extra": "{\"domain\":\"klcc.org\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T16:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "6f7d329d2b111e532dfe553380e23aba96873da2",
@@ -617,19 +630,6 @@
    "title_zh": "芯片管制法案生效 美新國會政策走向受關注 | 美國國會 | 芯片出口管制 | 川普",
    "abstract_zh": null,
    "zh_method": "rule"
-  },
-  {
-   "item_id": "fbbe5f5f2ee73e1e25ab97a28697fc397c25066d",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump New Canadian Tariffs Raise a Question : How American Is an American Part ? – PJ Media",
-   "body": null,
-   "url": "https://pjmedia.com/david-manney/2027/01/01/trumps-new-canadian-tariffs-raise-a-question-how-american-is-an-american-part-n4961002",
-   "extra": "{\"domain\":\"pjmedia.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"customs_origin\"}",
-   "seen": "2027-01-02T00:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ]
 }
