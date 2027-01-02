@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T19:11:40Z",
+ "generated_at": "2027-01-02T19:42:04Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "4ee1d9b18c82fa2b7a64f40c6aed2e734114cb95",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US raises tariffs on Canadian vehicles , auto parts",
+   "body": null,
+   "url": "https://timesofoman.com/article/181117-us-raises-tariffs-on-canadian-vehicles-auto-parts",
+   "extra": "{\"domain\":\"timesofoman.com\",\"sourcecountry\":\"Oman\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2027-01-02T19:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "91dd2648fc74eb34be7bd7dd723b3627c0a43519",
@@ -613,19 +626,6 @@
    "body": null,
    "url": "https://butlereagle.com/20270101/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move",
    "extra": "{\"domain\":\"butlereagle.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-02T00:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "42978f9224b5b562cf0a263a40ce760c4f6ec558",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Chile Sees Talks Coming on US Copper Tariff",
-   "body": null,
-   "url": "https://riotimesonline.com/chile-expects-us-copper-tariff-talks-mining-minister",
-   "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-02T00:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
