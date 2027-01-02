@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:48:49Z",
+ "generated_at": "2027-01-02T14:12:16Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "3c3db5beacbc2c2d4532225801e15ed72f91b601",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Week in Politics : Democratic - led Congress ; Iran strikes ; Trump tariffs ; high costs",
+   "body": null,
+   "url": "https://spokanepublicradio.org/2027-01-02/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs",
+   "extra": "{\"domain\":\"spokanepublicradio.org\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2027-01-02T13:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "db0245c692b400c3c778f5f856d8f5c62d689220",
@@ -613,19 +626,6 @@
    "body": null,
    "url": "https://cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037",
    "extra": "{\"domain\":\"cbc.ca\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T22:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "d44a003093ffff80b6f8750d55418ca65179c4da",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump reignites trade war with Canada",
-   "body": null,
-   "url": "https://torontotelegraph.com/news/279537848/trump-reignites-trade-war-with-canada",
-   "extra": "{\"domain\":\"torontotelegraph.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T22:45:00Z",
    "title_zh": null,
    "abstract_zh": null,

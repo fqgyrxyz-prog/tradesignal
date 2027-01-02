@@ -1,6 +1,20 @@
 {
- "generated_at": "2027-01-02T13:48:49Z",
+ "generated_at": "2027-01-02T14:12:17Z",
  "recent_items_72h": [
+  {
+   "item_id": "3c3db5beacbc2c2d4532225801e15ed72f91b601",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Week in Politics : Democratic - led Congress ; Iran strikes ; Trump tariffs ; high costs",
+   "url": "https://spokanepublicradio.org/2027-01-02/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs",
+   "published_at": "2027-01-02T13:45:00Z",
+   "first_seen_at": "2027-01-02T14:12:03Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "db0245c692b400c3c778f5f856d8f5c62d689220",
    "source_id": "GL-GDELT",
@@ -5586,20 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "db1305c8f0bfc96a874636f86e597520d9ab0f6b",
-   "source_id": "US-ITC-FR",
-   "doc_kind": "itc_case",
-   "title": "USITC 337-TA-1535 (Section 337): Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
-   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of",
-   "published_at": "2026-12-31",
-   "first_seen_at": "2026-12-31T11:42:37Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
-   "abstract_zh": null,
-   "zh_method": "rule"
   }
  ],
  "recent_fr_72h": [
@@ -5717,8 +5717,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T13:48:39Z",
-   "last_success_at": "2027-01-02T13:48:39Z",
+   "last_checked_at": "2027-01-02T14:12:03Z",
+   "last_success_at": "2027-01-02T14:12:03Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5726,8 +5726,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T13:43:42Z",
-   "last_success_at": "2027-01-02T13:43:42Z",
+   "last_checked_at": "2027-01-02T14:06:48Z",
+   "last_success_at": "2027-01-02T14:06:48Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5744,8 +5744,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T13:43:41Z",
-   "last_success_at": "2027-01-02T13:43:41Z",
+   "last_checked_at": "2027-01-02T14:06:45Z",
+   "last_success_at": "2027-01-02T14:06:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5753,8 +5753,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T13:43:42Z",
-   "last_success_at": "2027-01-02T13:43:42Z",
+   "last_checked_at": "2027-01-02T14:06:47Z",
+   "last_success_at": "2027-01-02T14:06:47Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5762,8 +5762,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T13:43:32Z",
-   "last_success_at": "2027-01-02T13:43:32Z",
+   "last_checked_at": "2027-01-02T14:06:39Z",
+   "last_success_at": "2027-01-02T14:06:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5771,8 +5771,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T13:30:55Z",
-   "last_success_at": "2027-01-02T13:30:55Z",
+   "last_checked_at": "2027-01-02T14:00:55Z",
+   "last_success_at": "2027-01-02T14:00:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5780,8 +5780,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T13:48:39Z",
-   "last_success_at": "2027-01-02T13:48:39Z",
+   "last_checked_at": "2027-01-02T14:12:04Z",
+   "last_success_at": "2027-01-02T14:12:04Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5798,8 +5798,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T13:48:41Z",
-   "last_success_at": "2027-01-02T13:48:41Z",
+   "last_checked_at": "2027-01-02T14:12:06Z",
+   "last_success_at": "2027-01-02T14:12:06Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5807,8 +5807,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T13:48:40Z",
-   "last_success_at": "2027-01-02T13:48:40Z",
+   "last_checked_at": "2027-01-02T14:12:05Z",
+   "last_success_at": "2027-01-02T14:12:05Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5862,7 +5862,7 @@
    "source_id": "GL-GDELT",
    "runs": 77,
    "failed": 2,
-   "new_items": 101
+   "new_items": 98
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -5890,25 +5890,25 @@
   },
   {
    "source_id": "US-FR-PI",
-   "runs": 54,
+   "runs": 50,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 77,
+   "runs": 78,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 77,
+   "runs": 78,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 77,
+   "runs": 78,
    "failed": 0,
    "new_items": 0
   }
@@ -5916,7 +5916,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 101
+   "n": 102
   }
  ],
  "new_fr_24h": 0,
@@ -5924,7 +5924,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 278
+   "n": 279
   },
   {
    "doc_kind": "ustr_press",
