@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:50:11Z",
+ "generated_at": "2027-01-02T03:10:23Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "31e3b749096f99e6840c8cd4252efb1d46992dd2",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "International Business : US increases tariffs on Canadian autos amid deepening trade rift",
+   "body": null,
+   "url": "https://gdnonline.com:443/Details/1417428",
+   "extra": "{\"domain\":\"gdnonline.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\"]}",
+   "seen": "2027-01-02T02:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "19b47f258147da97d9f943ccca1cb297d34993c3",
@@ -613,19 +626,6 @@
    "body": null,
    "url": "https://foxnews.com/opinion/canada-real-trade-bully-k-street-helping-fight-trump",
    "extra": "{\"domain\":\"foxnews.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2027-01-01T19:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "06229fe690e244bd0ed224cb5b353971f01e09e7",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump boosts tariff on autos from Canada to 35 % from 25 % in latest protectionist move",
-   "body": null,
-   "url": "https://adn.com/business-economy/2027/01/01/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move",
-   "extra": "{\"domain\":\"adn.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T19:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
