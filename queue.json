@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:43:17Z",
+ "generated_at": "2027-01-02T04:48:27Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "0900f50db3b79f227b83fff2ff7908a4c4b12783",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Căng thẳng thương mại Bắc Mỹ leo thang khi ông Trump tăng thuế xe nhập từ Canada",
+   "body": null,
+   "url": "https://giaoducthoidai.vn/cang-thang-thuong-mai-bac-my-leo-thang-khi-ong-trump-tang-thue-xe-nhap-tu-canada-post804886.html",
+   "extra": "{\"domain\":\"giaoducthoidai.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
+   "seen": "2027-01-02T03:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "9886133a2afe0f918a03a9ffe5bff8fa8b022871",
@@ -614,19 +627,6 @@
    "url": "https://zerohedge.com/markets/carney-warns-canada-wont-hesitate-act-trump-jacks-car-tariffs-35",
    "extra": "{\"domain\":\"zerohedge.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T19:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "c798218597d88310536e0b3c4bf0fe004b659203",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump plans 35 % tariff on Canadian vehicles and parts",
-   "body": null,
-   "url": "https://courant.com/2027/01/01/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
-   "extra": "{\"domain\":\"courant.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T19:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
