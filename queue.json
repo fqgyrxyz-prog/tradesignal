@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:43:46Z",
+ "generated_at": "2027-01-02T16:06:31Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "bf0cd746796fd31fb74db3d6ef59d2e94c46a68d",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump Claims US Loses $90 Billion to Canada While Raising Car Tariffs to 35 %; Carney Disputes It",
+   "body": null,
+   "url": "https://ibtimes.co.uk/trump-defends-35-percent-tariffs-canadian-cars-auto-parts-1842409",
+   "extra": "{\"domain\":\"ibtimes.co.uk\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2027-01-02T15:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "a9fb50a39f3374ceaebb7eebe3051e6537098ade",
@@ -614,19 +627,6 @@
    "url": "https://digitaljournal.com/article/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35",
    "extra": "{\"domain\":\"digitaljournal.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T23:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7553622c97f10c73c9c0aae94e66f8eba482f485",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump auto tariff boost has no upside for U . S .: industry expert",
-   "body": null,
-   "url": "https://cp24.com/news/world/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe",
-   "extra": "{\"domain\":\"cp24.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
-   "seen": "2027-01-01T22:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
