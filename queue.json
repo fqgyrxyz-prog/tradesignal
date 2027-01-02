@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:12:48Z",
+ "generated_at": "2027-01-02T09:39:53Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "a452ac3a3fd027f6ac010b6392ef916ba499a369",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "白宫公告将加拿大乘用车关税上调至35 %（ 仅限美墨加协定优惠项下非美国成分价值 ）， 加贸易部长称准备再晤美国贸易官员",
+   "body": null,
+   "url": "https://finance.jrj.com.cn/2027/01/02160959737049.shtml",
+   "extra": "{\"domain\":\"finance.jrj.com.cn\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T08:45:00Z",
+   "title_zh": "白宫公告将加拿大乘用车关税上调至35 %（ 仅限美墨加协定优惠项下非美国成分价值 ）， 加贸易部长称准备再晤美国贸易官员",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "17d12d47fc8675a905f4b6327691e398e391c53a",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US Democrats launch first 100 - hour push to roll back Trump tariffs",
+   "body": null,
+   "url": "https://orissapost.com/us-democrats-launch-first-100-hour-push-to-roll-back-trumps-tariffs",
+   "extra": "{\"domain\":\"orissapost.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T08:45:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "e1af09a8c314674ff2c9866b177254abeb4b3f49",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US Democrats unveil plan to repeal Trump tariffs",
+   "body": null,
+   "url": "https://mangalorean.com/us-democrats-unveil-plan-to-repeal-trump-tariffs",
+   "extra": "{\"domain\":\"mangalorean.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T08:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "f6f3645f23607a7ce2888d0fb55c58aea1c1cd2a",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -588,45 +627,6 @@
    "url": "https://omanobserver.om/article/1201931/business/us-raises-tariff-on-canadian-autos-intensifying-trade-war",
    "extra": "{\"domain\":\"omanobserver.om\",\"sourcecountry\":\"Oman\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
    "seen": "2027-01-01T22:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7e8fa5451b7a1c3bce45ef0ad6955aed2950743f",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump reignites trade war with Canada",
-   "body": null,
-   "url": "https://bignewsnetwork.com/news/279537848/trump-reignites-trade-war-with-canada",
-   "extra": "{\"domain\":\"bignewsnetwork.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T22:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "f8c7ca0b7815c3d85923c71f8bdc7ee6c568eb16",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hits Canada with 35 % auto tariffs . Americans are set to pay the price",
-   "body": null,
-   "url": "https://kpax.com/us-news/trump-hits-canada-with-35-auto-tariffs-americans-are-set-to-pay-the-price",
-   "extra": "{\"domain\":\"kpax.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T22:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "6c44eaddbfd4ff0c80f7b5c030ffd6da6cbd3471",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump New Year Present to Canada Is a Scaled - Back Auto Tariff Hike",
-   "body": null,
-   "url": "https://redstate.com/wardclark/2027/01/01/trump-gives-canada-a-35-percent-new-years-present-instead-of-a-50-percent-one-n2211133",
-   "extra": "{\"domain\":\"redstate.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T21:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
