@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T18:42:30Z",
+ "generated_at": "2027-01-02T18:48:08Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "91dd2648fc74eb34be7bd7dd723b3627c0a43519",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Sony sues US government for prompt tariff refund , after arguing PS5 buyers arent owed a share",
+   "body": null,
+   "url": "https://eurogamer.net/sony-sues-us-government-tariff-refund-playstation",
+   "extra": "{\"domain\":\"eurogamer.net\",\"sourcecountry\":\"United Kingdom\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T17:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "4766efb8375811691ec97654e391c647297359d9",
@@ -617,19 +630,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "70928ec5bd1252224a7cc6f90b264837fd90e230",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "芯片管制法案生效 美新國會政策走向受關注 | 美國國會 | 芯片出口管制 | 川普",
-   "body": null,
-   "url": "https://ntdtv.com/b5/2027/01/01/a104164684.html",
-   "extra": "{\"domain\":\"ntdtv.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-02T00:15:00Z",
-   "title_zh": "芯片管制法案生效 美新國會政策走向受關注 | 美國國會 | 芯片出口管制 | 川普",
-   "abstract_zh": null,
-   "zh_method": "rule"
   }
  ]
 }

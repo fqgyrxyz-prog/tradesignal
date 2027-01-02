@@ -1,6 +1,48 @@
 {
- "generated_at": "2027-01-02T18:42:30Z",
+ "generated_at": "2027-01-02T18:48:08Z",
  "recent_items_72h": [
+  {
+   "item_id": "8d57711510adb670fb340cdebdd58e9f35175dec",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Pakistan Customs collected Rs 2 , 548 billion in taxes during",
+   "url": "https://dailythepatriot.com/pakistan-customs-collected-rs-2548-billion-in-taxes-during",
+   "published_at": "2027-01-02T18:00:00Z",
+   "first_seen_at": "2027-01-02T18:47:55Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "442c8f4415f04df21890a54e7c1c53bbefdb62ce",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Himes : Right Out of the Box Dems Will Eliminate Tariffs , End Iran War",
+   "url": "https://breitbart.com/politics/2027/01/01/himes-right-out-of-the-box-dems-will-eliminate-tariffs-end-iran-war",
+   "published_at": "2027-01-02T17:30:00Z",
+   "first_seen_at": "2027-01-02T18:47:55Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "91dd2648fc74eb34be7bd7dd723b3627c0a43519",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Sony sues US government for prompt tariff refund , after arguing PS5 buyers arent owed a share",
+   "url": "https://eurogamer.net/sony-sues-us-government-tariff-refund-playstation",
+   "published_at": "2027-01-02T17:00:00Z",
+   "first_seen_at": "2027-01-02T18:47:55Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
   {
    "item_id": "61bcdcf17bb4e65ef04ef87d9be51ce39422cb3f",
    "source_id": "GL-GDELT",
@@ -5558,48 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "943b5ddd0bf2345198b068d31cd7d0fcc3d3ca68",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Factbox - What do Trump new copper tariffs cover and who supplies the US ?",
-   "url": "https://kelo.com/2026/12/31/factbox-what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us",
-   "published_at": "2026-12-31T12:30:00Z",
-   "first_seen_at": "2026-12-31T12:54:05Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "8af1acb6bf5c0780cd3a9781b08d10ddddf0fe96",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026",
-   "url": "https://kelownadailycourier.ca/news/national_news/article_4038b1ef-c761-5577-abc5-15d428842a0e.html",
-   "published_at": "2026-12-31T12:30:00Z",
-   "first_seen_at": "2026-12-31T12:54:05Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "5022187153aa4495978fddfe62fd20be372e4165",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "CM Maryam welcomes approval for signing of Pakistan - GCC free trade agreement",
-   "url": "https://pakobserver.net/cm-maryam-welcomes-approval-for-signing-of-pakistan-gcc-free-trade-agreement",
-   "published_at": "2026-12-31T12:30:00Z",
-   "first_seen_at": "2026-12-31T12:54:05Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5717,8 +5717,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T18:42:19Z",
-   "last_success_at": "2027-01-02T18:42:19Z",
+   "last_checked_at": "2027-01-02T18:47:55Z",
+   "last_success_at": "2027-01-02T18:47:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5726,8 +5726,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T18:36:54Z",
-   "last_success_at": "2027-01-02T18:36:54Z",
+   "last_checked_at": "2027-01-02T18:43:39Z",
+   "last_success_at": "2027-01-02T18:43:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5744,8 +5744,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T18:36:52Z",
-   "last_success_at": "2027-01-02T18:36:52Z",
+   "last_checked_at": "2027-01-02T18:43:36Z",
+   "last_success_at": "2027-01-02T18:43:36Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5753,8 +5753,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T18:36:53Z",
-   "last_success_at": "2027-01-02T18:36:53Z",
+   "last_checked_at": "2027-01-02T18:43:38Z",
+   "last_success_at": "2027-01-02T18:43:38Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5762,8 +5762,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T18:36:44Z",
-   "last_success_at": "2027-01-02T18:36:44Z",
+   "last_checked_at": "2027-01-02T18:43:28Z",
+   "last_success_at": "2027-01-02T18:43:28Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5780,8 +5780,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T18:42:19Z",
-   "last_success_at": "2027-01-02T18:42:19Z",
+   "last_checked_at": "2027-01-02T18:47:56Z",
+   "last_success_at": "2027-01-02T18:47:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5798,8 +5798,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T18:42:21Z",
-   "last_success_at": "2027-01-02T18:42:21Z",
+   "last_checked_at": "2027-01-02T18:47:58Z",
+   "last_success_at": "2027-01-02T18:47:58Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5807,8 +5807,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T18:42:21Z",
-   "last_success_at": "2027-01-02T18:42:21Z",
+   "last_checked_at": "2027-01-02T18:47:57Z",
+   "last_success_at": "2027-01-02T18:47:57Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5856,7 +5856,7 @@
    "source_id": "GL-GDELT",
    "runs": 80,
    "failed": 2,
-   "new_items": 75
+   "new_items": 78
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -5890,19 +5890,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 80,
+   "runs": 81,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 80,
+   "runs": 81,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 80,
+   "runs": 81,
    "failed": 0,
    "new_items": 0
   }
@@ -5910,7 +5910,7 @@
  "new_items_24h": [
   {
    "doc_kind": "news",
-   "n": 75
+   "n": 78
   }
  ],
  "new_fr_24h": 0,
@@ -5918,7 +5918,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 283
+   "n": 284
   },
   {
    "doc_kind": "ustr_press",
