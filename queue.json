@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:12:05Z",
+ "generated_at": "2027-01-02T07:42:09Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "27092d4bff2e1f5da031a496fdacfa00d6b10879",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Donald Trump says he will not sign US export controls bill on chips that will ban China access to US chip ; what will happen if he does not veto the bill by January 8",
+   "body": null,
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/donald-trump-says-he-will-not-sign-us-export-controls-bill-on-chips-that-will-ban-chinas-access-to-us-chip-what-will-happen-if-he-does-not-veto-the-bill-by-january-8/articleshow/137239332.cms",
+   "extra": "{\"domain\":\"timesofindia.indiatimes.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"export_controls\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2027-01-02T07:00:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "afbfa7b828bfd03ecd392258045f0a89d18054ed",
@@ -613,19 +626,6 @@
    "body": null,
    "url": "https://panow.com/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe",
    "extra": "{\"domain\":\"panow.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2027-01-01T20:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "59a12f75d4664eb256cba7dd8f251ab12bdd2917",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35pct",
-   "body": null,
-   "url": "https://article.wn.com/view/2027/01/01/US_says_tariffs_on_Canadian_vehicles_and_auto_parts_to_rise__w",
-   "extra": "{\"domain\":\"article.wn.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T20:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
