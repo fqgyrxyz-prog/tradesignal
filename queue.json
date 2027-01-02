@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T19:42:04Z",
+ "generated_at": "2027-01-02T19:48:40Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,19 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "8d3ae63ba6ee7073484d4dbbd88ee2c95f5a3e01",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US export control legislation takes effect without Trump signature",
+   "body": null,
+   "url": "https://timesofoman.com/article/181115-us-export-control-legislation-takes-effect-without-trumps-signature",
+   "extra": "{\"domain\":\"timesofoman.com\",\"sourcecountry\":\"Oman\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
+   "seen": "2027-01-02T19:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
    "item_id": "4ee1d9b18c82fa2b7a64f40c6aed2e734114cb95",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -315,6 +328,19 @@
    "url": "https://timesofoman.com/article/181117-us-raises-tariffs-on-canadian-vehicles-auto-parts",
    "extra": "{\"domain\":\"timesofoman.com\",\"sourcecountry\":\"Oman\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\",\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\"]}",
    "seen": "2027-01-02T19:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "6153292633d72f6309472483d1592a753e10ce5f",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "I Asked ChatGPT What I Can Expect From Trump Tariffs in January 2027",
+   "body": null,
+   "url": "https://aol.com/articles/asked-chatgpt-expect-trump-tariffs-180013000.html",
+   "extra": "{\"domain\":\"aol.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T18:45:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
@@ -601,32 +627,6 @@
    "url": "https://gdnonline.com:443/Details/1417428",
    "extra": "{\"domain\":\"gdnonline.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\",\"partial_errors\":[\"tariffs: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28tariff+OR+tariffs+OR+%22reciprocal+tariffs%22+OR+%22section+232%22+OR+%22section+301%22+OR+IEEPA%29&mode=art\"]}",
    "seen": "2027-01-02T02:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "37b41cb5cf5de3589446d16fe748f11873b94804",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Phản ứng của Canada sau khi Mỹ áp mức thuế 35 % đối với xe du lịch và phụ tùng ô tô nhập khẩu",
-   "body": null,
-   "url": "https://baotintuc.vn/phan-ung-cua-canada-sau-khi-my-ap-muc-thue-35-doi-voi-xe-du-lich-va-phu-tung-o-to-nhap-khau-post1415702.html",
-   "extra": "{\"domain\":\"baotintuc.vn\",\"sourcecountry\":\"Vietnam\",\"language\":\"Vietnamese\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-02T02:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "19b47f258147da97d9f943ccca1cb297d34993c3",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump boosts tariff on autos from Canada to 35 % from 25 % in latest protectionist move",
-   "body": null,
-   "url": "https://butlereagle.com/20270101/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move",
-   "extra": "{\"domain\":\"butlereagle.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-02T00:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
