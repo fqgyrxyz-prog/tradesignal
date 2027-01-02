@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:11:14Z",
+ "generated_at": "2027-01-02T12:41:28Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -305,6 +305,19 @@
    "title_zh": "USITC 新立案 337-TA-1535（337 调查立案）：Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
    "abstract_zh": null,
    "zh_method": "rule"
+  },
+  {
+   "item_id": "d24dbc5b20d29d0fdbd2e62f2fc711877b12a701",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "US copper tariff catches metal already in bonded warehouses – praag . org",
+   "body": null,
+   "url": "https://praag.org/?p=21377",
+   "extra": "{\"domain\":\"praag.org\",\"sourcecountry\":\"South Africa\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\"]}",
+   "seen": "2027-01-02T12:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
   },
   {
    "item_id": "a452ac3a3fd027f6ac010b6392ef916ba499a369",
@@ -613,19 +626,6 @@
    "body": null,
    "url": "https://newsindiatimes.com/trump-says-america-is-stronger-safer-wealthier-in-new-year-message-highlights-india-us-trade-deal",
    "extra": "{\"domain\":\"newsindiatimes.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2027-01-01T22:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "6ae472142737c4189967c99b768a74c767261fd2",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "US raises tariff on Canadian autos , intensifying trade war",
-   "body": null,
-   "url": "https://omanobserver.om/article/1201931/business/us-raises-tariff-on-canadian-autos-intensifying-trade-war",
-   "extra": "{\"domain\":\"omanobserver.om\",\"sourcecountry\":\"Oman\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
    "seen": "2027-01-01T22:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
