@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T00:13:53Z",
+ "generated_at": "2027-01-02T00:40:17Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "19b47f258147da97d9f943ccca1cb297d34993c3",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump boosts tariff on autos from Canada to 35 % from 25 % in latest protectionist move",
+   "body": null,
+   "url": "https://butlereagle.com/20270101/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move",
+   "extra": "{\"domain\":\"butlereagle.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T00:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "42978f9224b5b562cf0a263a40ce760c4f6ec558",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Chile Sees Talks Coming on US Copper Tariff",
+   "body": null,
+   "url": "https://riotimesonline.com/chile-expects-us-copper-tariff-talks-mining-minister",
+   "extra": "{\"domain\":\"riotimesonline.com\",\"sourcecountry\":\"Brazil\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T00:15:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "70928ec5bd1252224a7cc6f90b264837fd90e230",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "芯片管制法案生效 美新國會政策走向受關注 | 美國國會 | 芯片出口管制 | 川普",
+   "body": null,
+   "url": "https://ntdtv.com/b5/2027/01/01/a104164684.html",
+   "extra": "{\"domain\":\"ntdtv.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T00:15:00Z",
+   "title_zh": "芯片管制法案生效 美新國會政策走向受關注 | 美國國會 | 芯片出口管制 | 川普",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
    "item_id": "fbbe5f5f2ee73e1e25ab97a28697fc397c25066d",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -588,45 +627,6 @@
    "url": "https://adn.com/business-economy/2027/01/01/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move",
    "extra": "{\"domain\":\"adn.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T19:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "ab23e8c05c0a2cec904f0cc4c9cee46962d9dbd9",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump hits copper with a 15 % tariff , potentially adding to inflationary pressure in housing and tech",
-   "body": null,
-   "url": "https://thetrucker.com/trucking-news/business/trump-hits-copper-with-a-15-tariff-potentially-adding-to-inflationary-pressure-in-housing-and-tech",
-   "extra": "{\"domain\":\"thetrucker.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T19:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "46aec5dccc4087f14c17ee20d46d33cc9a6f6d20",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump Tariff War Reignites as U . S . Hits Copper , Bars Chinese Cars and Raises Duties on Canadian Autos",
-   "body": null,
-   "url": "https://garoweonline.com/en/business/economy/trumps-tariff-war-reignites-as-us-hits-copper-bars-chinese-cars-and-raises-duties-on-canadian-autos",
-   "extra": "{\"domain\":\"garoweonline.com\",\"sourcecountry\":\"Somalia\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T18:45:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7e9dabd52c0c7f4cbb4f1980fe09e06e08a8f167",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump plans 35 % tariff on Canadian vehicles and parts",
-   "body": null,
-   "url": "https://columbian.com/news/2027/jan/01/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
-   "extra": "{\"domain\":\"columbian.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"trade_deals\"}",
-   "seen": "2027-01-01T18:30:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
