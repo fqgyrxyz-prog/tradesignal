@@ -1,6 +1,76 @@
 {
- "generated_at": "2027-01-02T03:10:24Z",
+ "generated_at": "2027-01-02T03:40:54Z",
  "recent_items_72h": [
+  {
+   "item_id": "77ca0dd6bb1b5714fec98e463203d7a16a2c100b",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "U . S . tariffs : LeBlanc says Canada wont accept bad deal",
+   "url": "https://cp24.com/news/canada/2027/01/02/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat",
+   "published_at": "2027-01-02T03:30:00Z",
+   "first_seen_at": "2027-01-02T03:40:42Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "b8415b6e1bba8fbecc48a6076630dc34a8745570",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "紫金矿业能接住美提高铜关税机会吗 铜价飙升带动股市上涨 _ 新闻频道 _ 中华网",
+   "url": "https://news.china.com/socialgd/10000169/20270102/50111728.html",
+   "published_at": "2027-01-02T03:00:00Z",
+   "first_seen_at": "2027-01-02T03:40:42Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "9886133a2afe0f918a03a9ffe5bff8fa8b022871",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump Reignites Trade War with Canada",
+   "url": "https://drudge.com/news/296403/trump-reignites-trade-war-canada",
+   "published_at": "2027-01-02T02:45:00Z",
+   "first_seen_at": "2027-01-02T03:40:42Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "37b41cb5cf5de3589446d16fe748f11873b94804",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Phản ứng của Canada sau khi Mỹ áp mức thuế 35 % đối với xe du lịch và phụ tùng ô tô nhập khẩu",
+   "url": "https://baotintuc.vn/phan-ung-cua-canada-sau-khi-my-ap-muc-thue-35-doi-voi-xe-du-lich-va-phu-tung-o-to-nhap-khau-post1415702.html",
+   "published_at": "2027-01-02T02:00:00Z",
+   "first_seen_at": "2027-01-02T03:40:42Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "afa92c1a6e2b8044fa5880a061bbca567be5d767",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "McDonald Rivet leading effort to repeal some Canadian tariffs",
+   "url": "https://wnem.com/2027/01/02/mcdonald-rivet-leading-effort-repeal-some-canadian-tariffs",
+   "published_at": "2027-01-02T01:45:00Z",
+   "first_seen_at": "2027-01-02T03:40:42Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "31e3b749096f99e6840c8cd4252efb1d46992dd2",
    "source_id": "GL-GDELT",
@@ -5530,76 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"
-  },
-  {
-   "item_id": "052d15aa9b815b8f099e80ba3b5088b6bd231044",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Copper gets an early New Year jolt from Trump 15 % import tariff · Digg",
-   "url": "https://digg.com/world-business/9vleh69i",
-   "published_at": "2026-12-31T07:30:00Z",
-   "first_seen_at": "2026-12-31T08:17:08Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "c4c99d6fd78d31d53dee701bf0a42ee8ac2abea0",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "国务院关税税则委员会 ： 调整对原产于加拿大的部分进口商品加征关税措施 _ 基金动态 _ 基金 _ 中金在线",
-   "url": "https://fund.cnfol.com/jijindongtai/20261231/32458434.shtml",
-   "published_at": "2026-12-31T07:30:00Z",
-   "first_seen_at": "2026-12-31T08:17:08Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "a981bc386cfcfa1f1f43eeafa85ed739f53702a4",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump imposes 15 % tariff on copper imports from 2027",
-   "url": "https://samaa.tv/2087363145-trump-imposes-15-tariff-on-refined-copper-imports-from-jan-1",
-   "published_at": "2026-12-31T07:30:00Z",
-   "first_seen_at": "2026-12-31T08:17:08Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "7530aa79d47c1a59811b164009b9e2c7a45c71d9",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "China extends tariff suspensions on Canadian farm , seafood goods through 2028",
-   "url": "https://asiaone.com:443/china/china-extends-tariff-suspensions-canadian-farm-seafood-goods-through-2028",
-   "published_at": "2026-12-31T07:30:00Z",
-   "first_seen_at": "2026-12-31T08:17:08Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "cdc93bde42113c30ceb50b913d997075ea953722",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Türkiye , Ukraine eye $10 bln trade target as free trade pact tariff cuts take effect Jan 1",
-   "url": "https://hurriyetdailynews.com/turkiye-ukraine-eye-10-bln-trade-target-as-free-trade-pact-tariff-cuts-take-effect-jan-1-231231",
-   "published_at": "2026-12-31T07:30:00Z",
-   "first_seen_at": "2026-12-31T08:11:43Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
   }
  ],
  "recent_fr_72h": [
@@ -5813,8 +5813,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T03:10:13Z",
-   "last_success_at": "2027-01-02T03:10:13Z",
+   "last_checked_at": "2027-01-02T03:40:42Z",
+   "last_success_at": "2027-01-02T03:40:42Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5822,8 +5822,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T03:07:03Z",
-   "last_success_at": "2027-01-02T03:07:03Z",
+   "last_checked_at": "2027-01-02T03:36:56Z",
+   "last_success_at": "2027-01-02T03:36:56Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5840,8 +5840,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T03:07:01Z",
-   "last_success_at": "2027-01-02T03:07:01Z",
+   "last_checked_at": "2027-01-02T03:36:53Z",
+   "last_success_at": "2027-01-02T03:36:53Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5849,8 +5849,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T03:07:02Z",
-   "last_success_at": "2027-01-02T03:07:02Z",
+   "last_checked_at": "2027-01-02T03:36:55Z",
+   "last_success_at": "2027-01-02T03:36:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5858,8 +5858,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T03:06:46Z",
-   "last_success_at": "2027-01-02T03:06:46Z",
+   "last_checked_at": "2027-01-02T03:36:44Z",
+   "last_success_at": "2027-01-02T03:36:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5867,8 +5867,8 @@
    "source_id": "US-FR-PI",
    "name": "Federal Register Public Inspection",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T03:00:55Z",
-   "last_success_at": "2027-01-02T03:00:55Z",
+   "last_checked_at": "2027-01-02T03:30:55Z",
+   "last_success_at": "2027-01-02T03:30:55Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5876,8 +5876,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T03:10:13Z",
-   "last_success_at": "2027-01-02T03:10:13Z",
+   "last_checked_at": "2027-01-02T03:40:44Z",
+   "last_success_at": "2027-01-02T03:40:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5894,8 +5894,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T03:10:15Z",
-   "last_success_at": "2027-01-02T03:10:15Z",
+   "last_checked_at": "2027-01-02T03:40:45Z",
+   "last_success_at": "2027-01-02T03:40:45Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5903,8 +5903,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T03:10:14Z",
-   "last_success_at": "2027-01-02T03:10:14Z",
+   "last_checked_at": "2027-01-02T03:40:44Z",
+   "last_success_at": "2027-01-02T03:40:44Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5958,7 +5958,7 @@
    "source_id": "GL-GDELT",
    "runs": 74,
    "failed": 1,
-   "new_items": 173
+   "new_items": 166
   },
   {
    "source_id": "US-CBP-BULLETIN",
@@ -5992,19 +5992,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 75,
+   "runs": 74,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 75,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 75,
+   "runs": 74,
    "failed": 0,
    "new_items": 0
   }
@@ -6016,7 +6016,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 173
+   "n": 166
   }
  ],
  "new_fr_24h": 0,
@@ -6024,7 +6024,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 266
+   "n": 268
   },
   {
    "doc_kind": "ustr_press",
