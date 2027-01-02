@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:42:09Z",
+ "generated_at": "2027-01-02T07:56:29Z",
  "fr": [
   {
    "document_number": "2026-26670",
@@ -307,6 +307,45 @@
    "zh_method": "rule"
   },
   {
+   "item_id": "f6f3645f23607a7ce2888d0fb55c58aea1c1cd2a",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Trump Highlights India Trade Deal as Key Achievement of His 2026 Administration",
+   "body": null,
+   "url": "https://dailypioneer.com/world/trump-lists-india-trade-deal-among-key-achievements-of-his-administration-in-2026",
+   "extra": "{\"domain\":\"dailypioneer.com\",\"sourcecountry\":\"India\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"export_controls: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22export+controls%22+OR+%22entity+list%22+OR+%22Bureau+of+Industry+and+Security%22+OR+OFAC%29&mode=\",\"trade_deals: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22trade+deal%22+OR+%22trade+agreement%22+OR+%22trade+talks%22+OR+USMCA+OR+USTR%29&mode=artlist&format=j\"]}",
+   "seen": "2027-01-02T07:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "f3356556eea495087c9abdecfd4797610bbb4c01",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "Canada Auto Parts Industry Hits Back at Trump Nonsensical Car Tariffs",
+   "body": null,
+   "url": "https://aol.com/articles/doug-ford-calls-35-tariffs-110027000.html",
+   "extra": "{\"domain\":\"aol.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T07:30:00Z",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b10c5d4123571363bc42b8b80a1aa09e03ec7775",
+   "doc_kind": "news",
+   "source_id": "GL-GDELT",
+   "title": "美国宣布对加拿大乘用车加征关税 加方强硬回应",
+   "body": null,
+   "url": "https://baijiahao.baidu.com/s?id=1886163070172509192",
+   "extra": "{\"domain\":\"baijiahao.baidu.com\",\"sourcecountry\":\"China\",\"language\":\"Chinese\",\"topic\":\"tariffs\"}",
+   "seen": "2027-01-02T07:15:00Z",
+   "title_zh": "美国宣布对加拿大乘用车加征关税 加方强硬回应",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
    "item_id": "27092d4bff2e1f5da031a496fdacfa00d6b10879",
    "doc_kind": "news",
    "source_id": "GL-GDELT",
@@ -588,45 +627,6 @@
    "url": "https://redstate.com/wardclark/2027/01/01/trump-gives-canada-a-35-percent-new-years-present-instead-of-a-50-percent-one-n2211133",
    "extra": "{\"domain\":\"redstate.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
    "seen": "2027-01-01T21:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "3757c32cd6f80ba8a60c019e6f46d44d1252d81b",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump threat to boost auto tariffs on Canada has no upside for United States : Volpe",
-   "body": null,
-   "url": "https://toronto.citynews.ca/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe",
-   "extra": "{\"domain\":\"toronto.citynews.ca\",\"sourcecountry\":\"\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T21:15:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "2056b67afee7a06b71de242373b0a82329e8a140",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump raises tariffs on Canadian cars to 35 % one day after signing ban on vehicles from China",
-   "body": null,
-   "url": "https://aol.com/articles/trump-raises-tariffs-canadian-cars-162821000.html",
-   "extra": "{\"domain\":\"aol.com\",\"sourcecountry\":\"United States\",\"language\":\"English\",\"topic\":\"tariffs\"}",
-   "seen": "2027-01-01T21:00:00Z",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "3aa70e500188fc3765f302912f699e5c5b21aacf",
-   "doc_kind": "news",
-   "source_id": "GL-GDELT",
-   "title": "Trump threat to boost auto tariffs on Canada has no upside for United States : Volpe",
-   "body": null,
-   "url": "https://panow.com/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe",
-   "extra": "{\"domain\":\"panow.com\",\"sourcecountry\":\"Canada\",\"language\":\"English\",\"topic\":\"tariffs\",\"partial_errors\":[\"trade_remedies: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28antidumping+OR+%22anti-dumping%22+OR+countervailing+OR+%22dumping+margin%22+OR+%22anti-circumvention%\",\"customs_origin: RuntimeError: request failed: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22country+of+origin%22+OR+transshipment+OR+%22duty+evasion%22+OR+%22customs+fraud%22+OR+UFLPA+OR+%22\"]}",
-   "seen": "2027-01-01T20:15:00Z",
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": "editor"

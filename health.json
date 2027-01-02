@@ -1,6 +1,76 @@
 {
- "generated_at": "2027-01-02T07:42:09Z",
+ "generated_at": "2027-01-02T07:56:30Z",
  "recent_items_72h": [
+  {
+   "item_id": "f6f3645f23607a7ce2888d0fb55c58aea1c1cd2a",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Trump Highlights India Trade Deal as Key Achievement of His 2026 Administration",
+   "url": "https://dailypioneer.com/world/trump-lists-india-trade-deal-among-key-achievements-of-his-administration-in-2026",
+   "published_at": "2027-01-02T07:30:00Z",
+   "first_seen_at": "2027-01-02T07:56:19Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "f3356556eea495087c9abdecfd4797610bbb4c01",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "Canada Auto Parts Industry Hits Back at Trump Nonsensical Car Tariffs",
+   "url": "https://aol.com/articles/doug-ford-calls-35-tariffs-110027000.html",
+   "published_at": "2027-01-02T07:30:00Z",
+   "first_seen_at": "2027-01-02T07:56:19Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": "editor"
+  },
+  {
+   "item_id": "b10c5d4123571363bc42b8b80a1aa09e03ec7775",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "美国宣布对加拿大乘用车加征关税 加方强硬回应",
+   "url": "https://baijiahao.baidu.com/s?id=1886163070172509192",
+   "published_at": "2027-01-02T07:15:00Z",
+   "first_seen_at": "2027-01-02T07:56:19Z",
+   "relevance": 1,
+   "status": "active",
+   "title_zh": "美国宣布对加拿大乘用车加征关税 加方强硬回应",
+   "abstract_zh": null,
+   "zh_method": "rule"
+  },
+  {
+   "item_id": "03d1a7554eeafb5e34b23d6e5f622975bded688b",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "China to adjust import tariff rates and tariff lines from 2027",
+   "url": "https://bangladeshsun.com/news/279529683/china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
+   "published_at": "2027-01-02T07:00:00Z",
+   "first_seen_at": "2027-01-02T07:56:19Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
+  {
+   "item_id": "8e9e1b28798c9ae66657e147ef98d8be7d04f89a",
+   "source_id": "GL-GDELT",
+   "doc_kind": "news",
+   "title": "1st LD - Writethru - Economic Watch : China to adjust import tariff rates and tariff lines from 2027",
+   "url": "https://bangladeshsun.com/news/279530047/1st-ld-writethru-economic-watch-china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
+   "published_at": "2027-01-02T07:00:00Z",
+   "first_seen_at": "2027-01-02T07:56:19Z",
+   "relevance": 0.4,
+   "status": "active",
+   "title_zh": null,
+   "abstract_zh": null,
+   "zh_method": null
+  },
   {
    "item_id": "27092d4bff2e1f5da031a496fdacfa00d6b10879",
    "source_id": "GL-GDELT",
@@ -5530,76 +5600,6 @@
    "title_zh": null,
    "abstract_zh": null,
    "zh_method": null
-  },
-  {
-   "item_id": "a593578253dfaa6677cff696b35106968505ff88",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "India - UK Trade Deal : న్యూ ఇయర్ గుడ్ న్యూస్ : తగ్గనున్న విదేశీ మద్యం , కార్ల ధరలు",
-   "url": "https://vaartha.com/business/india-uk-free-trade-agreement-customs-duty-cut-scotch-whisky-cars-jan-1/828438",
-   "published_at": "2026-12-31T09:45:00Z",
-   "first_seen_at": "2026-12-31T10:11:16Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "5def58498c5778ff3fb8d18c06fda7b7456d09c3",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Trump imposes 15 % import duty on refined copper from January 1",
-   "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/31/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
-   "published_at": "2026-12-31T09:45:00Z",
-   "first_seen_at": "2026-12-31T10:11:16Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
-  },
-  {
-   "item_id": "3d8a23e26d472144144721f4d41b44dc31a36493",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026 – Winnipeg Free Press",
-   "url": "https://winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026",
-   "published_at": "2026-12-31T09:30:00Z",
-   "first_seen_at": "2026-12-31T10:11:16Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "7e994d40e9f7f3f1245c6a13ba93298b16adf005",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "India - UK trade pact : Fresh duty cuts on British spirits from Jan 1",
-   "url": "https://theshillongtimes.com/2026/12/31/india-uk-trade-pact-fresh-duty-cuts-on-british-spirits-from-jan-1",
-   "published_at": "2026-12-31T09:30:00Z",
-   "first_seen_at": "2026-12-31T10:11:16Z",
-   "relevance": 0.4,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": null
-  },
-  {
-   "item_id": "98725e6a1eff472b594738a7969338ca1570dea7",
-   "source_id": "GL-GDELT",
-   "doc_kind": "news",
-   "title": "Swiss president defends approach to US trade talks amid criticism",
-   "url": "https://swissinfo.ch/eng/trade-policy/parmelin-takes-charge-of-the-customs-negotiations/92617515",
-   "published_at": "2026-12-31T09:30:00Z",
-   "first_seen_at": "2026-12-31T10:11:16Z",
-   "relevance": 1,
-   "status": "active",
-   "title_zh": null,
-   "abstract_zh": null,
-   "zh_method": "editor"
   }
  ],
  "recent_fr_72h": [
@@ -5813,8 +5813,8 @@
    "source_id": "GL-GDELT",
    "name": "GDELT DOC 2.0 global news search",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T07:41:58Z",
-   "last_success_at": "2027-01-02T07:41:58Z",
+   "last_checked_at": "2027-01-02T07:56:19Z",
+   "last_success_at": "2027-01-02T07:56:19Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5822,8 +5822,8 @@
    "source_id": "US-CBP-BULLETIN",
    "name": "CBP Customs Bulletin and Decisions",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T07:37:14Z",
-   "last_success_at": "2027-01-02T07:37:14Z",
+   "last_checked_at": "2027-01-02T07:50:49Z",
+   "last_success_at": "2027-01-02T07:50:49Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5840,8 +5840,8 @@
    "source_id": "US-CBP-CSMS",
    "name": "CBP Cargo Systems Messaging Service",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T07:37:12Z",
-   "last_success_at": "2027-01-02T07:37:12Z",
+   "last_checked_at": "2027-01-02T07:50:46Z",
+   "last_success_at": "2027-01-02T07:50:46Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5849,8 +5849,8 @@
    "source_id": "US-CIT-SLIP",
    "name": "U.S. Court of International Trade slip opinions",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T07:37:14Z",
-   "last_success_at": "2027-01-02T07:37:14Z",
+   "last_checked_at": "2027-01-02T07:50:47Z",
+   "last_success_at": "2027-01-02T07:50:47Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5858,8 +5858,8 @@
    "source_id": "US-FR-DOCS",
    "name": "Federal Register documents (published)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T07:37:04Z",
-   "last_success_at": "2027-01-02T07:37:04Z",
+   "last_checked_at": "2027-01-02T07:50:39Z",
+   "last_success_at": "2027-01-02T07:50:39Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5876,8 +5876,8 @@
    "source_id": "US-ITC-FR",
    "name": "USITC new cases (Federal Register notices)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T07:41:59Z",
-   "last_success_at": "2027-01-02T07:41:59Z",
+   "last_checked_at": "2027-01-02T07:56:20Z",
+   "last_success_at": "2027-01-02T07:56:20Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5894,8 +5894,8 @@
    "source_id": "US-USTR-PRESS",
    "name": "USTR press releases",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T07:42:00Z",
-   "last_success_at": "2027-01-02T07:42:00Z",
+   "last_checked_at": "2027-01-02T07:56:21Z",
+   "last_success_at": "2027-01-02T07:56:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   },
@@ -5903,8 +5903,8 @@
    "source_id": "US-WH",
    "name": "White House presidential actions and fact sheets (trade-related)",
    "enabled": 1,
-   "last_checked_at": "2027-01-02T07:42:00Z",
-   "last_success_at": "2027-01-02T07:42:00Z",
+   "last_checked_at": "2027-01-02T07:56:21Z",
+   "last_success_at": "2027-01-02T07:56:21Z",
    "consecutive_failures": 0,
    "disabled_reason": null
   }
@@ -5950,31 +5950,31 @@
  "runs_24h": [
   {
    "source_id": "GL-GDELT",
-   "runs": 74,
+   "runs": 75,
    "failed": 1,
-   "new_items": 147
+   "new_items": 152
   },
   {
    "source_id": "US-CBP-BULLETIN",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CBP-CSMS",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-CIT-SLIP",
-   "runs": 74,
+   "runs": 75,
    "failed": 5,
    "new_items": 0
   },
   {
    "source_id": "US-FR-DOCS",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
@@ -5986,19 +5986,19 @@
   },
   {
    "source_id": "US-ITC-FR",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 5
   },
   {
    "source_id": "US-USTR-PRESS",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   },
   {
    "source_id": "US-WH",
-   "runs": 74,
+   "runs": 75,
    "failed": 0,
    "new_items": 0
   }
@@ -6010,7 +6010,7 @@
   },
   {
    "doc_kind": "news",
-   "n": 147
+   "n": 152
   }
  ],
  "new_fr_24h": 0,
@@ -6018,7 +6018,7 @@
   {
    "doc_kind": "news",
    "zh_method": "editor",
-   "n": 272
+   "n": 274
   },
   {
    "doc_kind": "ustr_press",
